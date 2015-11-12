@@ -1,3 +1,5 @@
+<img src="http://scipion.cnb.csic.es/pub/TWiki/WebHome/scipion_logo.gif" align="left" vspace="6" width="200"> <br><br>
+***
 
 ### Basics
 
