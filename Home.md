@@ -11,7 +11,7 @@ Scipion is an image processing framework to obtain 3D models of macromolecular c
 
 ### Documentation
 
--   [Users Page](UserDocs): introductory resources that asume a basic knownledge of Electron Microscopy. Current tutorials include: (1) Introduction to SPA in Scipion using BPV data, (2) Initial volume estimation with several methods: RCT, Ransac, Eman
+-   [Users Page](User-Documentation): introductory resources that asume a basic knownledge of Electron Microscopy. Current tutorials include: (1) Introduction to SPA in Scipion using BPV data, (2) Initial volume estimation with several methods: RCT, Ransac, Eman
 
 <!-- -->
 
