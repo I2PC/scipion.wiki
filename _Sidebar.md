@@ -1,3 +1,3 @@
 * [Home](Home)
-** [Users](User-Documentation)
-** [Developers](Developers)
+ * [Users](User-Documentation)
+ * [Developers](Developers)
