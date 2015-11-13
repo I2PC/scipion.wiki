@@ -3,6 +3,8 @@
 
 Scipion is an image processing framework to obtain 3D models of macromolecular complexes using Electron Microscopy (3DEM). It integrates several software packages and presents an unified interface for both biologists and developers. Scipion allows you to execute workflows combining different software tools, while taking care of formats and conversions. Additionally, all steps are tracked and can be reproduced later on. Read the full [project definition](Project-Definition).
 
+Testing [Ascii-Doc](Ascii-Doc)
+
 ### General Information
 
 * [How to install Scipion](How-to-Install): Step-by-step guide to a full installation. 
