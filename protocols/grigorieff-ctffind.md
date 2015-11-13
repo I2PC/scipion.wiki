@@ -1,12 +1,6 @@
 <img src="http://scipion.cnb.csic.es/pub/TWiki/WebHome/scipion_logo.gif" align="left" vspace="6" width="200"> <br><br>
 ***
 
-### General Information
-
--   [Architecture](NewArchitecture): The "big picture" of the Scipion architecture: which are the building blocks and their interactions.
--   [Scipion EM Classes](BusinessModel) See the hierarchy diagram with modelled Electron Microscopy classes into Scipion. Two main groups are Data and Protocol classes.
--   [Release notes](ReleaseNotes): What has been done in each release.
-
 ### Developing in Scipion
 
 -   [How to become a Scipion developer](NewDevelopmentGuide): Setup you development environment and review our general principles to code in Scipion.
