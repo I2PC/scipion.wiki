@@ -1,4 +1,4 @@
-<img src="http://scipion.cnb.csic.es/pub/TWiki/WebHome/scipion_logo.gif" align="left" vspace="6" width="200"> <br><br>
+<img src="https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif" align="left" vspace="6" width="200"> <br><br>
 ***
 
 Scipion is an image processing framework to obtain 3D models of macromolecular complexes using Electron Microscopy (3DEM). It integrates several software packages and presents an unified interface for both biologists and developers. Scipion allows you to execute workflows combining different software tools, while taking care of formats and conversions. Additionally, all steps are tracked and can be reproduced later on. Read the full [project definition](Project-Definition).
