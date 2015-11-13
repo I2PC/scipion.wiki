@@ -1,4 +1,4 @@
-  +
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 Scipion is an image processing framework to obtain 3D models of
@@ -9,18 +9,14 @@ combining different software tools, while taking care of formats and
 conversions. Additionally, all steps are tracked and can be reproduced
 later on. Read the full link:Project-Definition[project definition].
 
-[[general-information]]
-General Information
-^^^^^^^^^^^^^^^^^^^
+== General Information
 
 * link:How-to-Install[How to install Scipion]: Step-by-step guide to a
 full installation.
 * link:Integrated-Protocols[Integrated Protocols]: List of all
 integrated protocols.
 
-[[documentation]]
-Documentation
-^^^^^^^^^^^^^
+== Documentation
 
 * link:User-Documentation[Users Page]: introductory resources that asume
 a basic knownledge of Electron Microscopy. Current tutorials include:
@@ -31,9 +27,7 @@ estimation with several methods: RCT, Ransac, Eman
 tools provided by the Scipion framework. This section can be useful even
 for non-programmer experimentalist.
 
-[[web-tools]]
-Web Tools
-^^^^^^^^^
+== Web Tools
 
 * http://scipion.cnb.csic.es/m/services/[Scipion Web Tools] refers to a
 subset of workflows implemented in Scipion and accessed through a
