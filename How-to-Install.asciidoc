@@ -227,6 +227,6 @@ as a whole and work in basically any machine without recompiling. For
 that purpose we use the `--binary` flag when installing from a fresh download
 and compile in an old Linux for libc compatibility. More details here about link:Generating-Binaries[how to generate binaries].
 
-[[mac]]
 === Installing on Mac
+
 The following page contains our notes on the (still not working) link:Installing-on-Mac[installation on Macs].
