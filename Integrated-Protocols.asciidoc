@@ -1,0 +1,377 @@
+:toc:
+:toc-placement!:
+
+toc::[]
+
+
+== By Categories
+
+
+=== Imports
+
+* link:ProtImport[scipion - ProtImport]: Base class for other all Import protocols.
+* link:ProtImportAverages[scipion - import averages]: Protocol to import a set of averages to the project
+* link:ProtImportCTF[scipion - import ctf]: Common protocol to import a set of ctfs into the project
+* link:ProtImportCoordinates[scipion - import coordinates]: Protocol to import a set of coordinates
+* link:ProtImportFiles[scipion - ProtImportFiles]: Base class for other Import protocols.
+* link:ProtImportImages[scipion - None]: Common protocol to import a set of images into the project
+* link:ProtImportMask[scipion - import mask]: Class for import masks from existing files.
+* link:ProtImportMicrographs[scipion - import micrographs]: Protocol to import a set of micrographs to the project
+* link:ProtImportMicrographsTiltPairs[scipion - import tilted micrographs]: Protocol to import untilted-tilted pairs of micrographs in the project
+* link:ProtImportMovies[scipion - import movies]: Protocol to import a set of movies (from direct detector cameras) to the project
+* link:ProtImportParticles[scipion - import particles]: Protocol to import a set of particles to the project
+* link:ProtImportPdb[scipion - import pdb volumes]: Protocol to import a set of pdb volumes to the project
+* link:ProtImportVolumes[scipion - import volumes]: Protocol to import a set of volumes to the project
+* link:ProtPyTomImport[pytom_scipion - import]: Import a particle list of subtomograms
+
+=== Micrographs
+
+* link:ProtCTFAssign[scipion - ctf assign]: This protocol assign a CTF estimation to a particular
+* link:ProtCTFFind[grigoriefflab - ctffind]: Estimates CTF on a set of micrographs
+* link:ProtCTFMicrographs[scipion - ProtCTFMicrographs]: Base class for all protocols that estimates the CTF
+* link:ProtExtractMovieParticles[scipion - ProtExtractMovieParticles]: Extract a set of Particles from each frame of a set of Movies.
+* link:ProtMicrographs[scipion - ProtMicrographs]: 
+* link:ProtMovieAlignment[xmipp3 - movie alignment]: Aligns movies, from direct detectors cameras, into micrographs.
+* link:ProtPreprocessMicrographs[scipion - ProtPreprocessMicrographs]: 
+* link:ProtProcessMovies[scipion - ProtProcessMovies]: Protocol base for processing movies from direct detectors cameras.
+* link:ProtSummovie[grigoriefflab - Summovie]: Summovie is used to align the frames of movies recorded
+* link:ProtUnblur[grigoriefflab - Unblur]: Unblur is used to align the frames of movies recorded
+* link:XmippProtCTFDiscrepancy[xmipp3 - ctf discrepancy]: Protocol to estimate the agreement between different estimation of the CTF
+* link:XmippProtCTFMicrographs[xmipp3 - ctf estimation]: Protocol to estimate CTF on a set of micrographs using Xmipp 3.1
+* link:XmippProtExtractMovieParticles[xmipp3 - movie extract particles]: Extract a set of Particles from each frame of a set of Movies.
+* link:XmippProtPreprocessMicrographs[xmipp3 - preprocess micrographs]: Protocol to preprocess a set of micrographs in the project. You can crop borders, remove bad pixels, etc.
+
+=== Particles
+
+* link:BsoftProtBfilter[bsoft - bfilter]: Wrapper around bfilter program.
+* link:BsoftProtParticlePicking[bsoft - particle picking]: Protocol to pick particles in a set of micrographs using bsoft
+* link:DogPickerProtPicking[appion - dogpicker]: Protocol to pick particles in a set of micrographs using appion dogpicker
+* link:EmanProtBoxing[eman2 - boxer]: Protocol to pick particles in a set of micrographs using eman
+* link:ProtExtractCoords[scipion - extract coordinates]: Extract the coordinates information from a set of particles.
+* link:ProtExtractMovieParticles[scipion - ProtExtractMovieParticles]: Extract a set of Particles from each frame of a set of Movies.
+* link:ProtExtractParticles[scipion - ProtExtractParticles]: 
+* link:ProtFilterParticles[scipion - ProtFilterParticles]: Base class for filters on particles of type ProtPreprocessParticles
+* link:ProtGemPicker[igbmc - auto-picking]: gEMpicker is a template-based cryo-EM particle picking program that use
+* link:ProtImportCoordinates[scipion - import coordinates]: Protocol to import a set of coordinates
+* link:ProtMaskParticles[scipion - ProtMaskParticles]: This is the base for the branch of mask,
+* link:ProtOperateParticles[scipion - ProtOperateParticles]: Base class for operations on particles of type ProtPreprocessParticles
+* link:ProtParticlePicking[scipion - ProtParticlePicking]: 
+* link:ProtParticles[scipion - ProtParticles]: 
+* link:ProtProcessParticles[scipion - ProtProcessParticles]: This class will serve as a base for all protocol
+* link:ProtRelionAutopick[relion - auto-picking (step 2)]: This Relion protocol uses 2D class averages as templates to run the auto-picking
+* link:ProtRelionAutopickFom[relion - auto-picking (step 1)]: This Relion protocol uses 2D class averages as templates to run the auto-picking
+* link:ProtRelionPolish[relion - particle polishing]: Reconstruct a volume using Relion from a given set of particles.
+* link:ProtRelionPreprocessParticles[relion - preprocess particles]: Wrapper to Relion preprocess program.
+* link:SparxGaussianProtPicking[eman2 - sparx gaussian picker]: Protocol to pick particles automatically in a set of micrographs using sparx gaussian picker
+* link:SpiderProtFilter[spider - filter particles]: Apply Fourier filters to an image or volume
+* link:XmippParticlePickingAutomatic[xmipp3 - auto-picking (step 2)]: Protocol to pick particles automatically in a set of micrographs using previous training
+* link:XmippProtAngBreakSymmetry[xmipp3 - break symmetry]: Classify particles according their similarity to the others in order to detect outliers.
+* link:XmippProtAssignmentTiltPair[xmipp3 - assignment tiltpair]: From two sets of points (tilted and untilted) the protocol determines the affine transformation between
+* link:XmippProtCTFCorrectWiener2D[xmipp3 - ctf_correct_wiener2d]: Perform CTF correction by Wiener filtering.
+* link:XmippProtConsensusPicking[xmipp3 - consensus picking]: Protocol to estimate the agreement between different particle picking algorithms. The protocol
+* link:XmippProtCropResizeParticles[xmipp3 - crop/resize particles]: Crop or resize a set of particles
+* link:XmippProtDenoiseParticles[xmipp3 - denoise particles]: Remove particles noise by filtering them. This filtering process is based on a projection over a basis created from some averages (extracted from classes). This filtering is not intended for processing particles. The huge filtering they will be passed through is known to remove part of the signal
+* link:XmippProtExtractMovieParticles[xmipp3 - movie extract particles]: Extract a set of Particles from each frame of a set of Movies.
+* link:XmippProtExtractParticles[xmipp3 - extract particles]: Protocol to extract particles from a set of coordinates
+* link:XmippProtExtractParticlesPairs[xmipp3 - extract particle pairs]: Protocol to extract particles from a set of tilted pairs coordinates
+* link:XmippProtFilterParticles[xmipp3 - filter particles]: Apply Fourier filters to a set of particles
+* link:XmippProtImageOperateParticles[xmipp3 - calculator2D]: Apply an operation to two sets of particles
+* link:XmippProtMaskParticles[xmipp3 - apply 2d mask]: Apply mask to a set of particles
+* link:XmippProtParticlePicking[xmipp3 - manual-picking (step 1)]: Xmipp protocol to pick particles in a set of micrographs
+* link:XmippProtParticlePickingPairs[xmipp3 - tilt pairs particle picking]: Xmipp protocol to pick particles in a set of micrographs
+* link:XmippProtPreprocessParticles[xmipp3 - preprocess particles]: Preprocess a set of particles. You can remove dust, normalize, apply threshold, etc
+* link:XmippProtScreenParticles[xmipp3 - screen particles]: Classify particles according their similarity to the others in order to detect outliers.
+
+=== 2D
+
+* link:Prot2D[scipion - Prot2D]: 
+* link:ProtAlign2D[scipion - ProtAlign2D]: This class will serve as a base for all protocols that align a set of 2D images.
+* link:ProtAlignmentAssign[scipion - alignment assign]: Assign a the alignment calculated for a set of particles to another set.
+* link:ProtAnalysis2D[scipion - ProtAnalysis2D]: 
+* link:ProtClassesConsensus[scipion - classes consensus]: Compare two SetOfClasses
+* link:ProtClassify2D[scipion - ProtClassify2D]: 
+* link:ProtCreateMask2D[scipion - ProtCreateMask2D]: For those protocols who create mask as output.
+* link:ProtRelionClassify2D[relion - 2D classification]: Wrapper to Relion 2D - class averages program.
+* link:SpiderProtAlignAPSR[spider - align apsr]: Reference-free alignment shift and rotational alignment of an image series.
+* link:SpiderProtAlignPairwise[spider - align pairwise]: Reference-free alignment shift and rotational alignment of an image series.
+* link:SpiderProtClassify[spider - SpiderProtClassify]: Base for Spider classification protocols
+* link:SpiderProtClassifyDiday[spider - classify diday]: Diday's method, using 'CL CLA'
+* link:SpiderProtClassifyKmeans[spider - classify kmeans]: Diday's method, using 'CL CLA'
+* link:SpiderProtClassifyWard[spider - classify ward]: Ward's method, using 'CL HC'
+* link:SpiderProtCustomMask[spider - custom mask]: This step creates a custom mask.
+* link:XmippProtApplyAlignment[xmipp3 - apply alignment 2d]: Apply alignment parameters and produce a new set of images.
+* link:XmippProtCL2D[xmipp3 - cl2d]: Classifies a set of images using a clustering algorithm
+* link:XmippProtCL2DAlign[xmipp3 - align with cl2d]: Aligns a set of particles using the CL2D algorithm.
+* link:XmippProtCreateMask2D[xmipp3 - create 2d mask]: Create a 2D mask.
+* link:XmippProtKerdensom[xmipp3 - kerdensom]: Classifies a set of images using  Kohonen's Self-Organizing Feature Maps (SOM)
+* link:XmippProtML2D[xmipp3 - ml2d]: Perform (multi-reference) 2D-alignment using
+* link:XmippProtProjectionOutliers[xmipp3 - projection outliers]: Compares a set of classes or averages with the corresponding projections of a reference volume
+* link:XmippProtRotSpectra[xmipp3 - rotational spectra]: Protocol to compute the rotational spectrum of the given particles.
+* link:XmippProtScreenClasses[xmipp3 - screen classes]: Compares a set of classes or averages with the corresponding projections of a reference volume
+
+=== 3D
+
+* link:AtsasProtConvertPdbToSAXS[atsas - convert PDB to SAXS curve]: Protocol for converting a PDB file (true atoms or pseudoatoms) into a SAXS curve.
+* link:EmanProtInitModel[eman2 - initial model]: This Protocol wraps *e2initialmodel.py* Eman2 program which
+* link:EmanProtReconstruct[eman2 - reconstruct]: This Protocol wraps *e2make3d.py* Eman2 program.
+* link:EmanProtRefine[eman2 - refine easy]: This Protocol wraps *e2refine_easy.py* Eman2 program.
+* link:Prot3D[scipion - Prot3D]: 
+* link:ProtAlignVolume[scipion - ProtAlignVolume]: Protocol base for Align volumes protocols
+* link:ProtAnalysis3D[scipion - ProtAnalysis3D]: 
+* link:ProtAutofocusClassify[pytom_scipion - autofocus]: Subtomogram averaging using pytom autofocus
+* link:ProtClassify3D[scipion - ProtClassify3D]: 
+* link:ProtCreateMask3D[scipion - ProtCreateMask3D]: 
+* link:ProtCryoem[cryoem_scipion - pseudoatoms]: Produces one or several initial volumes using cryoem pseudoatoms
+* link:ProtFilterVolumes[scipion - ProtFilterVolumes]: This is the base for the branch of filters,
+* link:ProtFrealign[grigoriefflab - frealign]: Protocol to refine a 3D map using Frealign. The algorithms implemented
+* link:ProtFrealignClassify[grigoriefflab - frealign classify]: Protocol to classify 3D using Frealign. Frealign employs
+* link:ProtFrmAlign[pytom_scipion - frm 3d align]: Subtomogram averaging using pytom autofocus
+* link:ProtInitialVolume[scipion - ProtInitialVolume]: Protocol base for Initial volumes protocols
+* link:ProtMaskVolumes[scipion - ProtMaskVolumes]: This is the base for the branch of mask,
+* link:ProtOperateVolumes[scipion - ProtOperateVolumes]: This is the base for the branch of filters,
+* link:ProtPreprocessVolumes[scipion - ProtPreprocessVolumes]: This class will serve as a base for all protocol
+* link:ProtPrime[simple - prime]: Produces one or several initial volumes using simple prime
+* link:ProtReconstruct3D[scipion - ProtReconstruct3D]: 
+* link:ProtRefine3D[scipion - ProtRefine3D]: 
+* link:ProtRelionClassify3D[relion - 3D classification]: Protocol to classify 3D using Relion. Relion employs an empirical
+* link:ProtRelionPostprocess[relion - post-processing]: Reconstruct a volume using Relion from a given set of particles.
+* link:ProtRelionReconstruct[relion - reconstruct]: Reconstruct a volume using Relion from a given set of particles.
+* link:ProtRelionRefine3D[relion - 3D auto-refine]: Protocol to refine a 3D map using Relion. Relion employs an empirical
+* link:ProtResMap[resmap - local resolution]: ResMap is software tool for computing the local resolution of 3D
+* link:SpiderProtReconstruct[spider - reconstruct fourier]: Simple reconstruction protocol using Fourier back projection.
+* link:SpiderProtRefinement[spider - refinement]: Iterative reference-based refinement of orientations
+* link:XmippProtAlignVolume[xmipp3 - align volume]: Aligns a set of volumes using cross correlation
+* link:XmippProtAlignVolumeForWeb[xmipp3 - align volume web]: Aligns a set of volumes using cross correlation.
+* link:XmippProtAlignmentNMA[xmipp3 - nma alignment]: Protocol for flexible angular alignment.
+* link:XmippProtCLTomo[xmipp3 - cltomo]: Averages a set of subtomograms taking into account the missing edge
+* link:XmippProtConvertPdb[xmipp3 - convert a PDB]: Covert a PDB file to a volume.
+* link:XmippProtConvertToPseudoAtoms[xmipp3 - convert to pseudoatoms]: Converts an EM volume into pseudoatoms
+* link:XmippProtCreateMask3D[xmipp3 - create 3d mask]: Create a 3D mask.
+* link:XmippProtCropResizeVolumes[xmipp3 - crop/resize volumes]: Crop or resize a set of volumes
+* link:XmippProtDimredNMA[xmipp3 - nma dimred]: This protocol will take the images with NMA deformations
+* link:XmippProtFilterVolumes[xmipp3 - filter volumes]: Apply Fourier filters to a set of volumes
+* link:XmippProtHelicalParameters[xmipp3 - helical symmetry]: Estimate helical parameters and symmetrize.
+* link:XmippProtImageOperateVolumes[xmipp3 - calculator3D]: Apply an operation to two sets of volumes
+* link:XmippProtMaskVolumes[xmipp3 - apply 3d mask]: Apply mask to a volume
+* link:XmippProtMultiRefAlignability[xmipp3 - multireference_aligneability]: Reconstruct a volume using Xmipp_reconstruct_fourier from a given set of particles.
+* link:XmippProtPreprocessVolumes[xmipp3 - preprocess volumes]: Protocol for Xmipp-based preprocess for volumes
+* link:XmippProtProjMatch[xmipp3 - projection matching]: 3D reconstruction and classification using multireference projection matching
+* link:XmippProtRCT[xmipp3 - random conical tilt]: Creates initial volumes by using a set of projections/classes from a tilted-pair picking process and using RCT algorithm
+* link:XmippProtRansac[xmipp3 - ransac]: Computes an initial 3d model from a set of projections/classes
+* link:XmippProtReconstructFourier[xmipp3 - reconstruct fourier]: Reconstruct a volume using Xmipp_reconstruct_fourier from a given set of particles.
+* link:XmippProtReconstructHighRes[xmipp3 - highres]: This is a 3D refinement protocol whose main input is a volume and a set of particles.
+* link:XmippProtReconstructSignificant[xmipp3 - reconstruct significant]: This algorithm addresses the initial volume problem in SPA
+* link:XmippProtResolution3D[xmipp3 - resolution 3D]: Computes resolution by several methods
+* link:XmippProtSplitvolume[xmipp3 - split volume]: Split volume in two
+* link:XmippProtValidateNonTilt[xmipp3 - validate_nontilt]: Ranks a set of volumes according to their alignment reliability obtained from a clusterability test.
+* link:XmippProtValidateTilt[xmipp3 - validate tilt]: Validates initial volumes by using a set of projections/classes from a tilted-pair picking process and using RCT algorithm
+* link:XmippProtVolumeStrain[xmipp3 - calculate strain]: Compare two states of a volume to analyze the local strains and rotations
+
+== By Packages
+
+
+===  xmipp3 (58 protocols)
+
+* link:BatchProtNMACluster[xmipp3 - nma cluster]: Protocol executed when a cluster is created
+* link:ProtMovieAlignment[xmipp3 - movie alignment]: Aligns movies, from direct detectors cameras, into micrographs.
+* link:XmippParticlePickingAutomatic[xmipp3 - auto-picking (step 2)]: Protocol to pick particles automatically in a set of micrographs using previous training
+* link:XmippProtAlignVolume[xmipp3 - align volume]: Aligns a set of volumes using cross correlation
+* link:XmippProtAlignVolumeForWeb[xmipp3 - align volume web]: Aligns a set of volumes using cross correlation.
+* link:XmippProtAlignmentNMA[xmipp3 - nma alignment]: Protocol for flexible angular alignment.
+* link:XmippProtAngBreakSymmetry[xmipp3 - break symmetry]: Classify particles according their similarity to the others in order to detect outliers.
+* link:XmippProtApplyAlignment[xmipp3 - apply alignment 2d]: Apply alignment parameters and produce a new set of images.
+* link:XmippProtAssignmentTiltPair[xmipp3 - assignment tiltpair]: From two sets of points (tilted and untilted) the protocol determines the affine transformation between
+* link:XmippProtCL2D[xmipp3 - cl2d]: Classifies a set of images using a clustering algorithm
+* link:XmippProtCL2DAlign[xmipp3 - align with cl2d]: Aligns a set of particles using the CL2D algorithm.
+* link:XmippProtCLTomo[xmipp3 - cltomo]: Averages a set of subtomograms taking into account the missing edge
+* link:XmippProtCTFCorrectWiener2D[xmipp3 - ctf_correct_wiener2d]: Perform CTF correction by Wiener filtering.
+* link:XmippProtCTFDiscrepancy[xmipp3 - ctf discrepancy]: Protocol to estimate the agreement between different estimation of the CTF
+* link:XmippProtCTFMicrographs[xmipp3 - ctf estimation]: Protocol to estimate CTF on a set of micrographs using Xmipp 3.1
+* link:XmippProtConsensusPicking[xmipp3 - consensus picking]: Protocol to estimate the agreement between different particle picking algorithms. The protocol
+* link:XmippProtConvertPdb[xmipp3 - convert a PDB]: Covert a PDB file to a volume.
+* link:XmippProtConvertToPseudoAtoms[xmipp3 - convert to pseudoatoms]: Converts an EM volume into pseudoatoms
+* link:XmippProtCreateMask2D[xmipp3 - create 2d mask]: Create a 2D mask.
+* link:XmippProtCreateMask3D[xmipp3 - create 3d mask]: Create a 3D mask.
+* link:XmippProtCropResizeParticles[xmipp3 - crop/resize particles]: Crop or resize a set of particles
+* link:XmippProtCropResizeVolumes[xmipp3 - crop/resize volumes]: Crop or resize a set of volumes
+* link:XmippProtDenoiseParticles[xmipp3 - denoise particles]: Remove particles noise by filtering them. This filtering process is based on a projection over a basis created from some averages (extracted from classes). This filtering is not intended for processing particles. The huge filtering they will be passed through is known to remove part of the signal
+* link:XmippProtDimredNMA[xmipp3 - nma dimred]: This protocol will take the images with NMA deformations
+* link:XmippProtExtractMovieParticles[xmipp3 - movie extract particles]: Extract a set of Particles from each frame of a set of Movies.
+* link:XmippProtExtractParticles[xmipp3 - extract particles]: Protocol to extract particles from a set of coordinates
+* link:XmippProtExtractParticlesPairs[xmipp3 - extract particle pairs]: Protocol to extract particles from a set of tilted pairs coordinates
+* link:XmippProtFilterParticles[xmipp3 - filter particles]: Apply Fourier filters to a set of particles
+* link:XmippProtFilterVolumes[xmipp3 - filter volumes]: Apply Fourier filters to a set of volumes
+* link:XmippProtHelicalParameters[xmipp3 - helical symmetry]: Estimate helical parameters and symmetrize.
+* link:XmippProtImageOperateParticles[xmipp3 - calculator2D]: Apply an operation to two sets of particles
+* link:XmippProtImageOperateVolumes[xmipp3 - calculator3D]: Apply an operation to two sets of volumes
+* link:XmippProtKerdensom[xmipp3 - kerdensom]: Classifies a set of images using  Kohonen's Self-Organizing Feature Maps (SOM)
+* link:XmippProtML2D[xmipp3 - ml2d]: Perform (multi-reference) 2D-alignment using
+* link:XmippProtMaskParticles[xmipp3 - apply 2d mask]: Apply mask to a set of particles
+* link:XmippProtMaskVolumes[xmipp3 - apply 3d mask]: Apply mask to a volume
+* link:XmippProtMultiRefAlignability[xmipp3 - multireference_aligneability]: Reconstruct a volume using Xmipp_reconstruct_fourier from a given set of particles.
+* link:XmippProtNMA[xmipp3 - nma analysis]: Flexible angular alignment using normal modes
+* link:XmippProtParticlePicking[xmipp3 - manual-picking (step 1)]: Xmipp protocol to pick particles in a set of micrographs
+* link:XmippProtParticlePickingPairs[xmipp3 - tilt pairs particle picking]: Xmipp protocol to pick particles in a set of micrographs
+* link:XmippProtPreprocessMicrographs[xmipp3 - preprocess micrographs]: Protocol to preprocess a set of micrographs in the project. You can crop borders, remove bad pixels, etc.
+* link:XmippProtPreprocessParticles[xmipp3 - preprocess particles]: Preprocess a set of particles. You can remove dust, normalize, apply threshold, etc
+* link:XmippProtPreprocessVolumes[xmipp3 - preprocess volumes]: Protocol for Xmipp-based preprocess for volumes
+* link:XmippProtProjMatch[xmipp3 - projection matching]: 3D reconstruction and classification using multireference projection matching
+* link:XmippProtProjectionOutliers[xmipp3 - projection outliers]: Compares a set of classes or averages with the corresponding projections of a reference volume
+* link:XmippProtRCT[xmipp3 - random conical tilt]: Creates initial volumes by using a set of projections/classes from a tilted-pair picking process and using RCT algorithm
+* link:XmippProtRansac[xmipp3 - ransac]: Computes an initial 3d model from a set of projections/classes
+* link:XmippProtReconstructFourier[xmipp3 - reconstruct fourier]: Reconstruct a volume using Xmipp_reconstruct_fourier from a given set of particles.
+* link:XmippProtReconstructHighRes[xmipp3 - highres]: This is a 3D refinement protocol whose main input is a volume and a set of particles.
+* link:XmippProtReconstructSignificant[xmipp3 - reconstruct significant]: This algorithm addresses the initial volume problem in SPA
+* link:XmippProtResolution3D[xmipp3 - resolution 3D]: Computes resolution by several methods
+* link:XmippProtRotSpectra[xmipp3 - rotational spectra]: Protocol to compute the rotational spectrum of the given particles.
+* link:XmippProtScreenClasses[xmipp3 - screen classes]: Compares a set of classes or averages with the corresponding projections of a reference volume
+* link:XmippProtScreenParticles[xmipp3 - screen particles]: Classify particles according their similarity to the others in order to detect outliers.
+* link:XmippProtSplitvolume[xmipp3 - split volume]: Split volume in two
+* link:XmippProtValidateNonTilt[xmipp3 - validate_nontilt]: Ranks a set of volumes according to their alignment reliability obtained from a clusterability test.
+* link:XmippProtValidateTilt[xmipp3 - validate tilt]: Validates initial volumes by using a set of projections/classes from a tilted-pair picking process and using RCT algorithm
+* link:XmippProtVolumeStrain[xmipp3 - calculate strain]: Compare two states of a volume to analyze the local strains and rotations
+
+===  scipion (56 protocols)
+
+* link:BatchProtocol[scipion - BatchProtocol]: Base class to all protocols that are launched
+* link:EMProtocol[scipion - EMProtocol]: Base class to all EM protocols.
+* link:Prot2D[scipion - Prot2D]: 
+* link:Prot3D[scipion - Prot3D]: 
+* link:ProtAlign2D[scipion - ProtAlign2D]: This class will serve as a base for all protocols that align a set of 2D images.
+* link:ProtAlignVolume[scipion - ProtAlignVolume]: Protocol base for Align volumes protocols
+* link:ProtAlignmentAssign[scipion - alignment assign]: Assign a the alignment calculated for a set of particles to another set.
+* link:ProtAnalysis2D[scipion - ProtAnalysis2D]: 
+* link:ProtAnalysis3D[scipion - ProtAnalysis3D]: 
+* link:ProtCTFAssign[scipion - ctf assign]: This protocol assign a CTF estimation to a particular
+* link:ProtCTFMicrographs[scipion - ProtCTFMicrographs]: Base class for all protocols that estimates the CTF
+* link:ProtClassesConsensus[scipion - classes consensus]: Compare two SetOfClasses
+* link:ProtClassify2D[scipion - ProtClassify2D]: 
+* link:ProtClassify3D[scipion - ProtClassify3D]: 
+* link:ProtCreateMask[scipion - create mask]: 
+* link:ProtCreateMask2D[scipion - ProtCreateMask2D]: For those protocols who create mask as output.
+* link:ProtCreateMask3D[scipion - ProtCreateMask3D]: 
+* link:ProtExtractCoords[scipion - extract coordinates]: Extract the coordinates information from a set of particles.
+* link:ProtExtractMovieParticles[scipion - ProtExtractMovieParticles]: Extract a set of Particles from each frame of a set of Movies.
+* link:ProtExtractParticles[scipion - ProtExtractParticles]: 
+* link:ProtFilterParticles[scipion - ProtFilterParticles]: Base class for filters on particles of type ProtPreprocessParticles
+* link:ProtFilterVolumes[scipion - ProtFilterVolumes]: This is the base for the branch of filters,
+* link:ProtImport[scipion - ProtImport]: Base class for other all Import protocols.
+* link:ProtImportAverages[scipion - import averages]: Protocol to import a set of averages to the project
+* link:ProtImportCTF[scipion - import ctf]: Common protocol to import a set of ctfs into the project
+* link:ProtImportCoordinates[scipion - import coordinates]: Protocol to import a set of coordinates
+* link:ProtImportFiles[scipion - ProtImportFiles]: Base class for other Import protocols.
+* link:ProtImportImages[scipion - None]: Common protocol to import a set of images into the project
+* link:ProtImportMask[scipion - import mask]: Class for import masks from existing files.
+* link:ProtImportMicrographs[scipion - import micrographs]: Protocol to import a set of micrographs to the project
+* link:ProtImportMicrographsTiltPairs[scipion - import tilted micrographs]: Protocol to import untilted-tilted pairs of micrographs in the project
+* link:ProtImportMovies[scipion - import movies]: Protocol to import a set of movies (from direct detector cameras) to the project
+* link:ProtImportParticles[scipion - import particles]: Protocol to import a set of particles to the project
+* link:ProtImportPdb[scipion - import pdb volumes]: Protocol to import a set of pdb volumes to the project
+* link:ProtImportVolumes[scipion - import volumes]: Protocol to import a set of volumes to the project
+* link:ProtInitialVolume[scipion - ProtInitialVolume]: Protocol base for Initial volumes protocols
+* link:ProtMaskParticles[scipion - ProtMaskParticles]: This is the base for the branch of mask,
+* link:ProtMaskVolumes[scipion - ProtMaskVolumes]: This is the base for the branch of mask,
+* link:ProtMicrographs[scipion - ProtMicrographs]: 
+* link:ProtOperateParticles[scipion - ProtOperateParticles]: Base class for operations on particles of type ProtPreprocessParticles
+* link:ProtOperateVolumes[scipion - ProtOperateVolumes]: This is the base for the branch of filters,
+* link:ProtParticlePicking[scipion - ProtParticlePicking]: 
+* link:ProtParticles[scipion - ProtParticles]: 
+* link:ProtPreprocessMicrographs[scipion - ProtPreprocessMicrographs]: 
+* link:ProtPreprocessVolumes[scipion - ProtPreprocessVolumes]: This class will serve as a base for all protocol
+* link:ProtProcessMovies[scipion - ProtProcessMovies]: Protocol base for processing movies from direct detectors cameras.
+* link:ProtProcessParticles[scipion - ProtProcessParticles]: This class will serve as a base for all protocol
+* link:ProtReconstruct3D[scipion - ProtReconstruct3D]: 
+* link:ProtRefine3D[scipion - ProtRefine3D]: 
+* link:ProtSets[scipion - ProtSets]: Base class for all protocols related to subsets.
+* link:ProtSplitSet[scipion - split sets]: Protocol to split a set in two or more subsets.
+* link:ProtSubSet[scipion - subset]: Create a set with the elements of an original set that are also
+* link:ProtTestParallel[scipion - parallel test]: A parallel test protocol.
+* link:ProtUnionSet[scipion - union sets]: Protocol to join two or more sets of images.
+* link:ProtUserSubSet[scipion - create subset]: Create subsets from the GUI.
+* link:Protocol[scipion - Protocol]: The Protocol is a higher type of Step.
+
+===  spider (12 protocols)
+
+* link:SpiderProtAlignAPSR[spider - align apsr]: Reference-free alignment shift and rotational alignment of an image series.
+* link:SpiderProtAlignPairwise[spider - align pairwise]: Reference-free alignment shift and rotational alignment of an image series.
+* link:SpiderProtCAPCA[spider - capca]: Correspondence Analysis (CA) or Principal Component Analysis (PCA).
+* link:SpiderProtClassify[spider - SpiderProtClassify]: Base for Spider classification protocols
+* link:SpiderProtClassifyDiday[spider - classify diday]: Diday's method, using 'CL CLA'
+* link:SpiderProtClassifyKmeans[spider - classify kmeans]: Diday's method, using 'CL CLA'
+* link:SpiderProtClassifyWard[spider - classify ward]: Ward's method, using 'CL HC'
+* link:SpiderProtCustomMask[spider - custom mask]: This step creates a custom mask.
+* link:SpiderProtFilter[spider - filter particles]: Apply Fourier filters to an image or volume
+* link:SpiderProtReconstruct[spider - reconstruct fourier]: Simple reconstruction protocol using Fourier back projection.
+* link:SpiderProtRefinement[spider - refinement]: Iterative reference-based refinement of orientations
+* link:SpiderProtocol[spider - SpiderProtocol]: Sub-class of EMProtocol to group some common Spider utils.
+
+===  relion (9 protocols)
+
+* link:ProtRelionAutopick[relion - auto-picking (step 2)]: This Relion protocol uses 2D class averages as templates to run the auto-picking
+* link:ProtRelionAutopickFom[relion - auto-picking (step 1)]: This Relion protocol uses 2D class averages as templates to run the auto-picking
+* link:ProtRelionClassify2D[relion - 2D classification]: Wrapper to Relion 2D - class averages program.
+* link:ProtRelionClassify3D[relion - 3D classification]: Protocol to classify 3D using Relion. Relion employs an empirical
+* link:ProtRelionPolish[relion - particle polishing]: Reconstruct a volume using Relion from a given set of particles.
+* link:ProtRelionPostprocess[relion - post-processing]: Reconstruct a volume using Relion from a given set of particles.
+* link:ProtRelionPreprocessParticles[relion - preprocess particles]: Wrapper to Relion preprocess program.
+* link:ProtRelionReconstruct[relion - reconstruct]: Reconstruct a volume using Relion from a given set of particles.
+* link:ProtRelionRefine3D[relion - 3D auto-refine]: Protocol to refine a 3D map using Relion. Relion employs an empirical
+
+===  eman2 (5 protocols)
+
+* link:EmanProtBoxing[eman2 - boxer]: Protocol to pick particles in a set of micrographs using eman
+* link:EmanProtInitModel[eman2 - initial model]: This Protocol wraps *e2initialmodel.py* Eman2 program which
+* link:EmanProtReconstruct[eman2 - reconstruct]: This Protocol wraps *e2make3d.py* Eman2 program.
+* link:EmanProtRefine[eman2 - refine easy]: This Protocol wraps *e2refine_easy.py* Eman2 program.
+* link:SparxGaussianProtPicking[eman2 - sparx gaussian picker]: Protocol to pick particles automatically in a set of micrographs using sparx gaussian picker
+
+===  grigoriefflab (5 protocols)
+
+* link:ProtCTFFind[grigoriefflab - ctffind]: Estimates CTF on a set of micrographs
+* link:ProtFrealign[grigoriefflab - frealign]: Protocol to refine a 3D map using Frealign. The algorithms implemented
+* link:ProtFrealignClassify[grigoriefflab - frealign classify]: Protocol to classify 3D using Frealign. Frealign employs
+* link:ProtSummovie[grigoriefflab - Summovie]: Summovie is used to align the frames of movies recorded
+* link:ProtUnblur[grigoriefflab - Unblur]: Unblur is used to align the frames of movies recorded
+
+===  pytom_scipion (3 protocols)
+
+* link:ProtAutofocusClassify[pytom_scipion - autofocus]: Subtomogram averaging using pytom autofocus
+* link:ProtFrmAlign[pytom_scipion - frm 3d align]: Subtomogram averaging using pytom autofocus
+* link:ProtPyTomImport[pytom_scipion - import]: Import a particle list of subtomograms
+
+===  bsoft (2 protocols)
+
+* link:BsoftProtBfilter[bsoft - bfilter]: Wrapper around bfilter program.
+* link:BsoftProtParticlePicking[bsoft - particle picking]: Protocol to pick particles in a set of micrographs using bsoft
+
+===  appion (1 protocols)
+
+* link:DogPickerProtPicking[appion - dogpicker]: Protocol to pick particles in a set of micrographs using appion dogpicker
+
+===  emxlib (1 protocols)
+
+* link:ProtEmxExport[emxlib - emx export]: Export micrographs, coordinates or particles to EMX format.
+
+===  resmap (1 protocols)
+
+* link:ProtResMap[resmap - local resolution]: ResMap is software tool for computing the local resolution of 3D
+
+===  simple (1 protocols)
+
+* link:ProtPrime[simple - prime]: Produces one or several initial volumes using simple prime
+
+===  igbmc (1 protocols)
+
+* link:ProtGemPicker[igbmc - auto-picking]: gEMpicker is a template-based cryo-EM particle picking program that use
+
+===  cryoem_scipion (1 protocols)
+
+* link:ProtCryoem[cryoem_scipion - pseudoatoms]: Produces one or several initial volumes using cryoem pseudoatoms
+
+===  atsas (1 protocols)
+
+* link:AtsasProtConvertPdbToSAXS[atsas - convert PDB to SAXS curve]: Protocol for converting a PDB file (true atoms or pseudoatoms) into a SAXS curve.
+
+Scipion v1.0.0 (15 Jan 2016)
+
+>>>>> python  /home/josem/work/development/workspace/scipion/pyworkflow/apps/pw_protocol_list.py "--with-doc" "--asciidoc"
