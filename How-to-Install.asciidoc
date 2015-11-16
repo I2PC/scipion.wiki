@@ -117,7 +117,7 @@ the installation takes.
 === Step5 (optional): run tests
 
 We recommend to run at least the _Small_ and _Medium_ tests mentioned in
-the link:RunningTests[tests page].
+link:Running-Tests[running tests page].
 
 
 == Using Other EM Packages
