@@ -1,9 +1,8 @@
-  +
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 [[basic-steps]]
-Basic Steps
-~~~~~~~~~~~
+== Basic Steps
 
 You can install scipion anywhere, as long as you have write permissions.
 The easiest install location is your home directory. If you want to
@@ -12,8 +11,7 @@ more interesting to install Scipion in `/usr/local`, or an equivalent
 path.
 
 [[step1-get-scipion-which-now-includes-xmipp-from-github]]
-Step1: get Scipion (which now includes Xmipp) from GitHub
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== Step1: get Scipion (which now includes Xmipp) from GitHub
 
 Go to the directory where you want to install scipion, and dowload it
 using git (note that some systems do not have git preinstalled):
@@ -27,9 +25,9 @@ git checkout v1.0
 Git will create a `scipion` directory under your current path (hence,
 you do not need to create it manually)
 
+
 [[step2-configuration-files]]
-Step2: configuration files
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== Step2: configuration files
 
 ----------------
 cd scipion
@@ -80,8 +78,7 @@ important to reflect your configuration in `config/hosts.conf`. See
 ScipionCluster for details.
 
 [[step3-installation]]
-Step3: installation
-^^^^^^^^^^^^^^^^^^^
+=== Step3: installation
 
 _The installer expects to find some packages already installed in your
 system (names correspond to Debian/Ubuntu distros):_
@@ -105,15 +102,13 @@ ScipionBuildTimesDistribution for more details on how long each step of
 the installation takes.
 
 [[step4-optional-run-tests]]
-Step4 (optional): run tests
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== Step4 (optional): run tests
 
 We recommend to run at least the _Small_ and _Medium_ tests mentioned in
 the link:RunningTests[tests page].
 
 [[using-other-em-packages]]
-Using Other EM Packages
-~~~~~~~~~~~~~~~~~~~~~~~
+== Using Other EM Packages
 
 Scipion can use the following EM software packages: Xmipp3, Relion,
 Spider, Eman2.1, Frealign, Ctffind, Resmap, unblur and summovie, among
@@ -157,8 +152,7 @@ side, you can install the dependencies of all the extra packages:
 `csh`
 
 [[linking-to-existing-packages]]
-Linking to existing packages
-++++++++++++++++++++++++++++
+=== Linking to existing packages
 
 If you want to use existing installations of your packages instead of
 having Scipion install them for you, just go to the `software/em`
@@ -180,8 +174,7 @@ lrwxrwxrwx 1 scipion scipion 48 Mar 25 15:58 xmipp -> /home/scipion/buildbot/sci
 ------------------------------------------------------------------------------------------------------------
 
 [[updating]]
-Updating
-~~~~~~~~
+== Updating
 
 If you have installed Scipion using `git clone`, then updating should be
 easy:
@@ -195,12 +188,10 @@ It should bring the latest changes, without installing everything that
 is already in place (like the external libraries and Python modules).
 
 [[notes]]
-Notes
-~~~~~
+== Notes
 
 [[developers]]
-Developers
-^^^^^^^^^^
+== Developers
 
 For developers, use this `git clone` command instead:
 
@@ -226,8 +217,7 @@ git remote set-url origin https://github.com/biocompwebs/scipion.git
 --------------------------------------------------------------------
 
 [[binary]]
-Binary
-^^^^^^
+== Binary
 
 To generate a "binary" version (a Scipion installation that can be moved
 as a whole and work in basically any machine without recompiling), add a
@@ -261,8 +251,7 @@ To get into the details of "binary" generation, start at scipion script,
 "--binary" section (and then you can proceed to `change_rpath.py`).
 
 [[mac]]
-Mac
-^^^
+== Mac
 
 Notes on the (still not working) link:MacInstallation[installation on
 Macs].
