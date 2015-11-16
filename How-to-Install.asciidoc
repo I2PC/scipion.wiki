@@ -1,5 +1,10 @@
+:toc:
+:toc-placement!: 
+
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
+
+toc::[]
 
 [[basic-steps]]
 == Basic Steps
