@@ -220,7 +220,7 @@ GitHub (May-2015). If you had a `git clone` with the previous Sourceforge addres
 git remote set-url origin https://github.com/biocompwebs/scipion.git
 --------------------------------------------------------------------
 
-== Generating Binaries
+=== Generating Binaries
 
 We generate a "binary" version of Scipion that can be moved
 as a whole and work in basically any machine without recompiling. For 
@@ -228,5 +228,5 @@ that purpose we use the `--binary` flag when installing from a fresh download
 and compile in an old Linux for libc compatibility. More details here about link:Generating-Binaries[how to generate binaries].
 
 [[mac]]
-== Installing on Mac
+=== Installing on Mac
 The following page contains our notes on the (still not working) link:Installing-on-Mac[installation on Macs].
