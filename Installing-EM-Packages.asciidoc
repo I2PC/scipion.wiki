@@ -60,3 +60,10 @@ then:
 <verbatim> export CFLAGS=-I/usr/local/include export
 LDFLAGS=-L/usr/local/lib </verbatim> 3. Recompile relion again
 (`scipion install relion-1.4` or similar)
+
+
+== EMAN
+Supported versions: *2.11* (Jun 2015), *2.12* (Oct 2015)
+
+.Details:
+* Check that a link was properly created in `software/em/eman2.11` and/or `software/em/eman2.12`
