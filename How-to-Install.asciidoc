@@ -80,7 +80,7 @@ LINKFLAGS = -L/opt/CUDA/cuda-5.5/lib64
 
 When you install scipion in a cluster with a queue system, it is also
 important to reflect your configuration in `config/hosts.conf`. See
-ScipionCluster for details.
+link:Host-Configuration[how to configure an execution host]
 
 [[step3-installation]]
 === Step3: installation
