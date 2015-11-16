@@ -213,14 +213,18 @@ For developers, use this `git clone` command instead:
 git clone git@github.com:biocompwebs/scipion.git
 ------------------------------------------------
 
-For further information please refer to our link:AddParts[installation
-guide for developers].
-
 The Scipion repository was moved from SourceForge to
 GitHub (May-2015). If you had a `git clone` with the previous Sourceforge address, please update the repository with the following command:
 --------------------------------------------------------------------
 git remote set-url origin https://github.com/biocompwebs/scipion.git
 --------------------------------------------------------------------
+
+=== Modifying installation script
+Scipion installs several external libraries (like Python, ...) and Python
+modules from scratch using mainly scripts `install.py` and `script.py`. The latest
+contains a list of external libraries, versions and Python modules to be installed
+and its dependencies. To added new libraries or change to new versions, check how to
+link:Installation-Script[change the installation script].
 
 === Generating Binaries
 
