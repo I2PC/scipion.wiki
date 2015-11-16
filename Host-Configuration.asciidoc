@@ -1,3 +1,6 @@
+:toc:
+:toc-placement!:
+
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
@@ -13,13 +16,12 @@ care about. In the following sections you can find the definition of
 those parameters and also some examples that you can use as a starting
 point.
 
-[[parameters]]
-Parameters:
-~~~~~~~~~~~
+toc::[]
 
-[[mpi-command]]
-MPI command
-^^^^^^^^^^^
+== Parameters:
+
+
+=== MPI command
 
 -----------------------------------------------------------------
 [localhost]
@@ -34,9 +36,8 @@ job launched by Scipion. This two should not be modified. In this
 example we are using two parameters of MPI in our computer: `--np` and
 `--bynode=`.
 
-[[queue-system]]
-Queue System
-^^^^^^^^^^^^
+
+=== Queue System
 
 When you run a protocol with "Use queue = Yes" the actual job
 description file is created in the logs directory. For example,
@@ -115,9 +116,9 @@ parameters than the others. In this case, you need to provide a default
 value (to be used in the template script) when other queues are
 selected. The values must be set with the Key = Value inside braces.
 
-[[example-for-slurm]]
-Example for Slurm
-~~~~~~~~~~~~~~~~~
+== Example configurations
+
+=== Example for Slurm
 
 ---------------------------------------------------------------------------------------------------------------------------
 [localhost]
@@ -172,9 +173,8 @@ QUEUES = {
                   }
 ---------------------------------------------------------------------------------------------------------------------------
 
-[[example-for-torquepbs]]
-Example for Torque/PBS
-~~~~~~~~~~~~~~~~~~~~~~
+[[example-for-torque-pbs]]
+=== Example for Torque/PBS
 
 ---------------------------------------------------------------------------------------------------------------
 [localhost]
