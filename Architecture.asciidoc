@@ -104,15 +104,15 @@ screenshot]
 * **Data viewers**: Visualization of data is essential to analyze the
 results. In Scipion we have re-used some of the tools developed in the
 existing EM software packages to visualize data, such as _xmipp__showj__
-and Eman picking. On the other hand, we have developed in web a tool
-similar to _xmipp__showj__, which is very useful for display tables,
-gallery of images or volumes. link:GuiScreenshots#Data_viewers[See
+and Eman picking. On the other hand, we have developed a web tool
+similar to _xmipp__showj__, which is very useful for displaying tables,
+galleries of images or volumes. link:GuiScreenshots#Data_viewers[See
 screenshot]
 
 
 == Management
 
-The work inside Scipion is organized into Projects. Each project have
+The work inside Scipion is organized into Projects. Each project has
 its own folder (inside the *`$SCIPION_USER_DATA/projects`* directory)
 and a separated database (**`project.sqlite`**). Each time the user
 execute a new protocol inside the project, it is registered as a new
@@ -132,13 +132,13 @@ centralized.
 In order to model the EM domain (i.e. data entities and relations
 involved) we have created a basic object model. (base classes are
 defined in **`$SCIPION_HOME/pyworkflow/object.py`**). _Object_ is the
-base classes of all objects used in the model. The are two main type of
+base class of all objects used in the model. The are two main types of
 objects: Scalars and Compounds. The first type is for those objects that
-holds a single value (such as String, Integer, Float, Boolean...). The
-compound objects are those who contains other objects. This basic model
+hold a single value (such as String, Integer, Float, Boolean...). The
+compound objects are those who contain other objects. This basic model
 provides a layer to wrap the basic Python types and also facilitate the
 development of the _Mapper_ layer to automatically store any type of
-objects (derived from Object).
+object (derived from Object).
 
 On top of this base, the objects related to EM were developed. Again, we
 have two main types of objects: Data and Protocols. Data objects are the
@@ -151,7 +151,7 @@ call to one or several command line programs. Protocols are in charge of
 making the needed conversions and preparing files for calling the
 programs. A protocol execution can be structured in different steps,
 which are more atomic operations, that can be resumed if the whole
-process stops for some reason.
+process stops for any reason.
 
 The diagrams of Data and Protocols objects can be found
 link:BusinessModel[here]
@@ -170,12 +170,12 @@ with the following structure (not all files are mandatory):
 should import the
 * bibtex.py: define the references to the package and protocols in a
 bibtex string.
-* constants.py: definition of contants needed for the protocols.
+* constants.py: definition of constants needed for the protocols.
 * convert.py: functions to convert from Scipion objects to files valid
 to programs. Also convert from results to Scipion.
 * viewer.py: create tools to visualize results.
 * wizard.py: create the wizards used.
-* protocol__*.py: we recomend to prefix with protocol__ all protocols
+* protocol__*.py: we recommend to prefix with protocol__ all protocols
 implemented in the package.
 
 [[mapper-layer]]
@@ -183,20 +183,20 @@ Mapper layer
 ++++++++++++
 
 The _Mapper_ layer is in charge of storing and retrieving objects. Our
-main requirement to this module is to avoid a very complex database that
-will be very hard to maintain and extend. Since we aim that integration
-of new packages and protocols should be easy, the _Mapper_ will avoid to
-developer to deal directly with databases or other type of storage. It
-will provide an interface for storing, updating and retrieving object
+main requirement for this module is to avoid a very complex database schema that
+will be very hard to maintain and extend. Since we aim for an easy integration
+of new packages and protocols, the _Mapper_ will keep the
+developer from dealing directly with databases or other type of storage. It
+will provide an interface for storing, updating and retrieving objects
 while hiding the implementation details and the underlying storage.
 
 Currently we have implemented two mappers base on sqlite
 (**`$SCIPION_HOME/pyworkflow/mapper/sqlite.py`**). One of them is
-designed to store objects relations and easily insertion of new objects
-without the needs of create new SQL tables. Actually, there are only two
+designed to store objects relations and easily insert new objects
+without the needs of creating new SQL tables. Actually, there are only two
 tables: _Objects_ and __Relations__. The first one store one row for
 each _Scalar_ object and several rows for _Compound_ ones. The other
-mapper implemented so far (although no so much used) is base on xml,
+mapper implemented so far (although not so much used) is base on xml,
 this is less efficient for querying and iteration, but very convenient
 for configuration files.
 
@@ -213,8 +213,8 @@ executing a __Protocol__, the user can choose the host that better fits
 the job needs. The data transfer to/from the execution host will be done
 by Scipion under demand, so the user will not need to manually copy/move
 files. Currently, we have implemented the execution logic related to
-launching jobs to queue. Since each queue configure varies between
-different systems, Scipion allow to configure it for each execution
+launching jobs to queue. Since each queue configuration varies between
+different systems, Scipion allows to configure it for each execution
 host. The configuration of the queue and other settings should be done
 only once, while installing Scipion (probably with the help of system
 administrators) and the user will not longer need to setup and edit
