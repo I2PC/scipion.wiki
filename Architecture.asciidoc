@@ -87,7 +87,7 @@ link:GuiScreenshots#Manager_Window[See screenshot]
 spend more time. Here the users will launch new protocol executions
 (runs) and manage the existing ones. For a selected run more information
 is available such as the input/output, the protocol citations and the
-log files produced by the execution. There is possible to display the
+log files produced by the execution. It is possible to display the
 runs in both a list view and a tree view, where the relations between
 each run are better represented. link:GuiScreenshots#Project_Window[See
 screenshot]
