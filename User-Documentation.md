@@ -3,7 +3,7 @@
 
 ### Basics
 
-* [Scipion GUI](ScipionGUIs): Get familiar with Scipion GUI. 
+* [Scipion GUI](Scipion-GUIs): Get familiar with Scipion GUI. 
 * [Importing Data](ImportingData): Importing data is the first step for any Scipion project. Find how to import movies, micrographs, ctf and particles and which are the formats currently supported. 
 * [ShowJ](ShowJ): is the default viewer for Scipion objects. It can display data in gallery and table modes and navigate through different blocks of data. Single images are opened using Image Window. 
 * [Particle Picker](Picker): The Xmipp Particles Picker allows the user to iterate over the micrographs to pick particles either manually or automatically, or visualize them. It is the default viewer for Scipion coordinates. 
