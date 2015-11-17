@@ -98,7 +98,7 @@ they only need to care about defining the input parameters and not about
 GUI programming. link:GuiScreenshots#Protocol_Form[See screenshot]
 * **Wizards**: The "wizards" are simple and specific GUI's that assist
 users in selecting some of the parameters. This normally saves user's
-time, since it can has a better idea of how the results will look
+time, since he/she can have a better idea of how the results will look
 like before launching the whole job. link:GuiScreenshots#Wizards[See
 screenshot]
 * **Data viewers**: Visualization of data is essential to analyze the
