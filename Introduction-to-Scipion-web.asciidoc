@@ -27,9 +27,7 @@ To understand the right works for the templates in Django, firstly, it
 is necessary to explain the model-view-controller pattern applied to
 Django.
 
-image::images/wd/DjangoGeneral.png[DjangoGeneral.png]
-
-
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/DjangoGeneral.png[DjangoGeneral.png]
 
 <img src="%ATTACHURLPATH%/DjangoGeneral.png" alt="DjangoGeneral.png"
 width="540" height="239" />
