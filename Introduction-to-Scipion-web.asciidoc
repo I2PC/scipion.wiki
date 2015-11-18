@@ -27,7 +27,7 @@ To understand the right works for the templates in Django, firstly, it
 is necessary to explain the model-view-controller pattern applied to
 Django.
 
-image::../images/wd/DjangoGeneral.png[DjangoGeneral.png]
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/DjangoGeneral.png[DjangoGeneral.png]
 
 To render a template Django follow the next steps:
 
@@ -96,7 +96,7 @@ structure, here the MVC diagram applied to the scipion code.
 MVC diagram applied to the scipion code
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-image::../images/wd/diagramMVC.png[diagramMVC]
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagramMVC.png[diagramMVC]
 
 [[templates-diagram-the-templates-architecture-organized-inside-the-scipion-code-is-the-next]]
 Templates diagram The templates architecture organized inside the
@@ -107,7 +107,7 @@ Scipion code is the next:
 General templates
 +++++++++++++++++
 
-image::../images/wd/diagram_templates.png[]
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates.png[]
 
 * _base__grid.html__: template base with a static style.
 * _base__flex__: template base with a flexible style.
@@ -143,7 +143,7 @@ but used to render groups form.
 Wizard templates
 ++++++++++++++++
 
-image::../images/wd/diagram_templates_wiz.png[]
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates_wiz.png[]
 
 * _wiz__base.html__: template base with a static style used just for
 wizard templates. All the others wizard templates extend from this base
@@ -172,7 +172,7 @@ inner and outer radius for a volume for a list of 100 volumes.
 Showj templates
 +++++++++++++++
 
-image::../images/wd/diagram_templates_showj.png[]
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates_showj.png[]
 
 * _showj__base.html__: template base with a flex style used just for
 showj templates.
@@ -224,7 +224,7 @@ Structure diagram of JavaScript libraries inside Scipion
 The architecture for script libraries organized inside the Scipion code
 is the next:
 
-image::../images/wd/diagram_libraries.png[]
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_libraries.png[]
 
 [[template-libraries]]
 Template Libraries
@@ -428,7 +428,7 @@ function auxMethod1(elm1, elm2){
 Cascading Style Sheets (CSS) The organization chosen by the CSS files
 have to be explained taking the templates pages as a reference. 
 
-image::../images/wd/diagram_css.png[CSS diagram]
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_css.png[CSS diagram]
 
 
 
