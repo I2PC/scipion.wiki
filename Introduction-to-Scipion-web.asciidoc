@@ -16,7 +16,7 @@ It is maintained by the Django Software Foundation (DSF).
 The core Django MVC framework consists of an object-relational mapper
 which mediates between data models (defined as Python classes) and a
 relational database ("Model"); a system for processing requests with a
-web templating system ("View") and a regular-expression-based URL
+web template system ("View") and a regular-expression-based URL
 dispatcher ("Controller").
 
 [[model-view-controller-into-the-django]]
@@ -32,13 +32,13 @@ image::https://github.com/biocompwebs/scipion/wiki/images/wd/DjangoGeneral.png[D
 To render a template Django follow the next steps:
 
 1.  When a user using a web browser try to explore a page hosted inside
-django, the web browser launch a petition to the django view.
+Django, the request reaches the Django view.
 2.  The view file interact with the model to get the data necessary.
-3.  The logic of the model obtain the data with his core mechanism
-developed. Normally the model get the data from a database.
-4.  When the view got all the data, use the specific template
-overwritting the elements with the data obtained from the model.
-5.  The template render the rensponse to the petition from the web
+3.  The logic of the model obtains the data with his core mechanism
+developed. Normally the model gets the data from a database.
+4.  When the view got all the data, uses the specified template
+replacing the elements with the data obtained from the model.
+5.  The template renders the response back to the web
 browser.
 
 [[django-setup]]
@@ -47,7 +47,7 @@ Django setup
 
 Django settings reside in web/pages/settings.py
 
-URL mapping is defined in web/pages/urls.py
+URL mappings are defined in web/pages/urls.py
 
 [[web-app-structure]]
 Web app structure
@@ -56,7 +56,7 @@ Web app structure
 As usual, best option is to pay a direct look to the code (in
 pyworkflow/web). Here we include a general overview:
 
-* static content comes from "static" directory. You need to run "python
+* static content comes from the "static" directory. You need to run "python
 manage.py collectstatic" to actually populate the directory with the
 required files
 * pages
@@ -89,8 +89,8 @@ Installing Django and Setting Up a Project and an App
 Structure of templates HTML inside Scipion
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The templates are a important piece inside the django framework
-structure, here the MVC diagram applied to the scipion code.
+The templates are an important piece inside the Django framework
+structure, here the MVC diagram applied to the Scipion code.
 
 [[mvc-diagram-applied-to-the-scipion-code]]
 MVC diagram applied to the scipion code
@@ -98,10 +98,12 @@ MVC diagram applied to the scipion code
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagramMVC.png[diagramMVC]
 
-[[templates-diagram-the-templates-architecture-organized-inside-the-scipion-code-is-the-next]]
-Templates diagram The templates architecture organized inside the
-Scipion code is the next:
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[[templates-diagram]]
+Templates diagram
+^^^^^^^^^^^^^^^^^
+
+The templates architecture organized inside the Scipion code is as follow:
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 [[general-templates]]
 General templates
@@ -109,16 +111,18 @@ General templates
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates.png[]
 
+This templates can be found under 'web/pages/templates' folder.
+
 * _base__grid.html__: template base with a static style.
 * _base__flex__: template base with a flexible style.
-* __header.html__: common header for base templates, content the Scipion
-logo and the diferents views
+* __header.html__: common header for base templates, contains the Scipion
+logo and different views
 * __footer.html__: common footer for base templates with additional
 interest links.
-* __projects.html__: this template extends from base_grid and show a
-list of the projects available to be chosen to work.
+* __projects.html__: this template extends from base_grid and shows a
+list of the available projects to work with.
 * _project__content.html__: this template extends from base_flex and
-show the content of a project with two run views (graph or list), also a
+shows the content of a project with two run views (graph or list), also a
 tree with the protocols.
 * __hosts.html__: this template extends from base_grid and show the
 diferent hosts defined to be used to launch protocols and interact with
