@@ -27,10 +27,7 @@ To understand the right works for the templates in Django, firstly, it
 is necessary to explain the model-view-controller pattern applied to
 Django.
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/DjangoGeneral.png[DjangoGeneral.png]
-
-<img src="%ATTACHURLPATH%/DjangoGeneral.png" alt="DjangoGeneral.png"
-width="540" height="239" />
+image::../images/wd/DjangoGeneral.png[DjangoGeneral.png]
 
 To render a template Django follow the next steps:
 
@@ -99,8 +96,7 @@ structure, here the MVC diagram applied to the scipion code.
 MVC diagram applied to the scipion code
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-<img src="%ATTACHURLPATH%/diagramMVC.png" alt="ScipionDjango.png"
-width="594" height="324" />
+image::../images/wd/diagramMVC.png[diagramMVC]
 
 [[templates-diagram-the-templates-architecture-organized-inside-the-scipion-code-is-the-next]]
 Templates diagram The templates architecture organized inside the
@@ -111,8 +107,7 @@ Scipion code is the next:
 General templates
 +++++++++++++++++
 
-<img src="%ATTACHURLPATH%/diagram_templates.png"
-alt="diagram_templates.png" width="860" height="437" />
+image::../images/wd/diagram_templates.png[]
 
 * _base__grid.html__: template base with a static style.
 * _base__flex__: template base with a flexible style.
@@ -148,8 +143,7 @@ but used to render groups form.
 Wizard templates
 ++++++++++++++++
 
-<img src="%ATTACHURLPATH%/diagram_templates_wiz.png"
-alt="diagram_templates_wiz.png" width="595" height="398" />
+image::../images/wd/diagram_templates_wiz.png[]
 
 * _wiz__base.html__: template base with a static style used just for
 wizard templates. All the others wizard templates extend from this base
@@ -178,8 +172,7 @@ inner and outer radius for a volume for a list of 100 volumes.
 Showj templates
 +++++++++++++++
 
-<img src="%ATTACHURLPATH%/diagram_templates_showj.png"
-alt="diagram_templates_showj.png" width="476" height="285" />
+image::../images/wd/diagram_templates_showj.png[]
 
 * _showj__base.html__: template base with a flex style used just for
 showj templates.
@@ -231,8 +224,7 @@ Structure diagram of JavaScript libraries inside Scipion
 The architecture for script libraries organized inside the Scipion code
 is the next:
 
-<img src="%ATTACHURLPATH%/diagram_libraries.png"
-alt="diagram_libraries.png" width="732" height="582" />
+image::../images/wd/diagram_libraries.png[]
 
 [[template-libraries]]
 Template Libraries
@@ -434,10 +426,11 @@ function auxMethod1(elm1, elm2){
 
 [[cascading-style-sheets-css-the-organization-chosen-by-the-css-files-have-to-be-explained-taking-the-templates-pages-as-a-reference.-img-srcattachurlpathdiagram_css.png-altdiagram_css.png-width1066-height572]]
 Cascading Style Sheets (CSS) The organization chosen by the CSS files
-have to be explained taking the templates pages as a reference. <img
-src="%ATTACHURLPATH%/diagram_css.png" alt="diagram_css.png" width="1066"
-height="572" />
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+have to be explained taking the templates pages as a reference. 
+
+image::../images/wd/diagram_css.png[CSS diagram]
+
+
 
 * _general__style.css__: Common styles used in all the templates.
 * _general_style_base__grid.css__: This file CSS provide a static
