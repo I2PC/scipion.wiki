@@ -1,13 +1,14 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
 ***
 
+:toc:
+:toc-placement!: 
+
 [[introduction-to-scipion-web]]
 Introduction to Scipion Web
----------------------------
 
 [[introduction-to-django-web-framework]]
-Introduction to Django Web Framework
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+==Introduction to Django Web Framework
 
 Django is a free and open source web application framework, written in
 Python, which follows the model–view–controller architectural pattern.
