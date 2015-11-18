@@ -424,11 +424,14 @@ function auxMethod1(elm1, elm2){
 %ENDCODE%
 ---------------------------------------------------------------------------------
 
-[[cascading-style-sheets-css-the-organization-chosen-by-the-css-files-have-to-be-explained-taking-the-templates-pages-as-a-reference.-img-srcattachurlpathdiagram_css.png-altdiagram_css.png-width1066-height572]]
-Cascading Style Sheets (CSS) The organization chosen by the CSS files
-have to be explained taking the templates pages as a reference. 
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_css.png[CSS diagram]
+[[cascading-style-sheets-css]]
+Cascading Style Sheets (CSS)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The organization chosen by the CSS files has to be explained taking the templates pages as a reference. 
+
+image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_css.png[CSS diagram, width=600]
 
 
 
