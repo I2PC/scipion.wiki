@@ -1,14 +1,15 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
-***
-
 :toc:
 :toc-placement!: 
 
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
+***
+toc::[]
+
 [[introduction-to-scipion-web]]
-Introduction to Scipion Web
+= Introduction to Scipion Web
 
 [[introduction-to-django-web-framework]]
-==Introduction to Django Web Framework
+== Introduction to Django Web Framework
 
 Django is a free and open source web application framework, written in
 Python, which follows the model–view–controller architectural pattern.
@@ -21,8 +22,8 @@ web template system ("View") and a regular-expression-based URL
 dispatcher ("Controller").
 
 [[model-view-controller-into-the-django]]
-Model-View-Controller into the Django
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== Model-View-Controller into the Django
+
 
 To understand the right works for the templates in Django, firstly, it
 is necessary to explain the model-view-controller pattern applied to
@@ -43,16 +44,16 @@ replacing the elements with the data obtained from the model.
 browser.
 
 [[django-setup]]
-Django setup
-++++++++++++
+=== Django setup
+
 
 Django settings reside in web/pages/settings.py
 
 URL mappings are defined in web/pages/urls.py
 
 [[web-app-structure]]
-Web app structure
-+++++++++++++++++
+=== Web app structure
+
 
 As usual, best option is to pay a direct look to the code (in
 pyworkflow/web). Here we include a general overview:
@@ -72,8 +73,7 @@ variable) . For a list of manage.py commands and more details, visit
 https://docs.djangoproject.com/en/1.6/ref/django-admin/
 
 [[additional-information]]
-Additional Information
-^^^^^^^^^^^^^^^^^^^^^^
+=== Additional Information
 
 * http://docs.djangoproject.com/[Django Official Documentation]: Current
 and detailed documentation on nearly every aspect of Django. It includes
@@ -87,28 +87,23 @@ reusable apps, sites, tools, and more for Django projects.
 Installing Django and Setting Up a Project and an App
 
 [[structure-of-templates-html-inside-scipion]]
-Structure of templates HTML inside Scipion
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+== Structure of templates HTML inside Scipion
 
 The templates are an important piece inside the Django framework
 structure, here the MVC diagram applied to the Scipion code.
 
 [[mvc-diagram-applied-to-the-scipion-code]]
-MVC diagram applied to the scipion code
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== MVC diagram applied to the scipion code
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagramMVC.png[diagramMVC]
 
 [[templates-diagram]]
-Templates diagram
-^^^^^^^^^^^^^^^^^
+=== Templates diagram
 
-The templates architecture organized inside the Scipion code is as follow:
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The templates architecture is organized inside Scipion code as follow:
 
 [[general-templates]]
-General templates
-+++++++++++++++++
+==== General templates
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates.png[]
 
@@ -125,28 +120,27 @@ list of the available projects to work with.
 * _project__content.html__: this template extends from base_flex and
 shows the content of a project with two run views (graph or list), also a
 tree with the protocols.
-* __hosts.html__: this template extends from base_grid and show the
-diferent hosts defined to be used to launch protocols and interact with
+* __hosts.html__: this template extends from base_grid and shows the
+different hosts defined to be used to launch protocols and interact with
 them.
-* _tree_prot__view.html__: it is a sub-template which content the
-protocol tree with the diferents protocols to use in the project, the
+* _tree_prot__view.html__: it is a sub-template which contains the
+protocol tree with the different protocols to use in the project, the
 content can be customized and be chosen.
-* _run_table__graph.html__: Its is a sub-template which content the run
-table list and the run graph with the protocols entries for a project,
-also content a toolbar to interect with them.
-* __form.html__: the protocol form with diferent options and structured
+* _run_table__graph.html__: it is a sub-template which contains the run
+table list and the run graph with the protocol entries for a project,
+also contains a toolbar to interact with them.
+* __form.html__: the protocol form with different options and structured
 dynamically.
 * _header__form.html__: this template represent the header of the
 protocol form.
-* _content__form.html__: this template is dynamic form used to change
-diferente variables and options while a protocol is being edited to be
-launched.
-* _content_group__form.html__: It is similar than _content__form.html__
-but used to render groups form.
+* _content__form.html__: this template is a dynamic form used to change
+different variables and options while a protocol is being edited prior to the
+run.
+* _content_group__form.html__: It is similar to _content__form.html__
+but used to render groups.
 
 [[wizard-templates]]
-Wizard templates
-++++++++++++++++
+=== Wizard templates
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates_wiz.png[]
 
