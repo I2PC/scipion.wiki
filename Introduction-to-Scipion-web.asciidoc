@@ -5,11 +5,8 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 toc::[]
 
-[[introduction-to-scipion-web]]
-= Introduction to Scipion Web
-
 [[introduction-to-django-web-framework]]
-== Introduction to Django Web Framework
+= Introduction to Django Web Framework
 
 Django is a free and open source web application framework, written in
 Python, which follows the model–view–controller architectural pattern.
@@ -22,7 +19,7 @@ web template system ("View") and a regular-expression-based URL
 dispatcher ("Controller").
 
 [[model-view-controller-into-the-django]]
-=== Model-View-Controller into the Django
+== Model-View-Controller into the Django
 
 
 To understand the right works for the templates in Django, firstly, it
@@ -46,14 +43,12 @@ browser.
 [[django-setup]]
 === Django setup
 
-
 Django settings reside in web/pages/settings.py
 
 URL mappings are defined in web/pages/urls.py
 
 [[web-app-structure]]
 === Web app structure
-
 
 As usual, best option is to pay a direct look to the code (in
 pyworkflow/web). Here we include a general overview:
@@ -73,7 +68,7 @@ variable) . For a list of manage.py commands and more details, visit
 https://docs.djangoproject.com/en/1.6/ref/django-admin/
 
 [[additional-information]]
-=== Additional Information
+== Additional Information
 
 * http://docs.djangoproject.com/[Django Official Documentation]: Current
 and detailed documentation on nearly every aspect of Django. It includes
@@ -87,23 +82,23 @@ reusable apps, sites, tools, and more for Django projects.
 Installing Django and Setting Up a Project and an App
 
 [[structure-of-templates-html-inside-scipion]]
-== Structure of templates HTML inside Scipion
+= Structure of templates HTML inside Scipion
 
 The templates are an important piece inside the Django framework
 structure, here the MVC diagram applied to the Scipion code.
 
 [[mvc-diagram-applied-to-the-scipion-code]]
-=== MVC diagram applied to the scipion code
+== MVC diagram applied to the scipion code
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagramMVC.png[diagramMVC]
 
 [[templates-diagram]]
-=== Templates diagram
+== Templates diagram
 
 The templates architecture is organized inside Scipion code as follow:
 
 [[general-templates]]
-==== General templates
+=== General templates
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates.png[]
 
@@ -146,37 +141,36 @@ image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates_w
 
 * _wiz__base.html__: template base with a static style used just for
 wizard templates. All the others wizard templates extend from this base
-template and redefining specific parts.
-* _wiz__bandpass.html__: wizard template used to execute a fourier
-filter for a list o particles.
-* _wiz__ctf.html__: wizard template to previsualize the low and high
+template and redefine specific parts.
+* _wiz__bandpass.html__: wizard template used to execute a Fourier
+filter for a list of particles.
+* _wiz__ctf.html__: wizard template to preview the low and high
 frequencies for PSD image converted for a micrograph from a list.
-* _wiz__downsampling.html__: wizard template to previsualize a
+* _wiz__downsampling.html__: wizard template to preview a
 downsampled image with a downsampling factor for a micrograph from a
 list.
-* _wiz__gaussian.html__: wizard template used to execute a gaussian
-filter for a list o particles.
+* _wiz__gaussian.html__: wizard template used to execute a Gaussian
+filter for a list of particles.
 * _wiz_filter__spider.html__: wizard template used to execute a spider
-filter for a list o particles.
-* _wiz_particle__mask.html__: wizard template to previsualize a radius
-for a particle for a list of 100 particles.
-* _wiz_particle_mask__radii.html__: wizard template to previsualize an
-inner and outer radius for a particle for a list of 100 particles.
-* _wiz_volume__mask.html__: wizard template to previsualize a radius for
+filter for a list of particles.
+* _wiz_particle__mask.html__: wizard template to preview the radius
+of a particle for a list of 100 particles.
+* _wiz_particle_mask__radii.html__: wizard template to preview an
+inner and outer radius of a particle for a list of 100 particles.
+* _wiz_volume__mask.html__: wizard template to preview the radius of
 a volume for a list of 100 volumes.
-* _wiz_volume_mask__radii.html__: wizard template to previsualize an
-inner and outer radius for a volume for a list of 100 volumes.
+* _wiz_volume_mask__radii.html__: wizard template to preview an
+inner and outer radius of a volume for a list of 100 volumes.
 
 [[showj-templates]]
-Showj templates
-+++++++++++++++
+=== Showj templates
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates_showj.png[]
 
 * _showj__base.html__: template base with a flex style used just for
 showj templates.
 * _showj__column.html__: showj template to visualize single row metadata
-(particularly ctf metada)
+(particularly ctf metadata)
 * _showj__gallery.html__: showj template to visualize metadata as a
 gallery of images
 * _showj__table.html__: showj template to visualize metadata as plain
@@ -184,19 +178,18 @@ text
 * _showj_volume__astex.html__: showj template to visualize metadata
 volume with astex viewer applet
 * _showj_volume__chimera.html__: showj template to visualize metadata
-volume with headless chimera. Chimera will generate a webgl html page
-which will be renderized. Headless chimera installation is required.
+volume with headless chimera. Chimera will generate a webGL html page
+that will be rendered. Headless chimera installation is required.
 
 [[creating-a-new-template-file]]
-Creating a new template file
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+== Creating a new template file
 
-The location for the scipion templates are in the folder
-**`pyworkflow/web/pages/templates/`**, so for create a new file, should
-be done and put there.
+The location for the Scipion templates folder is
+**`pyworkflow/web/pages/templates/`**, so new template files should
+be put there.
 
-The names chosen for new templates (name and url) should be with
-underscores and not with
+The names chosen for new templates (name and url) should have 
+underscores and should not be in
 http://en.wikipedia.org/wiki/CamelCase[CamelCase] format, like for
 example: *`new_template_to_be_added.html`*
 
@@ -210,24 +203,21 @@ The new templates created must be added into the
 )
 ----------------------------------------------------------------------
 
-The django templates using HTML language, but also add a new django
+Django templates use HTML language, but also have a new Django
 language with interesting functionalities to use the potential of the
-framework synchronizing with the data model information. To take a look
-for this new template language visit this
-https://docs.djangoproject.com/en/1.4/topics/templates/[link].
+framework, allowing the access and interaction with the data model information. To take a look
+at this new language visit https://docs.djangoproject.com/en/1.4/topics/templates/[The Django template language].
 
 [[structure-diagram-of-javascript-libraries-inside-scipion]]
-Structure diagram of JavaScript libraries inside Scipion
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+= Structure diagram of JavaScript libraries inside Scipion
 
-The architecture for script libraries organized inside the Scipion code
+The architecture for javascript libraries organized inside the Scipion code
 is the next:
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_libraries.png[]
 
 [[template-libraries]]
-Template Libraries
-^^^^^^^^^^^^^^^^^^
+== Template Libraries
 
 * _graph__utils.js__: Graph methods and variables to use with jsPlumb
 plugin, used with the template _run_table__graph.html__.
@@ -237,28 +227,26 @@ _project__content.html__ template. Toolbar functions and manage tabs.
 * _project__utils.js__: Methods used in the _project.html_ template.
 * _protocol_form__utils.js__: Methods to manage the protocol form,
 template __form.html__.
-* __utils.js__: Generic library with commons methods used in diferents
+* __utils.js__: Generic library with commons methods used in different
 templates.
 * _wizard__utils.js__: Methods to manage wizards in the protocol forms.
 
 [[showj-libraries]]
-Showj Libraries
-^^^^^^^^^^^^^^^
+== Showj Libraries
 
 * __colReorder.js__: Library to allow columns to be reordered in a
 DataTable.
 * __colReorderWithResize.js__: Library to allow columns to be reordered
 in a DataTable with an automatic resize.
-* __transpose.js__: Library to transpose (rotate) a table about the
-diagonal axis, turning columns into rows and viceversa.
+* __transpose.js__: Library to transpose (rotate) a table around the
+diagonal axis, turning columns into rows and vice versa.
 * __http://imakewebthings.com/jquery-waypoints/[waypoint.min.js]__:
-Waypoints is a jQuery plugin that makes it easy to execute a function
-whenever you scroll to an element. Used to load dinamically the images
+Waypoints is a jQuery plugin that makes easy to execute a function
+whenever you scroll to an element. Used to load dynamically the images
 in the showj.
 
 [[jquery-libraries]]
-jQuery Libraries
-^^^^^^^^^^^^^^^^
+== jQuery Libraries
 
 * __http://jquery.com/[jquery.js]__: jQuery is a fast, small, and
 feature-rich JavaScript library. It makes things like HTML document
@@ -285,7 +273,7 @@ components.
 library.
 * __http://www.bramstein.com/projects/jsizes/[jquery.sizes.js]__: JSizes
 is a small plugin for the jQuery JavaScript library which adds
-convenience methods for querying and setting the CSS.
+convenient methods for querying and setting some size related CSS values.
 * __http://bassistance.de/jquery-plugins/jquery-plugin-treeview/[jquery.treeview.js]__:
 Lightweight and flexible transformation of an unordered list into an
 expandable and collapsable tree, great for unobtrusive navigation
@@ -294,14 +282,12 @@ enhancements. Supports both location and cookie based persistence.
 lightweight jQuery plugin for reading, writing and deleting cookies.
 
 [[tools-libraries]]
-Tools Libraries
-^^^^^^^^^^^^^^^
+== Tools Libraries
 
 [[jsplumb]]
-jsPlumb
-+++++++
+===jsPlumb
 
-jsPlumb provides a means for a developer to visually connect elements on
+jsPlumb provides means for a developer to visually connect elements on
 their web pages. It uses SVG in modern browsers, and VML on IE 8 and
 below. Can be used with jQuery, MooTools or YUI3 (or another library of
 your choice if you feel like implementing an adapter for it).
@@ -309,25 +295,23 @@ your choice if you feel like implementing an adapter for it).
 The template _run_table__graph.html__ provides a graph view for the
 protocol runs using the potential of the jsPlumb.
 
-More information about his uses can be found
+More information about its uses can be found
 http://jsplumbtoolkit.com/demo/home/jquery.html[here].
 
 [[messi.js]]
-Messi.js
-++++++++
+=== Messi.js
 
 Messi is a jQuery plugin to show clean, elegant messages in a simple
 way. With Messi you will avoid to use default JavaScript alert
 notifications or new windows to provide extended information to the
-user. Display text, html content, images and ajax requests with 5KB
+user. Display text, html content, images and ajax requests with 5 KB
 code.
 
 To get more information about how to use Messi.js, go
 http://marcosesperon.es/apps/messi/[here].
 
 [[raphael-js]]
-Raphael JS
-++++++++++
+=== Raphael JS
 
 Raphael is a small JavaScript library that should simplify your work
 with vector graphics on the web. If you want to create your own specific
@@ -341,40 +325,38 @@ cross-browser and easy. Raphael currently supports Firefox 3.0+, Safari
 3.0+, Chrome 5.0+, Opera 9.5+ and Internet Explorer 6.0+.
 
 It is used by the wizards in Scipion, getting the potential to paint
-circles and images dinamically in a canvas given.
+circles and images dynamically in a given canvas.
 
 To get more information about how to use it, visit this
 http://raphaeljs.com/[link].
 
 [[adding-a-new-javascript-library]]
-Adding a new JavaScript library
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+==Adding a new JavaScript library
 
-Sometimes the use of new libraries is necessary and the organization and
-ubication of these files is not controlled, to avoid this one, you have
-to follow this: We go to take the example for the jQuery library. If we
-want add this library into the project folder, at first time you have to
+Sometimes, the use of new libraries is necessary and the organization and
+location of these files is not controlled, to avoid this, you have
+to follow this: We'll take the example of the jQuery library. If we
+want add jQuery into the project, first, you have to
 download the specific files. Inside the folder
-*`pyworkflow/web/pages/resources/js/`* you have to create another one
-with you specific library name, for this case
-*`pyworkflow/web/pages/resources/js/jquery/`* and put into the files to
+*`pyworkflow/web/pages/resources/js/`* you have to create a subfolder
+with your specific library name, for this case
+*`pyworkflow/web/pages/resources/js/jquery/`* and put there the files to
 use your library correctly.
 
 [[creating-a-new-javascript-file]]
-Creating a new JavaScript file
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+== Creating a new JavaScript file
 
 Suppose that we want to create a new JavaScript file to interact with
 some template. The first step is: to create a file (named, for example
 **`file_script_utils.js`**) into the folder
-**`pyworkflow/web/pages/resources/js/`**. The name of the file have to
-be refered to the template name dedicated. This file should have the
+**`pyworkflow/web/pages/resources/js/`**. The name of the file has to
+be referred in the template that needs it. This file should have the
 following general structure:
 
 \1. License (like for example http://gnu.org[GNU]) 1. General
 description for the file functionalities. 1. List of attributes and
 brief description. 1. List of the methods and brief description
-(optional example usages). 1. Implementation of the atrributes and
+(optional example usages). 1. Implementation of the attributes and
 methods (http://en.wikipedia.org/wiki/CamelCase[CamelCase] used for
 names)
 
@@ -425,45 +407,43 @@ function auxMethod1(elm1, elm2){
 
 
 [[cascading-style-sheets-css]]
-Cascading Style Sheets (CSS)
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+= Cascading Style Sheets (CSS)
 
-The organization chosen by the CSS files has to be explained taking the templates pages as a reference. 
+The organization chosen by the CSS files has to be explained taking the template pages as a reference. 
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_css.png[CSS diagram, width=600]
 
 
 
 * _general__style.css__: Common styles used in all the templates.
-* _general_style_base__grid.css__: This file CSS provide a static
+* _general_style_base__grid.css__: This file provides a static
 structure for the templates that include it.
-* _general_style_base__flex.css__: This file CSS provide a flexible
+* _general_style_base__flex.css__: This file provides a flexible
 structure for the templates that include it.
 * __jquery-ui.css__: Style file used by the jQuery UI library.
 * __font-awesome.min.css__: Style file where is defined the 'awesome'
 theme for the fonts and icons.
 * __messi.css__: File that define the popups showed by the messi.js
 library.
-* _projects__style.css__: CSS file asociated to the _projects.html_
+* _projects__style.css__: CSS file associated with the _projects.html_
 template.
-* _project_content__style.css__: CSS file asociated to the
+* _project_content__style.css__: CSS file associated with the
 _projects__content.html__ template.
-* __form.css__: CSS file asociated to the _form.html_ template.
-* _showj__style.css__: CSS file asociated to the _showj.html_ template.
-* _jquery-ui__smoothness.css__: This style file define the table
-appareance for tables and columns in the showj visualizer.
-* _wizard__style.css__: This style file define the appareance for the
-wizard that are based in the _wiz__base.html__ template.
+* __form.css__: CSS file associated with the _form.html_ template.
+* _showj__style.css__: CSS file associated with the _showj.html_ template.
+* _jquery-ui__smoothness.css__: This style file defines the table
+appearance for tables and columns in the showj visualizer.
+* _wizard__style.css__: This style file defines the appearance for the
+wizards that are based in the _wiz__base.html__ template.
 
 [[creating-a-new-css-file]]
-Creating a new CSS file
-^^^^^^^^^^^^^^^^^^^^^^^
+== Creating a new CSS file
 
 Suppose that we want to create a new CSS file to interact with some
 template. The first step is: to create a file (named, for example
-**`new_file_style.css`**) into the folder
-**`pyworkflow/web/pages/resources/css/`**. The name of the file have to
-be refered to the template name dedicated. This file should have the
+**`new_file_style.css`**) under the folder
+**`pyworkflow/web/pages/resources/css/`**. The name of the file has to
+be referred in the template that needs it. This file should have the
 following general structure:
 
 -------------------------------------------------------------------------------------------------
