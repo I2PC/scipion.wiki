@@ -285,7 +285,7 @@ lightweight jQuery plugin for reading, writing and deleting cookies.
 == Tools Libraries
 
 [[jsplumb]]
-===jsPlumb
+=== jsPlumb
 
 jsPlumb provides means for a developer to visually connect elements on
 their web pages. It uses SVG in modern browsers, and VML on IE 8 and
@@ -331,7 +331,7 @@ To get more information about how to use it, visit this
 http://raphaeljs.com/[link].
 
 [[adding-a-new-javascript-library]]
-==Adding a new JavaScript library
+== Adding a new JavaScript library
 
 Sometimes, the use of new libraries is necessary and the organization and
 location of these files is not controlled, to avoid this, you have
@@ -361,8 +361,7 @@ methods (http://en.wikipedia.org/wiki/CamelCase[CamelCase] used for
 names)
 
 [[structure-example-for-a-new-javascript-file]]
-Structure example for a new JavaScript file
-+++++++++++++++++++++++++++++++++++++++++++
+=== Structure example for a new JavaScript file
 
 ---------------------------------------------------------------------------------
 /*****************************************************************************
