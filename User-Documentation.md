@@ -1,15 +1,6 @@
 <img src="https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif" align="left" vspace="6" width="300"> <br><br>
 ***
 
-### Basics
-
-* [Scipion GUI](Scipion-GUIs): Get familiar with Scipion GUI. 
-* [Importing Data](ImportingData): Importing data is the first step for any Scipion project. Find how to import movies, micrographs, ctf and particles and which are the formats currently supported. 
-* [ShowJ](ShowJ): is the default viewer for Scipion objects. It can display data in gallery and table modes and navigate through different blocks of data. Single images are opened using Image Window. 
-* [Particle Picker](Picker): The Xmipp Particles Picker allows the user to iterate over the micrographs to pick particles either manually or automatically, or visualize them. It is the default viewer for Scipion coordinates. 
-* [Creating subsets](CreateSubsets): Check how to create subsets from Micrographs, Particles, Volumes or from 2D/3D classfications. This tools are valid for results from any package. 
-* [How to create 2D mask](Create2DMask): Guide of how to create 2D masks, either interactive or through some protocols.
-
 ### Tutorials
 ***
 
@@ -28,7 +19,19 @@
 
 ***
 
-### Presentations
+### Graphical interface manuals
+* [Scipion GUI](Scipion-GUIs): Get familiar with Scipion GUI. 
+* [ShowJ](ShowJ): is the default viewer for Scipion objects. It can display data in gallery and table modes and navigate through different blocks of data. Single images are opened using Image Window. 
+* [Particle Picker](Picker): The Xmipp Particles Picker allows the user to iterate over the micrographs to pick particles either manually or automatically, or visualize them. It is the default viewer for Scipion coordinates. 
+
+
+### Processing How To's
+* [Importing Data](ImportingData): Importing data is the first step for any Scipion project. Find how to import movies, micrographs, ctf and particles and which are the formats currently supported. 
+
+* [Creating subsets](CreateSubsets): Check how to create subsets from Micrographs, Particles, Volumes or from 2D/3D classfications. This tools are valid for results from any package. 
+* [How to create 2D mask](Create2DMask): Guide of how to create 2D masks, either interactive or through some protocols.
+
+### Presentations (TO BE MOVED)
 
 -   **2015 - 05**: Presentation at IGBMC, Strasbourg.
 -   **2015 - 04**: [Scipion\_20150428\_Cambridge.pdf](https://github.com/biocompwebs/scipion/wiki/presentations/Scipion_20150428_Cambridge.pdf) Scipion presentation at MRC-LMB, Cambridge.
