@@ -1,6 +1,8 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
 ***
 
+Scipion web requires to have Scipion desktop running in the server. For that you will need to https://github.com/biocompwebs/scipion/wiki/How-to-Install[install Scipion]. After this you should have python, Django and all the modules required to run Scipion web.
+
 The simplest setup is just use a local Django server: run the
 *run_webserver* script, and then browse http://localhost:8000/projects
 
