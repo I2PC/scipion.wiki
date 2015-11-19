@@ -296,7 +296,7 @@ The template _run_table__graph.html__ provides a graph view for the
 protocol runs using the potential of the jsPlumb.
 
 More information about its uses can be found
-http://jsplumbtoolkit.com/demo/home/jquery.html[here].
+https://jsplumbtoolkit.com/demos.html[here].
 
 [[messi.js]]
 === Messi.js
@@ -308,7 +308,7 @@ user. Display text, html content, images and ajax requests with 5 KB
 code.
 
 To get more information about how to use Messi.js, go
-http://marcosesperon.es/apps/messi/[here].
+http://messijs.github.io/MessiJS/[here].
 
 [[raphael-js]]
 === Raphael JS
