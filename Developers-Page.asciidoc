@@ -6,7 +6,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 toc::[]
 
-== General Information
+=== General Information
 * link:Architecture[Architecture]: The "big picture" of the Scipion
 architecture: which are the building blocks and their interactions.
 * link:BusinessModel[Scipion EM Classes] See the hierarchy diagram with
@@ -15,17 +15,22 @@ Data and Protocol classes.
 * link:ReleaseNotes[Release notes]: What has been done in each release.
 
 == Extending Scipion
+=== Adding a new Package
+=== Creating a new Protocol
+=== Developing output Viewers
+=== Integrating parameter Wizards
+=== Writing Tests, Tests and more Tests
 * link:HowToDevelopProtocols[How to develop a New Protocol]: Step by
 step explanation of how to develop a new protocol.
 * link:NewTestScipion[Protocols Testing]: How to write tests for
 protocols and workflows code validation.
-* link:AddParts[Scipion installation system]: How to add new external
-libraries, Python modules or EM Packages.
-
+* link:WizardsProtocols[Viewers]: How to add new viewers
 * link:WizardsProtocols[Wizards]: List of all developed wizards and
 protocols that use them.
 
 == Advanced Topics
+=== Installation system
+=== Web development
 * link:Installation-developers-page[Installation system for developers]
 * link:Web-developers-page[Web developements and tools]....
 * Conventions: Description of the conventions followed in Scipion.
