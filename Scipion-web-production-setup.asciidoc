@@ -101,4 +101,12 @@ are installed (and install the missing ones)
 If there is any issue during the installation, you can check the logs at
 `/services/scipion/log`
 
+
+Scipion deployments
+
+For single-user ("private") use, Scipion can be deployed anywhere, for example in the user's home directory.
+In multi-user machines, the prefered location is /usr/local/scipion.
+In cluster environments, Scipion should be installed in the shared filesystem, so all nodes have access to it. In crunchy, for example, the prefered path is /gpfs/fs1/apps/scipion
+
+
 -- Main.JesusCuenca - 2013-07-31
