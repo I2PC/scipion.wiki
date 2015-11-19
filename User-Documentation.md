@@ -1,6 +1,12 @@
 <img src="https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif" align="left" vspace="6" width="300"> <br><br>
 ***
 
+Table of Contents:
+* [Tutorials](#tutorials)
+* [Graphical interface manuals](#graphical-interface-manuals) 
+* [Processing How To's](#processing-how-tos)
+* [Presentations](#presentations) 
+
 ### Tutorials
 ***
 
@@ -18,7 +24,7 @@
 <br>*Guide*: [scipion\_tutorial\_betagal\_20150520.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_betagal_20150520.pdf) 
 
 ***
-
+ 
 ### Graphical interface manuals
 * [Scipion GUI](Scipion-GUIs): Get familiar with Scipion GUI. 
 * [ShowJ](ShowJ): is the default viewer for Scipion objects. It can display data in gallery and table modes and navigate through different blocks of data. Single images are opened using Image Window. 
@@ -31,7 +37,7 @@
 * [Creating subsets](CreateSubsets): Check how to create subsets from Micrographs, Particles, Volumes or from 2D/3D classfications. This tools are valid for results from any package. 
 * [How to create 2D mask](Create2DMask): Guide of how to create 2D masks, either interactive or through some protocols.
 
-### Presentations (TO BE MOVED)
+### Presentations 
 
 -   **2015 - 05**: Presentation at IGBMC, Strasbourg.
 -   **2015 - 04**: [Scipion\_20150428\_Cambridge.pdf](https://github.com/biocompwebs/scipion/wiki/presentations/Scipion_20150428_Cambridge.pdf) Scipion presentation at MRC-LMB, Cambridge.
