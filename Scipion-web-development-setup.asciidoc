@@ -1,0 +1,30 @@
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
+***
+
+[[scipion-web-platform]]
+Scipion Web Platform
+~~~~~~~~~~~~~~~~~~~~
+
+Current framework is https://www.djangoproject.com/[Django]. In the
+link:IntroductionDjango[Introduction to Django] you will find more
+details about the framework (application structure, settings...)
+
+[[local-use-in-development-machine]]
+Local use in development machine
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The simplest setup is just use a local Django server: run the
+*run_webserver* script, and then browse http://localhost:8000/projects
+
+(Note: the script starts the web server listening to 0.0.0.0, so it
+might be accessible from other computers too)
+
+Django scripts need write permission in `$SCIPION_HOME`
+
+Matplotlib also needs write permission (by default, to `~/.matplotlib`)
+
+The recommended procedure is to setup a replica of the production
+environment on your development machine. Actually it takes little work,
+and you will be doing the test in the same environment as production.
+
+-- Main.JesusCuenca - 2013-07-31
