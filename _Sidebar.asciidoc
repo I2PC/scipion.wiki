@@ -1,6 +1,6 @@
 * link:Home[Home]
 ** link:How-to-Install[How to Install]
-** Integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols]
+** link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols]
 * link:User-Documentation[Users]
 ** link:User-Documentation#tutorials[Tutorials]
 ** link:User-Documentation#graphical-interface-manuals[GUI manuals]
