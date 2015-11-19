@@ -1,10 +1,12 @@
-  +
+:toc:
+:toc-placement!: 
+
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
-[[general-information]]
-General Information
-^^^^^^^^^^^^^^^^^^^
+toc::[]
 
+== General Information
 * link:Architecture[Architecture]: The "big picture" of the Scipion
 architecture: which are the building blocks and their interactions.
 * link:BusinessModel[Scipion EM Classes] See the hierarchy diagram with
@@ -12,78 +14,26 @@ modelled Electron Microscopy classes into Scipion. Two main groups are
 Data and Protocol classes.
 * link:ReleaseNotes[Release notes]: What has been done in each release.
 
-[[developing-in-scipion]]
-Developing in Scipion
-^^^^^^^^^^^^^^^^^^^^^
-
-* link:NewDevelopmentGuide[How to become a Scipion developer]: Setup you
-development environment and review our general principles to code in
-Scipion.
+== Extending Scipion
 * link:HowToDevelopProtocols[How to develop a New Protocol]: Step by
 step explanation of how to develop a new protocol.
 * link:NewTestScipion[Protocols Testing]: How to write tests for
 protocols and workflows code validation.
 * link:AddParts[Scipion installation system]: How to add new external
 libraries, Python modules or EM Packages.
-* link:HowToGit[How to use git]: find the most used commands and
-practice using *git* in Scipion.
-* link:WelcomePackage[Additional Information]: Extra documentation to
-complement your knowledge about our research field. (Structural Biology,
-Electron Microscopy, etc)
+
 * link:WizardsProtocols[Wizards]: List of all developed wizards and
 protocols that use them.
-* link:Scipion%20Web[Introduction to Scipion Web]: Guide to start
-developing the web interface.
+
+== Advanced Topics
+* link:Installation-developers-page[Installation system for developers]
+* link:Web-developers-page[Web developements and tools]....
 * Conventions: Description of the conventions followed in Scipion.
 
-* link:Web-developers-page[Web developements and tools]....
+== Development Tools
+* link:NewDevelopmentGuide[How to become a Scipion developer]: Setup you
+development environment and review our general principles to code in
+Scipion.
+* link:HowToGit[How to use git]: find the most used commands and
+practice using *git* in Scipion.
 
-[[special-events]]
-Special events
-^^^^^^^^^^^^^^
-
-* Past:
-** **Scipion Month**: A month (or 2 or 3) to port all Protocols from
-Xmipp to Scipion. See the link:ScipionSwitch[protocols distribution] and
-also the link:ScipionSwitchTasks[bugs and wish-list].
-** **Scipion Week**: link:ScipionWeekTodo[Scipion Week]:
-** **Scipion Day**: A whole day dedicated to write Scipion protocols.
-See its link:ScipionDayWishList[bugs and wish-list].
-
-[[other-resources]]
-Other resources
-^^^^^^^^^^^^^^^
-
-* link:WebPlatform[Scipion web platform]
-* link:ScipionDeployments[Scipion deployments]
-* link:DrupalSourceForge[Drupal Installation on Source Forge]: How to
-install drupal and particularly at Source Forge. (This can be interested
-if finally Scipion Web For Users it is hosted in SF)
-* link:TwikiConfig[Twiki Config & Tips]: How to configure the wikis
-(scipion and xmipp) and some tips which can be useful.
-
-[[to-organize]]
-To organize
-^^^^^^^^^^^
-
-* link:StateOfTheArt[Appion Workshop]: State of the art (2011)
-* Hints: Scipion hints for special situations.
-* link:ScpnWebVolVisualization[Scipion web volume visualization]: How to
-visualize volume maps in Scipion web client.
-* link:ScpnFileTransferProcess[File Transfer Process]: How are files
-tranferred in Scipion.
-* Log: Scipion log system
-* link:ScpnHostsAdmin[Scipion hosts administration]: How are hosts
-administrated in Scipion.
-* BuildBot: How to install and configure Builbot.
-* ComputingInfrastructure: Servers, version control, accounts (share
-passwords offline, in a Keepass repository if needed), etc.
-* TutorialConfig
-
-[[old-stuff]]
-Old Stuff
-^^^^^^^^^
-
-* link:OldScipion[Ex-cipion] Links to old documentation pages.
-(Ontology-based approach)
-* DataBase
