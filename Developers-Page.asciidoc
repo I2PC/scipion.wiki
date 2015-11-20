@@ -3,6 +3,9 @@
 
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
+Welcome to the **Scipion Developers Page**! In this page you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality.
+
+If you are completely new to the Scipion framework, we recommend to start with our link:Introduction-to-Scipion-Developers[Introduction to Scipion Developers]
 
 toc::[]
 
@@ -36,9 +39,16 @@ protocols that use them.
 * Conventions: Description of the conventions followed in Scipion.
 
 == Development Tools
-* link:NewDevelopmentGuide[How to become a Scipion developer]: Setup you
-development environment and review our general principles to code in
-Scipion.
+
+=== Using Git 
 * link:HowToGit[How to use git]: find the most used commands and
-practice using *git* in Scipion.
+practice using *git* in Scipion. Port from: http://scipion.cnb.csic.es/docs/bin/view/TWiki/HowToGit
+
+=== Setting up Development Environment
+* link:Eclipse-IDE[Eclipse IDE] port from http://scipion.cnb.csic.es/docs/bin/view/TWiki/IDEEclipseStandard (check if there are changes)
+* link PyCharm-IDE[PyCharm IDE] create a new page about how to setup PyCharm
+
+=== Profiling and Debugging
+* Check what can be reused from here: http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/DebuggingProfiling, check with Juan if he has some NOTES about profiling
+* Debugging in Python: with PyCharm and WinPdb
 
