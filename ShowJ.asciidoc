@@ -6,10 +6,12 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ShowJ is the default viewer for Scipion objects, like micrographs,
 particles, volumes, classes, etc. Supported formats include: sqlite,
 star, vol, stk, mrc, etc. It allows us to display data in gallery or
-table mode https://github.com/biocompwebs/scipion/wiki/images/gui/02.TableView.png[width=20]
+table mode 
+image::https://github.com/biocompwebs/scipion/wiki/images/gui/02.TableView.png[width=20]
  and navigate through different
 blocks of data. Single images are opened using image window. On the top of
 the window we have the menu and toolbar (Fig. 1).
+
 
 https://github.com/biocompwebs/scipion/wiki/images/gui/table-mode.png
 
