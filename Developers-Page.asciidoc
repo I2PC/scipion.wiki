@@ -24,22 +24,20 @@ Data and Protocol classes.
 === Adding a Package
 
 === Creating a Protocol
-Protocols are ...
+In Scipion a _Protocol_ is defined as a processing task that involves the
+execution of several steps. Each step can execute Python code or call
+external programs to perform specific sub-tasks. By designing a new
+protocol, the developer defines clearly its inputs and outputs, implements
+the processing steps and takes care of needed conversions.
 
-link:Creating-a-Protocol[Creating a Protocol]
+To know more details, read the page link:Creating-a-Protocol[Creating a Protocol]
+
 
 === Developing output Viewers
 
 === Integrating parameter Wizards
 
 === Writing Tests, Tests and more Tests
-* link:HowToDevelopProtocols[How to develop a New Protocol]: Step by
-step explanation of how to develop a new protocol.
-* link:NewTestScipion[Protocols Testing]: How to write tests for
-protocols and workflows code validation.
-* link:WizardsProtocols[Viewers]: How to add new viewers
-* link:WizardsProtocols[Wizards]: List of all developed wizards and
-protocols that use them.
 
 == Advanced Topics
 === Installation system
