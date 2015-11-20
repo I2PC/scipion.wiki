@@ -3,7 +3,9 @@
 
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
-Welcome to the **Scipion Developers Page**! In this page you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality.
+Welcome to the **Scipion Developers Page**!!!
+
+In this page you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality.
 
 If you are completely new to the Scipion framework, we recommend to start with our link:Introduction-to-Scipion-Developers[Introduction to Scipion Developers]
 
