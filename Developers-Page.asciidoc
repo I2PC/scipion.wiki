@@ -18,10 +18,18 @@ Data and Protocol classes.
 * link:ReleaseNotes[Release notes]: What has been done in each release.
 
 == Extending Scipion
-=== Adding a new Package
-=== Creating a new Protocol
+
+=== Adding a Package
+
+=== Creating a Protocol
+Protocols are ...
+
+link:Creating-a-Protocol[Creating a Protocol]
+
 === Developing output Viewers
+
 === Integrating parameter Wizards
+
 === Writing Tests, Tests and more Tests
 * link:HowToDevelopProtocols[How to develop a New Protocol]: Step by
 step explanation of how to develop a new protocol.
