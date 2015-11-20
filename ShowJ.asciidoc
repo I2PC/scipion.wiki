@@ -1,4 +1,4 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 [[overview]]
 = Overview
@@ -97,7 +97,7 @@ Window.png" width="700" /> <figcaption>Fig. 6. Image
 Window.</figcaption> </figure>
 
 <figure> <img src="%ATTACHURLPATH%/stack-window.png"
-alt="stack-window.png" width="300"/> <figcaption>Fig. 7. Stack
+alt="stack-window.png" width="250"/> <figcaption>Fig. 7. Stack
 Window.</figcaption> </figure>
 
 [[image-filters]]
