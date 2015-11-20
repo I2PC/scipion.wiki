@@ -1,4 +1,5 @@
 * link:Home[Home]
+** link:Getting-Started[Getting Started]
 ** link:How-to-Install[How to Install]
 ** link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols]
 * link:User-Documentation[Users]
