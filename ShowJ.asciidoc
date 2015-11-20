@@ -6,31 +6,28 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ShowJ is the default viewer for Scipion objects, like micrographs,
 particles, volumes, classes, etc. Supported formats include: sqlite,
 star, vol, stk, mrc, etc. It allows us to display data in gallery or
-table mode 
-image::https://github.com/biocompwebs/scipion/wiki/images/gui/02.TableView.png[width=20]
- and navigate through different
+table mode image:https://github.com/biocompwebs/scipion/wiki/images/guis/02.TableView.png[width=20] and navigate through different
 blocks of data. Single images are opened using image window. On the top of
 the window we have the menu and toolbar (Fig. 1).
 
+.Table mode
+image::https://github.com/biocompwebs/scipion/wiki/images/guis/table-mode.png[align="center"]
 
-https://github.com/biocompwebs/scipion/wiki/images/gui/table-mode.png
 
-From the File menu we can display file information (path, size, date)
-and open input file with ImageJ or Chimera if possible. We can also save
-file, or save/load selection, for Scipion objects (see Subsets).
+From the File menu we can display the file information (path, size, date)
+and open any input file with ImageJ or Chimera if possible. We can also save
+the file, or save/load a selection of Scipion objects (see Subsets).
 
-From the display menu we can configure columns order, render and
-visibility. Wen can also turn on/off render and select label to render
-or to display with images. Also we can normalize images, flip images
+From the display menu we can configure the columns order, render and
+visibility. We can also turn on/off render and select which labels to
+display with the images. We can also normalize images, flip images
 vertically, etc. Developer users can configure visualization from the
 command line.
 
 Tools menu allows us to do some statistics on images, such as processing
 Average (AVG) and Standard Deviation (STD), Principal Components
 Analysis (PCA) or Fourier Shell Correlation (FSC). It also allows us to
-find and/or replace some text <img src="%ATTACHURLPATH%/binocular.png"
-alt="find.png" height="20" /> or plot some labels <img
-src="%ATTACHURLPATH%/plot.png" alt="plot.png" height="20" />
+find and/or replace some text image:https://github.com/biocompwebs/scipion/wiki/images/guis/binocular.png[height="20"] or plot some labels image:https://github.com/biocompwebs/scipion/wiki/images/guis/plot.png[height="20"]
 
 Popup menu appears when the user does a right-click mouse operation
 displaying actions available for the selected item. From this menu we
