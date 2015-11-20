@@ -10,4 +10,4 @@ As a Scipion web developer you might be interested in:
 * [Setting a production environment](Scipion web production setup)
 * [Scipion web volume map visualization](Scipion web volume map visualization)
 
-Leagacy: [How to install drupal in sourceforge](How to install drupal in sourceforge)
+Legacy: [How to install drupal in sourceforge](How to install drupal in sourceforge)
