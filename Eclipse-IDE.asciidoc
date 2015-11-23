@@ -20,7 +20,7 @@ toc::[]
 
 The Eclipse installation process has four main steps:
 
-1.  Install the Java runtime environment (JRE 5.0 recommended)
+1.  Install the Java runtime environment (JRE 7.0 recommended)
 2.  Install the Eclipse software (It does not includes JRE).
 3.  Launch Eclipse.
 4.  Install a set of plugins for extend functionality.
