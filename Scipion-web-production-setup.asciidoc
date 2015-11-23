@@ -1,4 +1,4 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 [[production-environment]]
@@ -100,6 +100,10 @@ are installed (and install the missing ones)
 
 If there is any issue during the installation, you can check the logs at
 `/services/scipion/log`
+
+Restart (Bounce)
+
+`/services/scipion/etc/service-manager restart`
 
 
 Scipion deployments
