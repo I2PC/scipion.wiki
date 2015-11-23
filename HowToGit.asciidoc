@@ -1,8 +1,12 @@
+:toc:
+:toc-placement!: 
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
 ***
+toc::[]
 
 [[basic-git-documentation]]
 = Basic GIT documentation
+
 
 * General
 ** http://marklodato.github.com/visual-git-guide/index-en.html[A visual
@@ -223,3 +227,13 @@ git blame
 ---------
 
 - Show what revision and author last modified each line of a file.
+
+
+[[other-useful-resources]]
+= Other useful resources
+
+** http://nvie.com/posts/a-successful-git-branching-model/[gitflow: A successful Git branching model]
+** http://help.github.com/articles/generating-ssh-keys/[Use SSH keys in github and forget about passwords]
+** http://help.github.com/articles/changing-a-remote-s-url/[Changing a remote's URL]
+** https://try.github.io/levels/1/challenges/1 [online git tutorial]
+
