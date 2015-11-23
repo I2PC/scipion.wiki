@@ -50,7 +50,7 @@ To know more details, read the page link:Creating-a-Protocol[Creating a Protocol
 
 === Using Git 
 * link:HowToGit[How to use git]: find the most used commands and
-practice using *git* in Scipion. Port from: http://scipion.cnb.csic.es/docs/bin/view/TWiki/HowToGit
+practice using *git* in Scipion.
 
 === Setting up Development Environment
 * link:Eclipse-IDE[Eclipse IDE] port from http://scipion.cnb.csic.es/docs/bin/view/TWiki/IDEEclipseStandard (check if there are changes)
