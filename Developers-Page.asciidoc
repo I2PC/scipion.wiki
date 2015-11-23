@@ -53,7 +53,7 @@ To know more details, read the page link:Creating-a-Protocol[Creating a Protocol
 practice using *git* in Scipion.
 
 === Setting up Development Environment
-* link:Eclipse-IDE[Eclipse IDE] port from http://scipion.cnb.csic.es/docs/bin/view/TWiki/IDEEclipseStandard (check if there are changes)
+* link:Eclipse-IDE[Eclipse IDE]
 * link PyCharm-IDE[PyCharm IDE] create a new page about how to setup PyCharm
 
 === Profiling and Debugging
