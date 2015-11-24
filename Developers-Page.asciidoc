@@ -41,9 +41,9 @@ To know more details, read the page link:Creating-a-Protocol[Creating a Protocol
 
 == Advanced Topics
 === Installation system
+* link:Installation-Script[Installation system for developers]
 === Web development
-* link:Installation-developers-page[Installation system for developers]
-* link:Web-developers-page[Web developements and tools]....
+* link:Web-developers-page[Web developments and tools]....
 * Conventions: Description of the conventions followed in Scipion.
 
 == Development Tools
