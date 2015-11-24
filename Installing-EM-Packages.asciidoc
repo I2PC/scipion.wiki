@@ -1,9 +1,12 @@
+:toc:
+:toc-placement!: 
+
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
+toc::[]
 
 [[packages-installation]]
-Packages installation
-~~~~~~~~~~~~~~~~~~~~~
+== Packages installation
 
 To install automatically the packages used by scipion, run
 `scipion install PACKAGENAME`, where `PACKAGENAME` can be any of the
