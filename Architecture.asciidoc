@@ -12,7 +12,7 @@ care of formats and conversions. Additionally, all steps are tracked and
 can be reproduced later on. The following diagram illustrate an overview
 of the Scipion framework.
 
-image:images/scipion-overview.png["Scipion architecture overview",height="400",hspace="100"]
+image::images/scipion-overview.png["Scipion architecture overview",height=400,hspace=100]
 
 
 == Requirements
