@@ -40,9 +40,13 @@ To know more details, read the page link:Creating-a-Protocol[Creating a Protocol
 === Writing Tests, Tests and more Tests
 
 == Advanced Topics
+
 === Installation system
+
 * link:Installation-Script[Installation system for developers]
+
 === Web development
+
 * link:Web-developers-page[Web developments and tools]....
 * Conventions: Description of the conventions followed in Scipion.
 
