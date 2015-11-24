@@ -12,7 +12,7 @@ clusters that use a Queue System. In this scenario, it is common that
 users should write a submission script to launch jobs to the cluster. In
 Scipion the submission scripts are generated from a template (that is
 setup once by the system administrator) and the users no longer need to
-care about. In the following sections you can find the definition of
+care about it. In the following sections you can find the definition of
 those parameters and also some examples that you can use as a starting
 point.
 
