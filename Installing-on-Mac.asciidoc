@@ -12,7 +12,7 @@ In this page we comment on the progress of this project.
 === Development
 
 After downloading the software and starting to compile it following the
-instructions in the link:NewInstallation[installation page], we find
+instructions in the link:How-to-Install[installation page], we find
 that the process stops at some point. We try to find the cause and fix
 it, and run the installation again.
 
