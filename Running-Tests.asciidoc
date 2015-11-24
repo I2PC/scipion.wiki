@@ -22,9 +22,9 @@ launch the tests from the command line.
 toc::[]
 
 [[small-tests]]
-=== Small tests
+= Small tests
 
-*Classes and functions*
+== Classes and functions
 [options="footer", cols="e,l"]
 |=======================
 |Software
@@ -36,7 +36,7 @@ scipion tests em.data.test_data
 scipion tests em.data.test_convert_xmipp
 |=======================
 
-*Spider MDA Workflow*
+== Spider MDA Workflow
 [options="footer", cols="e,l"]
 |=======================
 |Software
@@ -49,7 +49,7 @@ scipion tests em.data.test_convert_xmipp
 | ~50 sec
 |=======================
 
-*EMX import*
+== EMX import
 [options="footer", cols="e,l"]
 |=======================
 |Software
@@ -62,7 +62,7 @@ scipion tests em.data.test_convert_xmipp
 | ~10 sec
 |=======================
 
-*CTF Discrepancy*
+== CTF Discrepancy
 [options="footer", cols="e,l"]
 |=======================
 |Software
@@ -77,141 +77,258 @@ scipion tests em.data.test_convert_xmipp
 
 
 [[medium-tests]]
-=== Medium tests
+= Medium tests
 
-| Test | *Xmipp Workflow* | | Software | Xmipp | | Command |
-`scipion tests em.workflows.test_workflow_xmipp` | | Input | Dataset
-with 3 micrographs of the Bovino Papiloma Virus (BPV) | | Time | ~300
-sec | | CPU | i7-2640M 2.8GHz, 8GB RAM |
+== Xmipp Workflow
+[options="footer", cols="e,l"]
+|=======================
+| Software 
+| Xmipp 
+| Command
+| `scipion tests em.workflows.test_workflow_xmipp` 
+| Input
+| Dataset with 3 micrographs of the Bovino Papiloma Virus (BPV) 
+| Time 
+| ~300 sec 
+| CPU 
+| i7-2640M 2.8GHz, 8GB RAM |
+|=======================
 
-| Test | *Mixed Workflow 3D Reconstruction* | | Software | Xmipp,
-CTFfind, EMAN, Frealign | | Command |
-`scipion tests em.workflows.test_workflow_mixed.TestMixedBPV` | | Input
-| Same data as in Xmipp Workflow. A refined volume generated with
-Frealign is obtained | | Time | ~150 sec | | CPU | i7-2640M 2.8GHz, 8GB
-RAM |
 
-| Test | *Mixed Workflow Initial Volume* | | Software | Xmipp, CTFfind,
-EMAN | | Command |
-`scipion tests em.workflows.test_workflow_mixed.TestMixedBPV2` | | Input
-| Same data as in Xmipp Workflow. An initial volume generated with EMAN
-is obtained | | Time | ~200 sec | | CPU | i7-2640M 2.8GHz, 8GB RAM |
+== Mixed Workflow 3D Reconstruction
+[options="footer", cols="e,l"]
+|=======================
+| Software 
+| Xmipp, CTFfind, EMAN, Frealign
+| Command
+| `scipion tests em.workflows.test_workflow_mixed.TestMixedBPV` 
+| Input
+| Same data as in Xmipp Workflow. A refined volume generated with Frealign is obtained
+| Time 
+| ~150 sec 
+| CPU 
+| i7-2640M 2.8GHz, 8GB RAM
+|=======================
+
+== Mixed Workflow Initial Volume
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Xmipp, CTFfind, EMAN 
+| Command
+|`scipion tests em.workflows.test_workflow_mixed.TestMixedBPV2`
+| Input
+| Same data as in Xmipp Workflow. An initial volume generated with EMAN is obtained
+| Time
+| ~200 sec
+| CPU
+| i7-2640M 2.8GHz, 8GB RAM
+|=======================
 
 [[large-tests]]
-=== Large Tests
+= Large Tests
 
 [WARNING]
 The following tests must be run on computers with enough processing power.
 
+== Mixed Workflow Relion 2D classification
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Xmipp, CTFfind, EMAN, Relion
+| Command
+| `scipion tests em.workflows.test_workflow_mixed_large.TestMixedRelionTutorial`
+| Input
+| Dataset with 20 micrographs of the Ribosome.
+| Time
+| ~3*h* 
+| CPU 
+| 16 CPUs. Xeon(R) E5540 2.53 GHz, 64 GB RAM
+|=======================
 
-| Test | *Mixed Workflow Relion 2D classification* | | Software | Xmipp,
-CTFfind, EMAN, Relion | | Command |
-`scipion tests em.workflows.test_workflow_mixed_large.TestMixedRelionTutorial`
-| | Input | Dataset with 20 micrographs of the Ribosome. | | Time | ~3
-*h* | | CPU | 16 CPUs. Xeon(R) E5540 2.53 GHz, 64 GB RAM |
+== Mixed Workflow Frealign 3D classification
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Xmipp, CTFfind, EMAN, Frealign
+| Command
+| `scipion tests em.workflows.test_workflow_mixed_large.TestMixedFrealignClassify`
+| Input
+| Same data as in **Mixed Workflow Relion 2D classification**.
+| Time
+| ~30 min
+| CPU
+| 16 CPUs. Xeon(R) E5540 2.53 GHz, 64 GB RAM
+|=======================
 
-| Test | *Mixed Workflow Frealign 3D classification* | | Software |
-Xmipp, CTFfind, EMAN, Frealign | | Command |
-`scipion tests em.workflows.test_workflow_mixed_large.TestMixedFrealignClassify`
-| | Input | Same data as in **Mixed Workflow Relion 2D classification**.
-| | Time | ~30 min | | CPU | 16 CPUs. Xeon(R) E5540 2.53 GHz, 64 GB RAM
-|
-
-| Test | *Random Conical Tilt reconstruction* | | Software | Xmipp | |
-Command | `scipion tests em.workflows.test_workflow_xmipp_rct` | | Input
-| Dataset with 6 pairs of untilted-tilted micrographs. | | Time | ~15
-min | | CPU | 4 CPUs. Intel(R) Core(TM) i7-2640M CPU @ 2.80GHz, 8 GB RAM
-|
+== Random Conical Tilt reconstruction
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Xmipp
+| Command
+| `scipion tests em.workflows.test_workflow_xmipp_rct`
+| Input
+| Dataset with 6 pairs of untilted-tilted micrographs.
+| Time
+| ~15 min
+| CPU
+| 4 CPUs. Intel(R) Core(TM) i7-2640M CPU @ 2.80GHz, 8 GB RAM
+|=======================
 
 [[protocol-tests]]
-=== Procotol Tests
+= Procotol Tests
 
-==== Import
+== Import different type of objects
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Scipion
+| Import micrographs
+| `scipion tests tests.em.protocols.test_protocols_import_micrographs`
+| Import particles
+| `scipion tests tests.em.protocols.test_protocols_import_particles`
+| Import volumes
+| `scipion tests tests.em.protocols.test_protocols_import_volumes`
+| Input
+| From different datasets
+| Time 
+| 
+| CPU 
+| i7-2640M 2.8GHz, 8GB RAM
+|=======================
 
-| Test | *Import different type of objects* | | Software | Scipion | |
-Import micrographs |
-`scipion tests tests.em.protocols.test_protocols_import_micrographs` | |
-Import particles |
-`scipion tests tests.em.protocols.test_protocols_import_particles` | |
-Import volumes |
-`scipion tests tests.em.protocols.test_protocols_import_volumes` | |
-Input | From different datasets| | Time | | | CPU | i7-2640M 2.8GHz, 8GB
-RAM |
+== Processing micrographs
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Xmipp
+| preprocess
+| `scipion tests tests.em.protocols.test_protocols_xmipp_mics.TestXmippPreprocessMicrographs`
+| ctf estimation
+| `scipion tests tests.em.protocols.test_protocols_xmipp_mics.TestXmippCTFEstimation`
+| Extract Particles
+| `scipion tests tests.em.protocols.test_protocols_xmipp_mics.TestXmippExtractParticles`
+| Software
+| Brandeis
+| ctf estimation
+| `scipion tests tests.em.protocols.test_protocols_brandeis.TestBrandeisCtffind`
+| Input
+| Dataset xmipp tutorial
+| Time
+|
+| CPU i7-2640M 2.8GHz, 8GB RAM
+|=======================
 
-==== Micrographs
+== Preprocessing 2D
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Xmipp
+| Create Mask 2D
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippCreateMask2D`
+| Apply Mask 2D
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippApplyMask2D`
+| Filter Particles
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippFilterParticles`
+| Preprocess Particles
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippPreprocessParticles`
+| Screen Classes
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippScreenClasses`
+| Projection Outliers
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippProjectionOutliers`
+| Software
+| Relion
+| Preprocess Particles
+| `scipion test tests.em.protocols.test_protocols_relion.TestRelionPreprocess`
+| Input
+| From different datasets
+| Time
+| ~400 sec
+| CPU
+| i7-2640M 2.8GHz, 8GB RAM
+|=======================
 
-| Test | *Processing micrographs* | | Software | Xmipp | | preprocess |
-`scipion tests tests.em.protocols.test_protocols_xmipp_mics.TestXmippPreprocessMicrographs`
-| | ctf estimation |
-`scipion tests tests.em.protocols.test_protocols_xmipp_mics.TestXmippCTFEstimation`
-| | Extract Particles |
-`scipion tests tests.em.protocols.test_protocols_xmipp_mics.TestXmippExtractParticles`
-| | Software | Brandeis | | ctf estimation |
-`scipion tests tests.em.protocols.test_protocols_brandeis.TestBrandeisCtffind`
-| | Input | Dataset xmipp tutorial | | Time | | | CPU | i7-2640M 2.8GHz,
-8GB RAM |
+== Particles alignment and classification
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Xmipp
+| ML2D
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippML2D`
+| CL2D
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippCL2D`
+| CL2D Align
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippProtCL2DAlign`
+| Apply Alignment
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippApplyAlignment`
+| Rotational Spectra
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippRotSpectra`
+| Kerdensom
+| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippKerdensom`
+| Software
+| Relion
+| Classify 2D
+| `scipion test tests.em.protocols.test_protocols_relion.TestRelionClassify2D`
+| Input
+| Mda dataset
+| Time
+| 
+| CPU
+| i7-2640M 2.8GHz, 8GB RAM
+|=======================
 
-==== Preprocessing 2D
+== Preprocessing 3D
+[options="footer", cols="e,l"]
+|=======================
+| Software
+| Xmipp
+| Create Mask 3D
+| `scipion test tests.em.protocols.test_protocols_xmipp_3d.TestXmippCreateMask3D`
+| Apply Mask 3D
+| `scipion test tests.em.protocols.test_protocols_xmipp_3d.TestXmippApplyMask3D`
+| Filter Volumes
+| `scipion test tests.em.protocols.test_protocols_xmipp_3d.TestXmippFilterVolumes`
+| Preprocess Volumes
+| `scipion test tests.em.protocols.test_protocols_xmipp_3d.TestXmippPreprocessVolumes`
+| Input
+| Same data as in Xmipp Workflow.
+| Time
+| ~400 sec
+| CPU 
+| i7-2640M 2.8GHz, 8GB RAM
+|=======================
 
-| Test | *Preprocessing 2D* | | Software |
-Xmipp | | Create Mask 2D |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippCreateMask2D`
-| | Apply Mask 2D |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippApplyMask2D`
-| | Filter Particles |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippFilterParticles`
-| | Preprocess Particles |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippPreprocessParticles`
-| | Screen Classes |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippScreenClasses`
-| | Projection Outliers |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippProjectionOutliers`
-| | Software | Relion | | Preprocess Particles |
-`scipion test tests.em.protocols.test_protocols_relion.TestRelionPreprocess`
-| | Input | From different datasets| | Time | ~400 sec | | CPU |
-i7-2640M 2.8GHz, 8GB RAM |
+== Initial volume 
+[options="footer", cols="e,l"]
+|=======================
+| Test
+| *Significant*
+| Software
+| Xmipp
+| Reconstruct significant
+| `tests.em.workflows.test_workflow_initialvolume.TestSignificant`
+| Input
+| Groel data.
+| Time
+| ~27 min
+| CPU
+| 4 CPUs on Asimov
+|=======================
 
-==== Align and Classify 2D 
-
-| Test | *Particles alignment and
-classification* | | Software | Xmipp | | ML2D |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippML2D`
-| | CL2D |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippCL2D`
-| | CL2D Align |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippProtCL2DAlign`
-| | Apply Alignment |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippApplyAlignment`
-| | Rotational Spectra |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippRotSpectra`
-| | Kerdensom |
-`scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippKerdensom`
-| | Software | Relion | | Classify 2D |
-`scipion test tests.em.protocols.test_protocols_relion.TestRelionClassify2D`
-| | Input | Mda dataset| | Time | | | CPU | i7-2640M 2.8GHz, 8GB RAM |
-
-==== Preprocessing 3D 
-| Test | *Preprocessing 3D* | | Software |
-Xmipp | | Create Mask 3D |
-`scipion test tests.em.protocols.test_protocols_xmipp_3d.TestXmippCreateMask3D`
-| | Apply Mask 3D |
-`scipion test tests.em.protocols.test_protocols_xmipp_3d.TestXmippApplyMask3D`
-| | Filter Volumes |
-`scipion test tests.em.protocols.test_protocols_xmipp_3d.TestXmippFilterVolumes`
-| | Preprocess Volumes |
-`scipion test tests.em.protocols.test_protocols_xmipp_3d.TestXmippPreprocessVolumes`
-| | Input | Same data as in Xmipp Workflow. | | Time | ~400 sec | | CPU
-| i7-2640M 2.8GHz, 8GB RAM |
-
-==== Initial volume 
-| Test | *Significant* | | Software | Xmipp| |
-Reconstruct significant |
-`tests.em.workflows.test_workflow_initialvolume.TestSignificant` | |
-Input | Groel data. | | Time | ~27 min | | CPU | 4 CPUs on Asimov |
-
-==== Classify 3D 
-| Test | *Classify 3D* | | Software | Relion| |
-Relion Classify 3D 3D |
-`scipion test tests.em.protocols.test_protocols_relion.TestRelionClassify3D`
-| | Input | MDA data. | | Time | ~200 sec | | CPU | i7-2640M 2.8GHz, 8GB
-RAM |
+== Classify 3D
+[options="footer", cols="e,l"]
+|=======================
+| Test
+| *Classify 3D*
+| Software
+| Relion
+| Relion Classify 3D 3D
+| `scipion test tests.em.protocols.test_protocols_relion.TestRelionClassify3D`
+| Input
+| MDA data.
+| Time
+| ~200 sec
+| CPU
+| i7-2640M 2.8GHz, 8GB RAM
+|=======================
