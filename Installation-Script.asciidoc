@@ -260,10 +260,3 @@ define the variables `CUDA_SDK_PATH`, `CUDA_LIB_PATH` and `CUDA`. As
 usual, it is easier to set those variables in the scipion config files.
 Again, for CUDA it would mean to edit `scipion.conf`, set `CUDA` to True
 (and change the other variables if needed)
-
-[[history]]
-= History
-
-link:OldScipionInstallationWithScons[Learn more about the traditional
-scons-based installation]
-
