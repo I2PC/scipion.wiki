@@ -17,7 +17,7 @@ image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_data.svg[w
 Each package provides its own implementation of the different protocols, e.g.: Xmipp.
 
 .Xmipp EM protocols hierarchy
-image::https://cdn.rawgit.com/biocompwebs/scipion/wiki/images/classes_xmipp_protocols.svg[width="900",height="300"]
+image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_xmipp_protocols.svg[width="900",height="300"]
 
 *Note:* These diagrams were generated using *pyreverse* in the following
 way:
