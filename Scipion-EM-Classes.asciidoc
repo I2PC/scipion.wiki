@@ -6,7 +6,7 @@ Protocols for the different image processing steps are represented below
 (click on image to see full size image).
 
 .General EM protocols hierarchy
-image::https://github.com/biocompwebs/scipion/wiki/images/classes_protocol.svg[width="900" height ="300"]
+image::https://rawgit.com/biocompwebs/scipion/wiki/images/classes_protocol.svg[width="900" height ="300"]
 
 
 Data objects processed on these protocols are the following:
