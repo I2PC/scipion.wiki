@@ -154,7 +154,7 @@ which are more atomic operations, that can be resumed if the whole
 process stops for any reason.
 
 The diagrams of Data and Protocols objects can be found
-link:BusinessModel[here]
+link:Scipion-EM-Classes[here]
 
 
 == EM packages
