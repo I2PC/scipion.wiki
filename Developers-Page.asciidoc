@@ -3,7 +3,9 @@
 
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
-Welcome to the **Scipion Developers Page**! In this page you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality.
+Welcome to the **Scipion Developers Page**!!!
+
+In this page you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality.
 
 If you are completely new to the Scipion framework, we recommend to start with our link:Introduction-to-Scipion-Developers[Introduction to Scipion Developers]
 
@@ -12,40 +14,50 @@ toc::[]
 === General Information
 * link:Architecture[Architecture]: The "big picture" of the Scipion
 architecture: which are the building blocks and their interactions.
-* link:BusinessModel[Scipion EM Classes] See the hierarchy diagram with
+* link:Scipion-EM-Classes[Scipion EM Classes] See the hierarchy diagram with
 modelled Electron Microscopy classes into Scipion. Two main groups are
 Data and Protocol classes.
-* link:ReleaseNotes[Release notes]: What has been done in each release.
+* link:Release-Notes[Release notes]: What has been done in each release.
 
 == Extending Scipion
-=== Adding a new Package
-=== Creating a new Protocol
+
+=== Adding a Package
+
+=== Creating a Protocol
+In Scipion a _Protocol_ is defined as a processing task that involves the
+execution of several steps. Each step can execute Python code or call
+external programs to perform specific sub-tasks. By designing a new
+protocol, the developer defines clearly its inputs and outputs, implements
+the processing steps and takes care of needed conversions.
+
+To know more details, read the page link:Creating-a-Protocol[Creating a Protocol]
+
+
 === Developing output Viewers
+
 === Integrating parameter Wizards
+
 === Writing Tests, Tests and more Tests
-* link:HowToDevelopProtocols[How to develop a New Protocol]: Step by
-step explanation of how to develop a new protocol.
-* link:NewTestScipion[Protocols Testing]: How to write tests for
-protocols and workflows code validation.
-* link:WizardsProtocols[Viewers]: How to add new viewers
-* link:WizardsProtocols[Wizards]: List of all developed wizards and
-protocols that use them.
 
 == Advanced Topics
+
 === Installation system
+
+* link:Installation-Script[Installation system for developers]
+
 === Web development
-* link:Installation-developers-page[Installation system for developers]
-* link:Web-developers-page[Web developements and tools]....
+
+* link:Web-developers-page[Web developments and tools]....
 * Conventions: Description of the conventions followed in Scipion.
 
 == Development Tools
 
 === Using Git 
 * link:HowToGit[How to use git]: find the most used commands and
-practice using *git* in Scipion. Port from: http://scipion.cnb.csic.es/docs/bin/view/TWiki/HowToGit
+practice using *git* in Scipion.
 
 === Setting up Development Environment
-* link:Eclipse-IDE[Eclipse IDE] port from http://scipion.cnb.csic.es/docs/bin/view/TWiki/IDEEclipseStandard (check if there are changes)
+* link:Eclipse-IDE[Eclipse IDE]
 * link PyCharm-IDE[PyCharm IDE] create a new page about how to setup PyCharm
 
 === Profiling and Debugging

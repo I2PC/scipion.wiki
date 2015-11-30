@@ -1,6 +1,9 @@
 :toc:
 :toc-placement!:
 
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
+***
+
 toc::[]
 
 
@@ -27,7 +30,7 @@ toc::[]
 === Micrographs
 
 * link:ProtCTFAssign[scipion - ctf assign]: This protocol assign a CTF estimation to a particular
-* link:ProtCTFFind[grigoriefflab - ctffind]: Estimates CTF on a set of micrographs
+* link:Grigoriefflab-Ctffind[grigoriefflab - ctffind]: Estimates CTF on a set of micrographs
 * link:ProtCTFMicrographs[scipion - ProtCTFMicrographs]: Base class for all protocols that estimates the CTF
 * link:ProtExtractMovieParticles[scipion - ProtExtractMovieParticles]: Extract a set of Particles from each frame of a set of Movies.
 * link:ProtMicrographs[scipion - ProtMicrographs]: 

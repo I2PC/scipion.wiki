@@ -1,0 +1,1 @@
+Migrate from http://scipion.cnb.csic.es/docs/bin/view/TWiki/PythonStyleGuide

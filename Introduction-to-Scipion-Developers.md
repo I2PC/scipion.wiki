@@ -1,1 +1,0 @@
-Port from: http://scipion.cnb.csic.es/docs/bin/view/TWiki/NewDevelopmentGuide

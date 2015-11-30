@@ -1,11 +1,15 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+:toc:
+:toc-placement!:
+
+image::images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
-[[scipion-installation-system-for-developers]]
-Scipion installation system for developers
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+This page will explain the Scipion installation system
 
-== Overview
+toc::[]
+
+[[Overview]]
+= Overview
 
 * `install.py script`. It is the responsible of downloading,
 unpacking, and installing SCons under software/install folder. It also
@@ -17,8 +21,7 @@ and to simplify the user experience by giving him only one file to look
 in for searching Scipion actions.
 
 [[scenarios]]
-Scenarios
-^^^^^^^^^
+= Scenarios
 
 Let's think of the typical installation scenarios as exercises:
 
@@ -35,8 +38,7 @@ oportunity to test it with Scipion and compare the results with the
 other EM Packages in the market. How can you add it?
 
 [[solutions]]
-Solutions
-^^^^^^^^^
+= Solutions
 
 In most cases, it will be enough to take a look at the definitions of
 packages currently in use, in the file `install/script.py`. The script
@@ -46,7 +48,7 @@ package)
 If you need to add (or modify) low-level features, `install/funcs.py` is
 your file.
 
-*`Solution to exercise 1`*
+== Solution to exercise 1
 
 In Exercise 1, solution would be very simple. Let's say you're trying to
 add the python module paramiko. With every library, every module and
@@ -130,7 +132,7 @@ AddModule(
     default=False)
 ------------------------------
 
-*`Solution to exercise 2`*
+== Solution to exercise 2
 
 Exercise 2 is also so simple and is an example of how can we compile a
 new external library. In this case, developer will only need to add a
@@ -186,7 +188,7 @@ CFLAGS=-DSQLITE_ENABLE_UPDATE_DELETE_LIMIT=1'" and finally executed
 'make install' on that folder. The resulting log will be stored at
 software/log/sqlite_configure.log and software/log/sqlite_make.log
 
-*`Solution to exercise 3`*
+== Solution to exercise 3
 
 The exercise 3 only aims building a new EM Package called 'TRFEMP'. In
 this case we will use *`AddPackage()`* pseudo-builder. This one has the
@@ -241,8 +243,7 @@ If the TRFEMP package is not installed, executing
 etc.
 
 [[xmipp]]
-Xmipp
-^^^^^
+= Xmipp
 
 Xmipp is installed by default with a similar philosophy: `scipion` uses
 `install/script.py` to call `install/scons.py`.
@@ -259,11 +260,3 @@ define the variables `CUDA_SDK_PATH`, `CUDA_LIB_PATH` and `CUDA`. As
 usual, it is easier to set those variables in the scipion config files.
 Again, for CUDA it would mean to edit `scipion.conf`, set `CUDA` to True
 (and change the other variables if needed)
-
-[[history]]
-History
-^^^^^^^
-
-link:OldScipionInstallationWithScons[Learn more about the traditional
-scons-based installation]
-
