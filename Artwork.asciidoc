@@ -13,93 +13,29 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.png[]
 
 *Color version, no title and no background*
 
-<img src="%ATTACHURLPATH%/scipion_logo_nobackground.png"
-alt="scipion_logo_nobackground.png" width="256" height="256" />
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo_nobackground.png[width="256",height="256" ]
 
 For the web header, the scaled version is called
-http://sourceforge.net/p/pyworkflow/code/ci/master/tree/pyworkflow/resources/scipion_logo_small.gif?format=raw[scipion_logo_small.gif]
-
-<img
-src="http://sourceforge.net/p/pyworkflow/code/ci/master/tree/pyworkflow/resources/scipion_logo_small.gif?format=raw"
-/>
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo_small.gif[]
 
 For the footer, a scaled and traslucent version is used,
-http://sourceforge.net/p/pyworkflow/code/ci/master/tree/pyworkflow/resources/scipion_logo_transparent.png?format=raw[scipion_logo_transparent.png]
-
-<img
-src="http://sourceforge.net/p/pyworkflow/code/ci/master/tree/pyworkflow/resources/scipion_logo_transparent.png?format=raw"
-/>
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo_transparent.png[]
 
 *Black and white version, with title*
 
-<img width="500" alt="scipion_bn_logo.png"
-src="%PUBURLPATH%/%WEB%/GeneralStyle/scipion_bn_logo.png" />
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_bn_logo.png[]
 
 *Black and white version, no title*
 
-<img width="300" alt="scipion_bn.png"
-src="%PUBURLPATH%/%WEB%/GeneralStyle/scipion_bn.png" />
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_bn.png[]
 
-The icon (ultra-small) is based on this black and white version. Its
-name is
-http://sourceforge.net/p/pyworkflow/code/ci/master/tree/pyworkflow/resources/favicon.png?format=raw[favicon.png]
+The icon (ultra-small) is based on this black and white version.
+image::https://github.com/biocompwebs/scipion/wiki/images/favicon.png[]
 
-<img
-src="http://sourceforge.net/p/pyworkflow/code/ci/master/tree/pyworkflow/resources/favicon.png?format=raw"
-/>
+The font used in the logo is ArnoPro-Regular
 
-_(The font used in the logo is
-link:%ATTACHURL%/ArnoPro-Regular.otf[ArnoPro-Regular.otf])_
-
-You can find all the logos used in the application in the
-http://sourceforge.net/p/pyworkflow/code/ci/master/tree/pyworkflow/resources/[resources]
-directory of Scipion repository.
+You can find all the logos used in the application in the pyworkflow/resources/ directory of Scipion repository.
 
 The logo was chosen among several IconProposals.
-
-[[previous-versions]]
-Previous versions
-~~~~~~~~~~~~~~~~~
-
-[[splash-screen]]
-Splash Screen
-^^^^^^^^^^^^^
-
-The Splash Screen is intended for display during the application loading
-in a dual purpose: presenting the application itself and giving the user
-a feeling that something is happening (the application being loaded)
-launching. So usually, splash screens use to be large representations of
-the application concepts. We have chosen a famous painting from
-GiovanniBellini, ContinenceOfScipio, representing the episode depicted,
-narrated by Livy and Valerius Maximus, tells of how after the taking of
-Carthage in 209 BC Scipio had treated with respect a beautiful virgin,
-one of the hostages who had been consigned to him, and had sent her back
-to her intended husband and parents with the sole recommendation that
-her suitor strived for peace between Rome and Carthage.
-
-<img width="400" alt="Scipion_splash_white.jpg"
-src="/twiki/pub/TWiki/ArtWork/Scipion_splash_white.jpg" height="150" />
-
-- The image file is freely available from the
-http://commons.wikimedia.org/wiki/File:Giovanni_Bellini_Continence_of_Scipio.jpg[wikimedia]
-with enough resolution for this purpose. The original image was
-grey-scale filtered and applied a rounded-corners canvas.
-
-- The name of the application, coinciding with the main character in the
-painting, SCIPION is half overlapped in the right bottom corner. For
-giving a classic style, the font used is Times New Roman.
-
-- The author is honored in the upper left corner with a small legend:
-"Continence of Scipio - Giovanni Bellini"
-
-[[logo-prototypes]]
-=Logo prototypes
-
-Check the IconProposals
-
-[[other-logos]]
-Other logos
-
-IiPcLogo
 
 -- Main.JoseRamonMacias - 2011-01-24
