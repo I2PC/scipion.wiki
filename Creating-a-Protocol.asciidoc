@@ -223,7 +223,7 @@ Parallelization].
 The above definition will generate a desktop GUI as shown in the
 following figure:
 
-%ATTACHURL%/ml2d_form.png
+image::https://github.com/biocompwebs/scipion/wiki/images/guis/ml2d_form.png[]
 
 
 === Defining Steps
@@ -439,8 +439,7 @@ link:HowToDevelopPackage[Developers - How to add a new package].
 If this case there is a reference for the whole protocol and some extra
 references are added depending if some variants are activated. The
 citation will be displayed in the GUI as links to each publication. They
-can be shown using the %ATTACHURL%/cite_icon.png from the protocol
-header in the form GUI or in the project windows in the _Methods_ tab of
+can be shown using the image:https://github.com/biocompwebs/scipion/wiki/images/guis/cite_icon.png[] from the protocol header in the form GUI or in the project windows in the _Methods_ tab of
 the selected protocol.
 
 ----------------------------------------
