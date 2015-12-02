@@ -9,28 +9,31 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 *Color version, with title*
 
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.png[]
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.png[height="128"]
 
 *Color version, no title and no background*
 
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo_nobackground.png[width="256",height="256" ]
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo_nobackground.png[width="128",height="128" ]
 
-For the web header, the scaled version is called
+For the web header, the scaled version is used
+
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo_small.gif[]
 
-For the footer, a scaled and traslucent version is used,
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo_transparent.png[]
+For the footer, a scaled and translucent version is used,
+
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo_transparent.png[height="40"]
 
 *Black and white version, with title*
 
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_bn_logo.png[]
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_bn_logo.png[height="60"]
 
 *Black and white version, no title*
 
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_bn.png[]
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_bn.png[height="50"]
 
 The icon (ultra-small) is based on this black and white version.
-image::https://github.com/biocompwebs/scipion/wiki/images/favicon.png[]
+
+image::https://github.com/biocompwebs/scipion/wiki/images/favicon.png[height="32"]
 
 The font used in the logo is ArnoPro-Regular
 
