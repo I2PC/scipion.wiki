@@ -1,0 +1,9 @@
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
+***
+= v1.0 (Date )
+
+To be added
+
+
+
+link:Legacy-release-notes[Legacy release notes]
