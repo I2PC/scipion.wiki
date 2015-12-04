@@ -8,3 +8,4 @@
 ** link:User-Documentation#processing-how-tos[Processing How-To's]
 ** link:User-Documentation#presentations[Presentations]
 * link:Developers-Page[Developers]
+* link:News-and-events[News and events]
