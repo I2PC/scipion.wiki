@@ -1,9 +1,6 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
 ***
 
-[[parallelization]]
-= Parallelization
-
 By default, each function step is executed just after the previous one
 is fully completed. If you would like to execute any steps on parallel
 you have to add an extra parameter called prerequisites. This parameters
