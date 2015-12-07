@@ -1,0 +1,1 @@
+Migrate from here: http://scipion.cnb.csic.es/bin/view/TWiki/Parallelization
