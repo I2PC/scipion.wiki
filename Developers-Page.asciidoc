@@ -50,6 +50,10 @@ To know more details, read the page link:Creating-a-Protocol[Creating a Protocol
 * link:Web-developers-page[Web developments and tools]....
 * Conventions: Description of the conventions followed in Scipion.
 
+=== Scipion from the command line
+
+There are many thing you can do with scipion using just the command line like running test, start the webserver or open a ShowJ viewer. Read this link:Scipion-commands[page] to learn it.
+
 == Development Tools
 
 === Using Git 
