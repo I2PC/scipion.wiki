@@ -4,7 +4,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 toc::[]
 
-[[basic-git-documentation]]
+
 = Basic GIT documentation
 
 
@@ -17,10 +17,8 @@ reference to GIT]
 users]
 ** http://gitref.org/branching/[Branching]
 
-[[configuration]]
 = Configuration
 
-[[setup-your-name-and-email]]
 == Setup your name and email
 
 --------------------------------------------------
@@ -28,7 +26,6 @@ git config --global user.name "Your Name"
 git config --global user.email "your@email.domain"
 --------------------------------------------------
 
-[[setup-some-aliases]]
 == Setup some aliases
 
 -------------------------------------
@@ -38,7 +35,6 @@ git config --global alias.ci commit
 git config --global alias.st status
 -------------------------------------
 
-[[branches]]
 = Branches
 
 List all branches:
@@ -59,7 +55,6 @@ Then you can publish it to origin:
  git push -u origin NEW_BRANCH 
 -------------------------------
 
-[[deleting]]
 == Deleting a branch
 
 Locally delete a branch
@@ -91,7 +86,6 @@ that they also get it deleted:
  git remote prune origin 
 -------------------------
 
-[[remote-branch]]
 == Remote branch
 
 To create a local branch at the status of a remote branch:
@@ -110,7 +104,6 @@ git pull
 git checkout -t origin/branch-name [-b newlocalbranch]
 ------------------------------------------------------
 
-[[compare-differences]]
 == Compare differences
 
 To see differences between branch A and B:
@@ -119,7 +112,6 @@ To see differences between branch A and B:
 git diff --name-status A..B
 ---------------------------
 
-[[tags]]
 == Tags
 
 To create a tag:
@@ -134,7 +126,6 @@ You can submit to a shared server in the same way as a branch:
 git push origin TAG_NAME 
 -------------------------
 
-[[stashing]]
 = Stashing
 
 Often, when you’ve been working on a part of your project, things end in
@@ -164,7 +155,6 @@ git stash pop
 
 more: http://git-scm.com/book/en/Git-Tools-Stashing
 
-[[merging]]
 = Merging
 
 [[undo-a-merge-in-the-middle-of-it]]
@@ -197,7 +187,6 @@ git co `git rev-list -n 1 --before="2011-06-21 13:37" master`
 git log origin/master..master
 -----------------------------
 
-[[list-the-files-that-are-changed-between-the-local-and-the-official-repository]]
 == List the files that are changed between the local and the official
 repository
 
@@ -205,7 +194,6 @@ repository
 git diff origin/branch --name-only
 ----------------------------------
 
-[[list-the-files-that-are-changed-between-two-branches]]
 == List the files that are changed between two branches
 
 -------------------------------------
@@ -228,8 +216,6 @@ git blame
 
 - Show what revision and author last modified each line of a file.
 
-
-[[other-useful-resources]]
 = Other useful resources
 
 ** http://nvie.com/posts/a-successful-git-branching-model/[gitflow: A successful Git branching model]
