@@ -10,7 +10,7 @@ toc::[]
 
 == Cleaning projects
 
-In scipion and scipion web, may projects can be created. Each project has a life time, and therefore after that lifetime the project is suitable for deletion. 
+In scipion and scipion web, many projects can be created. Each project has a life time, and therefore after that lifetime the project is suitable for deletion. 
 
 === List outdated projects
 To get the list of outdated projects you can run:
@@ -49,14 +49,15 @@ You can list some project attributes with:
 scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME]
 -----------------
 
-
+=== Setting lifeTime
 You can also make a project eternal:
 
 -----------------
 scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME] lifeTime=None
 -----------------
 
-or you can also make a project readonly:
+=== Setting readOnly
+You can also make a project readonly:
 
 ------------
 scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME] readOnly=False
