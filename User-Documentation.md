@@ -36,6 +36,7 @@ Table of Contents:
 
 * [Creating subsets](CreateSubsets): Check how to create subsets from Micrographs, Particles, Volumes or from 2D/3D classfications. This tools are valid for results from any package. 
 * [How to create 2D mask](Create2DMask): Guide of how to create 2D masks, either interactive or through some protocols.
+* [FAQ](FAQ): Frequently Asked Questions
 
 ### Presentations 
 
