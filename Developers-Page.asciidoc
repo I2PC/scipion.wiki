@@ -44,7 +44,7 @@ To know more details, read the page link:Creating-a-Protocol[Creating a Protocol
 * link:Installation-Script[Installation system for developers]
 
 === Desktop development
-Most of the graphic user interfaces (GUIs) for Scipion have been developed in Java, extending Xmipp ShowJ and Particle Picker link:Scipion-Java[Desktop development].
+Most of the Scipion graphic user interfaces (GUIs) to visualize EM objects (particles, coordinates, volumes, etc) have been developed in Java, extending Xmipp ShowJ and Particle Picker. Implementations details of these developments are available link:Scipion-Java[here].
 
 === Web development
 
