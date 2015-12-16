@@ -15,11 +15,11 @@ toc::[]
 === link:Architecture[Architecture]
 The "big picture" of the Scipion
 architecture: which are the building blocks and their interactions.
-link:Scipion-EM-Classes[Scipion EM Classes] 
+=== link:Scipion-EM-Classes[Scipion EM Classes] 
 See the hierarchy diagram with
 modelled Electron Microscopy classes into Scipion. Two main groups are
 Data and Protocol classes.
-link:Release-Notes[Release notes]
+=== link:Release-Notes[Release notes]
 What has been done in each release.
 
 == Extending Scipion
