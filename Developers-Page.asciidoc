@@ -12,9 +12,7 @@ If you are completely new to the Scipion framework, we recommend to start with o
 toc::[]
 
 == General Information
-=== link:Architecture[Architecture]
-The "big picture" of the Scipion
-architecture: which are the building blocks and their interactions.
+=== link:Architecture[Architecture]The "big picture" of the Scipion architecture: which are the building blocks and their interactions.
 === link:Scipion-EM-Classes[Scipion EM Classes] 
 See the hierarchy diagram with
 modelled Electron Microscopy classes into Scipion. Two main groups are
