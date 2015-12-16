@@ -1,0 +1,1 @@
+image::images/scipion-java.png["Scipion java architecture overview",height=400,hspace=100]
