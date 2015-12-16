@@ -1,1 +1,3 @@
+Scipion sources files for desktop developments related to ShowJ and Particle Picking are displayed below:
+
 image::images/scipion-java.png["Scipion java architecture overview",height=400,hspace=100]
