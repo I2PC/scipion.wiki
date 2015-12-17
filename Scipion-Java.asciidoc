@@ -1,3 +1,6 @@
 Scipion sources files related to ShowJ and Particle Picking are displayed below. As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion objects and link:Picker[Particle Picker] allows us to pick particles either manually or automatically, or visualize coordinates .
 
 image::images/scipion-java.png["Scipion java architecture overview",height=400,hspace=100]
+
+In the fowowing class diagram we display ShowJ main classes and its relations:
+image::images/showj-class-diagram.gif["ShowJ Class Diagram",height=400,hspace=100]
