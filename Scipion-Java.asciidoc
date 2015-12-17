@@ -2,5 +2,6 @@ Scipion sources files related to ShowJ and Particle Picking are displayed below.
 
 image::images/scipion-java.png["Scipion java architecture overview",height=400,hspace=100]
 
-In the fowowing class diagram we display ShowJ main classes and its relations:
+In the following class diagram we display ShowJ main classes and its relations:
+
 image::images/showj-class-diagram.gif["ShowJ Class Diagram",height=400,hspace=100]
