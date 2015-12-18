@@ -19,3 +19,5 @@ image::images/showj-class-diagram.gif["ShowJ Class Diagram",height=400,hspace=10
 In the following class diagram we display particle picker main classes and its relations:
 
 image::images/picker-class-diagram.gif["Picker Class Diagram",height=400,hspace=100]
+
+Base classes ParticlePicker, ParticlePickerJFrame, ParticlePickerCanvas, etc, are used to implement supervised and tilt pair picker. To display micrographs XmippImageWindow, as in ShowJ.
