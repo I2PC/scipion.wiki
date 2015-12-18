@@ -48,3 +48,5 @@ threshold.help = some help
 autopickCommand = /path/to/scipion/software/em/dogpicker/ApDogPicker.py  --thresh=%(threshold) --diam=%(diameter) --apix=3.54  --image=%(micrograph) --outfile=Tmp/348.outputMicrographs04/%(micrographName).txt 
 convertCommand = /path/to/scipion/pyworkflow/apps/pw_convert.py --coordinates --from dogpicker --to xmipp --input  Runs/000348_ProtSplitSet/micrographs4.sqlite --output Tmp/348.outputMicrographs04
 ----
+
+Autopick protocols implement wizards that generate this file and launch particle picker to try different parameter values.
