@@ -36,7 +36,7 @@ ShowJ and Particle Picker use sockets to communicate with Scipion. The port used
 
 Particle picker  has also been extended to use a generic classifier if provided configuration file specifying classifier command and input parameters. This allows us to use it as a wizard to configure automatic pickers such as relion autopick, dogpicker or gaussian picker. A classifier configuration should look like this:
 
-<verbatim>
+++
 parameters = diameter,threshold
         diameter.value = 100
         diameter.label = Diameter
@@ -46,4 +46,4 @@ parameters = diameter,threshold
         threshold.help = some help
         autopickCommand = /home/airen/scipion/software/em/dogpicker/ApDogPicker.py  --thresh=%(threshold) --diam=%(diameter) --apix=3.54  --image=%(micrograph) --outfile=Tmp/348.outputMicrographs04/%(micrographName).txt 
         convertCommand = /home/airen/scipion/pyworkflow/apps/pw_convert.py --coordinates --from dogpicker --to xmipp --input  Runs/000348_ProtSplitSet/micrographs4.sqlite --output Tmp/348.outputMicrographs04
-</verbatim>
+++
