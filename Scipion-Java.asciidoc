@@ -9,7 +9,7 @@ As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion obje
 * xmipp.viewer.particlepicker.training: Contains supervised picker implementation
 * xmipp.viewer.particlepicker.tiltpair: Contains tilt pair picker implementation
 
-
+training and tiltpair packages in turn contain model and gui packages with data model and windows respectively
 
 In the following class diagram we display ShowJ main classes and its relations:
 
