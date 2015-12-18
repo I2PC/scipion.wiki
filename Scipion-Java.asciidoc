@@ -1,4 +1,4 @@
-As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion objects and link:Picker[Particle Picker] allows us to pick particles either manually or automatically, or visualize coordinates . Scipion source packages related to ShowJ and Particle Picking include:
+As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion objects and link:Picker[Particle Picker] allows us to visualize coordinates or pick particles either manually or automatically . Scipion source packages related to ShowJ and Particle Picking include:
 
 
 
