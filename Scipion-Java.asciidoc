@@ -2,7 +2,7 @@ As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion obje
 
 
 
-* xmipp.jni : Contains Java bindings with C++ code
+* xmipp.jni : Contains Java bindings with Xmipp C++ code
 * xmipp.viewer.models : Contains the different table models used to display data in ShowJ
 * xmipp.viewer.windows : Contains ShowJ main frame and associated dialogs.
 * xmipp.viewer.scipion : Contains Scipion extensions of Metadata, GalleryData and GalleryJFrame classes
