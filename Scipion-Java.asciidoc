@@ -26,7 +26,7 @@ In the following class diagram we display particle picker main classes and its r
 image::images/picker-class-diagram.gif["Picker Class Diagram",height=400,hspace=100]
 
 Base classes ParticlePicker, ParticlePickerJFrame, ParticlePickerCanvas, etc, are extended to implement supervised and tilt pair picker. Images are loaded using ImagePlusLoader and displayed using XmippImageWindow, as in ShowJ.
-While ParticlePickerJFrame and ParticlePickerCanvas are used to visualize and edit coordinates ParticlePicker contains all the business logic related to the picking process.
+While ParticlePickerJFrame and ParticlePickerCanvas are used to visualize and edit coordinates, ParticlePicker contains all the business logic related to the picking process.
 
 ShowJ and Particle Picker use sockets to communicate with Scipion. The port used for communication it is specified as an input param to java. There are a number of operations that require this functionality: 
 
