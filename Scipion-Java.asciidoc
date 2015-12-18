@@ -5,7 +5,7 @@ As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion obje
 * xmipp.jni : Contains Java bindings with C++ code
 * xmipp.viewer.models : Contains the different table models used to display data in ShowJ
 * xmipp.viewer.windows : Contains ShowJ main frame and associated dialogs.
-* xmipp.viewer.scipion : Contains Scipion customizations to support sqlite files in ShowJ
+* xmipp.viewer.scipion : Contains Scipion extensions to support sqlite files, create subsets, etc.
 * xmipp.viewer.particlepicker: Contains base classes for particle picking: frame, canvas, micrograph, particles dialog, etc.
 * xmipp.viewer.particlepicker.training: Contains supervised picker implementation
 * xmipp.viewer.particlepicker.tiltpair: Contains tilt pair picker implementation
