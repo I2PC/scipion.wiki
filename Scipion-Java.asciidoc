@@ -38,12 +38,12 @@ Particle picker  has also been extended to use a generic classifier if provided 
 
 ++
 parameters = diameter,threshold
-        diameter.value = 100
-        diameter.label = Diameter
-        diameter.help = some help
-        threshold.value =  0.5
-        threshold.label = Threshold
-        threshold.help = some help
-        autopickCommand = /home/airen/scipion/software/em/dogpicker/ApDogPicker.py  --thresh=%(threshold) --diam=%(diameter) --apix=3.54  --image=%(micrograph) --outfile=Tmp/348.outputMicrographs04/%(micrographName).txt 
-        convertCommand = /home/airen/scipion/pyworkflow/apps/pw_convert.py --coordinates --from dogpicker --to xmipp --input  Runs/000348_ProtSplitSet/micrographs4.sqlite --output Tmp/348.outputMicrographs04
+diameter.value = 100
+diameter.label = Diameter
+diameter.help = some help
+threshold.value =  0.5
+threshold.label = Threshold
+threshold.help = some help
+autopickCommand = /path/to/scipion/software/em/dogpicker/ApDogPicker.py  --thresh=%(threshold) --diam=%(diameter) --apix=3.54  --image=%(micrograph) --outfile=Tmp/348.outputMicrographs04/%(micrographName).txt 
+convertCommand = /path/to/scipion/pyworkflow/apps/pw_convert.py --coordinates --from dogpicker --to xmipp --input  Runs/000348_ProtSplitSet/micrographs4.sqlite --output Tmp/348.outputMicrographs04
 ++
