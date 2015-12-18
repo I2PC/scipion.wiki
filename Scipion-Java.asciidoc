@@ -1,4 +1,5 @@
 As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion objects and link:Picker[Particle Picker] allows us to pick particles either manually or automatically, or visualize coordinates . Scipion sources files related to ShowJ and Particle Picking are displayed below. Packages include:
+
 * xmipp.jni : Contains Java bindings with C++ code
 * xmipp.viewer.particlepicker: Contains base classes for particle picker implementation
 * xmipp.viewer.particlepicker.training: Contains supervised particle picker implementation
