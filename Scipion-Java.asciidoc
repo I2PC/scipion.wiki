@@ -15,3 +15,7 @@ xmipp.viewer.particlepicker.training and xmipp.viewer.particlepicker.tiltpair pa
 In the following class diagram we display ShowJ main classes and its relations:
 
 image::images/showj-class-diagram.gif["ShowJ Class Diagram",height=400,hspace=100]
+
+In the following class diagram we display supervised and tilt pair pickers main classes and its relations:
+
+image::images/picker-class-diagram.gif["Picker Class Diagram",height=400,hspace=100]
