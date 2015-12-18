@@ -31,5 +31,5 @@ While ParticlePickerJFrame and ParticlePickerCanvas are used to visualize and ed
 ShowJ and Particle Picker use sockets to communicate with Scipion. The port used for communication it is specified as an input param to java. There are a number of operations that require this functionality: 
 
 * creating subsets: We can create subsets of classes, of particles from classes, of representatives, of images, of volumes, etc. All of them are implemented in the protocol_batch module.
-* registering coordinates: This socket is implemented in pyworkflow/em/showj.py for registering coordinates 
+* registering coordinates: This socket is implemented in pyworkflow/em/showj.py to register picker coordinates 
 * executing object commands: This socket and the corresponding actions are implemented in  pyworkflow/gui/project/project.py
