@@ -1,7 +1,7 @@
 As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion objects and link:Picker[Particle Picker] allows us to visualize coordinates or pick particles either manually or automatically . Scipion source packages related to ShowJ and Particle Picking include:
 
 
-* xmipp.ij.commmons : ShowJ uses ImageJ to display and process images. This package contains ImageJ related classes, such as XmippImageCanvas, XmippImageWindow and ImagePlusLoader. 
+* xmipp.ij.commmons : In ShowJ we use ImageJ to display and process images. This package contains ImageJ related classes, such as XmippImageCanvas, XmippImageWindow and ImagePlusLoader. 
 * xmipp.jni : Contains Java bindings with Xmipp C++ code
 * xmipp.viewer.models : Contains the different table models used to display data in ShowJ
 * xmipp.viewer.windows : Contains ShowJ main frame and associated dialogs: Columns Editor, Plotter, CTFProfile, etc.
