@@ -37,9 +37,9 @@ ShowJ and Particle Picker use sockets to communicate with Scipion. The port used
 Particle picker  has also been extended to use a generic classifier if provided configuration file specifying classifier command and input parameters. This allows us to use it as a wizard to configure automatic pickers such as relion autopick, dogpicker or gaussian picker. A classifier configuration should look like this:
 
 ++
-parameters = diameter,threshold
-diameter.value = 100
-diameter.label = Diameter
+++parameters = diameter,threshold
+++diameter.value = 100
+++diameter.label = Diameter
 diameter.help = some help
 threshold.value =  0.5
 threshold.label = Threshold
