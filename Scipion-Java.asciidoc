@@ -25,6 +25,6 @@ image::images/picker-class-diagram.gif["Picker Class Diagram",height=400,hspace=
 In Scipion 
 
 Base classes ParticlePicker, ParticlePickerJFrame, ParticlePickerCanvas, etc, are extended to implement supervised and tilt pair picker. Images are loaded using ImagePlusLoader and displayed using XmippImageWindow, as in ShowJ.
-
+While ParticlePickerJFrame and ParticlePickerCanvas are used to visualize and edit coordinates Particle Picker contains all the business logic related to the picking process.
 
 ShowJ and Particle Picker use sockets to communicate with Scipion. There are a number of operations that require this functionality: creating subsets, registering coordinates, executing object commands, etc. The port used for communication it is specified as an input param to java. In Scipion, these sockets are implemented in pyworkflow/em/showj.py and pyworkflow/gui/project/project.py. In java all the operations that involve sockets use runCommand method from XmippWindowUtil class. We can create subsets of classes, of particles from classes, of representatives, of images, of volumes, etc. All of them are implemented in the protocol_batch module.
