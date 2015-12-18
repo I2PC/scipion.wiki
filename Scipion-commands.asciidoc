@@ -60,7 +60,14 @@ scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT
 You can also make a project readonly:
 
 ------------
-scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME] readOnly=False
+scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME] readOnly=True
+------------
+
+=== Both
+Both at the same time:
+
+------------
+scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME] readOnly=True  lifeTime=None
 ------------
 
 
