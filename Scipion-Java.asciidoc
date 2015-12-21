@@ -32,7 +32,7 @@ ShowJ and Particle Picker use sockets to communicate with Scipion. The port used
 
 * creating subsets: We can create subsets of classes, of particles from classes, of representatives, of images, of volumes, etc. These subsets are created through scipion buttons added in ScipionGalleryJFrame at the bottom of the window. They invoke the creation of the corresponding ProtUserSubset  output implemented in the protocol_batch module.
 * registering coordinates: This socket is implemented in pyworkflow/em/showj.py to register picker coordinates. It invokes picker protocol method "registerCoords" in order to convert its coordinates into the Scipion format.
-* executing object commands: This socket and the corresponding actions are implemented in  pyworkflow/gui/project/project.py
+* executing object commands: In ShowJ the developer can specify a set of commmands to be linked with the object menu (popup menu displayed when the user does right click). Eg: Display CTF Fitting, Plot Distance Profile (Normal Modes), etc. When selected this commands invoke their corresponding functions using sockets. Python code related to these  actions is implemented in  pyworkflow/gui/project/project.py
 
 Particle picker  has also been extended to use a generic classifier if provided configuration file specifying classifier autopick and convert commands and input parameters. This allows us to use it as a wizard to configure automatic pickers such as relion autopick, dogpicker or gaussian picker. A classifier configuration should look like this:
 
