@@ -1,10 +1,10 @@
 As you may know link:ShowJ[ShowJ] is our default viewer for most of Scipion objects and link:Picker[Particle Picker] allows us to visualize coordinates or pick particles either manually or automatically . Scipion source packages related to ShowJ and Particle Picking include:
 
 
-* xmipp.ij.commmons : This package contains ImageJ related classes (In ShowJ we use and extend ImageJ to display and process images) , such as XmippImageCanvas, XmippImageWindow and ImagePlusLoader. 
+* xmipp.ij.commmons : This package contains ImageJ related classes (In ShowJ we use and extend ImageJ to display and process images) , such as xmipp canvas with customized events, xmipp image window with our menu and imageplus loader.
 * xmipp.jni : Contains Java bindings with Xmipp C++ code
 * xmipp.viewer.models : Contains the different table models used to display data in ShowJ
-* xmipp.viewer.windows : Contains ShowJ main frame and associated dialogs: Columns Editor, Plotter, CTFProfile, etc.
+* xmipp.viewer.windows : Contains ShowJ main frame and associated dialogs: columns editor, plotter, CTF Profile, etc.
 * xmipp.viewer.scipion : Contains Scipion extensions of Metadata, GalleryData and GalleryJFrame classes
 * xmipp.viewer.particlepicker: Contains base classes for particle picking: frame, canvas, micrograph, particles dialog, etc.
 * xmipp.viewer.particlepicker.training: Contains supervised picker implementation
@@ -49,4 +49,4 @@ autopickCommand = /path/to/scipion/software/em/dogpicker/ApDogPicker.py  --thres
 convertCommand = /path/to/scipion/pyworkflow/apps/pw_convert.py --coordinates --from dogpicker --to xmipp --input  Runs/000348_ProtSplitSet/micrographs4.sqlite --output Tmp/348.outputMicrographs04
 ----
 
-Autopick protocols implement wizards that generate this file and launch particle picker to try different parameter values.
+Autopick protocols implement wizards that generate this file and launch particle picker to adjust parameter considering the results in several micrographs before running an automatic picking for the whole set of micrographs
