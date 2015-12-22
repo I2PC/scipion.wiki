@@ -9,38 +9,38 @@ toc::[]
 
 === Imports
 
-* link:ProtPyTomImport[pytom_scipion - import]: Import a particle list of subtomograms
-* link:ProtImportAverages[scipion - import averages]: Protocol to import a set of averages to the project
-* link:ProtImportCoordinates[scipion - import coordinates]: Protocol to import a set of coordinates
-* link:ProtImportCTF[scipion - import ctf]: Common protocol to import a set of ctfs into the project
-* link:ProtImportMask[scipion - import mask]: Class for import masks from existing files.
-* link:ProtImportMicrographs[scipion - import micrographs]: Protocol to import a set of micrographs to the project
-* link:ProtImportMovies[scipion - import movies]: Protocol to import a set of movies (from direct detector cameras) to the project
-* link:ProtImportParticles[scipion - import particles]: Protocol to import a set of particles to the project
-* link:ProtImportPdb[scipion - import pdb volumes]: Protocol to import a set of pdb volumes to the project
-* link:ProtImportMicrographsTiltPairs[scipion - import tilted micrographs]: Protocol to import untilted-tilted pairs of micrographs in the project
-* link:ProtImportVolumes[scipion - import volumes]: Protocol to import a set of volumes to the project
+* link:ProtPyTomImport[pytom_scipion - import]: Imports a particle list of subtomograms
+* link:ProtImportAverages[scipion - import averages]: Imports a set of averages to the project
+* link:ProtImportCoordinates[scipion - import coordinates]: Imports a set of coordinates
+* link:ProtImportCTF[scipion - import ctf]: Imports a set of CTFs into the project
+* link:ProtImportMask[scipion - import mask]: Imports masks from existing files
+* link:ProtImportMicrographs[scipion - import micrographs]: Imports a set of micrographs to the project
+* link:ProtImportMovies[scipion - import movies]: Imports a set of movies (from direct detector cameras) to the project
+* link:ProtImportParticles[scipion - import particles]: Imports a set of particles to the project
+* link:ProtImportPdb[scipion - import pdb volumes]: Imports a set of pdb volumes to the project
+* link:ProtImportMicrographsTiltPairs[scipion - import tilted micrographs]: Imports untilted-tilted pairs of micrographs in the project
+* link:ProtImportVolumes[scipion - import volumes]: Imports a set of volumes to the project
 
 === Micrographs
 
-* link:ProtSummovie[grigoriefflab - Summovie]: Summovie is used to align the frames of movies recorded
-* link:ProtUnblur[grigoriefflab - Unblur]: Unblur is used to align the frames of movies recorded
+* link:ProtSummovie[grigoriefflab - Summovie]: Aligns the frames of movies recorded
+* link:ProtUnblur[grigoriefflab - Unblur]: Aligns the frames of movies recorded
 * link:ProtCTFFind[grigoriefflab - ctffind]: Estimates CTF on a set of micrographs
-* link:ProtCTFAssign[scipion - ctf assign]: This protocol assign a CTF estimation to a particular
-* link:XmippProtCTFDiscrepancy[xmipp3 - ctf discrepancy]: Protocol to estimate the agreement between different estimation of the CTF
-* link:XmippProtCTFMicrographs[xmipp3 - ctf estimation]: Protocol to estimate CTF on a set of micrographs using Xmipp 3.1
+* link:ProtCTFAssign[scipion - ctf assign]: Assigns a CTF estimation to a particular 
+* link:XmippProtCTFDiscrepancy[xmipp3 - ctf discrepancy]: Estimates the agreement between different estimations of the CTF
+* link:XmippProtCTFMicrographs[xmipp3 - ctf estimation]: Estimates the CTF on a set of micrographs using Xmipp 3.1
 * link:ProtMovieAlignment[xmipp3 - movie alignment]: Aligns movies, from direct detectors cameras, into micrographs.
-* link:XmippProtExtractMovieParticles[xmipp3 - movie extract particles]: Extract a set of Particles from each frame of a set of Movies.
-* link:XmippProtPreprocessMicrographs[xmipp3 - preprocess micrographs]: Protocol to preprocess a set of micrographs in the project. You can crop borders, remove bad pixels, etc.
+* link:XmippProtExtractMovieParticles[xmipp3 - movie extract particles]: Extracts a set of particles from each frame of a set of movies.
+* link:XmippProtPreprocessMicrographs[xmipp3 - preprocess micrographs]: Preprocesses a set of micrographs in the project. Can crop borders, remove bad pixels, etc.
 
 === Particles
 
-* link:DogPickerProtPicking[appion - dogpicker]: Protocol to pick particles in a set of micrographs using appion dogpicker
-* link:BsoftProtBfilter[bsoft - bfilter]: Wrapper around bfilter program.
-* link:BsoftProtParticlePicking[bsoft - particle picking]: Protocol to pick particles in a set of micrographs using bsoft
-* link:EmanProtBoxing[eman2 - boxer]: Protocol to pick particles in a set of micrographs using eman
-* link:SparxGaussianProtPicking[eman2 - sparx gaussian picker]: Protocol to pick particles automatically in a set of micrographs using sparx gaussian picker
-* link:ProtGemPicker[igbmc - auto-picking]: gEMpicker is a template-based cryo-EM particle picking program that use
+* link:DogPickerProtPicking[appion - dogpicker]: Picks particles in a set of micrographs using appion dogpicker
+* link:BsoftProtBfilter[bsoft - bfilter]: Wrapper around the bfilter program
+* link:BsoftProtParticlePicking[bsoft - particle picking]: Picks particles in a set of micrographs using bsoft
+* link:EmanProtBoxing[eman2 - boxer]: Picks particles in a set of micrographs using eman
+* link:SparxGaussianProtPicking[eman2 - sparx gaussian picker]: Picks particles automatically in a set of micrographs using Sparx gaussian picker
+* link:ProtGemPicker[igbmc - auto-picking]: gEMpicker is a template-based cryo-EM particle picking program that uses 
 * link:ProtRelionAutopickFom[relion - auto-picking (step 1)]: This Relion protocol uses 2D class averages as templates to run the auto-picking
 * link:ProtRelionAutopick[relion - auto-picking (step 2)]: This Relion protocol uses 2D class averages as templates to run the auto-picking
 * link:ProtRelionPolish[relion - particle polishing]: Reconstruct a volume using Relion from a given set of particles.
