@@ -109,13 +109,13 @@ icosahedral virus capsid. Although the orientation of each virus in each
 image is random, the high internal symmetry of the virus capsid allows
 the achievement of high resolution.
 
-* X-ray microscopy allows the visualization of the whole cell, nearly in
-its native state at a resolution around 150 Å. The energy of the X-ray
+* X-ray microscopy allows the visualization of the whole cell in a 
+near-native state at a resolution around 150 Å. The energy of the X-ray
 photons is located within the water window (from the absorption edge of
 carbon at 284 eV to the absorption edge of oxygen at 534 eV). Within
 this energy region, the biological structures (lipids and proteins)
 absorb 10 times more than the surrounding water or ice. In this way, the
-sample is visualized nearly in its native state without the need of any
+sample is visualized in a near-native state without the need of any
 dye, which might modify the internal structure of the cell. Moreover, the
 high penetration power of X-ray photons allows imaging up to 15 μm,
 i.e., the whole thickness of a single cell
