@@ -9,7 +9,7 @@ toc::[]
 [[introduction]]
 = Introduction
 
-Scipion is an image processing framework to obtain 3D models of
+Scipion is an image processing framework for obtaining 3D models of
 macromolecular complexes using Electron Microscopy (3DEM). It is
 designed to integrate several software packages in the field and present
 a unified interface for both biologists and developers. Scipion allows
@@ -25,7 +25,7 @@ tracked and can be reproduced later on.
 
 Structural biology aims at the visualization of microscopic biological
 structures with the ultimate goal of understanding the molecular
-mechanisms taking place in the healthy as well as in the pathological
+mechanisms taking place in the healthy cell as well as in the pathological
 cell. This spatial information is crucial to correctly put in context
 the biochemical information obtained by other experimental means. The
 Transmission Electron Microscope (TEM) is a powerful tool for acquiring
@@ -35,7 +35,7 @@ complexes [Frank2006a]) and the subcellular level
 (visualization of thin cellular sections; [Frank2006b]).
 The resolution (understood as the smallest reliable detail in the
 volume) at the macromolecular level ranges between 4 and 20 Å, while in
-the second case between 20-50 Å for sections thinner than 0.5 μm.
+the second case between 20 and 50 Å for sections thinner than 0.5 μm.
 
 Three-dimensional structure of a wide range of biological specimens can
 be computed from images collected by transmission electron microscopy
@@ -49,7 +49,7 @@ the cell nucleus and the cell cytoplasm) and the structure of each
 protein involved [Beck2004, Robinson2007], the mechanism
 of cell infection by certain viruses [Zhang2010], the
 capsid structure of the dengue virus [Pokidysheva2006], or
-the structure of several proteins below 4Å
+the structure of several proteins below 4 Å
 [Ludtke2008, Zhang2008].
 
 Some of the most common uses of the TEM are the visualization of
@@ -72,7 +72,7 @@ powerful and under a permanent development. It is complementary to
 nuclear magnetic resonance, since it allows computing a global structure
 of large macromolecular assemblies (size > 10 nm, molecular mass > 200
 kDa). It is also complementary to X-ray crystallography, since it allows
-studying non-crystalline matter. Generally speaking, SPA uses a large
+the study of non-crystalline matter. Generally speaking, SPA uses a large
 number of random "snapshots" of individual molecules to reconstruct the
 3D structure. In practice, the analysis starts with two-dimensional (2D)
 TEM images of thousands of individual molecules of the same type taken
@@ -86,7 +86,7 @@ the studied particles at near-atomic resolution (4-10 Å)
 [Ludtke2008, Zhang2008] .
 
 * Electron tomography (ET) is a relatively recently introduced technique
-that allows the visualization of thin cellular sections (up to 0.5μm.
+that allows the visualization of thin cellular sections (up to 0.5μm
 thick, while the whole cell may be 10 to 30 times larger) with a
 resolution around 30-40 Å [Lucic2006, Jonic2008]. This is
 achieved by tilting the specimen within the electron microscope and
@@ -98,13 +98,13 @@ the emerging of the field of Visual Proteomics
 devised for the identification and location of proteins in the electron
 tomogram [Frangakis2002].
 
-* Electron Crystallography in which the complexes are regularly arranged
+* Electron Crystallography, in which the complexes are regularly arranged
 in a two-dimensional crystal lattice.
 
-* Helical Structures in which the macromolecules are regularly arranged
+* Helical reconstruction, in which the macromolecules are regularly arranged
 in a helical, tubular structure.
 
-* Icosahedral Viruses in which the molecules to study are located in an
+* Icosahedral virus reconstruction, in which the molecules to study are located in an
 icosahedral virus capsid. Although the orientation of each virus in each
 image is random, the high internal symmetry of the virus capsid allows
 the achievement of high resolution.
@@ -116,12 +116,12 @@ carbon at 284 eV to the absorption edge of oxygen at 534 eV). Within
 this energy region, the biological structures (lipids and proteins)
 absorb 10 times more than the surrounding water or ice. In this way, the
 sample is visualized nearly in its native state without the need of any
-dye which might modify the internal structure of the cell. Moreover, the
-high penetration power of X-ray photons allows imaging up to 15 μm.,
+dye, which might modify the internal structure of the cell. Moreover, the
+high penetration power of X-ray photons allows imaging up to 15 μm,
 i.e., the whole thickness of a single cell
 [Schneider1998, LeGros2005]. Photons in this energy region
 are called soft X-rays, as compared to hard X-rays (e.g. used in medical
-radiographs) ranging between 20 to 150 keV. Using a synchrotron as the
+radiographs) ranging between 20 and 150 keV. Using a synchrotron as the
 source of the soft X-rays provides an extremely bright light source as
 compared to other X-ray emitting devices. The design of the microscope
 is highly tuned to the X-ray photon energy window, and currently there
@@ -139,8 +139,8 @@ construction.
 [[state-of-the-art-in-data-package-and-workflow-integration]]
 == State of the art in data, package and workflow integration
 
-Several attempts have already been done towards data, packages and
-workflow integration, as we will comment in the next paragraphs.
+Several attempts have already been made toward data, package, and
+workflow integration, as we will comment on in the next paragraphs.
 
 * Data integration: The problem of data integration has been addressed
 from different perspectives:
@@ -158,25 +158,25 @@ http://www.rcsb.org/pdb/home/home.do), and the National Center for
 Macromolecular Imaging (NCMI, http://ncmi.bcm.edu/ncmi). The database
 provide a basic description of the biological experiment and sample
 preparation as well as the final results obtained after the image
-analysis and their relationships to other databases (for instances, the
+analysis and their relationships to other databases (for instance, the
 fittings of domain structures known at atomic resolutions at the
 Worldwide Protein Data Bank) [Henrick2003, Tagari2002].
 Since 2002, more than 1000 such maps have been deposited by researchers
-using a web-based interface and are available freely to the public
-through a search interface and a FTP server. A probe of the success is
-that many journals request to the authors of 3DEM publications to
-deposit of the 3D maps in the data base previous to publication.
+using a web-based interface and are freely available to the public
+through a search interface and an FTP server. A measure of its success is
+that many journals request that the authors of 3DEM publications
+deposit of the 3D maps in the data base before publication.
 Unfortunately, the lack of adherence to a set of common conventions is
-hampering the usefulness of this database. Furthermore small, but
-important, differences in the exact meanings of parameters among
-packages handicap users that try to operate with more than one package.
+hampering the usefulness of this database. Furthermore, small but
+important differences in the exact meanings of parameters among
+packages handicap users who try to operate with more than one package.
 *** Worldwide Protein Data Bank (wwPDB, http://www.wwpdb.org), is a
-publicly available resource which stores and provides integrated tools
+publicly available resource that stores and provides integrated tools
 for data on biological macromolecular structures. It was founded by the
 PDBe (http://www.ebi.ac.uk/pdbe), RCSB PDB
 (http://www.rcsb.org/pdb/home/home.do) and PDBj (http://www.pdbj.org).
 ** PIMS: The Protein Information Management System (PIMS,
-https://www.pims-lims.org) is a project to fully describe the sample
+https://www.pims-lims.org) is a project that aims to fully describe the sample
 preparation steps for crystallography. It provides a description of the
 experiment in a much more detailed manner than the one stored at EMDB.
 ** Conventions: (3DEM-CWS, http://conventions.cnb.csic.es) is a web site
@@ -190,49 +190,48 @@ convention-related information is being collected, stored and tested.
 
 * Package integration:
 ** Image Processing Library and Toolkit (IPLT, http://www.iplt.org) is a
-project written in C++ and reflected to Python which aims at providing a
+project written in C++ and reflected to Python that aims at providing a
 comprehensive library for the EM community
-[Philippsen2007]. In principle, this python layer would
-allow to call the different packages in a single Python script. However,
+[Philippsen2007]. In principle, this Python layer would
+allow a user to call the different packages in a single Python script. However,
 to the best of our knowledge this possibility has not been exploited to
-build scripts actually using different packages.
-** 2dx (http://www.2dx.unibas.ch) is a software packages that aims at
-providing a "wrapper" for the MRC software for Electron crystallography.
+actually build scripts using different packages.
+** 2dx (http://www.2dx.unibas.ch) is a software package that aims at
+providing a "wrapper" for the MRC software for electron crystallography.
 It contains a friendly graphical interface and workflow support. Final
 and intermediate outcomes can be reviewed using the incorporated
 visualization tools. The program provides useful functionality for
-interactive use; however a lack of a flexible and customizable workflow
+interactive use; however, a lack of a flexible and customizable workflow
 may be one of its main disadvantages. It provides a good software entry
 point for further integrative efforts.
 ** SPIDER Reconstruction Engine (SPIRE,
 http://www.wadsworth.org/spider_doc/spider/spire/doc) is a framework
-which provides a graphical user interface to process the SPIDER modules
+that provides a graphical user interface to process the SPIDER modules
 [Baxter2007]. It also contains a database that aims at
 providing some level of traceability to the processing workflow and some
 further modules like Jweb, an interface to interact with SPIDER images.
-Spire provides configuration file that, in principle, enables the user
+Spire provides a configuration file that, in principle, enables the user
 to execute any external program inside its environment, although it has
 not been extensively used for this concrete task.
 ** Single Particle Analysis for Resolution eXtension (SPARX,
-http://sparx-em.org/sparxwiki) is a python framework and a core library
-of fundamental C++ image processing functions which includes a user
+http://sparx-em.org/sparxwiki) is a Python framework and a core library
+of fundamental C++ image processing functions that includes a user
 interface that has been built around EMAN2[Hohn2007]. It
 also provides a data/process-flow infrastructure. As well as IPLT, it is
-a low-level approach to package integration and it requires from the
-user programming skills which are far from the standard background of
+a low-level approach to package integration and it requires programming skills from the user that are far from the standard background of
 structural biologists.
 
 * Workflow integration: Currently, the single platform in the 3DEM field
 allowing a real integration of different software packages is Appion
 [Lander2009]. Appion (http://www.appion.org) is a
-web-based application and python scripting system allowing the analysis
-of single-particles with several software packages (Eman, Imagic,
-Spider, and Xmipp). It is integrated with "Leginon"
+web-based application and Python scripting system allowing the analysis
+of single particles with several software packages (Eman, Imagic,
+Spider, and Xmipp). It is integrated with Leginon
 (http://ami.scripps.edu/redmine/projects/leginon/wiki), a system
 designed for automated collection of images from a transmission electron
 microscope [Suloway2005]. Appion can be seen as a
 "pipeline" with registered input and output data that provide
-user-guidance through the whole process. The program grew from the
+user guidance through the whole process. The program grew from the
 specific laboratory needs, practices and customs of a specific
 laboratory and it may be difficult to generalize it to fully cover
 several packages, different and reusable workflows, etc. Low performance
@@ -248,38 +247,38 @@ of their current experience as well its inspirational role.
 Three-dimensional electron microscopy (3DEM) allows imaging of large
 biological macromolecules nearly in their native state. Different
 techniques have been developed within the last forty years to process
-the EM data and not surprisingly, success in EM particle analysis is
+the EM data and, not surprisingly, success in EM particle analysis is
 highly correlated with the continuous development of various image
 processing packages. Still, a severe lack of image and volume processing
-standards is preventing 3DEM from becoming a High Throughout (HT),
-“Omics-like”, technique, capable of generating rich biological data
-bases on which a new step of discovery through data mining could be
+standards is preventing 3DEM from becoming a high throughput (HT),
+“-omics-like” technique, capable of generating rich biological databases
+on which a new step of discovery through data mining could be
 attempted. The workflows proposed by the different EM reconstruction
 packages are similar and, therefore, it should be easy to exploit the
 different strengths of each package. But, in practice, relatively small
 differences between format and conventions due to the lack of
-standardization in the field heavily penalize the users. This proposal
+standardization in the field heavily penalize users. This proposal
 aims at establishing a firm basis for solving some of the main burdens
-related with 3DEM data processing, such as the interoperability between
+related to 3DEM data processing, such as the interoperability between
 different software packages and the current steep image processing
-learning curve, key issues that are preventing a more wide spread use of
-3DEM in Biology at large. Furthermore, this work will open many new
+learning curve, key issues that are preventing a more widespread use of
+3DEM in biology at large. Furthermore, this work will open many new
 standardization issues such as the definition of interchange formats as
 well as processing workflows involving several EM packages, together
 with the development of new image processing ontologies. We will fully
 exploit the possibility of defining standardized workflows and running
-them in the ecosystem of High Performance computational infrastructures
-that has been developed over the recent years in Europe, minimizing in
-this way the image analysis time and maximizing the throughput
+them in the ecosystem of high-performance computational infrastructures
+that has been developed over the recent years in Europe, thereby minimizing 
+the image analysis time and maximizing the throughput
 capabilities of 3DEM. Ultimately, the combination of efficient EM
 workflows with utility computing will create completely new scientific
 collaborative environments and thus enable new science.
 
 Each technique (we will mainly focus on electron tomography, electron
-crystallography, helical structures, icosahedral viruses, and X-ray
+crystallography, helical reconstruction, icosahedral virus reconstruction, and X-ray
 tomography) has a set of software packages allowing the reconstruction
-of the three-dimensional structures from the two-dimensional images
-(just to mention the most widespread ones: Spider
+of the three-dimensional structures from two-dimensional images
+(to mention the most widespread ones: Spider
 [Frank1996], Imagic [vanHeel1996], MRC
 package [Crowther1996], IMOD [Kremer1996],
 Brandeis helical package [Owen1996], Eman
@@ -290,25 +289,25 @@ Brandeis helical package [Owen1996], Eman
 at the same time (Spider, Imagic, Bsoft, Xmipp), while others are
 specific to a single one (MRC package, IMOD, Brandeis helical package,
 Eman, Tom Toolbox, TomoJ). Current software suites for the analysis of
-this kind of images are actually composed by hundreds of small programs,
+these kinds of images are actually composed by hundreds of small programs,
 each one performing an “atomic” task, which must be assembled into a
 script constituting the image processing pipeline. Inexperienced users
 get lost during the reconstruction process, so the development of
-“standard” and controlled sequences of actions will be of great help to
+standard and controlled sequences of actions will be of great help to
 the community; we will refer to these sequences as “workflows”.
-Workflows should be defined at the logical level and be independent of
-any particular piece of software. In general, users understand the
+Workflows should be defined at the logical level and should be independent 
+of any particular piece of software. In general, users understand the
 workflows but get confused with programs that implement these workflows.
 So it may be considered a good idea to hide the workflow implementation
-whenever possible, but it is clear that to properly process the data an
-understanding of what is being done is necessary. Therefore, it is not
-possible to fully hide the implementation; still, many of the troubles
-suffered by the user appear because the software developed in scientific
+whenever possible, but it is clear that to properly process the data, it
+is necessary to understand what is being done. Therefore, it is not
+possible to fully hide the implementation; still, many of the user's
+troubles appear because the software developed in scientific
 environments lacks well defined interfaces and therefore is not easy to
-be used outside the place and moment in which was created. Moreover, the
+use outside the place and moment in which it was created. Moreover, the
 programs are usually called through UNIX shells, which imposes another
 important entrance barrier to the novice. Learning to use each program
-suite takes a few months, and the experimentalists are reluctant to
+suite takes a few months, and experimentalists are reluctant to
 change from one package to the next due to the steep learning curve of
 each one.
 
@@ -319,36 +318,36 @@ notebooks of the user and his/her good practices, and sometimes the
 reproducibility of the final reconstruction is seriously compromised by
 weak notebook annotations. As a result, we have noticed that a few
 months after completing a project, the researcher is usually unable to
-reproduce their own results work without a major effort. Not only
-accurate data book keeping is needed, but also the possibility of an
-automatic repetition of a given pipeline is necessary
+reproduce their own results work without a major effort. Not only is
+accurate data bookkeeping needed, but also the possibility of an
+automatic repetition of a given pipeline.
 
-Additionally, image processing pipelines usually lack from internal
+Additionally, image processing pipelines usually lack internal
 quality controls, and only the final results are usually controlled
 through some measure of resolution. This implies that some of the steps
 in the whole process may not be optimal, degrading the overall
 performance of the whole pipeline, but there are currently no easy ways
 to identify these steps. Only advanced users are able to check the
-intermediate results of each step and take the required actions
+intermediate results of each step and take the required actions.
 
 [[objectives]]
 = Objectives
 
-We propose to further develop image processing standards leading to the
-design of a software platform for structural biologists using the
+We propose to further develop image processing standards, leading to the
+design of a software platform for structural biologists who use the
 transmission electron microscope such that the process of obtaining the
 three-dimensional structure of the biological sample will be greatly
-simplified. These platform will integrate tools from the main image
+simplified. This platform will integrate tools from the main image
 processing software packages and will be built upon a consensus of the
 structural biology community. Scipion will keep track of all operations
 performed in an image processing LIMS (Laboratory Information Management
 System) and will allow access to large computational facilities (HPC and
 cloud computing) so that researchers do not need to manage their own
-computer cluster or the execution of the image analysis in a
+computer cluster or the execute their image analysis in a
 supercomputing centre (although these possibilities will also be
 explicitly considered in the design as it is the common practice of
 advanced users). The platform will also be connected to other data
-integration initiative and will be easily extended to other techniques
+integration initiatives and will easily extend to other techniques
 and packages.
 
 [[references]]
