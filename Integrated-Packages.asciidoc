@@ -2,7 +2,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 
 Below you can find the list of currently supported packages (and their versions).
-If you want to know what tools are integrated from each package, take a look
+If you want to know which tools are integrated from each package, take a look
 at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== Xmipp
