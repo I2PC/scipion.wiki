@@ -1,7 +1,7 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
-Scipion is an image processing framework to obtain 3D models of
+Scipion is an image processing framework for obtaining 3D models of
 macromolecular complexes using Electron Microscopy (3DEM). It integrates
 several software packages and presents a unified interface for both
 biologists and developers. Scipion allows you to execute workflows
