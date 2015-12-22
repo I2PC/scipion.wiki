@@ -9,16 +9,16 @@ toc::[]
 [[basic-steps]]
 == Basic Steps
 
-You can install scipion anywhere, as long as you have write permissions.
+You can install Scipion anywhere, as long as you have write permissions.
 The easiest install location is your home directory. If you want to
 share Scipion among different users on the same machine, it might be
-more interesting to install Scipion in `/usr/local`, or an equivalent
+more useful to install Scipion in `/usr/local`, or an equivalent
 path.
 
 [[step1-get-scipion-which-now-includes-xmipp-from-github]]
-=== Step1: get Scipion (which now includes Xmipp) from GitHub
+=== Step1: Get Scipion (which now includes Xmipp) from GitHub
 
-Go to the directory where you want to install scipion, and dowload it
+Go to the directory where you want to install Scipion, and download it
 using git (note that some systems do not have git preinstalled):
 
 ----------------------------------------------------
@@ -28,7 +28,7 @@ git checkout v1.0
 ----------------------------------------------------
 
 Git will create a `scipion` directory under your current path (hence,
-you do not need to create it manually)
+you do not need to create it manually).
 
 
 === Step2: Basic Configuration
@@ -65,7 +65,7 @@ JAVA_BINDIR = %(JAVA_HOME)s/bin
 (...)
 -------------------------------------------------
 
-Once `config/scipion.conf` is changed, run again `./scipion config`
+Once `config/scipion.conf` is changed, run `./scipion config` again.
 
 To install the GPU programs, you will need to set CUDA to True in
 `scipion.conf`. If CUDA is installed in a non-standard location, you
@@ -81,30 +81,30 @@ LINKFLAGS = -L/opt/CUDA/cuda-5.5/lib64
 
 In Scipion the configuration file `scipion/config/hosts.conf` contains
 some properties of the execution machine. This configuration file is particularly important for
-clusters that use a Queue System. In this scenario, it is common that
-users should write a submission script to launch jobs to the cluster. In
-Scipion the submission scripts are generated from a template (that is
-setup once by the system administrator) and the users no longer need to
-care about.
+clusters that use a Queue System. In this scenario, it is common for
+users to need to write a submission script to launch jobs to the cluster. In
+Scipion the submission scripts are generated from a template (that is,
+set up once by the system administrator) and the users no longer need to
+generate them.
 
-This step can be skipped if Scipion is not being installed in a cluster.
+This step can be skipped if Scipion is not being installed on a cluster.
 For more details about the `config/hosts.conf` see
 link:Host-Configuration[how to configure an execution host].
 
 === Step4: Installation
 
-_The installer expects to find some packages already installed in your
-system (names correspond to Debian/Ubuntu distros):_
+_The installer should expect to find some packages already installed in their
+system (names correspond to Debian/Ubuntu distributions):_
 
 `gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
 
-To compile and install scipion, just run:
+To compile and install Scipion, just run:
 
 ----------------------
 ./scipion install -j 5
 ----------------------
 
-`-j 5` tells Scipion installer to use 5 processors (cores) for
+`-j 5` tells the Scipion installer to use 5 processors (cores) for
 compilation. If your machine has more than 4 processors, you can
 increase this value.
 
@@ -142,12 +142,12 @@ with...
 ./scipion install ctffind
 -------------------------
 
-As you can see, the name must be in lowercase (as it appears in the list
-of available packages)
+As you can see, the name must be in lower case (as it appears in the list
+of available packages).
 
-By default all packages are installed in the `scipion/software/em`
-directory. You can change this in the configuration files, global
-(`config/scipion.conf`) or local (`~/.config/scipion/scipion.conf`).
+By default, all packages are installed in the `scipion/software/em`
+directory. You can change this in the configuration files, globally
+(`config/scipion.conf`) or locally (`~/.config/scipion/scipion.conf`).
 
 You can also install multiple packages with a single install command,
 for example:
@@ -198,7 +198,7 @@ git pull
 ./scipion install -j 5
 ----------------------
 
-It should bring the latest changes, without installing everything that
+It should add the latest changes, without installing everything that
 is already in place (like the external libraries and Python modules).
 
 
@@ -221,16 +221,16 @@ git remote set-url origin https://github.com/biocompwebs/scipion.git
 
 === Modifying installation script
 Scipion installs several external libraries (like Python, ...) and Python
-modules from scratch using mainly scripts `install.py` and `script.py`. The latest
-contains a list of external libraries, versions and Python modules to be installed
-and its dependencies. To added new libraries or change to new versions, check how to
+modules from scratch, mainly using the scripts `install.py` and `script.py`. The latter
+contains a list of external libraries, versions, and Python modules to be installed
+and their dependencies. To add new libraries or change to new versions, check how to
 link:Installation-Script[change the installation script].
 
 === Generating Binaries
 
-We generate a "binary" version of Scipion that can be moved
+We generate a binary version of Scipion that can be moved
 as a whole and work in basically any machine without recompiling. For 
-that purpose we use the `--binary` flag when installing from a fresh download
+that purpose, we use the `--binary` flag when installing from a fresh download
 and compile in an old Linux for libc compatibility. More details here about link:Generating-Binaries[how to generate binaries].
 
 === Installing on Mac
