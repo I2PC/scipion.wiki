@@ -27,8 +27,8 @@ cd scipion
 git checkout v1.0
 ----------------------------------------------------
 
-Git will create a `scipion` directory under your current path (hence,
-you do not need to create it manually).
+Git will create a `scipion` directory under your current path;
+you do not need to create it manually.
 
 
 === Step2: Basic Configuration
@@ -47,7 +47,7 @@ want to use this instead:
 
 `scipion config` might tell you it is not able to find some of the
 paths. In this case, you should edit `config/scipion.conf` to reflect
-your system's configuration. As an example, next we show an extract of
+your system's configuration. For example, below is an extract of
 `config/scipion.conf` adapted for an Ubuntu computer:
 
 -------------------------------------------------
@@ -235,4 +235,4 @@ and compile in an old Linux for libc compatibility. More details here about link
 
 === Installing on Mac
 
-The following page contains our notes on the (still not working) link:Installing-on-Mac[installation on Macs].
+The following page contains our notes on the (not yet available) link:Installing-on-Mac[installation on Macs].
