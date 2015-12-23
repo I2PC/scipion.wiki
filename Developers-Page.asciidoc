@@ -3,16 +3,16 @@
 
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
-Welcome to the **Scipion Developers Page**!!!
+Welcome to the **Scipion Developers Page**!
 
-In this page you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality.
+On this page, you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality.
 
-If you are completely new to the Scipion framework, we recommend to start with our link:Introduction-to-Scipion-Developers[Introduction to Scipion Developers]
+If you are completely new to the Scipion framework, we recommend that you start with our link:Introduction-to-Scipion-Developers[Introduction to Scipion Developers]
 
 toc::[]
 
 == General Information
-=== link:Architecture[Architecture]. The "big picture" of the Scipion architecture: which are the building blocks and their interactions.
+=== link:Architecture[Architecture]. The "big picture" of the Scipion architecture: the building blocks and their interactions.
 === link:Scipion-EM-Classes[Scipion EM Classes] 
 === link:Release-Notes[Release notes]
 What has been done in each release.
@@ -25,8 +25,8 @@ What has been done in each release.
 In Scipion a _Protocol_ is defined as a processing task that involves the
 execution of several steps. Each step can execute Python code or call
 external programs to perform specific sub-tasks. By designing a new
-protocol, the developer defines clearly its inputs and outputs, implements
-the processing steps and takes care of needed conversions.
+protocol, the developer clearly defines its inputs and outputs, implements
+the processing steps, and takes care of needed conversions.
 
 To know more details, read the page link:Creating-a-Protocol[Creating a Protocol]
 
@@ -35,7 +35,7 @@ To know more details, read the page link:Creating-a-Protocol[Creating a Protocol
 
 === Integrating parameter Wizards
 
-=== Writing Tests, Tests and more Tests
+=== Writing Tests, Tests, and more Tests
 
 == Advanced Topics
 
@@ -44,7 +44,7 @@ To know more details, read the page link:Creating-a-Protocol[Creating a Protocol
 * link:Installation-Script[Installation system for developers]
 
 === Desktop development
-Most of the Scipion graphic user interfaces (GUIs) to visualize EM objects (particles, coordinates, volumes, etc) have been developed in Java, extending Xmipp ShowJ and Particle Picker. Implementations details are available link:Scipion-Java[here].
+Most of the Scipion graphic user interfaces (GUIs) to visualize EM objects (particles, coordinates, volumes, etc) have been developed in Java, extending Xmipp ShowJ and Particle Picker. Implementation details are available link:Scipion-Java[here].
 
 === Web development
 
@@ -53,7 +53,7 @@ Most of the Scipion graphic user interfaces (GUIs) to visualize EM objects (part
 
 === Scipion from the command line
 
-There are many thing you can do with scipion using just the command line like running test, start the webserver or open a ShowJ viewer. Read this link:Scipion-commands[page] to learn it.
+There are many things you can do with Scipion using just the command line, like running tests, starting the webserver, or opening a ShowJ viewer. Read this link:Scipion-commands[page] to learn how.
 
 == Development Tools
 
