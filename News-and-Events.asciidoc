@@ -1,0 +1,14 @@
+= Upcoming Events - 2016
+
+* _February 15-19_ https://www.structuralbiology.eu/support/whats-on/news/integrative-methods-structural-biology-enhance-high-impact-research-health-and[Integrative methods in Structural Biology to enhance high impact research in health and disease] +
+One/two days of practical session using Cry-EM single particles technique through Scipion. +
+Montevideo, Uruguay.
+
+* _March 14-17_ http://event.twgrid.org/isgc2016/cryo.html[Cryo EM solving the structure of macromolecular complexes: A hands on workshop] +
+One day practical workshop with Scipion in the "International Symposium on Grids and Clouds" +
+Taipei, Taiwan
+
+= Past
+== 2015
+
+== 2014
