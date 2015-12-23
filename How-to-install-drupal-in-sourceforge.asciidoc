@@ -2,7 +2,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 
 [[some-tips-for-drupal-installation-and-configuration-on-sourceforge]]
-Some tips for drupal installation and configuration on sourceforge
+Some tips for Drupal installation and configuration on sourceforge
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * Download Drupal from https://drupal.org/.
