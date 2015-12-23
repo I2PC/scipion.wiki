@@ -47,7 +47,7 @@ want to use this instead:
 
 `scipion config` might tell you it is not able to find some of the
 paths. In this case, you should edit `config/scipion.conf` to reflect
-your system's configuration. For example, below is an extract of
+your system's configuration. For example, below is an excerpt of
 `config/scipion.conf` adapted for an Ubuntu computer:
 
 -------------------------------------------------
