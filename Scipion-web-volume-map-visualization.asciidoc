@@ -4,28 +4,28 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 [[objectives]]
 = Objectives
 
-Scipion web client environment can have some limitations over desktop
-client environment. One of these hypothetical limitations is the
+Scipion web client environment can have some limitations compared to the
+desktop client environment. One of these hypothetical limitations is the
 possibility of using client machine tools to visualize some Scipion
 files.
 
-In volumes visualization exists the possibility of using some tools
-that allow to open and interact with volumes in a web client. In this
-document we are going to see several alternatives to implement it:
+In volume visualization, it is possible to use some tools
+that allow the user to open and interact with volumes in a web client. Here,
+we will see several alternative ways to do so:
 
 [[open-astex-viewer]]
 = Open Astex viewer
 
 http://openastexviewer.net/web/[Open Astex Viewer] is a Java molecular
-graphics program that assists in structure based drug design. It can be
-used as an Applet in a web page or as a desktop application.
+graphics program that assists in structure-based drug design. It can be
+used as an applet in a web page or as a desktop application.
 
 [[advantages]]
 == Advantages
 . We know Open Astex Viewer because we have another project in the
 laboratory that uses it: http://pepper.cnb.csic.es/das/PeppeR/[PeppeR].
-. It can be displayed as an Applet in a web page. 
-. It be customized. 
+. It can be displayed as an applet in a web page. 
+. It can be customized. 
 . It allows interaction.
 
 [[disadvantages]]
@@ -34,21 +34,21 @@ laboratory that uses it: http://pepper.cnb.csic.es/das/PeppeR/[PeppeR].
 . When it is displayed as an applet it has all the disadvantages of an
 applet. 
 . When it is used as an applet it has some restrictions that we
-are going to see in the installation section.
+will see below in the Installation section.
 
 [[installation]]
 == Installation
 
-We are not going to use Open Astex Viewer jar published in their
-official web page because we have detected some problems in the past so we
+We are not going to use the Open Astex Viewer jar published on their
+official web page because we have detected some problems with it, so we
 will use http://www.ebi.ac.uk/pdbe/entry/applets/OpenAstexViewer.jar[EMDB jar].
 
-Since we are working with Django, the installation is referred to this
+Since we are working with Django, the installation is referred in to this
 framework.
 
 . Place jar file in the Django static folder (Django: STATIC_ROOT = 'static').
 
-. In the html code include the applet code (here there is an example):
+. In the html code include the applet code (here is an example):
 
 -----------------------------------------------------------------------------------------------------------------
 <applet
@@ -68,7 +68,7 @@ framework.
 
 *NOTES*
 
-Jar and script file paths must be defined using "static" value set in
+Jar and script file paths must be defined using a "static" value set in
 Django "settings.py" file. To load the applet you can add a parameter (HTML element) called "script" and set it to the script code you want to use or you can use a "scriptfile" parameter and set its value to the script file path.
 
 Script file and volume maps must be placed in jar location sub-folders and
@@ -88,30 +88,30 @@ Now we get errors executing commands in the visualizer after loading it
 http://www.cgl.ucsf.edu/chimera/[UCSF Chimera] is a program for interactive
 visualization and analysis of molecular structures and related data.
 This program has an export option where you can export a volume path as
-a webGL page, this functionality will allow us to visualize volume maps
+a webGL page; this functionality will allow us to visualize volume maps
 in a web page.
 
 [[advantages-1]]
 == Advantages
 
-. It does not use any applet, it is html, css and javascript code.
+. It does not use an applet; it is html, css and javascript code.
 . It has no restrictions.
 
 [[disadvantages-1]]
 == Disadvantages
 
-. It requires to be installed on the server machine.
+. It must be installed on the server machine.
 . It does not allow complex interactions.
 
 [[installation-1]]
 == Installation
 
-. We must install headless Chimera version, this version is for
-servers or another places where we do not need user GUI and it avoids
+. We must install a headless Chimera version; this version is for
+servers or other places where we do not need a user GUI, and it avoids
 some problems for our operations.
 
 . Our code must open Chimera, load the volume map, export it, take the
-needed code from exported file and add it to our html code. Here it is
+needed code from exported file, and add it to our html code. Here is
 an example code:
 
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -124,15 +124,15 @@ chimeraHtml = f.read().decode('string-escape').decode("utf-8").split("</html>")[
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 We are going to look at each line function: 
-. Execute chimera telling to run ReadStdin utility at staring time (to read commands from
-std in) and passing the file to open.
+. Execute Chimera, telling it to run ReadStdin utility upon starting (to read commands from
+Stdin) and passing the file to open.
 . Define a temporal html file path for the webGL exportation. 
 . Define an initial threshold value.
-. Execute chimera commands to apply a threshold to the volume, export to a webGL
-html file and close chimera.
+. Execute Chimera commands to apply a threshold to the volume, export to a webGL
+html file, and close Chimera.
 . Open the exported file to read it.
 . Extract the html code that we need. After this you can include this html
-in your page adding another static code (code that is always the same)
+in your page, adding more static code (code that is always the same)
 taken from the exported file that is needed for the corect webGL
 visualization.
 
