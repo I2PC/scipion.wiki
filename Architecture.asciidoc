@@ -37,7 +37,7 @@ starting from the original input data.
 
 === Other features
 
-We aim to feature:
+We aim to:
 
 * __use existing file formats__: No new image format should be
 introduced. The framework should use existing formats and ensure
