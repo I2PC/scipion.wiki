@@ -112,7 +112,7 @@ screenshot]
 
 == Management
 
-The work inside Scipion is organized into projects. Each project has
+The work performed in Scipion is organized by project. Each project has
 its own folder (inside the *`$SCIPION_USER_DATA/projects`* directory)
 and a separate database (**`project.sqlite`**). Each time the user
 executes a new protocol within the project, it is registered as a new
