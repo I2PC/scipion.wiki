@@ -116,7 +116,7 @@ In the following sections we are going to more thoroughly explain each of these
 parts in order to develop a fully functional protocol.
 
 
-=== Defining input params
+=== Defining input parameters
 
 In the *`_defineParams(form)`* method, the protocol's form will be
 populated with the input parameters (which also will be rendered
@@ -149,7 +149,7 @@ Parameters can be added with the
 should be one of the classes listed above and the **kwargs are passed to
 the constructor. Valid options in the **kwargs dictionary are:
 
-* *default* : Default param value
+* *default* : Default parameter value
 * *condition* : A string representing an expression (whose values are
 substituted later) that determines whether the parameter appears.
 * *label* : A label message that will be displayed in the GUI
