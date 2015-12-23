@@ -1,6 +1,6 @@
 Work in progress!
 
-In this page you will find information for developers that need to deal with Scipion Web.
+On this page you will find information for developers who need to deal with Scipion Web.
 
 First of all check out our [Introduction to Scipion web](Introduction to Scipion web).
 
