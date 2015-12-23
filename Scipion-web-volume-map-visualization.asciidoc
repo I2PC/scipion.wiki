@@ -22,7 +22,7 @@ used as an applet in a web page or as a desktop application.
 
 [[advantages]]
 == Advantages
-. We know Open Astex Viewer because we have another project in the
+. We are familiar with Open Astex Viewer because we have another project in the
 laboratory that uses it: http://pepper.cnb.csic.es/das/PeppeR/[PeppeR].
 . It can be displayed as an applet in a web page. 
 . It can be customized. 
