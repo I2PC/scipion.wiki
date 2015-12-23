@@ -159,7 +159,7 @@ link:Scipion-EM-Classes[here]
 
 == EM packages
 
-The object model is thought to make it easy to integrate the wrappers
+The object model makes it easy to integrate the wrappers
 for the existing software packages. A single folder
 (**`$SCIPION_HOME/pyworkflow/em/packages/`**) contains all the
 integrated packages. This folder contains submodules,
@@ -175,7 +175,7 @@ bibtex string.
 to programs. Also converts from results to Scipion.
 * viewer.py: Creates tools to visualize results.
 * wizard.py: Creates the wizards used.
-* protocol__*.py: We recommend to prefix with protocol__ all protocols
+* protocol__*.py: We recommend to prefix with __protocol__ all protocols
 implemented in the package.
 
 [[mapper-layer]]
