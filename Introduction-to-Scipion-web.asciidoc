@@ -9,11 +9,11 @@ toc::[]
 = Introduction to Django Web Framework
 
 Django is a free and open source web application framework, written in
-Python, which follows the model–view–controller architectural pattern.
+Python, that follows the model–view–controller architectural pattern.
 It is maintained by the Django Software Foundation (DSF).
 
 The core Django MVC framework consists of an object-relational mapper
-which mediates between data models (defined as Python classes) and a
+that mediates between data models (defined as Python classes) and a
 relational database ("Model"); a system for processing requests with a
 web template system ("View") and a regular-expression-based URL
 dispatcher ("Controller").
@@ -28,14 +28,14 @@ Django.
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/DjangoGeneral.png[DjangoGeneral.png]
 
-To render a template Django follow the next steps:
+To render a template Django, follow these steps:
 
-1.  When a user using a web browser try to explore a page hosted inside
+1.  When a user using a web browser tries to explore a page hosted inside
 Django, the request reaches the Django view.
-2.  The view file interact with the model to get the data necessary.
-3.  The logic of the model obtains the data with his core mechanism
+2.  The view file interacts with the model to get the data necessary.
+3.  The logic of the model obtains the data with its core mechanism
 developed. Normally the model gets the data from a database.
-4.  When the view got all the data, uses the specified template
+4.  When the view has all the data, it uses the specified template
 replacing the elements with the data obtained from the model.
 5.  The template renders the response back to the web
 browser.
@@ -50,7 +50,7 @@ URL mappings are defined in web/pages/urls.py
 [[web-app-structure]]
 === Web app structure
 
-As usual, best option is to pay a direct look to the code (in
+As usual, the best option is to look directly at the code (in
 pyworkflow/web). Here we include a general overview:
 
 * static content comes from the "static" directory. You need to run "python
@@ -85,7 +85,7 @@ Installing Django and Setting Up a Project and an App
 = Structure of templates HTML inside Scipion
 
 The templates are an important piece inside the Django framework
-structure, here the MVC diagram applied to the Scipion code.
+structure; here the MVC diagram is applied to the Scipion code.
 
 [[mvc-diagram-applied-to-the-scipion-code]]
 == MVC diagram applied to the scipion code
@@ -95,7 +95,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagramMVC.png[diag
 [[templates-diagram]]
 == Templates diagram
 
-The templates architecture is organized inside Scipion code as follow:
+The template architecture is organized inside Scipion code as follows:
 
 [[general-templates]]
 === General templates
@@ -118,20 +118,20 @@ tree with the protocols.
 * __hosts.html__: this template extends from base_grid and shows the
 different hosts defined to be used to launch protocols and interact with
 them.
-* _tree_prot__view.html__: it is a sub-template which contains the
+* _tree_prot__view.html__: a sub-template which contains the
 protocol tree with the different protocols to use in the project, the
 content can be customized and be chosen.
-* _run_table__graph.html__: it is a sub-template which contains the run
+* _run_table__graph.html__: a sub-template which contains the run
 table list and the run graph with the protocol entries for a project,
 also contains a toolbar to interact with them.
 * __form.html__: the protocol form with different options and structured
 dynamically.
-* _header__form.html__: this template represent the header of the
+* _header__form.html__: this template represents the header of the
 protocol form.
 * _content__form.html__: this template is a dynamic form used to change
 different variables and options while a protocol is being edited prior to the
 run.
-* _content_group__form.html__: It is similar to _content__form.html__
+* _content_group__form.html__: it is similar to _content__form.html__
 but used to render groups.
 
 [[wizard-templates]]
@@ -151,7 +151,7 @@ downsampled image with a downsampling factor for a micrograph from a
 list.
 * _wiz__gaussian.html__: wizard template used to execute a Gaussian
 filter for a list of particles.
-* _wiz_filter__spider.html__: wizard template used to execute a spider
+* _wiz_filter__spider.html__: wizard template used to execute a Spider
 filter for a list of particles.
 * _wiz_particle__mask.html__: wizard template to preview the radius
 of a particle for a list of 100 particles.
@@ -193,7 +193,7 @@ underscores and should not be in
 http://en.wikipedia.org/wiki/CamelCase[CamelCase] format, like for
 example: *`new_template_to_be_added.html`*
 
-The new templates created must be added into the
+The new templates created must be added to the
 *`pyworkflow/web/pages/urls.py`* file, following the next example:
 
 ----------------------------------------------------------------------
@@ -206,13 +206,13 @@ The new templates created must be added into the
 Django templates use HTML language, but also have a new Django
 language with interesting functionalities to use the potential of the
 framework, allowing the access and interaction with the data model information. To take a look
-at this new language visit https://docs.djangoproject.com/en/1.4/topics/templates/[The Django template language].
+at this new language, visit https://docs.djangoproject.com/en/1.4/topics/templates/[The Django template language].
 
 [[structure-diagram-of-javascript-libraries-inside-scipion]]
 = Structure diagram of JavaScript libraries inside Scipion
 
 The architecture for javascript libraries organized inside the Scipion code
-is the next:
+is next:
 
 image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_libraries.png[]
 
@@ -269,7 +269,7 @@ types.
 * __http://www.bramstein.com/projects/jlayout/[jquery.jlayout.js]__: The
 jLayout JavaScript library provides layout algorithms for laying out
 components.
-* __jlayout.border.js__: Auxiliar methods to use with the jLayout
+* __jlayout.border.js__: Auxiliary methods to use with the jLayout
 library.
 * __http://www.bramstein.com/projects/jsizes/[jquery.sizes.js]__: JSizes
 is a small plugin for the jQuery JavaScript library which adds
@@ -334,7 +334,7 @@ http://raphaeljs.com/[link].
 == Adding a new JavaScript library
 
 Sometimes, the use of new libraries is necessary and the organization and
-location of these files is not controlled, to avoid this, you have
+location of these files is not controlled. To avoid this, you have
 to follow this: We'll take the example of the jQuery library. If we
 want add jQuery into the project, first, you have to
 download the specific files. Inside the folder
@@ -350,10 +350,10 @@ Suppose that we want to create a new JavaScript file to interact with
 some template. The first step is: to create a file (named, for example
 **`file_script_utils.js`**) into the folder
 **`pyworkflow/web/pages/resources/js/`**. The name of the file has to
-be referred in the template that needs it. This file should have the
+be referred to in the template that needs it. This file should have the
 following general structure:
 
-\1. License (like for example http://gnu.org[GNU]) 1. General
+\1. License (for example http://gnu.org[GNU]) 1. General
 description for the file functionalities. 1. List of attributes and
 brief description. 1. List of the methods and brief description
 (optional example usages). 1. Implementation of the attributes and
@@ -442,7 +442,7 @@ Suppose that we want to create a new CSS file to interact with some
 template. The first step is: to create a file (named, for example
 **`new_file_style.css`**) under the folder
 **`pyworkflow/web/pages/resources/css/`**. The name of the file has to
-be referred in the template that needs it. This file should have the
+be referred to in the template that needs it. This file should have the
 following general structure:
 
 -------------------------------------------------------------------------------------------------
