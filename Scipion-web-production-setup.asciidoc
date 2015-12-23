@@ -39,7 +39,7 @@ Other more general service settings are in `scipion/etc/service.cfg`
 
 This feature is currently supported by `/services/scipion-mws`
 
-In upcoming releases, it may be integrated into scipion service.
+In upcoming releases, it may be integrated into Scipion service.
 
 Again, all config is in `scipion-mws/etc`, and you can dive into the
 details from `scipion-mws/etc/service-manager`
