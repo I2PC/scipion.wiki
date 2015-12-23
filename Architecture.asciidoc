@@ -60,7 +60,7 @@ without affecting the whole system.
 == Components
 
 The following diagram represents the main components that constitute
-Scipion. In the next subsections, each component will be explained
+Scipion. In the next subsections, we will explain each component
 separately.
 
 image:images/scipion-architecture.png["Scipion architecture components", height=400]
@@ -96,9 +96,9 @@ dynamically generated for each protocol and contains fields for each
 protocol's paramaters. This is convenient for developers when creating 
 new protocols, because they only need to think about defining the input 
 parameters and not about GUI programming. link:GuiScreenshots#Protocol_Form[See screenshot]
-* **Wizards**: The wizards are simple and specific GUIs that assist
+* **Wizards**: Wizards are simple and specific GUIs that assist
 users in selecting certain parameters. This normally saves time for users,
-since he/she can establish idea of how a certain parameter will affect the 
+since he/she can establish an idea of how a certain parameter will affect the 
 results of a given operation before launching the job on an entire data set. link:GuiScreenshots#Wizards[See
 screenshot]
 * **Data viewers**: Visualization of data is essential to analyze image
