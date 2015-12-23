@@ -10,12 +10,12 @@ Table of Contents:
 ### Tutorials
 ***
 
-**Introduction to Scipion**:  <img src="https://github.com/biocompwebs/scipion/wiki/images/12.VolumeChimera.png" alt="12.VolumeChimera.png" height="96" align="right"> This tutorial provides a quick introduction into processing with Scipion. It is designed to take a short time while illustrating the main concepts. The tutorial uses 3 micrographs from the Grigorieff [BPV dataset](http://grigoriefflab.janelia.org/). A final virus 3D map is obtained.  
+**Introduction to Scipion**:  <img src="https://github.com/biocompwebs/scipion/wiki/images/12.VolumeChimera.png" alt="12.VolumeChimera.png" height="96" align="right"> This tutorial provides a quick introduction to processing with Scipion. It is designed to take a short time while illustrating the main concepts. The tutorial uses 3 micrographs from the Grigorieff [BPV dataset](http://grigoriefflab.janelia.org/). A final virus 3D map is obtained.  
 *Guide*: [scipion\_tutorial\_intro.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_intro.pdf)
 
 ***
 
-**Initial model estimation** <img src="https://github.com/biocompwebs/scipion/wiki/images/00.ReconstructedVolume.png" alt="00.ReconstructedVolume.png" height="96" align="right">This tutorial uses different methods to obtain a initial 3D map. Methods covered are: RCT, Ransac, Eman.
+**Initial model estimation** <img src="https://github.com/biocompwebs/scipion/wiki/images/00.ReconstructedVolume.png" alt="00.ReconstructedVolume.png" height="96" align="right">This tutorial uses different methods to obtain an initial 3D map. Methods covered are RCT, Ransac, and Eman.
 <br> *Guide*: [scipion\_tutorial\_initialvolume.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_initialvolume.pdf)<br>
 
 ***
@@ -26,16 +26,16 @@ Table of Contents:
 ***
  
 ### Graphical interface manuals
-* [Scipion GUI](Scipion-GUIs): Get familiar with Scipion GUI. 
+* [Scipion GUI](Scipion-GUIs): Get familiar with the Scipion GUI. 
 * [ShowJ](ShowJ): is the default viewer for Scipion objects. It can display data in gallery and table modes and navigate through different blocks of data. Single images are opened using Image Window. 
-* [Particle Picker](Picker): The Xmipp Particles Picker allows the user to iterate over the micrographs to pick particles either manually or automatically, or visualize them. It is the default viewer for Scipion coordinates. 
+* [Particle Picker](Picker): The Xmipp Particle Picker allows the user to iterate over the micrographs to pick particles either manually or automatically, or visualize them. It is the default viewer for Scipion coordinates. 
 
 
-### Processing How To's
-* [Importing Data](ImportingData): Importing data is the first step for any Scipion project. Find how to import movies, micrographs, ctf and particles and which are the formats currently supported. 
+### Processing How-To's
+* [Importing Data](ImportingData): Importing data is the first step for any Scipion project. Find out how to import movies, micrographs, CTFs, and particles and which are the formats currently supported. 
 
-* [Creating subsets](CreateSubsets): Check how to create subsets from Micrographs, Particles, Volumes or from 2D/3D classfications. This tools are valid for results from any package. 
-* [How to create 2D mask](Create2DMask): Guide of how to create 2D masks, either interactive or through some protocols.
+* [Creating subsets](CreateSubsets): Find out how to create subsets from micrographs, particles, volumes or from 2D/3D classifications. This tool is valid for results from any package. 
+* [How to create 2D mask](Create2DMask): Guide to creating 2D masks, either interactively or through protocols.
 * [FAQ](FAQ): Frequently Asked Questions
 
 ### Presentations 
