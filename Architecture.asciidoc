@@ -31,8 +31,8 @@ processing, storing all parameters used and the workflow executed. In that
 way, it will be possible to repeat a previous processing project
 starting from the original input data. 
 . **High Throughput**: With the development of new devices, some steps are becoming more automated, such as data acquisition. Scipion should be able to execute workflows in an automated manner that will allow a better integration with acquisition systems. 
-. **Easy to use**: Changing to a new system always requires effort from users -- that's one reason they tend to stick with packages they already know. Scipion should not be more complex to use than existing software packages, but it should provide extra functionality. We use graphical interfaces in order to improve the user experience. 
-. **Extensible**: Scipion should also be a framework for developers where they can find tools that facilitate the integration of new protocols. In order to succeed, we must engage developers from other groups to collaborate with us. We have tried to ease the learning curve to add new protocols, even for people without a computer science background.
+. **Ease of use**: Changing to a new system always requires effort from users -- that's one reason they tend to stick with packages they already know. Scipion should not be more complex to use than existing software packages, but it should provide extra functionality. We use graphical interfaces in order to improve the user experience. 
+. **Extensibility**: Scipion should also be a framework for developers where they can find tools that facilitate the integration of new protocols. In order to succeed, we must engage developers from other groups to collaborate with us. We have tried to ease the learning curve to add new protocols, even for people without a computer science background.
 
 
 === Other features
