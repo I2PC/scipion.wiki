@@ -1,9 +1,9 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
-Scipion web requires to have Scipion desktop running in the server. For that you will need to https://github.com/biocompwebs/scipion/wiki/How-to-Install[install Scipion]. After this you should have python, Django and all the modules required to run Scipion web.
+Scipion web requires you to have Scipion desktop running in the server. For that you will need to https://github.com/biocompwebs/scipion/wiki/How-to-Install[install Scipion]. After this you should have Python, Django and all the modules required to run Scipion web.
 
-The simplest way to test your installation is to run scipion in webserver mode:
+The simplest way to test your installation is to run Scipion in webserver mode:
 
 ----
 ./scipion webserver
@@ -23,14 +23,14 @@ environment on your development machine. Actually it takes little work,
 and you will be doing the test in the same environment as production.
 
 
-To generate the database that django will use (used when uploading a file) run
+To generate the database that Django will use (used when uploading a file), run
 
 ----
 ./scipion webserver syncdb
 ----
 
 
-To list all available Django commands
+To list all available Django commands,
 ----
 ./scipion webserver help
 ----
