@@ -28,7 +28,7 @@ external programs to perform specific sub-tasks. By designing a new
 protocol, the developer clearly defines its inputs and outputs, implements
 the processing steps, and takes care of needed conversions.
 
-To know more details, read the page link:Creating-a-Protocol[Creating a Protocol]
+To learn more, read the page link:Creating-a-Protocol[Creating a Protocol]
 
 
 === Developing output Viewers
