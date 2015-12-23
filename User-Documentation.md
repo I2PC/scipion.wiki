@@ -27,15 +27,15 @@ Table of Contents:
  
 ### Graphical interface manuals
 * [Scipion GUI](Scipion-GUIs): Get familiar with the Scipion GUI. 
-* [ShowJ](ShowJ): is the default viewer for Scipion objects. It can display data in gallery and table modes and navigate through different blocks of data. Single images are opened using Image Window. 
+* [ShowJ](ShowJ): The default viewer for Scipion objects. It can display data in gallery and table modes and navigate through different blocks of data. Single images are opened using Image Window. 
 * [Particle Picker](Picker): The Xmipp Particle Picker allows the user to iterate over the micrographs to pick particles either manually or automatically, or visualize them. It is the default viewer for Scipion coordinates. 
 
 
-### Processing How-To's
+### Processing How To's
 * [Importing Data](ImportingData): Importing data is the first step for any Scipion project. Find out how to import movies, micrographs, CTFs, and particles and which are the formats currently supported. 
 
 * [Creating subsets](CreateSubsets): Find out how to create subsets from micrographs, particles, volumes or from 2D/3D classifications. This tool is valid for results from any package. 
-* [How to create 2D mask](Create2DMask): Guide to creating 2D masks, either interactively or through protocols.
+* [How to create 2D masks](Create2DMask): Guide to creating 2D masks, either interactively or through protocols.
 * [FAQ](FAQ): Frequently Asked Questions
 
 ### Presentations 
