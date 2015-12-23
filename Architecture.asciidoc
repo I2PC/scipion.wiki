@@ -43,14 +43,14 @@ We aim to:
 introduced. The framework should use existing formats and ensure
 that the input for each operation is in the proper format. The input
 should be converted if needed.
-* __be workflow based__: Each operation, or protocol, should have a set of
+* __use a clear workflow__: Each operation, or protocol, should have a set of
 well-defined inputs and outputs. This will allow the user to create a pipeline of
 logical operations following each other.
-* __share data and backup__: Multiple users should be able to work on the same
+* __share data and back up__: Multiple users should be able to work on the same
 project and share results with collaborators. The system should also
 provide capabilities to perform intelligent incremental backups, only
 writing the files that differ from the previous backed-up state.
-* __be maintainable__: The framework should be written in a modular way,
+* __make maintenance simple__: The framework should be written in a modular way,
 divided into functional components. Each component should have a clear
 definition of its function and the how will interact with other
 components. The design should allow the user replace some particular component
