@@ -80,7 +80,8 @@ development of the _Mapper_ layer to automatically store any type of object (der
 == Protocol and Execution Engine
 
 
-== EM Model (Data and Protocol)
+== EM Model 
+=== Data
 On top of this base, the objects related to EM were developed. Again, we
 have two main types of objects: Data and Protocols. Data objects are the
 inputs/outputs of the operations and they contain the underlying files and
@@ -96,6 +97,29 @@ process stops for any reason.
 
 The diagrams of Data and Protocols objects can be found
 link:Scipion-EM-Classes[here]
+
+=== Protocols
+
+=== Packages
+
+The object model makes it easy to integrate the wrappers
+for the existing software packages. A single folder
+(**`$SCIPION_HOME/pyworkflow/em/packages/`**) contains all the
+integrated packages. This folder contains submodules,
+one per package. For adding a new package, we need to create a folder
+with the following structure (not all files are mandatory):
+
+* ___ init ___.py: Python-required file for a submodule. In this file we
+should import the
+* bibtex.py: Defines the references to the package and protocols in a
+bibtex string.
+* constants.py: Defines constants needed for the protocols.
+* convert.py: Converts from Scipion objects to files valid
+to programs. Also converts from results to Scipion.
+* viewer.py: Creates tools to visualize results.
+* wizard.py: Creates the wizards used.
+* protocol__*.py: We recommend to prefix with __protocol__ all protocols
+implemented in the package.
 
 
 == Graphical User Interface
@@ -157,28 +181,6 @@ Scipion will have a user management system. Users will have permission
 to perform some operations on each project. It will also be possible to
 define groups of users, in which some properties and roles can be
 centralized.
-
-
-== EM packages
-
-The object model makes it easy to integrate the wrappers
-for the existing software packages. A single folder
-(**`$SCIPION_HOME/pyworkflow/em/packages/`**) contains all the
-integrated packages. This folder contains submodules,
-one per package. For adding a new package, we need to create a folder
-with the following structure (not all files are mandatory):
-
-* ___ init ___.py: Python-required file for a submodule. In this file we
-should import the
-* bibtex.py: Defines the references to the package and protocols in a
-bibtex string.
-* constants.py: Defines constants needed for the protocols.
-* convert.py: Converts from Scipion objects to files valid
-to programs. Also converts from results to Scipion.
-* viewer.py: Creates tools to visualize results.
-* wizard.py: Creates the wizards used.
-* protocol__*.py: We recommend to prefix with __protocol__ all protocols
-implemented in the package.
 
 [[mapper-layer]]
 Mapper layer
