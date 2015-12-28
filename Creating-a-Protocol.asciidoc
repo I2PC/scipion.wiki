@@ -3,9 +3,6 @@
 
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
-
-toc::[]
-
 In Scipion, we define _Protocol_ as a processing task that involves the
 execution of several steps. Each step can execute Python code or call
 external programs to perform specific sub-tasks. When designing a new
@@ -19,6 +16,8 @@ We are going to use a 2D classification protocol (maximum likelihood in
 Xmipp) as an example to illustrate the development of a new protocol.
 This small guide will cover the basics of creating a new protocol. In each
 section we will provide links to more detailed information when needed.
+
+toc::[]
 
 == Protocol Definition
 
@@ -49,25 +48,24 @@ place to make variable initialization or similar things.
 class XmippProtML2D(ProtClassify2D):
     """
     Perform (multi-reference) 2D-alignment using 
-    a maximum-likelihood ( *ML* ) target function.
-    
+    a maximum-likelihood ( *ML* ) target function.    
     """
     _label = 'ml2d'
     
     def __init__(self, **kwargs):
         pass
        
-    #--------------------------- DEFINE param functions --------------------------------------------   
+    #--------------- DEFINE param functions --------------- 
     
     def _defineParams(self, form):
         pass        
            
-    #--------------------------- INSERT steps functions --------------------------------------------  
+    #--------------- INSERT steps functions ----------------
     
     def _insertAllSteps(self):        
         pass        
        
-    #--------------------------- STEPS functions --------------------------------------------       
+    #--------------- STEPS functions -----------------------      
     
     def convertInputStep(self):
         pass
@@ -78,7 +76,7 @@ class XmippProtML2D(ProtClassify2D):
     def createOutputStep(self):
         pass
     
-    #--------------------------- INFO functions -------------------------------------------- 
+    #--------------- INFO functions -------------------------
     
     def _validate(self):
         return []
@@ -92,7 +90,7 @@ class XmippProtML2D(ProtClassify2D):
     def _methods(self):
         return []
     
-    #--------------------------- UTILS functions --------------------------------------------
+    #--------------- UTILS functions -------------------------
     
     ...
 ----
@@ -116,7 +114,7 @@ In the following sections we are going to more thoroughly explain each of these
 parts in order to develop a fully functional protocol.
 
 
-=== Defining input parameters
+=== Defining Input Parameters
 
 In the *`_defineParams(form)`* method, the protocol's form will be
 populated with the input parameters (which also will be rendered
@@ -187,7 +185,8 @@ the same row.
     def _defineParams(self, form):
         form.addSection(label='Params')
         group = form.addGroup('Input')
-        group.addParam('inputParticles', PointerParam, pointerClass='SetOfParticles',
+        group.addParam('inputParticles', PointerParam, 
+                       pointerClass='SetOfParticles',
                        label="Input particles", important=True,
                        help='Select the input images from the project.')        
         group.addParam('doGenerateReferences', BooleanParam, default=True,
@@ -195,10 +194,12 @@ the same row.
                       help='If you set to *No*, you should provide references images'
                            'If *Yes*, the default generation is done by averaging'
                            'subsets of the input images. (less bias introduced)')
-        group.addParam('numberOfReferences', IntParam, default=3, condition='doGenerateReferences',
+        group.addParam('numberOfReferences', IntParam, default=3, 
+                      condition='doGenerateReferences',
                       label='Number of references:',
                       help='Number of references to be generated.')
-        group.addParam('inputReferences', PointerParam, condition='not doGenerateReferences',
+        group.addParam('inputReferences', PointerParam, 
+                      condition='not doGenerateReferences',
                       label="Reference image(s)", 
                       pointerClass='SetOfParticles',
                       help='Image(s) that will serve as initial 2D references')
@@ -260,7 +261,8 @@ In our example protocol, the *`_insertAllSteps`* function looks like:
 [source,python]
 ----
     def _insertAllSteps(self):        
-        self._insertFunctionStep('convertInputStep', self.inputParticles.get().getObjId())
+        self._insertFunctionStep('convertInputStep', 
+                                 self.inputParticles.get().getObjId())
         program = self._getMLProgram()
         params = self._getMLParams()
         self._insertRunJobStep(program, params)
@@ -281,7 +283,7 @@ particular step can take advantage of a multiprocessor and use MPI or
 threads in a particular program command line.
 
 == Execution
-=== Converting inputs
+=== Converting Inputs
 
 It is common that one of the first steps in a protocol is
 **`convertInputStep`**, whose main task is to convert from input Scipion
@@ -297,10 +299,12 @@ also writes metadata for the references if needed.
 ----
     def convertInputStep(self, inputId):
         """ Write the input images as a Xmipp metadata file. """
-        writeSetOfParticles(self.inputParticles.get(), self._getFileName('input_particles'))
+        writeSetOfParticles(self.inputParticles.get(), 
+                            self._getFileName('input_particles'))
         # If input references, also convert to xmipp metadata
         if not self.doGenerateReferences:
-            writeSetOfParticles(self.inputReferences.get(), self._getFileName('input_references'))
+            writeSetOfParticles(self.inputReferences.get(), 
+                                self._getFileName('input_references'))
 ----
 
 The *`writeSetOfParticles`* function iterates over each individual image
@@ -311,8 +315,7 @@ function. Read more about iterating over a *`SetOfParticles`* and
 querying its attributes in link:DeveloperHowToSets[Developers - Using
 Sets].
 
-
-=== Executing programs
+=== Executing Programs
 
 The second step function in this example is a **`runJobStep`**. In this
 case the program is *xmipp_ml_align2d* (or mlf in the Fourier case). The
@@ -359,7 +362,7 @@ mpirun -np 2 -bynode `which xmipp_mpi_ml_align2d`
 -------------------------------------------------------------------------------------------------
 
 
-=== Creating outputs
+=== Creating Outputs
 
 At the end of a protocol execution, we want to register the results in
 the Scipion project. This is the function of the *`createOutputStep`*
@@ -390,14 +393,14 @@ reading the classes' information from the Xmipp metadata outputs (STAR
 files). More information about creating Scipion sets objects can be
 found in link:UsingSets[Developers - Using Sets].
 
-== Additional functions
+== Additional Functions
 
 There are some functions that not are strictly required when
 implementing a protocol. Nevertheless, they can provide useful
 information to the final user. All these functions will return a list of
 strings, which meaning is different in each case.
 
-=== Validate and warnings
+=== Validate and Warnings
 
 The *`_validate`* and *`_warnings`* methods will be called just before a
 protocol is executed. Both could return a list of string messages,
@@ -425,7 +428,7 @@ similar way.
 ---------------------------------------------------------------------------------
 
 
-=== Citations, summary and methods
+=== Citations, Summary and Methods
 
 The *`_citations`* function is the way to provide references to the
 methods used in the protocols. The returned list should contain the
@@ -485,7 +488,7 @@ execution. The text should be thorough enough to be used as a template for
 a _Materials and methods_ section of a paper.
 
 
-== Extra actions
+== Extra Actions
 
 These should be done while developing and testing your protocol, not at the very end of the process.
 
@@ -515,7 +518,7 @@ not, you can edit *menu.conf* file and add an entry for your protocol
 ---------------
 
 
-=== Implement a viewer
+=== Implement a Viewer
 
 The *`Viewer`* class is the base for implementing visualization of
 different kinds of objects. The same applies for visualizing protocols. The
@@ -539,7 +542,9 @@ Here is the test for this protocol:
 [source,python]
 ----
 class TestXmippML2D(TestXmippBase):
-    """This class check if the protocol to classify with ML2D in Xmipp works properly."""
+    """This class check if the protocol to classify with ML2D 
+       in Xmipp works properly.
+    """
     @classmethod
     def setUpClass(cls):
         setupTestProject(cls)
