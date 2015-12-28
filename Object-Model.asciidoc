@@ -1,3 +1,7 @@
-image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_object.svg[]
+The base Scipion Object Model is implemented in file: link:https://github.com/biocompwebs/scipion/blob/v1.0/pyworkflow/object.py[scipion/pyworkflow/object.py].
 
-image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_objectFull.svg[height="800", link="https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_objectFull.svg"]
+The following diagram was generated from that file. (pyreverse -o svg -p object ~/scipion/pyworkflow/object.py -k). It illustrate the base class _Object_ and derived classes.
+
+image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_object.svg[title="Diagram with base Scipion Object Model"]
+
+image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_objectFull.svg[height="800", link="https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_objectFull.svg", title="Diagram with base Scipion Object Model containing class methods. Click to see full image size."]
