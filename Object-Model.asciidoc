@@ -1,1 +1,3 @@
-image::images/classes_object.svg[]
+image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_object.svg[]
+
+image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_objectFull.svg[height="800", link="https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_objectFull.svg"]
