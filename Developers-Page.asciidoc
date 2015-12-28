@@ -10,7 +10,7 @@ On this page, you will find documentation about the Scipion architecture and how
 ==== General Information
 * link:Architecture[Architecture]. Take a look at the "big picture" of the Scipion architecture.
 * link:Scipion-EM-Classes[Scipion EM Classes] Diagram containing EM Classes and its relations.
-* link:Release-Notes[Release notes] What has been done in each release.
+* link:Release-Notes[Release Notes] What has been done in each release.
 
 ==== Extending Scipion
 * Adding a Package
@@ -24,4 +24,5 @@ On this page, you will find documentation about the Scipion architecture and how
 * Setup your Development Environment, we prefer link:Eclipse-IDE[Eclipse] or link:PyCharm-IDE[PyCharm]
 
 ==== Advanced Development Topics
-* link:Advanced-Development-Topics[Advanced]
+The following link contains link:Advanced-Development-Topics[Advanced Development Topics]. The information provided is intended for developers working in our lab and developing the core of
+Scipion. Anyway, some general information is also found such as Profiling and Debugging.
