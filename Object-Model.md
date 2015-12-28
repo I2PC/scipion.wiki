@@ -1,1 +1,1 @@
-image::images/classes_object.svg["Scipion Object Model"]
+image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_object.svg[]
