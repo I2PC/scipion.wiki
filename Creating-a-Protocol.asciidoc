@@ -326,7 +326,8 @@ command line argument for calling the program is prepared in the
 ----
     def _getMLParams(self):
         """ Mainly prepare the command line for call ml(f)2d program"""
-        params = ' -i %s --oroot %s' % (self._getFileName('input_particles'), self._getOroot())
+        params = ' -i %s --oroot %s' % (self._getFileName('input_particles'), 
+                                        self._getOroot())
         if self.doGenerateReferences:
             params += ' --nref %d' % self.numberOfReferences.get()
             self.inputReferences.set(None)
@@ -375,16 +376,17 @@ output objects and the input.
 In our case, the result of the protocol is a **`SetOfClasses2D`**, which
 is created by the following code:
 
---------------------------------------------------------------------------------
-    def createOutputStep(self):
-        imgSet = self.inputParticles.get()
-        classes2DSet = self._createSetOfClasses2D(imgSet)
-        readSetOfClasses2D(classes2DSet, self._getFileName('output_classes'))
-        self._defineOutputs(outputClasses=classes2DSet)
-        self._defineSourceRelation(imgSet, classes2DSet)
-        if not self.doGenerateReferences:
-            self._defineSourceRelation(self.inputReferences.get(), classes2DSet)
---------------------------------------------------------------------------------
+[source,python]
+----
+def createOutputStep(self):
+    imgSet = self.inputParticles.get()
+    classes2DSet = self._createSetOfClasses2D(imgSet)
+    readSetOfClasses2D(classes2DSet, self._getFileName('output_classes'))
+    self._defineOutputs(outputClasses=classes2DSet)
+    self._defineSourceRelation(imgSet, classes2DSet)
+    if not self.doGenerateReferences:
+        self._defineSourceRelation(self.inputReferences.get(), classes2DSet)
+----
 
 Here the job is done by the functions *`_createSetOfClasses2D`* and
 **`readSetOfClasses2D`**. The first one creates an empty set of
@@ -417,15 +419,16 @@ the input particles have a CTF estimation if using maximum likelihood
 in Fourier space. The *`_warnings`* method can be implemented in a
 similar way.
 
----------------------------------------------------------------------------------
-    def _validate(self):
-        errors = []
-        if self.doMlf:
-            if not self.inputParticles.get().hasCTF():
-                errors.append('Input particles does not have CTF information.\n'
-                              'This is required when using ML in fourier space.')
-        return errors
----------------------------------------------------------------------------------
+[source,python]
+----
+def _validate(self):
+    errors = []
+    if self.doMlf:
+        if not self.inputParticles.get().hasCTF():
+            errors.append('Input particles does not have CTF information.\n'
+                          'This is required when using ML in fourier space.')
+    return errors
+----
 
 
 === Citations, Summary and Methods
@@ -443,21 +446,22 @@ citation will be displayed in the GUI as links to each publication. They
 can be shown using the image:https://github.com/biocompwebs/scipion/wiki/images/guis/cite_icon.png[] from the protocol header in the form GUI or in the project windows in the _Methods_ tab of
 the selected protocol.
 
-----------------------------------------
-    def _citations(self):
-        cites = ['Scheres2005a']
+[source,python]
+----
+def _citations(self):
+    cites = ['Scheres2005a']
+    
+    if self.doMlf:
+        cites.append('Scheres2007b')
         
-        if self.doMlf:
-            cites.append('Scheres2007b')
-            
-        elif self.doFast:
-            cites.append('Scheres2005b')
-            
-        if self.doNorm:
-            cites.append('Scheres2009b')
-            
-        return cites
-----------------------------------------
+    elif self.doFast:
+        cites.append('Scheres2005b')
+        
+    if self.doNorm:
+        cites.append('Scheres2009b')
+        
+    return cites
+----
 
 The *`_summary`* function should provide a quick overview of a particular
 protocol execution. It should check whether the protocol has not
@@ -465,22 +469,25 @@ finished its execution yet or, when finished, it has to provide some
 brief information about the steps performed, outputs, quality, or any
 other relevant information.
 
---------------------------------------------------------------------------------------------
-    def _summary(self):
-        summary = []
-        summary.append('Number of input images: *%d*' % self.inputParticles.get().getSize())
-        summary.append('Classified into *%d* classes' % self.numberOfReferences.get())
-        
-        if self.doMlf:
-            summary.append('- Used a ML in _Fourier-space_')
-        elif self.doFast:
-            summary.append('- Used _fast_, reduced search-space approach')
+[source,python]
+----
+def _summary(self):
+    summary = []
+    nParticles = self.inputParticles.get().getSize()
+    nReferences = self.numberOfReferences.get()
+    summary.append('Number of input images: *%d*' % nParticles)
+    summary.append('Classified into *%d* classes' % nReferences)
+    
+    if self.doMlf:
+        summary.append('- Used a ML in _Fourier-space_')
+    elif self.doFast:
+        summary.append('- Used _fast_, reduced search-space approach')
 
-        if self.doNorm:
-            summary.append('- Refined _normalization_ for each experimental image')
-            
-        return summary
---------------------------------------------------------------------------------------------
+    if self.doNorm:
+        summary.append('- Refined _normalization_ for each experimental image')
+        
+    return summary
+----
 
 The *`_methods`* function should be implemented in a way similar to
 *`_summary`* but should provide more descriptive information about the
