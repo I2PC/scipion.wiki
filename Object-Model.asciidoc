@@ -1,1 +1,1 @@
-image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_object.svg[]
+image::images/classes_object.svg[]
