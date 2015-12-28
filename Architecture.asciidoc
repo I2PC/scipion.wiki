@@ -65,6 +65,38 @@ separately.
 
 image:images/scipion-architecture.png["Scipion architecture components", height=400]
 
+== Object Model and Mapper Layer
+All the Scipion framework is based on a basic object model
+that wraps Python types. This model is defined in **`$SCIPION_HOME/pyworkflow/object.py`**.
+_Object_ is the base class of all objects used in the model. The are two main types of
+objects: _Scalars_ and _Compounds_. The first type is for those objects that
+hold a single value (such as _String_, _Integer_, _Float_, _Boolean_, and so on). 
+The compound objects are those that contain other objects. This base is used to model
+the objects in the EM Domain. Read more more details about the link:Object-Model[Object Model].
+
+We have used this basic model wrapping basic Python types to facilitate the
+development of the _Mapper_ layer to automatically store any type of object (derived from Object).
+
+== Protocol and Execution Engine
+
+
+== EM Model (Data and Protocol)
+On top of this base, the objects related to EM were developed. Again, we
+have two main types of objects: Data and Protocols. Data objects are the
+inputs/outputs of the operations and they contain the underlying files and
+formats used by each EM package. Examples of Data objects are: Image,
+Micrograph, Volume, CTF, SetOfImages, SetOfMicrographs..etc. Protocols
+are the wrappers to the logical operations (such as: Filtering,
+Alignment, Classification, Refinement...etc) which usually involve the
+call to one or several command line programs. Protocols are in charge of
+making the needed conversions and preparing files for calling the
+programs. A protocol execution can be structured in different steps,
+which are more atomic operations that can be resumed if the whole
+process stops for any reason.
+
+The diagrams of Data and Protocols objects can be found
+link:Scipion-EM-Classes[here]
+
 
 == Graphical User Interface
 
@@ -125,36 +157,6 @@ Scipion will have a user management system. Users will have permission
 to perform some operations on each project. It will also be possible to
 define groups of users, in which some properties and roles can be
 centralized.
-
-
-== Object model
-
-In order to model the EM domain (i.e. data entities and relations
-involved) we have created a basic object model. (base classes are
-defined in **`$SCIPION_HOME/pyworkflow/object.py`**). _Object_ is the
-base class of all objects used in the model. The are two main types of
-objects: Scalars and Compounds. The first type is for those objects that
-hold a single value (such as String, Integer, Float, Boolean, and so on). The
-compound objects are those that contain other objects. This basic model
-provides a layer to wrap the basic Python types and also facilitate the
-development of the _Mapper_ layer to automatically store any type of
-object (derived from Object).
-
-On top of this base, the objects related to EM were developed. Again, we
-have two main types of objects: Data and Protocols. Data objects are the
-inputs/outputs of the operations and they contain the underlying files and
-formats used by each EM package. Examples of Data objects are: Image,
-Micrograph, Volume, CTF, SetOfImages, SetOfMicrographs..etc. Protocols
-are the wrappers to the logical operations (such as: Filtering,
-Alignment, Classification, Refinement...etc) which usually involve the
-call to one or several command line programs. Protocols are in charge of
-making the needed conversions and preparing files for calling the
-programs. A protocol execution can be structured in different steps,
-which are more atomic operations that can be resumed if the whole
-process stops for any reason.
-
-The diagrams of Data and Protocols objects can be found
-link:Scipion-EM-Classes[here]
 
 
 == EM packages
