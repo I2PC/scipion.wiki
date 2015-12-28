@@ -1,1 +1,1 @@
-image:images/classes_object.svg[]
+image::images/classes_object.svg["Scipion Object Model"]
