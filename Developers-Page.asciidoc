@@ -5,67 +5,23 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 Welcome to the **Scipion Developers Page**!
 
-On this page, you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality.
+On this page, you will find documentation about the Scipion architecture and how you can easily extend Scipion with new functionality. If you are completely new to the Scipion framework, we recommend that you start with our link:Introduction-to-Scipion-Developers[Introduction to Scipion Developers]
 
-If you are completely new to the Scipion framework, we recommend that you start with our link:Introduction-to-Scipion-Developers[Introduction to Scipion Developers]
+==== General Information
+* link:Architecture[Architecture]. Take a look at the "big picture" of the Scipion architecture.
+* link:Scipion-EM-Classes[Scipion EM Classes] Diagram containing EM Classes and its relations.
+* link:Release-Notes[Release notes] What has been done in each release.
 
-toc::[]
+==== Extending Scipion
+* Adding a Package
+* link:Creating-a-Protocol[Creating a Protocol] Find out how to add a new Protocol to Scipion.
+* Developing output Viewers
+* Integrating parameter Wizards
+* Writing Tests, Tests, and more Tests
 
-== General Information
-=== link:Architecture[Architecture]. The "big picture" of the Scipion architecture: the building blocks and their interactions.
-=== link:Scipion-EM-Classes[Scipion EM Classes] 
-=== link:Release-Notes[Release notes]
-What has been done in each release.
+==== Development Tools
+* link:HowToGit[Using Git] Find the most used commands and practices using *git* in Scipion.
+* Setup your Development Environment, we prefer link:Eclipse-IDE[Eclipse] or link:PyCharm-IDE[PyCharm]
 
-== Extending Scipion
-
-=== Adding a Package
-
-=== Creating a Protocol
-In Scipion a _Protocol_ is defined as a processing task that involves the
-execution of several steps. Each step can execute Python code or call
-external programs to perform specific sub-tasks. By designing a new
-protocol, the developer clearly defines its inputs and outputs, implements
-the processing steps, and takes care of needed conversions.
-
-To learn more, read the page link:Creating-a-Protocol[Creating a Protocol]
-
-
-=== Developing output Viewers
-
-=== Integrating parameter Wizards
-
-=== Writing Tests, Tests, and more Tests
-
-== Advanced Topics
-
-=== Installation system
-
-* link:Installation-Script[Installation system for developers]
-
-=== Desktop development
-Most of the Scipion graphic user interfaces (GUIs) to visualize EM objects (particles, coordinates, volumes, etc) have been developed in Java, extending Xmipp ShowJ and Particle Picker. Implementation details are available link:Scipion-Java[here].
-
-=== Web development
-
-* link:Web-developers-page[Web developments and tools]....
-* Conventions: Description of the conventions followed in Scipion.
-
-=== Scipion from the command line
-
-There are many things you can do with Scipion using just the command line, like running tests, starting the webserver, or opening a ShowJ viewer. Read this link:Scipion-commands[page] to learn how.
-
-== Development Tools
-
-=== Using Git 
-* link:HowToGit[How to use git]: find the most used commands and
-practice using *git* in Scipion.
-
-=== Setting up Development Environment
-* link:Eclipse-IDE[Eclipse IDE]
-* link PyCharm-IDE[PyCharm IDE] create a new page about how to setup PyCharm
-
-=== Profiling and Debugging
-* Check what can be reused from here: http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/DebuggingProfiling, check with Juan if he has some NOTES about profiling
-* Debugging in Python: with PyCharm and WinPdb
-
+==== Advanced Development Topics
+* link:Advanced-Development-Topics[Advanced]
