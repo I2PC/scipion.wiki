@@ -1,5 +1,5 @@
 * link:Home[Home]
-** link:Getting-Started[Getting Started]
+** link:Getting-Started[Introductory Video]
 ** link:How-to-Install[How to Install]
 ** link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols]
 * link:User-Documentation[Users]
@@ -8,4 +8,5 @@
 ** link:User-Documentation#processing-how-tos[Processing How-To's]
 ** link:User-Documentation#presentations[Presentations]
 * link:Developers-Page[Developers]
+* link:http://scipion.cnb.csic.es/m/services/[Web Tools]
 * link:News-and-events[News and events]
