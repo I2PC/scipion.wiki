@@ -10,5 +10,28 @@ Taipei, Taiwan
 
 = Past
 == 2015
+* _Sept 3_ Practical Scipion workshop (one-day) at CNB-CSIC (National Center for Biotechnology) +
+Madrid, Spain
+
+* _June 29 - July 3_ http://i2pc.cnb.csic.es/hands-on-course-june-2015.html[IP2C hands on course on image processing applied to the structural characterization of biological macromolecules] +
+Madrid, Spain
+
+* _June 19_ Scipion installation at VIB (Vlaams Instituut voor Biotechnologie) and a one-day hands-on workshop +
+Ghent, Belgium
+
+* _May 31 - June 5_ http://www.ceitec.eu/summer-school-a-practical-course-in-three-dimensional-electron-microscopy/t2131[SUMMER SCHOOL - A Practical Course in Three-Dimensional Electron Microscopy] +
+Used Cryo-EM packages: Spider, Bsoft, Xmipp3 and Scipion framework. +
+Brno, Czech Republic
+
+* _May 19_ Practical Scipion workshop (one-day) at IGBMC (Institut Génétique Biologie Moléculaire Cellulaire) +
+Strasbourg, France 
+
+* _April 27_. Scipion presentation and one-day workshop at the Laboratory of Molecular Biology (LMB-MRC) +
+Cambridge, UK 
+
+
+
+
+
 
 == 2014
