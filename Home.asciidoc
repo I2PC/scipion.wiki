@@ -15,7 +15,7 @@ later on.
 * Follow this step-by-step guide about link:How-to-Install[How to Install Scipion].
 * Complete the link:tutorials/scipion_tutorial_betagal_20150520.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
 * Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols] (more than 100).
-* If you want to contribute:
+* Everyone is welcome to contribute:
 ** link:https://github.com/biocompwebs/scipion/issues/new[Open a New Issue] to report a bug or suggest a new feature.
 ** link:Developers-Page[Extend Scipion] with new protocols or packages.
 ** Report us mistakes in the documentation or generate new content (require GitHub account)
