@@ -7,16 +7,16 @@ several software packages and presents a unified interface for both
 biologists and developers. Scipion allows you to execute workflows
 combining different software tools, while taking care of formats and
 conversions. Additionally, all steps are tracked and can be reproduced
-later on. Read the full link:Project-Definition[project definition].
+later on.
 
-== General Information
+==== Getting Started
 
-* link:Getting-Started[Getting Started]: A quick introduction to Scipion and a guide to other topics. 
-* link:How-to-Install[How to install Scipion]: Step-by-step guide to a
-full installation.
-* Integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols]: Check the current list of packages integrated and the protocols from each of them.
+* See this ~5 minutes link:Getting-Started[Introductory Video] that shows an overview of Scipion.
+* Follow this step-by-step guide about link:How-to-Install[How to Install Scipion].
+* Complete the link:tutorials/scipion_tutorial_betagal_20150520.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
+* Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols].
 
-== Documentation
+==== More Documentation
 
 * link:User-Documentation[Users Page]: introductory resources that assume
 a basic knowledge of electron microscopy. Current tutorials include:
@@ -27,9 +27,3 @@ estimation with several methods: RCT, Ransac, Eman
 tools provided by the Scipion framework. This section can be useful even
 for a non-programmer experimentalist.
 
-== Web Tools
-
-* http://scipion.cnb.csic.es/m/services/[Scipion Web Tools] refers to a
-subset of workflows implemented in Scipion and accessed through a
-webpage. These tools provide a good way to try the different processing
-workflows without any local installation.
