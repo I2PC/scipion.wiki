@@ -30,8 +30,11 @@ Strasbourg, France
 Cambridge, UK 
 
 
-
-
-
-
 == 2014
+* _Feb_ http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/MadridJan2014[Electron Microscopy and X-ray Tomography workshops] +
+Madrid, Spain
+* _Sept_ Scipion presentation at NRAMM at San Diego, USA
+* _Aug_ New York, USA: 
+** Scipion instalation and processing at Joachim Frank lab.
+** Presentation of Scipion at the "Fifth Annual Minisymposium on Computational Methods for 3D Microscopy Reconstruction".
+** Scipion presentation at New York Structural Biology Center
