@@ -200,39 +200,3 @@ git pull
 
 It should add the latest changes, without installing everything that
 is already in place (like the external libraries and Python modules).
-
-
-== Developers
-This section contains advance installation topics that can be useful
-for developers. 
-
-=== Repository at GitHub
-For developers, use this `git clone` command instead:
-
-------------------------------------------------
-git clone git@github.com:biocompwebs/scipion.git
-------------------------------------------------
-
-The Scipion repository was moved from SourceForge to
-GitHub (May-2015). If you had a `git clone` with the previous Sourceforge address, please update the repository with the following command:
---------------------------------------------------------------------
-git remote set-url origin https://github.com/biocompwebs/scipion.git
---------------------------------------------------------------------
-
-=== Modifying installation script
-Scipion installs several external libraries (like Python, ...) and Python
-modules from scratch, mainly using the scripts `install.py` and `script.py`. The latter
-contains a list of external libraries, versions, and Python modules to be installed
-and their dependencies. To add new libraries or change to new versions, check how to
-link:Installation-Script[change the installation script].
-
-=== Generating Binaries
-
-We generate a binary version of Scipion that can be moved
-as a whole and work in basically any machine without recompiling. For 
-that purpose, we use the `--binary` flag when installing from a fresh download
-and compile in an old Linux for libc compatibility. More details here about link:Generating-Binaries[how to generate binaries].
-
-=== Installing on Mac
-
-The following page contains our notes on the (not yet available) link:Installing-on-Mac[installation on Macs].
