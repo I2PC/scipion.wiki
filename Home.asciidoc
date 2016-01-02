@@ -15,15 +15,12 @@ later on.
 * Follow this step-by-step guide about link:How-to-Install[How to Install Scipion].
 * Complete the link:tutorials/scipion_tutorial_betagal_20150520.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
 * Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols].
+* If you want to contribute:
+** link:https://github.com/biocompwebs/scipion/issues/new[Open a New Issue] to report a bug or suggest a new feature.
+** link:Developers-Page[Extend Scipion] with new protocols or packages.
+** Report us mistakes in the documentation or generate new content (require GitHub account)
 
 ==== More Documentation
 
-* link:User-Documentation[Users Page]: introductory resources that assume
-a basic knowledge of electron microscopy. Current tutorials include:
-(1) Introduction to SPA in Scipion using BPV data, (2) Initial volume
-estimation with several methods: RCT, Ransac, Eman
-
-* link:Developers-Page[Developers Page]: Has information about software
-tools provided by the Scipion framework. This section can be useful even
-for a non-programmer experimentalist.
+* The documentation is divided into two main categories: link:User-Documentation[Users] and link:Developers-Page[Developers].
 
