@@ -28,12 +28,18 @@ git config --global user.email "your@email.domain"
 
 == Setup some aliases
 
--------------------------------------
+----
 git config --global alias.co checkout
 git config --global alias.br branch
 git config --global alias.ci commit
 git config --global alias.st status
--------------------------------------
+----
+
+Some others handful aliases for using the *git-flow* methodology.
+----
+# To create a new feature branch and publish to origin
+git config --global alias.new-feature '!git checkout -b $1 master && git push -u origin $1 #'
+----
 
 = Branches
 
