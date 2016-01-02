@@ -8,8 +8,44 @@ This page will explain the Scipion installation system
 
 toc::[]
 
+== Developers
+This section contains advance installation topics that can be useful
+for developers. 
+
+=== Repository at GitHub
+For developers, use this `git clone` command instead:
+
+------------------------------------------------
+git clone git@github.com:biocompwebs/scipion.git
+------------------------------------------------
+
+The Scipion repository was moved from SourceForge to
+GitHub (May-2015). If you had a `git clone` with the previous Sourceforge address, please update the repository with the following command:
+--------------------------------------------------------------------
+git remote set-url origin https://github.com/biocompwebs/scipion.git
+--------------------------------------------------------------------
+
+=== Modifying installation script
+Scipion installs several external libraries (like Python, ...) and Python
+modules from scratch, mainly using the scripts `install.py` and `script.py`. The latter
+contains a list of external libraries, versions, and Python modules to be installed
+and their dependencies. To add new libraries or change to new versions, check how to
+link:Installation-Script[change the installation script].
+
+=== Generating Binaries
+
+We generate a binary version of Scipion that can be moved
+as a whole and work in basically any machine without recompiling. For 
+that purpose, we use the `--binary` flag when installing from a fresh download
+and compile in an old Linux for libc compatibility. More details here about link:Generating-Binaries[how to generate binaries].
+
+=== Installing on Mac
+
+The following page contains our notes on the (not yet available) link:Installing-on-Mac[installation on Macs].
+
+== Installation Script Details
 [[Overview]]
-= Overview
+=== Overview
 
 * `install.py script`. Responsible for downloading,
 unpacking, and installing SCons under the software/install folder. It also
@@ -20,7 +56,7 @@ and to simplify the user's experience by giving him only one file to look
 in for searching Scipion actions.
 
 [[scenarios]]
-= Scenarios
+=== Scenarios
 
 Let's think of the typical installation scenarios as exercises:
 
@@ -37,7 +73,7 @@ opportunity to test it with Scipion and compare the results with the
 other EM Packages in the market. How can you add it?
 
 [[solutions]]
-= Solutions
+=== Solutions
 
 In most cases, it will be enough to take a look at the definitions of
 packages currently in use, in the file `install/script.py`. The script
@@ -47,7 +83,7 @@ package)
 If you need to add (or modify) low-level features, `install/funcs.py` is
 your file.
 
-== Solution to exercise 1
+==== Solution to exercise 1
 
 In Exercise 1, the solution would be very simple. Let's say you're trying to
 add the python module paramiko. With every library, every module, and
@@ -131,7 +167,7 @@ AddModule(
     default=False)
 ------------------------------
 
-== Solution to exercise 2
+==== Solution to exercise 2
 
 Exercise 2 is also simple and is an example of how can we compile a
 new external library. In this case, developer will only need to add a
@@ -187,7 +223,7 @@ CFLAGS=-DSQLITE_ENABLE_UPDATE_DELETE_LIMIT=1'" and finally executed
 'make install' on that folder. The resulting log will be stored at
 software/log/sqlite_configure.log and software/log/sqlite_make.log
 
-== Solution to exercise 3
+==== Solution to exercise 3
 
 The exercise 3 aims at building a new EM Package called 'TRFEMP'. In
 this case we will use the *`AddPackage()`* pseudo-builder. This one has the
@@ -242,7 +278,7 @@ If the TRFEMP package is not installed, executing
 etc.
 
 [[xmipp]]
-= Xmipp
+==== Xmipp
 
 Xmipp is installed by default with a similar philosophy: `scipion` uses
 `install/script.py` to call `install/scons.py`.
