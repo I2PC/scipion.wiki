@@ -1,7 +1,7 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
-== Install Scipion in 3 Easy Steps
+== Install Scipion in Three Easy Steps
 
 === Step1: Download Scipion 
 You can install Scipion anywhere, as long as you have write permissions.
