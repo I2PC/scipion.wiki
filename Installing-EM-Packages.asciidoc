@@ -5,14 +5,13 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 toc::[]
 
-[[packages-installation]]
 == Packages installation
 
 To install automatically the packages used by scipion, run
 `scipion install PACKAGENAME`, where `PACKAGENAME` can be any of the
 items that `scipion install --help` lists as "Available packages":
 
---------------------------------------------------------------------------
+----
 ./scipion install --help
 usage: ./scipion install [<target>] [--no-scipy] [--no-opencv] [--show]
 
@@ -33,7 +32,7 @@ Available packages (*: seems already installed)
   spider
   motioncorr
   simple
---------------------------------------------------------------------------
+----
 
 Below you can find additional information on each package specifics. For
 example, how to solve a compilation issue.
@@ -70,3 +69,24 @@ Supported versions: *2.11* (Jun 2015), *2.12* (Oct 2015)
 
 .Details:
 * Check that a link was properly created in `software/em/eman2.11` and/or `software/em/eman2.12`
+
+== Linking to existing package installations
+
+If you want to use existing installations of your packages instead of
+having Scipion install them for you, just go to the `software/em`
+directory and create a symbolic link with the exact name of the package
+as Scipion expects it.
+
+For example:
+
+----
+.../scipion/software/em$ ls -l
+total 0
+lrwxrwxrwx 1 scipion scipion 48 Mar 25 15:58 bsoft -> /home/scipion/buildbot/scipion_packages/em/bsoft
+lrwxrwxrwx 1 scipion scipion 50 Mar 25 15:58 ctffind -> /home/scipion/buildbot/scipion_packages/em/ctffind
+lrwxrwxrwx 1 scipion scipion 47 Mar 25 15:58 eman -> /home/scipion/buildbot/scipion_packages/em/eman
+lrwxrwxrwx 1 scipion scipion 51 Mar 25 15:58 frealign -> /home/scipion/buildbot/scipion_packages/em/frealign
+lrwxrwxrwx 1 scipion scipion 49 Mar 25 15:58 relion -> /home/scipion/buildbot/scipion_packages/em/relion
+lrwxrwxrwx 1 scipion scipion 49 Mar 25 15:58 spider -> /home/scipion/buildbot/scipion_packages/em/spider
+lrwxrwxrwx 1 scipion scipion 48 Mar 25 15:58 xmipp -> /home/scipion/buildbot/scipion_packages/em/xmipp
+----
