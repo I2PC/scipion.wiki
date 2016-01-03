@@ -34,7 +34,7 @@ Git will create a `scipion` directory under your current path;
 you do not need to create it manually.
 
 
-=== Step2: Configuration
+=== Step2: Configure
 
 ----------------
 cd scipion
@@ -54,7 +54,7 @@ some properties of the execution machine. This configuration file is particularl
 clusters that use a Queue System. If you are installing Scipion on a cluster, you probably will want 
 to check link:Host-Configuration[how to configure an execution host].
 
-=== Step3: Installation
+=== Step3: Install
 
 To install Scipion from source, some development libraries are required.
 You can install it by (example in a Debian/Ubuntu distribution):
