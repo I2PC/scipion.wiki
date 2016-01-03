@@ -1,12 +1,7 @@
-:toc:
-:toc-placement!: 
-
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
-toc::[]
-
-
+== Install Scipion in 3 Easy Steps
 
 === Step1: Download Scipion 
 You can install Scipion anywhere, as long as you have write permissions.
@@ -64,9 +59,8 @@ to check link:Host-Configuration[how to configure an execution host].
 To install Scipion from source, some development libraries are required.
 You can install it by (example in a Debian/Ubuntu distribution):
 
-----
-sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev
-----
+`sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
+
 
 To compile and install Scipion, just run:
 
