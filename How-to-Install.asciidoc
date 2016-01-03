@@ -7,10 +7,6 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 toc::[]
 
 
-The easiest install location is your home directory. If you want to
-share Scipion among different users on the same machine, it might be
-more useful to install Scipion in `/usr/local`, or an equivalent
-path.
 
 === Step1: Download Scipion 
 You can install Scipion anywhere, as long as you have write permissions.
@@ -51,34 +47,26 @@ cd scipion
 ----------------
 
 This command will generate the configuration files (if not present)
-and will try to automatically find configuration paths. If everything
-is OK (all green in the output) you can proceed to next step. If there
+and will try to automatically find configuration paths. 
+
+If everything is OK (all green in the output) you can proceed to next step. If there
 is a problem (red output), you will need to edit `config/scipion.conf`
 file in your preferred text editor and run `./scipion config` again.
 Read more about link:Scipion-Configuration[editing the configuration file].
 
-
-
-=== Step3: Configuring Execution Host (mainly for clusters)
-
-In Scipion the configuration file `scipion/config/hosts.conf` contains
+The file `config/hosts.conf` contains
 some properties of the execution machine. This configuration file is particularly important for
-clusters that use a Queue System. In this scenario, it is common for
-users to need to write a submission script to launch jobs to the cluster. In
-Scipion the submission scripts are generated from a template (that is,
-set up once by the system administrator) and the users no longer need to
-generate them.
+clusters that use a Queue System. If you are installing Scipion on a cluster, you probably will want 
+to check link:Host-Configuration[how to configure an execution host].
 
-This step can be skipped if Scipion is not being installed on a cluster.
-For more details about the `config/hosts.conf` see
-link:Host-Configuration[how to configure an execution host].
+=== Step3: Installation
 
-=== Step4: Installation
+To install Scipion from source, some development libraries are required.
+You can install it by (example in a Debian/Ubuntu distribution):
 
-_The installer should expect to find some packages already installed in their
-system (names correspond to Debian/Ubuntu distributions):_
-
-`gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
+----
+sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev
+----
 
 To compile and install Scipion, just run:
 
@@ -87,25 +75,16 @@ To compile and install Scipion, just run:
 ----------------------
 
 `-j 5` tells the Scipion installer to use 5 processors (cores) for
-compilation. If your machine has more than 4 processors, you can
-increase this value.
+compilation. You should adjust this value according to your system.
 
-By default, Scipion installs *opencv* and **scipy**. It is not a strong
-requirement, so you can skip the installation of opencv and scipy by
-using the `--no-opencv` and `--no-scipy` options. See
-ScipionBuildTimesDistribution for more details on how long each step of
-the installation takes.
+By default, Scipion installs *opencv* and **scipy**, which are big libraries
+and are only used by few programs. It is possible skip the installation of opencv and scipy by
+using the `--no-opencv` and `--no-scipy` options. See ScipionBuildTimesDistribution for more details on how long each step of the installation takes.
 
-=== Step5 (optional): run tests
-
-We recommend to run at least the _Small_ and _Medium_ tests mentioned in
-link:Running-Tests[running tests page].
-
-
-== Using Other EM Packages
+==== Installing other EM Packages
 
 Scipion can use the following EM software packages: Xmipp3, Relion,
-Spider, Eman2.1, Frealign, Ctffind, Resmap, unblur and summovie, among
+Spider, Eman2.1, frealign, ctffind, Resmap, unblur and summovie, among
 others. You can see the up-to-date list of available packages with this
 command:
 
@@ -113,26 +92,13 @@ command:
 ./scipion install --help
 ------------------------
 
-_(the (*) after a package name means that the package is already
-installed)_
-
-To install one of the packages from the list, run the install command
-with the name of the package. For example, you can install Ctffind
-with...
+To install one of the packages from the list (by default, all packages are installed in `software/em`), run the install command with the name of the package. For example:
 
 -------------------------
 ./scipion install ctffind
 -------------------------
 
-As you can see, the name must be in lower case (as it appears in the list
-of available packages).
-
-By default, all packages are installed in the `scipion/software/em`
-directory. You can change this in the configuration files, globally
-(`config/scipion.conf`) or locally (`~/.config/scipion/scipion.conf`).
-
-You can also install multiple packages with a single install command,
-for example:
+You can also install multiple packages with a single install command:
 
 -------------------------------------------------------------------
 ./scipion install bsoft ctffind ctffind4 eman2.12 frealign
@@ -140,40 +106,14 @@ or
 ./scipion install -j 5 relion1.4 relion1.4-float resmap spider 
 -------------------------------------------------------------------
 
-Note that some packages may have extra requirements (for more
-information about external packages, please check
-link:Installing-EM-Packages[how to install EM packages]). To be on the safe
-side, you can install the dependencies of all the extra packages:
+*Note*: some EM packages may have extra requirements that needs to 
+be installed or that you can use existing EM packages installations.
+For more information please check link:Installing-EM-Packages[how to install EM packages]. 
 
-`csh`
-
-
-=== Linking to existing packages
-
-If you want to use existing installations of your packages instead of
-having Scipion install them for you, just go to the `software/em`
-directory and create a symbolic link with the exact name of the package
-as Scipion expects it.
-
-For example:
-
-------------------------------------------------------------------------------------------------------------
-.../scipion/software/em$ ls -l
-total 0
-lrwxrwxrwx 1 scipion scipion 48 Mar 25 15:58 bsoft -> /home/scipion/buildbot/scipion_packages/em/bsoft
-lrwxrwxrwx 1 scipion scipion 50 Mar 25 15:58 ctffind -> /home/scipion/buildbot/scipion_packages/em/ctffind
-lrwxrwxrwx 1 scipion scipion 47 Mar 25 15:58 eman -> /home/scipion/buildbot/scipion_packages/em/eman
-lrwxrwxrwx 1 scipion scipion 51 Mar 25 15:58 frealign -> /home/scipion/buildbot/scipion_packages/em/frealign
-lrwxrwxrwx 1 scipion scipion 49 Mar 25 15:58 relion -> /home/scipion/buildbot/scipion_packages/em/relion
-lrwxrwxrwx 1 scipion scipion 49 Mar 25 15:58 spider -> /home/scipion/buildbot/scipion_packages/em/spider
-lrwxrwxrwx 1 scipion scipion 48 Mar 25 15:58 xmipp -> /home/scipion/buildbot/scipion_packages/em/xmipp
-------------------------------------------------------------------------------------------------------------
-
-
-== Updating Installation
-
-If you have installed Scipion using `git clone`, then updating should be
-easy:
+=== Next Steps
+* Test your installation by running at least the _Small_ and _Medium_ tests mentioned in
+link:Running-Tests[running tests page].
+* Update a previous installation (from git):
 
 ----------------------
 git pull
