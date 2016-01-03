@@ -108,4 +108,4 @@ For more information please check link:Installing-EM-Packages[how to install EM 
 * Test your installation by running at least the _Small_ and _Medium_ tests mentioned in
 link:Running-Tests[running tests page].
 * Update a previous installation (from git): `git pull && ./scipion install -j 5`. You will get the latest changes without installing everything that is already in place (like the external libraries and Python modules).
-* Complete some of the link:Users-Documentation#Tutorials[Scipion Tutorials].
+* Complete some of the link:User-Documentation#Tutorials[Scipion Tutorials].
