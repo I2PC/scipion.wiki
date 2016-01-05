@@ -11,4 +11,5 @@ Go to webservice_projects.html and add an entry point for the new webtool.
 * create views.py based on other webtools an customize appropriately.
 * For this you might need to create the test data: add your test data in the Test/__init__.py file and use it in the create project method.
 * create the .js utils file based on other webtools an customize appropriately under <webtool_package>/resources/js/
-* create the .html file based on other webtools an customize appropriately under <webtool_package>/templates
+* create the set of .html file based on other webtools an customize appropriately under <webtool_package>/templates
+* add an import of your new views file (views.py) in the views_webtools.py
