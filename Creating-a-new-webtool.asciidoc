@@ -13,3 +13,4 @@ Go to webservice_projects.html and add an entry point for the new webtool.
 * create the .js utils file based on other webtools an customize appropriately under <webtool_package>/resources/js/
 * create the set of .html file based on other webtools an customize appropriately under <webtool_package>/templates
 * add an import of your new views file (views.py) in the views_webtools.py
+* Each webtool runs with its own config files for protocols.conf and hosts.conf. Although the protocol.conf will be created if it doesn't exists, the host.conf needs to be there. So copy a host.conf from other webtool and place it under ~/.config/scipion/[new web tool]/
