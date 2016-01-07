@@ -16,9 +16,9 @@ later on.
 * Complete the link:tutorials/scipion_tutorial_betagal_20150520.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
 * Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols] (more than 100).
 * Everyone is welcome to contribute:
-** link:https://github.com/biocompwebs/scipion/issues/new[Open a New Issue] to report a bug or suggest a new feature.
-** link:Developers-Page[Extend Scipion] with new protocols or packages.
-** Report us mistakes in the documentation or generate new content (require GitHub account)
+** link:https://github.com/biocompwebs/scipion/issues/new[Open a New Issue] to report a bug or suggest a new feature (require GitHub account)
+** link:Developers-Page[Extend Scipion] with new protocols or packages (require basic Python programming skills).
+** Report us mistakes in the documentation or generate new content (require GitHub account, contact us to add to the project)
 
 ==== More Documentation
 
