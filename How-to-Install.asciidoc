@@ -27,7 +27,6 @@ Clone Scipion repository (install *git* if not present in your system):
 ----
 git clone https://github.com/biocompwebs/scipion.git
 cd scipion 
-git checkout v1.0 # FIXME: make master (or stable) default branches
 ----
 
 Git will create a `scipion` directory under your current path;
