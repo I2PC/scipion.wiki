@@ -134,6 +134,15 @@ git diff origin/branch --name-only
 git diff branch1 branch2  --name-only
 -------------------------------------
 
+== Pick the differences from one branch into another
+
+Let's say that there is a file in branch2 with some differences with respect to branch 1. Then you want to take these differences and put them in branch 1. From branch 1, you must do
+
+-------------------------------------
+git diff branch1..branch2 yourFile > patchFile
+git apply patchFile
+-------------------------------------
+
 == Tags
 
 To create a tag:
@@ -191,7 +200,7 @@ git merge --abort
 -----------------
 
 [[commits-and-differences]]
-= Commits and differences
+= Commits
 
 [[checkout-a-commit-by-date]]
 == Checkout a commit by date
