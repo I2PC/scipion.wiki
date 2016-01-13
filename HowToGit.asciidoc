@@ -134,7 +134,7 @@ git diff origin/branch --name-only
 git diff branch1 branch2  --name-only
 -------------------------------------
 
-== Pick the differences from one branch into another
+== Apply the differences from one branch into another
 
 Let's say that there is a file in branch2 with some differences with respect to branch 1. Then you want to take these differences and put them in branch 1. From branch 1, you must do
 
@@ -142,6 +142,8 @@ Let's say that there is a file in branch2 with some differences with respect to 
 git diff branch1..branch2 yourFile > patchFile
 git apply patchFile
 -------------------------------------
+
+If you run the git diff without file, then all changes between the two branches are dumped into the patchFile.
 
 == Tags
 
