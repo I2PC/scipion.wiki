@@ -122,6 +122,18 @@ To see differences between branch A and B:
 git diff --name-status A..B
 ---------------------------
 
+== List the files that are changed between the local and the official repository
+
+----------------------------------
+git diff origin/branch --name-only
+----------------------------------
+
+== List the files that are changed between two branches
+
+-------------------------------------
+git diff branch1 branch2  --name-only
+-------------------------------------
+
 == Tags
 
 To create a tag:
@@ -196,19 +208,6 @@ git co `git rev-list -n 1 --before="2011-06-21 13:37" master`
 -----------------------------
 git log origin/master..master
 -----------------------------
-
-== List the files that are changed between the local and the official
-repository
-
-----------------------------------
-git diff origin/branch --name-only
-----------------------------------
-
-== List the files that are changed between two branches
-
--------------------------------------
-git diff branch1 branch2  --name-only
--------------------------------------
 
 [[other-useful-commands]]
 = Other useful commands
