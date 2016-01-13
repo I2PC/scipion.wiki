@@ -4,6 +4,9 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 toc::[]
 
+= Scipion Github in Waffle
+
+https://waffle.io/I2PC/scipion
 
 = Basic GIT documentation
 
