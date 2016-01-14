@@ -114,7 +114,7 @@ link:Running-Tests[running tests page].
 
 Packages / dependency installation for non-Debian distros
 
-[[fedora-libs]]
+[[Fedora]]
 Fedora
 ~~~~~~
 
