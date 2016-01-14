@@ -60,7 +60,7 @@ You can install them with:
 
 `sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
 
-The example is for Debian / Ubuntu distros. See <<Fedora>>
+The example is for Debian / Ubuntu distros. See <<fedora>>
 
 To compile and install Scipion, just run:
 
