@@ -1,7 +1,7 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
-== Install Scipion in Three Easy Steps
+== Installing Scipion in 3 Steps
 
 === Step1: Download Scipion 
 You can install Scipion anywhere, as long as you have write permissions.
@@ -58,11 +58,9 @@ to check link:Host-Configuration[how to configure an execution host].
 To install Scipion from source, some development libraries are required.
 You can install them with:
 
-----
-sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
-----
+`sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
 
-The example is for Debian / Ubuntu distros. See <<fedora>>
+This example is for Debian/Ubuntu distros. See for link:Installing-Dependencies[Fedora]
 
 To compile and install Scipion, just run:
 
@@ -112,15 +110,3 @@ link:Running-Tests[running tests page].
 * Update a previous installation (from git): `git pull && ./scipion install -j 5`. You will get the latest changes without installing everything that is already in place (like the external libraries and Python modules).
 * Complete some of the link:User-Documentation#Tutorials[Scipion Tutorials].
 
-== Appendix
-
-Packages / dependency installation for non-Debian distros
-
-[[fedora]]
-Fedora
-~~~~~~
-
-----
-# use "dnf install" instead, if your Fedora is recent
-yum install gcc gcc-g++ cmake java-1.8.0-openjdk-devel.x86_64 libXft-devel.x86_64  openssl-devel.x86_64 libXext-devel.x86_64  libxml++.x86_64 libquadmath-devel.x86_64 libxslt.x86_64 openmpi-devel.x86_64  gsl-devel.x86_64  libX11.x86_64  gcc-gfortran.x86_64
-----
