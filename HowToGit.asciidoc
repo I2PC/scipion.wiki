@@ -116,6 +116,15 @@ git pull
 git checkout -t origin/branch-name [-b newlocalbranch]
 ------------------------------------------------------
 
+== Submit a bugfix (with branch creation)
+
+------------------------------------------------------
+git checkout -b newBranchWithBugFix
+git commit -m "Your comment" yourFiles
+git push -u origin newBranchWithBugFix
+------------------------------------------------------
+
+
 == Compare differences
 
 To see differences between branch A and B:
