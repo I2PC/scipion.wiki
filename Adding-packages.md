@@ -1,13 +1,13 @@
----++!! Scipion installation system for developers
+# Scipion installation system for developers
 
 
----+++ Introduction
+## Introduction
 
    * ==install.py script==. It is the responsible of downloading, unpacking, and installing SCons under software/install folder. It also takes the responsability of throwing the output to a log file and stdout. 
    * ==scipion script==. Everything in Scipion is centralized through this script. This is done to ensure that the environment is controlled and to simplify the user experience by giving him only one file to look in for searching Scipion actions.
 
 
----+++ Scenarios
+## Scenarios
 
 Let's think of the typical installation scenarios as exercises:
 
@@ -15,7 +15,7 @@ Let's think of the typical installation scenarios as exercises:
    * ==Exercise 2==: To fix the version of an specific external library, you've decided to compile it with Scipion, so a shared library will be placed in software/lib folder, using it whenever you use Scipion. How can you do it?
    * ==Exercise 3==: A new EM Package, called TRFEMP (The Really Fantastic EM Package) has appeared, and you don't want to miss the oportunity to test it with Scipion and compare the results with the other EM Packages in the market. How can you add it?
 
----+++ Solutions
+##  Solutions
 
 In most cases, it will be enough to take a look at the definitions of packages currently in use, in the file =install/script.py=. The script is organized to reflect the 3 scenarios (library, python module, EM package)
 
@@ -107,7 +107,7 @@ env.AddPackage('TRFEMP',
 If the TRFEMP package is not installed, executing =./scipion install TRFEMP= will proceed with the download, unpacking, etc.
 
 
----+++ Xmipp
+## Xmipp
 
 Xmipp is installed by default with a similar philosophy: =scipion= uses =install/script.py= to call =install/scons.py=.
 
@@ -117,7 +117,7 @@ Actual Xmipp installation steps (following SCons conventions) are defined in =so
 
 Most of the configuration of Xmipp compilation is done with environment variables. For example, if you need to specify CUDA settings, you can define the variables =CUDA_SDK_PATH=, =CUDA_LIB_PATH= and =CUDA=. As usual, it is easier to set those variables in the scipion config files. Again, for CUDA it would mean to edit =scipion.conf=, set =CUDA= to True (and change the other variables if needed)
 
----+++ History
+#  History
 
 link:http://scipion.cnb.csic.es/old-docs/bin/view/TWiki/OldScipionInstallationWithScons[Learn more about the traditional scons-based installation]]
 
