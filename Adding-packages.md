@@ -82,7 +82,7 @@ sqlite = env.AddLibrary(
 
 That line will cause scons execution to download !http://scipion.cnb.csic.es/files/scipion/software/external/sqlite-3.6.23.tgz to software/tmp folder, then unpacked to software/tmp/sqlite-3.6.23 folder, then configured with the order "./configure 'CPPFLAGS=-w CFLAGS=-DSQLITE_ENABLE_UPDATE_DELETE_LIMIT=1'" and finally executed 'make install' on that folder. The resulting log will be stored at software/log/sqlite_configure.log and software/log/sqlite_make.log
 
-==Solution to exercise 3==
+### Solution to exercise 3
 
 The exercise 3 only aims building a new EM Package called 'TRFEMP'. In this case we will use ==AddPackage()== pseudo-builder. This one has the arguments described below:
    * *name*: as usually, we need a key to name the package. In this case, we will use 'TRFEMP'
