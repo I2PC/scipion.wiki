@@ -11,21 +11,21 @@
 
 Let's think of the typical installation scenarios as exercises:
 
-   * ==Exercise 1==: You need Scipion path to have an additional python module in its self-compiled python. How can you add it to Scipion python?
-   * ==Exercise 2==: To fix the version of an specific external library, you've decided to compile it with Scipion, so a shared library will be placed in software/lib folder, using it whenever you use Scipion. How can you do it?
-   * ==Exercise 3==: A new EM Package, called TRFEMP (The Really Fantastic EM Package) has appeared, and you don't want to miss the oportunity to test it with Scipion and compare the results with the other EM Packages in the market. How can you add it?
+   * **Exercise 1**: You need Scipion path to have an additional python module in its self-compiled python. How can you add it to Scipion python?
+   * **Exercise 2**: To fix the version of an specific external library, you've decided to compile it with Scipion, so a shared library will be placed in software/lib folder, using it whenever you use Scipion. How can you do it?
+   * **Exercise 3**: A new EM Package, called TRFEMP (The Really Fantastic EM Package) has appeared, and you don't want to miss the oportunity to test it with Scipion and compare the results with the other EM Packages in the market. How can you add it?
 
 ##  Solutions
 
-In most cases, it will be enough to take a look at the definitions of packages currently in use, in the file =install/script.py=. The script is organized to reflect the 3 scenarios (library, python module, EM package)
+In most cases, it will be enough to take a look at the definitions of packages currently in use, in the file _install/script.py_. The script is organized to reflect the 3 scenarios (library, python module, EM package)
 
 If you need to add (or modify) low-level features, =install/funcs.py= is your file.
 
-==Solution to exercise 1==
+### Solution to exercise 1
 
 In Exercise 1, solution would be very simple. Let's say you're trying to add the python module paramiko. With every library, every module and every EM Package in Scipion, there is always a parameter called "default" that determines whether the library, module or package has to be built by default with Scipion. That means, if the user doesn't specify anything, the job will be done. In other case, an option called "--with-name" being name the name of the library, module or package, will be added to the installation parameters, so the user would be able to use, for example, ./scipion install --with-paramiko.  Let's say we don't need paramiko by default, but certain installations may need to install it, then default=false.
 
-The ==addModule()== function has the following parameters:
+The __addModule()__ function has the following parameters:
    * *name*: the name of the module. 'paramiko' in this case. It is mandatory.
    * *tar*: the compressed file to download with the sources. In case you don't provide it, it will asume name.tgz.
    * *buildDir*: the name of the decompress folder. The tarfile must contain a folder with the module, and that may not be "name", so if you don't provide it, this will remove "tar.gz" or "tgz" from the tarfile and asume the name of the folder is that.
@@ -37,12 +37,11 @@ The ==addModule()== function has the following parameters:
 
 So taking everything into account, it seems like adding paramiko module, would only need to write (in SConscript file) the following line.
 
-<pre>
-addModule(
+`addModule(
     'paramiko',
     tar='paramiko-1.14.0.tgz',
     default=False)
-</pre>
+`
 
 This means that if the user runs =./scipion install --with-paramiko=, then a so-called paramiko python module is downloaded from !http://scipionwiki.cnb.csic.es/files/scipion/software/python/paramiko-1.14.0.tgz URL to the =software/tmp= folder, decompressed as  =software/paramiko/paramiko-1.14.0= and then =software/bin/python setup.py install --prefix=software= will be executed, installing the module under software/lib/python2.7/site-packages/paramiko. The resulting log will be stored at =software/log/paramiko.log=. All those actions will be committed just by adding that simple line.
 
