@@ -13,7 +13,7 @@ On this page, you will find documentation about the Scipion architecture and how
 * link:Release-Notes[Release Notes] What has been done in each release.
 
 ==== Extending Scipion
-* Adding a Package
+* link:Adding-packages[Adding a Package]
 * link:Creating-a-Protocol[Creating a Protocol] Find out how to add a new Protocol to Scipion.
 * Developing output Viewers
 * Integrating parameter Wizards
