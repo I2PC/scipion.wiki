@@ -117,6 +117,5 @@ Actual Xmipp installation steps (following SCons conventions) are defined in =so
 Most of the configuration of Xmipp compilation is done with environment variables. For example, if you need to specify CUDA settings, you can define the variables =CUDA_SDK_PATH=, =CUDA_LIB_PATH= and =CUDA=. As usual, it is easier to set those variables in the scipion config files. Again, for CUDA it would mean to edit =scipion.conf=, set =CUDA= to True (and change the other variables if needed)
 
 #  History
-
-link:http://scipion.cnb.csic.es/old-docs/bin/view/TWiki/OldScipionInstallationWithScons[Learn more about the traditional scons-based installation]]
+[Learn more about the traditional scons-based installation]( http://scipion.cnb.csic.es/old-docs/bin/view/TWiki/OldScipionInstallationWithScons)
 
