@@ -80,7 +80,7 @@ sqlite = env.AddLibrary(
            'CFLAGS=-DSQLITE_ENABLE_UPDATE_DELETE_LIMIT=1'])
 `
 
-That line will cause scons execution to download !http://scipionwiki.cnb.csic.es/files/scipion/software/external/sqlite-3.6.23.tgz to software/tmp folder, then unpacked to software/tmp/sqlite-3.6.23 folder, then configured with the order "./configure 'CPPFLAGS=-w CFLAGS=-DSQLITE_ENABLE_UPDATE_DELETE_LIMIT=1'" and finally executed 'make install' on that folder. The resulting log will be stored at software/log/sqlite_configure.log and software/log/sqlite_make.log
+That line will cause scons execution to download !http://scipion.cnb.csic.es/files/scipion/software/external/sqlite-3.6.23.tgz to software/tmp folder, then unpacked to software/tmp/sqlite-3.6.23 folder, then configured with the order "./configure 'CPPFLAGS=-w CFLAGS=-DSQLITE_ENABLE_UPDATE_DELETE_LIMIT=1'" and finally executed 'make install' on that folder. The resulting log will be stored at software/log/sqlite_configure.log and software/log/sqlite_make.log
 
 ==Solution to exercise 3==
 
@@ -88,7 +88,7 @@ The exercise 3 only aims building a new EM Package called 'TRFEMP'. In this case
    * *name*: as usually, we need a key to name the package. In this case, we will use 'TRFEMP'
    * *tar*: same behavior as in the other pseudo-builders. If we don't say anything, it will assume file 'TRFEMP.tgz'. 
    * *buildDir*: imagine that TRFEMP packages a folder named trfemp-1.0, and inside it, there's a unix folder, where configure script is placed. Then buildDir will be 'trfemp-1.0/unix'. If we don't pass any parameter, TRFEMP would be used.
-   * *url*: As we placed this file in !http://scipionwiki.cnb.csic.es/files/scipion/software/em/TRFEMP.tgz address, there's no need to explicit the URL. It will be automatically generated.
+   * *url*: As we placed this file in http://scipion.cnb.csic.es/files/scipion/software/em/TRFEMP.tgz address, there's no need to explicit the URL. It will be automatically generated.
    * *extraActions*: Packages follow a workflow a little bit different from modules and libraries. They're not suposed con compile as usual with ./configure && make && make install, but they're suposed to be a little bit complicated. In case the compilation can be driven unattended, then there's a way to provided the orders to Scipion installer and let it compile. Otherwise, or just because we already have the package compiled in our system, there is a way to automatically link an already present and compiled package, and this is by using the option --with-name=/path/to/package/home (using package name instead of "name" and the proper path). In that case there will be a link created in software/em/name pointing to that installation. Now imagine that TRFEMP can be simply compiled by executing 2 commands. The first one is "./configure --funny-option", and among others, that command generates a Makefile, which can be executed by using "make --very-funny-option" creating a trfemp binary. The extraActions param expects a list of tuples. Each tuple is built in the form (target, command), so in this case, we would configure extraActions=[('Makefile', './configure --funny-option'), ('trfemp', 'make --very-funny-option')].
    * *deps*: deps will behave as usually.
    * *default*: like the rest of the cases.
