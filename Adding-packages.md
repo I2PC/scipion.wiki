@@ -3,8 +3,8 @@
 
 ## Introduction
 
-   * ==install.py script==. It is the responsible of downloading, unpacking, and installing SCons under software/install folder. It also takes the responsability of throwing the output to a log file and stdout. 
-   * ==scipion script==. Everything in Scipion is centralized through this script. This is done to ensure that the environment is controlled and to simplify the user experience by giving him only one file to look in for searching Scipion actions.
+   * _install.py script_. It is the responsible of downloading, unpacking, and installing SCons under software/install folder. It also takes the responsability of throwing the output to a log file and stdout. 
+   * _scipion script_. Everything in Scipion is centralized through this script. This is done to ensure that the environment is controlled and to simplify the user experience by giving him only one file to look in for searching Scipion actions.
 
 
 ## Scenarios
