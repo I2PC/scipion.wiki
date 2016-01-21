@@ -6,7 +6,7 @@ as a whole and work in basically any machine without recompiling). The main diff
 
 In order to get the maximum libc compatibility, it is recommended to
 generate the binary package in a computer running an old Linux. One
-option is a Centos-6.5 virtual machine (`CentOS_64`).
+option is a Centos-6.5 virtual machine (`CentOS_64`, user: `xmipp` pass: `V1rtu4l.`).
 
 The following steps summarize how to generate the binaries in a Centos_64 virtual machine.
 
