@@ -30,7 +30,7 @@ The script should print the tar command used:
 ----
  tar czf scipion_v1.0.0_2016-01-21_source.tgz \
 --exclude=.git --exclude='*.o' --exclude='*.os' --exclude='*pyc' \
---exclude='*.mrc' --exclude='*.stk' --exclude='*.gz' \
+--exclude='*.mrc' --exclude='*.stk' --exclude='*.gz' --exclude='*.tgz' \
 --exclude=software/tmp --exclude='*.scons*' scipion
 ----
 
