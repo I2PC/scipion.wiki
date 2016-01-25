@@ -56,11 +56,9 @@ to check link:Host-Configuration[how to configure an execution host].
 === Step3: Install
 
 To install Scipion from source, some development libraries are required.
-You can install them with:
+You can install them with (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora]):
 
 `sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
-
-This example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora]
 
 To compile and install Scipion, just run:
 
