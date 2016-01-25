@@ -60,7 +60,7 @@ If you have download the Scipion binary version, you need only to install some d
 
 `sudo apt-get install openjdk-7-jdk libopenmpi-dev openmpi-bin gfortran`
 
-After that you can go to link:How-to-Install:#installing-other-em-packages[Install EM Packages] section.
+After that you can go to link:How-to-Install#installing-other-em-packages[Installing other EM Packages] section.
 
 *From Source Code*
 
