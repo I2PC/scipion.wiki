@@ -106,6 +106,8 @@ the template to be replaced, (2) The default value, (3) The variable
 label that will be show to the users in the GUI and (4) A help message
 that users can use to know the meaning of this queue parameter.
 
+Keep in mind that the parameters defined here (like "JOB_TIME", in the example) will be returned from the GUI dialog as a string. Hence, in the template you will need to declare them as string (%s), even if they are integers (%d). See the Torque example (JOB_HOURS parameter).
+
 ------------------------------------
 QUEUES_DEFAULTS = {"JOB_GPUS": "0" }
 ------------------------------------
@@ -196,7 +198,8 @@ SUBMIT_TEMPLATE = #!/bin/bash
         ### Specify the number of nodes and thread (ppn) for your job.
         #PBS -l nodes=%_(JOB_NODES)d:ppn=%_(JOB_THREADS)d
         ### Tell PBS the anticipated run-time for your job, where walltime=HH:MM:SS
-        #PBS -l walltime=%_(JOB_HOURS)d:00:00
+        ### (note we use %_(JOB_HOURS)s, even if JOB_HOURS is a integer)
+        #PBS -l walltime=%_(JOB_HOURS)s:00:00
         # Use as working dir the path where qsub was launched
         WORKDIR=$PBS_O_WORKDIR
         #################################
