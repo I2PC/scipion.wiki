@@ -36,7 +36,7 @@ Table of Contents:
 * [Creating subsets](CreateSubsets): Find out how to create subsets from micrographs, particles, volumes or from 2D/3D classifications. This tool is valid for results from any package. 
 * [How to create 2D masks](Create2DMask): Guide to creating 2D masks, either interactively or through protocols.
 * [FAQ](FAQ): Frequently Asked Questions
-* [Relion in Scipion](Relion-Scipion): Check how to use Relion inside Scipion. Some of the original Relion FAQ are addressed.
+* [Relion in Scipion](Relion-in-Scipion): Check how to use Relion inside Scipion. Some of the original Relion FAQ are addressed.
 
 ### Presentations 
 
