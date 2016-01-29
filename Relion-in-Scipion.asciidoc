@@ -1,0 +1,47 @@
+:toc:
+:toc-placement!:
+
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=200, link=http://scipion.cnb.csic.es]
+***
+toc::[]
+
+== Preprocessing
+
+=== How can I group micrographs in order to have more particles per group?
+
+You can add a column called rlnGroupName to your particles.star file. Unique rlnGroupName values define unique groups. To make this easier, there is a semi-automated grouping procedure. Note that from version-1.3, RELION implements a new image display program that can also be used to re-group particles in a more convenient manner. Select a model.star file from a previous 2D or 3D classification/refinement run, tick the"Regroup selected particles in number of groups: X" option, and provide the desired number of groups (X).
+
+=== What are groups for anyway?
+
+See the link:http://www2.mrc-lmb.cam.ac.uk/relion/index.php/FAQs#What_are_groups_for_anyway.3F[original answer in Relion FAQs]
+
+=== Do I need to downsize my images?
+
+RELION will estimate the resolution of your model and downsize the images internally. Therefore, using downsized images will NOT be (much) faster than using large images. In general it is therefore NOT recommended to use downsized images: it could limit your resolution. The only reason why one would want to downsize images if they are too big (e.g. 800x800 pixels) for the reconstruction(s) to fit into memory. If this is the case, you can use the Preprocessing procedure to downsize your images.
+
+
+=== Can I also use the estimated CTF parameters from XMIPP3?
+
+In principle yes. The conventions are the same as those in RELION. However, there is currently no script to do this automatically. In our experience, (re-)estimating CTF parameters in CTFFIND3 is sufficiently fast and robust.
+
+=== How do you average your direct-electron detector movies?
+
+As of release 13, RELION contains a program called relion_image_handler. Besides many other simple image operations (like lowpass filtering, B-factor sharpening, MTF correction, image/map addition or subtraction, etc it can also average movie frames from movies. 
+
+== Classification
+
+=== Do you have an example of how to run 3D classification?
+
+Yes, see the Classification example.
+
+=== Should I refine my 3D classes in a different program to reach higher resolution?
+
+This is not necessary: you may do so in RELION. Higher resolution often means using fine orientational and translational samplings, which may be prohibitive (speed and memory-wise) inside classification runs. One can however write out a new STAR file that contains only the images belonging to a certain class (see the next FAQ). That STAR file could then be used for a single-reference refinement with fine samplings in RELION.
+
+=== How can I select images from a STAR file?
+
+The following awk command may be used to select images belonging to classes number 3 or 4 (assuming rlnClassNumber is the 13th column):
+
+awk '{if (NF<= 2) {print} else {if ($13==3 || $13==4) print }}' < classify_it000025_data.star > class3_only_input.star
+
+Some knowledge of awk is REALLY useful! This light awk introduction may be helpful. The command above prints all lines if the number of fields (NF) is 1 (i.e. for the header), and else (i.e. for the data block) it will only print those lines if the 13th column ($13) equals 3 or 4. Note one may change the "==" sign for ">", "<=", etc. That way, one could select images above a certain MaxValueProbDistribution, within a certain AnglePsi range, etc. 
