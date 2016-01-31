@@ -11,7 +11,7 @@ Stockholm, Sweden
 One day practical workshop with Scipion in the "International Symposium on Grids and Clouds" +
 Taipei, Taiwan
 
-* _April 11-15_ link:https://www.structuralbiology.eu/support/whats-on/calendar-events/instruct-practical-course-advanced-methods-integration-diverse[INSTRUCT practical course: Advanced methods for the integration of diverse structural data with NMR data – 2nd Edition]
+* _April 11-15_ link:https://www.structuralbiology.eu/support/whats-on/calendar-events/instruct-practical-course-advanced-methods-integration-diverse[INSTRUCT practical course: Advanced methods for the integration of diverse structural data with NMR data – 2nd Edition] +
 Utrecht, Netherlands
 
 = Past
