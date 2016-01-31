@@ -4,6 +4,9 @@
 One/two days of practical session using Cry-EM single particles technique through Scipion. +
 Montevideo, Uruguay.
 
+* _February 23-24_ Scipion presentation, installation and one-day practical workshop at link:http://www.scilifelab.se/[SciLifeLab] +
+Stockholm, Sweden
+
 * _March 14-17_ link:http://event.twgrid.org/isgc2016/cryo.html[Cryo EM solving the structure of macromolecular complexes: A hands on workshop] 
 One day practical workshop with Scipion in the "International Symposium on Grids and Clouds" +
 Taipei, Taiwan
@@ -13,28 +16,28 @@ Utrecht, Netherlands
 
 = Past
 == 2015
-* _Sept 3_ Practical Scipion workshop (one-day) at CNB-CSIC (National Center for Biotechnology) +
+* _Sept 3_ Practical Scipion workshop (one-day) at link:http://www.cnb.csic.es/[CNB-CSIC] +
 Madrid, Spain
 
-* _June 29 - July 3_ http://i2pc.cnb.csic.es/hands-on-course-june-2015.html[IP2C hands on course on image processing applied to the structural characterization of biological macromolecules] +
+* _June 29 - July 3_ link:http://i2pc.cnb.csic.es/hands-on-course-june-2015.html[IP2C hands on course on image processing applied to the structural characterization of biological macromolecules] +
 Madrid, Spain
 
-* _June 19_ Scipion installation at VIB (Vlaams Instituut voor Biotechnologie) and a one-day hands-on workshop +
+* _June 19_ Scipion installation at link:http://www.vib.be/[VIB] and a one-day hands-on workshop +
 Ghent, Belgium
 
-* _May 31 - June 5_ http://www.ceitec.eu/summer-school-a-practical-course-in-three-dimensional-electron-microscopy/t2131[SUMMER SCHOOL - A Practical Course in Three-Dimensional Electron Microscopy] +
+* _May 31 - June 5_ link:http://www.ceitec.eu/summer-school-a-practical-course-in-three-dimensional-electron-microscopy/t2131[SUMMER SCHOOL - A Practical Course in Three-Dimensional Electron Microscopy] +
 Used Cryo-EM packages: Spider, Bsoft, Xmipp3 and Scipion framework. +
 Brno, Czech Republic
 
 * _May 19_ Practical Scipion workshop (one-day) at IGBMC (Institut Génétique Biologie Moléculaire Cellulaire) +
 Strasbourg, France 
 
-* _April 27_. Scipion presentation and one-day workshop at the Laboratory of Molecular Biology (LMB-MRC) +
+* _April 27_. Scipion presentation and one-day workshop at the link:http://www2.mrc-lmb.cam.ac.uk/[LMB - MRC] +
 Cambridge, UK 
 
 
 == 2014
-* _Feb_ http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/MadridJan2014[Electron Microscopy and X-ray Tomography workshops] +
+* _Feb_ link:http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/MadridJan2014[Electron Microscopy and X-ray Tomography workshops] +
 Madrid, Spain
 * _Sept_ Scipion presentation at NRAMM at San Diego, USA
 * _Aug_ New York, USA: 
