@@ -9,7 +9,6 @@ toc::[]
 
 === Imports
 
-* link:ProtPyTomImport[pytom_scipion - import]: Imports a particle list of subtomograms
 * link:ProtImportAverages[scipion - import averages]: Imports a set of averages to the project
 * link:ProtImportCoordinates[scipion - import coordinates]: Imports a set of coordinates
 * link:ProtImportCTF[scipion - import ctf]: Imports a set of CTFs into the project
@@ -95,8 +94,6 @@ toc::[]
 * link:EmanProtRefine[eman2 - refine easy]: Wrapper around *e2refine_easy.py* Eman2 program
 * link:ProtFrealign[grigoriefflab - frealign]: Refines a 3D map using Frealign. The algorithms implemented
 * link:ProtFrealignClassify[grigoriefflab - frealign classify]: Classifies in 3D using Frealign. Frealign employs
-* link:ProtAutofocusClassify[pytom_scipion - autofocus]: Subtomogram averaging using pytom autofocus
-* link:ProtFrmAlign[pytom_scipion - frm 3d align]: Subtomogram averaging using pytom autofocus
 * link:ProtRelionRefine3D[relion - 3D auto-refine]: Refines a 3D map using Relion. Relion employs an empirical
 * link:ProtRelionClassify3D[relion - 3D classification]: Classifies in 3D using Relion. Relion employs an empirical
 * link:ProtRelionPostprocess[relion - post-processing]: Reconstructs a volume using Relion from a given set of particles
@@ -260,12 +257,6 @@ toc::[]
 * link:ProtCTFFind[grigoriefflab - ctffind]: Estimates the CTF on a set of micrographs
 * link:ProtFrealign[grigoriefflab - frealign]: Refines a 3D map using Frealign. The algorithms implemented
 * link:ProtFrealignClassify[grigoriefflab - frealign classify]: Classifies in 3D using Frealign. Frealign employs
-
-===  pytom_scipion (3 protocols)
-
-* link:ProtAutofocusClassify[pytom_scipion - autofocus]: Subtomogram averaging using pytom autofocus
-* link:ProtFrmAlign[pytom_scipion - frm 3d align]: Subtomogram averaging using pytom autofocus
-* link:ProtPyTomImport[pytom_scipion - import]: Imports a particle list of subtomograms
 
 ===  bsoft (2 protocols)
 
