@@ -8,68 +8,43 @@ toc::[]
 == Preprocessing
 
 === How can I group micrographs in order to have more particles per group?
-
-You can add a column called rlnGroupName to your particles.star file. Unique rlnGroupName values define unique groups. To make this easier, there is a semi-automated grouping procedure. Note that from version-1.3, RELION implements a new image display program that can also be used to re-group particles in a more convenient manner. Select a model.star file from a previous 2D or 3D classification/refinement run, tick the"Regroup selected particles in number of groups: X" option, and provide the desired number of groups (X).
+In the Relion protocols in Scipion there is an option to create the groups automatically.
+You can specify a minimum number of particles in each group or a defocus range. 
+(See the link:http://www2.mrc-lmb.cam.ac.uk/relion/index.php/FAQs#How_can_I_group_micrographs_in_order_to_have_more_particles_per_group.3F[original answer in Relion FAQs])
 
 === What are groups for anyway?
 
 See the link:http://www2.mrc-lmb.cam.ac.uk/relion/index.php/FAQs#What_are_groups_for_anyway.3F[original answer in Relion FAQs]
 
 === Do I need to downsize my images?
-
-RELION will estimate the resolution of your model and downsize the images internally. Therefore, using downsized images will NOT be (much) faster than using large images. In general it is therefore NOT recommended to use downsized images: it could limit your resolution. The only reason why one would want to downsize images if they are too big (e.g. 800x800 pixels) for the reconstruction(s) to fit into memory. If this is the case, you can use the Preprocessing procedure to downsize your images.
-
+This is not needed for Relion. (see the link:http://www2.mrc-lmb.cam.ac.uk/relion/index.php/FAQs#Do_I_need_to_downsize_my_images.3F[original answer in Relion FAQs])
+If you still want to downsize your images, you can use either Relion or Xmipp preprocess particles protocols to do so. (Later you can easily assign angular assignment to original sized images)
 
 === Can I also use the estimated CTF parameters from XMIPP3?
-
-In principle yes. The conventions are the same as those in RELION. However, there is currently no script to do this automatically. In our experience, (re-)estimating CTF parameters in CTFFIND3 is sufficiently fast and robust.
+Yes. In Scipion you can estimate the CTF with Xmipp or CTFFIND (either 3 or 4) and 
+use that estimation in Relion or other protocols.
 
 === How do you average your direct-electron detector movies?
-
-As of release 13, RELION contains a program called relion_image_handler. Besides many other simple image operations (like lowpass filtering, B-factor sharpening, MTF correction, image/map addition or subtraction, etc it can also average movie frames from movies. 
+You can use the movie-alignment protocol to produce the average micrograph from movies (the same protocol can be used to align frames using motion-corr, Xmipp optical flow or a combination of both).
+Currently there is not wrapper in Scipion for relion_image_handler program.
 
 == Classification
 
 === Do you have an example of how to run 3D classification?
 
-Yes, see the Classification example.
+Yes, you can find an example in the Mix-and-Match tutorial from link:User-Documentation#tutorials[here]
 
 === Should I refine my 3D classes in a different program to reach higher resolution?
 
-This is not necessary: you may do so in RELION. Higher resolution often means using fine orientational and translational samplings, which may be prohibitive (speed and memory-wise) inside classification runs. One can however write out a new STAR file that contains only the images belonging to a certain class (see the next FAQ). That STAR file could then be used for a single-reference refinement with fine samplings in RELION.
+You may do so in RELION or in others integrated refinement protocols such as: Frealign, Eman-refine easy or Xmipp projection matching
 
 === How can I select images from a STAR file?
 
-The following awk command may be used to select images belonging to classes number 3 or 4 (assuming rlnClassNumber is the 13th column):
-
-awk '{if (NF<= 2) {print} else {if ($13==3 || $13==4) print }}' < classify_it000025_data.star > class3_only_input.star
-
-Some knowledge of awk is REALLY useful! This light awk introduction may be helpful. The command above prints all lines if the number of fields (NF) is 1 (i.e. for the header), and else (i.e. for the data block) it will only print those lines if the 13th column ($13) equals 3 or 4. Note one may change the "==" sign for ">", "<=", etc. That way, one could select images above a certain MaxValueProbDistribution, within a certain AnglePsi range, etc. 
+You do not need to deal with star files or awk directly. From any output SetOfImages, you can visualize them with Scipion data viewer. From that viewer you can sort, render, re-organize columns and create a subset of images (the same applies for SetOfVolumes, SetOfMicrographs, etc). You can also group images belonging to a given class (either 2D and 3D) and create a new subset.
 
 == 3D refinement
 
 === How can I make a plot of the orientational distribution of my particles?
 
-RELION outputs all the information in the STAR files for each iteration, but at the moment will not make a plot of this. You can use the make_orientational_distribution_plot.csh script to make a BILD file (using XMIPP-2.4), which can then be read into UCSF Chimera. Note that as of release 1.3, RELION will output .bild files that can be loaded into UCSF chimera directly.
+Different kind of plots are provided in the Analyze Results of Relion protocols (FSC, SSNR, Angular distribution)
 
-=== I have run RELION but get a non-sense map as a result, e.g. a spherical blob
-
-Make sure the following things are correct:
-
-    You have normalized all particles to zero-mean background with a standard deviation in the noise of one.
-    Your STAR file header is correct: each label corresponds to the correct column
-    You have used the correct pixel size
-    There are no particles with very large or very small pixel values.
-    You have indicated the starting map is not on the correct greyscale (if the map does not come from RELION itself or XMIPP) 
-
-(The first three items on this list are all taken care of if you use the PreProcessing GUI
-Upon restarting I get an error: incorrect table model_group_xx
-
-Make sure all groups have at least 20-50 particles in them. The error above is likely to an empty group for one of the two independent halves of the data. Note you can join multiple micrographs into one group by giving them the same rlnMicrographName in the input STAR file. If you do this, try to join micrographs with similar defocus values and similar apparent signal-to-noise ratios.
-
-=== The resolution of the RELION output map is lower than I expected
-
-There are two answers to this. Firstly, if your expectations are based on refinement in a different program, and that program does not strictly prevent overfitting, then it might be that your expectations are wrong: perhaps the other program overfitted your data and therefore has given you a false high-resolution estimate. Secondly, we have now observed that RELION slightly underestimates resolution. However, you may still get your high-resolution map as explained on the Analyse results page. Please write to us if you genuinely believe RELION has done a bad job at refining your structure. Perhaps we may learn how to improve RELION from your case.
-How do you create soft masks for refinement?
-
-As of release-1.3, there is the relion_mask_create program. Provide it any input density map (e.g. often a map created from a PDB model is useful for making masks); a threshold to use for initial binarisation of that map; the number of pixels to grow the initial binarised map; and the width of a raised-cosine edge (in pixels) that will be added to create a soft mask. The program also has some nifty options to perform logical operations on pairs of masks, which are useful when creating more complicated masks. 
