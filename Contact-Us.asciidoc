@@ -1,0 +1,11 @@
+=== Mailing list
+The easiest way to reach us is by writing to our mailing list: scipion-users@lists.sourceforge.net
+
+=== Creating Issues in GitHub
+If you have an account at link:http://github.com[GitHub] (It is very quick to create a new one), you can link:https://github.com/biocompwebs/scipion/issues/new[Open a New Issue] to report a bug or suggest a new feature 
+
+=== Contribute to Documentation
+Another way to help us and the community is to adding or improving content in the documentation.
+To do so, you will need a link:http://github.com[GitHub] account and send us a mail to add you
+to the project as collaborator. After that, you will be able to create new wiki pages or edit
+existing ones.
