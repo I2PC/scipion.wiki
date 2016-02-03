@@ -1,3 +1,6 @@
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250, link=http://scipion.cnb.csic.es]
+***
+
 === Mailing list
 The easiest way to reach us is by writing to our mailing list: scipion-users@lists.sourceforge.net
 
