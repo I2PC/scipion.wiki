@@ -5,7 +5,8 @@ If it is available in, say, ~/gcc, update .bashrc to reflect it:
 `(...)
 export PATH=~/gcc/bin:${PATH}
 # scipion/software/lib is important later, in order for some programs to find libraries
-export LD_LIBRARY_PATH=~/gcc/lib64:~/gcc/lib:${PATH}:~/scipion/software/lib`
+export LD_LIBRARY_PATH=~/gcc/lib64:~/gcc/lib:${PATH}:~/scipion/software/lib
+`
 
 Once gcc 4.7.2 is available, install OpenMPI 1.8.8 from source.
 
