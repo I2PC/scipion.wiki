@@ -32,6 +32,6 @@ When installation is finished, you can configure scipion's hosts.conf:
     (...)
     QUEUES = { "normal": [["JOB_HOURS", "48", "Time (hours)", "Select the time expected (in hours) for this job"]] }
 
-(you can check details about the queue system in [Gordon User Guide](http://www.sdsc.edu/support/user_guides/gordon.html) web page
+(you can check details about the queue system in [Gordon User Guide](http://www.sdsc.edu/support/user_guides/gordon.html) web page)
 
 To use the GUI comfortably, you will need some speed-up solution like TurboVNC. Follow some [strategy to statically build](http://www.tranquilinho.com/informatica/linux/distribucion-de-programas-en-linux-compilacion-estatica/) TurboVNC (for example, use a CentOS 6.5 virtual machine to build turbovnc 2.0.1 from CentOS source RPMS).
