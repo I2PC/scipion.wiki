@@ -29,6 +29,7 @@ When installation is finished, you can configure scipion's hosts.conf:
 
     (...)
 	#PBS -l walltime=%_(JOB_HOURS)s:00:00
+    (...)
     QUEUES = { "normal": [["JOB_HOURS", "48", "Time (hours)", "Select the time expected (in hours) for this job"]] }
 
 (you can check details about the queue system in [Gordon User Guide](http://www.sdsc.edu/support/user_guides/gordon.html) web page
