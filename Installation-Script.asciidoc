@@ -43,6 +43,10 @@ and compile in an old Linux for libc compatibility. More details here about link
 
 The following page contains our notes on the (not yet available) link:Installing-on-Mac[installation on Macs].
 
+=== Install howtos for clusters
+
+[[SDSC Gordon]]
+
 == Installation Script Details
 [[Overview]]
 === Overview
