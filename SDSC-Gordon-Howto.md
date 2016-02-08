@@ -22,3 +22,13 @@ Update also scipion.conf so scipion installer uses the new gcc and OpenMPI:
     MPI_LIBDIR = ~/gcc/lib
     MPI_CXX = ~gcc/bin/mpiCC
     MPI_CC = ~/gcc/bin/mpicc
+
+From here, you can proceed with the standard procedure for installing scipion from source code.
+
+When installation is finished, you can configure scipion's hosts.conf:
+
+    (...)
+	#PBS -l walltime=%_(JOB_HOURS)s:00:00
+    QUEUES = { "normal": [["JOB_HOURS", "48", "Time (hours)", "Select the time expected (in hours) for this job"]] }
+
+(you can check details about the queue system details in [Gordon User Guide](http://www.sdsc.edu/support/user_guides/gordon.html) web page
