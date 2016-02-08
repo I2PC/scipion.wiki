@@ -45,7 +45,7 @@ The following page contains our notes on the (not yet available) link:Installing
 
 === Install howtos for clusters
 
-[[SDSC Gordon]]
+link:SDSC-Gordon-Howto[SDSC Gordon]
 
 == Installation Script Details
 [[Overview]]
