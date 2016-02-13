@@ -42,7 +42,7 @@ toc::[]
 * link:ProtGemPicker[igbmc - auto-picking]: *gEMpicker* is a GPU-driven template-based particle picking program that uses cross-correlation approach.
 * link:ProtRelionAutopickFom[relion - auto-picking (step 1)]: This Relion protocol uses 2D class averages as templates to run the auto-picking. In this first stage, the auto-picking will be run just in few micrographs to optimize two main parameters: _Picking threshold_ and _Minimum inter-particle distance_. It will write out so-called FOM maps: two large (micrograph-sized) files per reference.
 * link:ProtRelionAutopick[relion - auto-picking (step 2)]: This Relion protocol uses 2D class averages as templates to run the auto-picking. In this second stage, the protocol reads the FOM maps to optimize the _Threshold_ and _Minimum inter-particle distance_.
-* link:ProtRelionPolish[relion - particle polishing]: ...
+* link:ProtRelionPolish[relion - particle polishing]: Tracks particle movement in movie frames, applies a resolution and dose-dependent weighting scheme for each frame and finally sums them together.
 * link:ProtRelionPreprocessParticles[relion - preprocess particles]: Wrapper around the Relion *preprocess* program.
 * link:ProtExtractCoords[scipion - extract coordinates]: Extracts the coordinates information from a set of particles.
 * link:ProtImportCoordinates[scipion - import coordinates]: Imports a set of coordinates into the project
@@ -97,7 +97,7 @@ toc::[]
 * link:ProtFrealignClassify[grigoriefflab - frealign classify]: Classifies in 3D using Frealign.
 * link:ProtRelionRefine3D[relion - 3D auto-refine]: Refines a 3D map using Relion.
 * link:ProtRelionClassify3D[relion - 3D classification]: Classifies in 3D using Relion.
-* link:ProtRelionPostprocess[relion - post-processing]: ...
+* link:ProtRelionPostprocess[relion - post-processing]: Relion post-processing protocol for automated masking, overfitting estimation, MTF-correction and B-factor sharpening
 * link:ProtRelionReconstruct[relion - reconstruct]: Reconstructs a volume from a given set of particles using Relion
 * link:ProtResMap[resmap - local resolution]: Computes the local resolution of 3D reconstructions
 * link:ProtPrime[simple - prime]: Produces one or several initial volumes using the SIMPLE *prime* program
@@ -199,7 +199,7 @@ toc::[]
 
 * link:ProtAlignmentAssign[scipion - alignment assign]: Assigns the alignment calculated for a set of particles to another set
 * link:ProtClassesConsensus[scipion - classes consensus]: Compares two sets of 2D classes
-* link:ProtCreateMask[scipion - create mask]: ...
+* link:ProtCreateMask[scipion - create mask]: Creates a custom mask
 * link:ProtUserSubSet[scipion - create subset]: Creates subsets from the GUI
 * link:ProtCTFAssign[scipion - ctf assign]: Assigns a CTF estimation to a particular set of particles producing a new set.
 * link:ProtExtractCoords[scipion - extract coordinates]: Extracts the coordinates information from a set of particles.
@@ -238,8 +238,8 @@ toc::[]
 * link:ProtRelionClassify3D[relion - 3D classification]: Classifies in 3D using Relion.
 * link:ProtRelionAutopickFom[relion - auto-picking (step 1)]: This Relion protocol uses 2D class averages as templates to run the auto-picking. In this first stage, the auto-picking will be run just in few micrographs to optimize two main parameters: _Picking threshold_ and _Minimum inter-particle distance_. It will write out so-called FOM maps: two large (micrograph-sized) files per reference.
 * link:ProtRelionAutopick[relion - auto-picking (step 2)]: This Relion protocol uses 2D class averages as templates to run the auto-picking. In this second stage, the protocol reads the FOM maps to optimize the _Threshold_ and _Minimum inter-particle distance_.
-* link:ProtRelionPolish[relion - particle polishing]: ...
-* link:ProtRelionPostprocess[relion - post-processing]: ...
+* link:ProtRelionPolish[relion - particle polishing]: Tracks particle movement in movie frames, applies a resolution and dose-dependent weighting scheme for each frame and finally sums them together.
+* link:ProtRelionPostprocess[relion - post-processing]: Relion post-processing protocol for automated masking, overfitting estimation, MTF-correction and B-factor sharpening
 * link:ProtRelionPreprocessParticles[relion - preprocess particles]: Wrapper around the Relion *preprocess* program
 * link:ProtRelionReconstruct[relion - reconstruct]: Reconstructs a volume from a given set of particles using Relion
 
