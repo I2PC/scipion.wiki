@@ -16,8 +16,12 @@ To estimate the CTF you will need to select first the **Input micrographs**, tha
 .GUI input form of the ctffind protocol
 image::protocols/grigoriefflab/01.CTFFind.png[width="500"]
 
+{zwsp} +
+
 .CTF wizard helps to select a downsampling factor and the range of spatial frequencies
 image::protocols/grigoriefflab/02.CTFWizard.png[width="500"]
+
+{zwsp} +
 
 .Advanced protocol parameters
 image::protocols/grigoriefflab/03.CTFFindAdvanced.png[width="500"]
@@ -30,10 +34,14 @@ The CTFs of good micrographs typically have multiple concentric rings, shown in 
 .CTFs of good, astigmatic and drift micrographs respectively.
 image::protocols/grigoriefflab/04.CTFexamples.jpg[width="500"]
 
+{zwsp} +
+
 When the protocol is finished you may click on the *Analyze Results* button to show the list of micrographs and their PSD (Fig. 5). To discard micrographs with bad CTFs you may click with the mouse right button and press _Disable_. Once you finish the selection, press on the Micrographs button to create a subset of micrographs with only the enabled ones.
 
 .Displaying CTF results
 image::protocols/grigoriefflab/05.CTFResult.png[width="700"]
+
+{zwsp} +
 
 Sometimes the CTF estimation algorithm may fail to find the rings even if they can be seen by eye. If this is the case, you may help the algorithm to find the rings by clicking on the image with the mouse right-button and choosing _Recalculate CTF_ on the menu that appears. A graphical interface will help you to correctly identify the CTF. You must provide the first CTF zero and the search range, and then press *OK*. When you finish, press the *Recalculate CTFs* button.
 
@@ -42,8 +50,12 @@ It is possible to analyze the CTF profiles by right-click on a micrograph row an
 .CTF profile
 image::protocols/grigoriefflab/06.CTFProfile.png[width="500"]
 
+{zwsp} +
+
 .CTF fitting
 image::protocols/grigoriefflab/07.CTFFitting.png[width="500"]
+
+{zwsp} +
 
 [[references]]
 = References
