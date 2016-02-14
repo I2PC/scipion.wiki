@@ -20,10 +20,14 @@ Additionally, you can provide a mask for the references, either a circular (you 
 .GUI input form of the gEMpicker protocol
 image::protocols/igbmc/01.ProtGemPicker.png[width="500"]
 
+{zwsp} +
+
 To see all available options, choose the _Advanced_ expert level and click on the *Help* button for any specific parameter (Fig. 2).
 
 .Advanced protocol parameters
 image::protocols/igbmc/02.ProtGemPickerAdvanced.png[width="500"]
+
+{zwsp} +
 
 [[analyzing-results]]
 = Analyzing results
@@ -32,6 +36,8 @@ When the protocol is finished you may click on the *Analyze Results* button, tha
 
 .Displaying picking results
 image::protocols/igbmc/03.ProtGemPickerResults.png[width="700"]
+
+{zwsp} +
 
 Sometimes the picking algorithm may fail to find the particles. If this is the case, you may help it by playing with threshold values as well as some advanced parameters, i.e. _Max distance between particles_.
 
