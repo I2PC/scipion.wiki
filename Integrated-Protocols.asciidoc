@@ -50,7 +50,7 @@ toc::[]
 * link:XmippProtMaskParticles[xmipp3 - apply 2d mask]: Applies a mask to a set of particles
 * link:XmippProtAssignmentTiltPair[xmipp3 - assignment tiltpair]: From two sets of points (tilted and untilted) the protocol determines the affine transformation between these sets.
 * link:XmippParticlePickingAutomatic[xmipp3 - auto-picking (step 2)]: Picks particles automatically in a set of micrographs using previous training
-* link:XmippProtAngBreakSymmetry[xmipp3 - break symmetry]: Classifies particles according to their similarity to the others in order to detect outliers
+* link:XmippProtAngBreakSymmetry[xmipp3 - break symmetry]: Given an input set of particles with angular assignment, finds an equivalent angular assignment for a given symmetry. Be aware that input symmetry values follow http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/Symmetry[Xmipp conventions]
 * link:XmippProtImageOperateParticles[xmipp3 - calculator2D]: Applies an operation to two sets of particles
 * link:XmippProtConsensusPicking[xmipp3 - consensus picking]: Estimates the agreement between different particle picking algorithms
 * link:XmippProtCropResizeParticles[xmipp3 - crop/resize particles]: Crops or resizes a set of particles
@@ -117,7 +117,7 @@ toc::[]
 * link:XmippProtFilterVolumes[xmipp3 - filter volumes]: Applies Fourier filters to a set of volumes
 * link:XmippProtHelicalParameters[xmipp3 - helical symmetry]: Estimates helical parameters and symmetries
 * link:XmippProtReconstructHighRes[xmipp3 - highres]: 3D refinement protocol whose main input is a volume and a set of particles. The set of particles has to be at full size (the finer sampling rate available), but the rest of inputs (reference volume and masks) can be at any downsampling factor.
-* link:XmippProtMultiRefAlignability[xmipp3 - multireference_aligneability]: ...
+* link:XmippProtMultiRefAlignability[xmipp3 - multireference_aligneability]: Performs soft alignment validation of a set of particles confronting them against a given 3DEM map. This protocol produces particle alignment precision and accuracy parameters.
 * link:XmippProtAlignmentNMA[xmipp3 - nma alignment]: Flexible angular alignment
 * link:XmippProtDimredNMA[xmipp3 - nma dimred]: Takes the images with NMA deformations as points in a N-dimensional space (where N is the number of computed normal modes) and projects them in a reduced space (usually with less dimensions).
 * link:XmippProtPreprocessVolumes[xmipp3 - preprocess volumes]: Xmipp-based volume preprocessing
@@ -144,7 +144,7 @@ toc::[]
 * link:XmippProtApplyAlignment[xmipp3 - apply alignment 2d]: Applies alignment parameters and produce a new set of images
 * link:XmippProtAssignmentTiltPair[xmipp3 - assignment tiltpair]: From two sets of points (tilted and untilted) the protocol determines the affine transformation between these sets.
 * link:XmippParticlePickingAutomatic[xmipp3 - auto-picking (step 2)]: Picks particles automatically in a set of micrographs using previous training
-* link:XmippProtAngBreakSymmetry[xmipp3 - break symmetry]: Classifies particles according to their similarity to the others in order to detect outliers
+* link:XmippProtAngBreakSymmetry[xmipp3 - break symmetry]: Given an input set of particles with angular assignment, finds an equivalent angular assignment for a given symmetry. Be aware that input symmetry values follow http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/Symmetry[Xmipp conventions]
 * link:XmippProtVolumeStrain[xmipp3 - calculate strain]: Compares two states of a volume to analyze the local strains and rotations
 * link:XmippProtImageOperateParticles[xmipp3 - calculator2D]: Applies an operation to two sets of particles
 * link:XmippProtImageOperateVolumes[xmipp3 - calculator3D]: Applies an operation to two sets of volumes
@@ -173,7 +173,7 @@ toc::[]
 * link:XmippProtML2D[xmipp3 - ml2d]: Performs a (multi-reference) 2D alignment using a maximum-likelihood target function
 * link:ProtMovieAlignment[xmipp3 - movie alignment]: Aligns movies, from direct detectors cameras, and sums them into micrographs
 * link:XmippProtExtractMovieParticles[xmipp3 - movie extract particles]: Extracts a set of particles from each frame of a set of movies.
-* link:XmippProtMultiRefAlignability[xmipp3 - multireference_aligneability]: ...
+* link:XmippProtMultiRefAlignability[xmipp3 - multireference_aligneability]: Performs soft alignment validation of a set of particles confronting them against a given 3DEM map. This protocol produces particle alignment precision and accuracy parameters.
 * link:XmippProtAlignmentNMA[xmipp3 - nma alignment]: Flexible angular alignment.
 * link:XmippProtNMA[xmipp3 - nma analysis]: Flexible angular alignment using normal modes
 * link:BatchProtNMACluster[xmipp3 - nma cluster]: Protocol executed when a cluster is created
