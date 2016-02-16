@@ -15,7 +15,7 @@ later on.
 * Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols] (more than 100).
 
 ==== How to Contribute
-* link:Contact-Us[Contact us] to report bugs or suggest new features. We will like to hear from you.
+* link:Contact-Us[Contact us] to report bugs or suggest new features. We would like to hear from you.
 * link:Developers-Page[Extend Scipion] with new protocols or packages (require basic Python programming skills).
 
 ==== More Documentation
