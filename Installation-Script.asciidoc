@@ -21,6 +21,7 @@ git clone git@github.com:I2PC/scipion.git
 
 The Scipion repository was moved from SourceForge to
 GitHub (May-2015). If you had a `git clone` with the previous Sourceforge address, please update the repository with the following command:
+
 --------------------------------------------------------------------
 git remote set-url origin https://github.com/I2PC/scipion.git
 --------------------------------------------------------------------
@@ -31,15 +32,15 @@ The modules required in a typical production installation are handled in `instal
 
 Some of these modules utility is restricted to specific cases, so you may need to install them "by hand" after the standard scipion installation. For example,
 
------------------
+------------------------------------------------
 scipion install pip
-------------------
+------------------------------------------------
 
 If you are in development mode and need a quick and dirty installation of some new python module, you can use scipion pip to install it:
 
------------------
+------------------------------------------------
 scipion run pip install trendy_python_lib
-------------------
+------------------------------------------------
 
 
 When the module integration into scipion has been approved, it will be integrated in `install/script.py` as others before it.
