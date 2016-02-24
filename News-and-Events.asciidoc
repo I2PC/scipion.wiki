@@ -14,10 +14,10 @@ Taipei, Taiwan
 * _April 11-15_ link:https://www.structuralbiology.eu/support/whats-on/calendar-events/instruct-practical-course-advanced-methods-integration-diverse[INSTRUCT practical course: Advanced methods for the integration of diverse structural data with NMR data – 2nd Edition] +
 Utrecht, Netherlands
 
-* _May 2-6_ : link:http://www.itqb.unl.pt/events/courses/course-combstruct-2016[Integrating X-ray crystallography and scattering with electron microscopy] +
+* _May 2-6_ link:http://www.itqb.unl.pt/events/courses/course-combstruct-2016[Integrating X-ray crystallography and scattering with electron microscopy] +
 Lisbon (Portugal)
 
-* _May 16-20_ : link:http://i2pc.cnb.csic.es/hands-on-course-may-2016.html[From 2D images to 3D structures: A practical course on Electron Microscopy Single Particle Analysis] +
+* _May 16-20_ link:http://i2pc.cnb.csic.es/hands-on-course-may-2016.html[From 2D images to 3D structures: A practical course on Electron Microscopy Single Particle Analysis] +
 Madrid (Spain)
 
 * _October 17-20_ link:http://i2pc.cnb.csic.es/hands-on-course-october-2016.html[I2PC-FEI “hands on” course on image processing] +
