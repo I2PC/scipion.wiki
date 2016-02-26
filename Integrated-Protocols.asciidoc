@@ -225,7 +225,7 @@ toc::[]
 * link:SpiderProtCAPCA[spider - capca]: Executes Correspondence Analysis (CA) or Principal Component Analysis (PCA) on image data using the Spider *CA S* program
 * link:SpiderProtClassifyDiday[spider - classify diday]: Performs automatic clustering using Diday's method and  Hierarchical Ascendant Classification (HAC) using Ward's criterion on factors produced by CA or PCA. Uses the Spider *CL CLA* program
 * link:SpiderProtClassifyKmeans[spider - classify kmeans]: Performs automatic K-Means clustering and classification on factors produced by CA or PCA. Uses the Spider *CL KM* program
-* link:SpiderProtClassifyWard[spider - classify ward]: * link:SpiderProtClassifyWard[spider - classify ward]: Finds clusters of images/elements in factor space (or a selected subspace) by using Diday’s method of moving centers, and applies hierarchical ascendant classification (HAC) (using Ward's method) to the resulting cluster centers. Uses the Spider *CL HC* program
+* link:SpiderProtClassifyWard[spider - classify ward]: Finds clusters of images/elements in factor space (or a selected subspace) by using Diday’s method of moving centers, and applies hierarchical ascendant classification (HAC) (using Ward's method) to the resulting cluster centers. Uses the Spider *CL HC* program
 * link:SpiderProtCustomMask[spider - custom mask]: Creates a custom mask using Spider
 * link:SpiderProtFilter[spider - filter particles]: Applies Fourier filters to an image or volume using the Spider *FQ* or *FQ NP* programs.
 * link:SpiderProtReconstruct[spider - reconstruct fourier]: A simple reconstruction protocol using Fourier back projection. Uses the Spider *BP 32F* program
@@ -292,6 +292,5 @@ toc::[]
 
 * link:AtsasProtConvertPdbToSAXS[atsas - convert PDB to SAXS curve]: Protocol for converting a PDB file (true atoms or pseudoatoms) into a SAXS curve
 
-Scipion v1.0.0 (15 Jan 2016)
-
->>>>> python  /home/josem/work/development/workspace/scipion/pyworkflow/apps/pw_protocol_list.py "--with-doc" "--asciidoc"
+---
+This list was generated with ```scipion protocols --with-doc --asciidoc``` command
