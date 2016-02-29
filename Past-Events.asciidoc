@@ -1,0 +1,30 @@
+
+== 2015
+
+* _Sept 3_ Practical Scipion workshop (one-day) at link:http://www.cnb.csic.es/[CNB-CSIC] +
+Madrid, Spain
+
+* _June 29 - July 3_ link:http://i2pc.cnb.csic.es/hands-on-course-june-2015.html[IP2C hands on course on image processing applied to the structural characterization of biological macromolecules] +
+Madrid, Spain
+
+* _June 19_ Scipion installation at link:http://www.vib.be/[VIB] and a one-day hands-on workshop +
+Ghent, Belgium
+
+* _May 31 - June 5_ link:http://www.ceitec.eu/summer-school-a-practical-course-in-three-dimensional-electron-microscopy/t2131[SUMMER SCHOOL - A Practical Course in Three-Dimensional Electron Microscopy] +
+Used Cryo-EM packages: Spider, Bsoft, Xmipp3 and Scipion framework. +
+Brno, Czech Republic
+
+* _May 19_ Practical Scipion workshop (one-day) at IGBMC (Institut Génétique Biologie Moléculaire Cellulaire) +
+Strasbourg, France 
+
+* _April 27_. Scipion presentation and one-day workshop at the link:http://www2.mrc-lmb.cam.ac.uk/[LMB - MRC] +
+Cambridge, UK 
+
+== 2014
+* _Feb_ link:http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/MadridJan2014[Electron Microscopy and X-ray Tomography workshops] +
+Madrid, Spain
+* _Sept_ Scipion presentation at NRAMM at San Diego, USA
+* _Aug_ New York, USA: 
+** Scipion instalation and processing at Joachim Frank lab.
+** Presentation of Scipion at the "Fifth Annual Minisymposium on Computational Methods for 3D Microscopy Reconstruction".
+** Scipion presentation at New York Structural Biology Center
