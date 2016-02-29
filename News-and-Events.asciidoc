@@ -1,4 +1,4 @@
-= Upcoming Events - 2016
+== 2016
 
 * _February 15-19_ link:https://www.structuralbiology.eu/support/whats-on/news/integrative-methods-structural-biology-enhance-high-impact-research-health-and[Integrative methods in Structural Biology to enhance high impact research in health and disease] 
 One/two days of practical session using Cry-EM single particles technique through Scipion. +
@@ -22,3 +22,8 @@ Madrid (Spain)
 
 * _October 17-20_ link:http://i2pc.cnb.csic.es/hands-on-course-october-2016.html[I2PC-FEI “hands on” course on image processing] +
 Madrid (Spain)
+
+== Past
+Check some of the link:Past-Events[Scipion Courses and Events in the Past].
+
+
