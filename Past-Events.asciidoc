@@ -3,12 +3,12 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 == 2016
 
+* _February 23-24_ Scipion presentation, installation and one-day practical workshop at link:http://www.scilifelab.se/[SciLifeLab] +
+Stockholm, Sweden
+
 * _February 15-19_ link:https://www.structuralbiology.eu/support/whats-on/news/integrative-methods-structural-biology-enhance-high-impact-research-health-and[Integrative methods in Structural Biology to enhance high impact research in health and disease] 
 One/two days of practical session using Cry-EM single particles technique through Scipion. +
 Montevideo, Uruguay.
-
-* _February 23-24_ Scipion presentation, installation and one-day practical workshop at link:http://www.scilifelab.se/[SciLifeLab] +
-Stockholm, Sweden
 
 == 2015
 
