@@ -1,3 +1,6 @@
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250, link=http://scipion.cnb.csic.es]
+***
+
 == 2016
 
 * _February 15-19_ link:https://www.structuralbiology.eu/support/whats-on/news/integrative-methods-structural-biology-enhance-high-impact-research-health-and[Integrative methods in Structural Biology to enhance high impact research in health and disease] 
