@@ -57,6 +57,7 @@ From macports:
 * `wget`
 * `g++`
 * `g95`
+* `cmake`
 * `OpenBLAS-devel` (though it is not clear that it helped...)
 
 From dmgs:
