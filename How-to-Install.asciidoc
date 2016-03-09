@@ -1,4 +1,4 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250, link=http://scipion.cnb.csic.es]
 ***
 
 == Installing Scipion in 3 Steps
@@ -25,7 +25,7 @@ tar xvzf scipion_v1.0.0_150130.tgz
 Clone Scipion repository (install *git* if not present in your system):
 
 ----
-git clone https://github.com/biocompwebs/scipion.git
+git clone https://github.com/I2PC/scipion.git
 cd scipion 
 ----
 
