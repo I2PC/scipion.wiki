@@ -47,6 +47,8 @@ To generate the database that Django will use (used when uploading a file), run
 ----
 
 
+== Other useful commands
+
 To list all available Django commands,
 ----
 ./scipion webserver help
