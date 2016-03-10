@@ -3,6 +3,27 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 Scipion web requires you to have Scipion desktop running in the server. For that you will need to https://github.com/biocompwebs/scipion/wiki/How-to-Install[install Scipion]. After this you should have Python, Django and all the modules required to run Scipion web.
 
+Django scripts need write permission in `$SCIPION_HOME`
+
+== Matplotlib
+
+Matplotlib also needs write permission (by default, to `~/.matplotlib`)
+
+Matplotlib also needs to deafult to Agg backend:
+
+from scipion folder:
+---
+cp software/lib/python2.7/site-packages/matplotlib-1.3.1-py2.7-linux-x86_64.egg/matplotlib/mpl-data/matplotlibrc ~/.matplotlib/
+vi ~/.matplotlib/matplotlibrc
+
+Set --> backend      : agg
+
+save
+---
+
+
+== Run the webserver
+
 The simplest way to test your installation is to run Scipion in webserver mode:
 
 ----
@@ -14,9 +35,7 @@ After this you should have it running at http://localhost:8000/
 (Note: the script starts the web server listening to 0.0.0.0, so it
 might be accessible from other computers too)
 
-Django scripts need write permission in `$SCIPION_HOME`
 
-Matplotlib also needs write permission (by default, to `~/.matplotlib`)
 
 The recommended procedure is to setup a replica of the production
 environment on your development machine. Actually it takes little work,
