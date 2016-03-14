@@ -22,6 +22,29 @@ save it
 ----
 
 
+== Webtools setup
+
+You will need to set up your machine to be able to run the webtools, so far you will need to create dome forders and add some files to those folders
+
+=== Create web tools folders
+
+Open a console a run these commands
+----
+mkdir ~/.config/scipion/myfirstmap
+mkdir ~/.config/scipion/myresmap
+mkdir ~/.config/scipion/mymovies
+----
+
+You will also need to have a host.conf file on each of those folders, let's copy the main one from scipion.
+
+From the $SCIPION_HOME:
+----
+ cp config/hosts.conf ~/.config/scipion/myfirstmap/
+ cp config/hosts.conf ~/.config/scipion/myresmap/
+ cp config/hosts.conf ~/.config/scipion/mymovies/
+----
+
+
 == Run the webserver
 
 The simplest way to test your installation is to run Scipion in webserver mode:
