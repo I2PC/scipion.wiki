@@ -44,6 +44,11 @@ From the $SCIPION_HOME:
  cp config/hosts.conf ~/.config/scipion/mymovies/
 ----
 
+=== Install necessary packages
+
+----
+$SCIPION_HOME/scipion install eman2.12 resmap
+----
 
 == Run the webserver
 
