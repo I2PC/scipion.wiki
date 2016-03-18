@@ -226,3 +226,44 @@ QUEUES = {
        "mypbsqueue": [["JOB_HOURS", "120", "Time (hours)", "Select the time expected (in hours) for this job"]]
          }
 ---------------------------------------------------------------------------------------------------------------
+
+
+[[example-for-sge]]
+=== Example for SGE 
+This example hosts.conf is setup for a SGE cluster at http://www.hpc.polito.it/
+-----
+[localhost]
+PARALLEL_COMMAND = mpirun -np %_(JOB_NODES)d -bynode %_(COMMAND)s
+MANDATORY = False
+NAME = SGE
+CANCEL_COMMAND = qdel %_(JOB_ID)s
+CHECK_COMMAND = qstat -j %_(JOB_ID)s
+SUBMIT_COMMAND = qsub %_(JOB_SCRIPT)s
+SUBMIT_TEMPLATE = #!/bin/bash
+    ###====================================================###
+    #$ -V
+    #$ -S /bin/bash                            
+    #$ -cwd ### Use the current working directory        
+    #$ -N scipion%_(JOB_NAME)s ### Job name      
+    #$ -q %_(JOB_QUEUE)s ### Queue name            
+    #$ -pe %_(JOB_PE)s %_(JOB_SLOTS)s
+    #$ -j y ### Merge stdin and stdout            
+    ###=======================================================#
+    #$ -l h_rt=%_(JOB_HOURS)s:00:00 ### Max run Time    
+    #$ -l vf=%_(JOB_MAX_MEM)sG
+    ###=====================================================###
+  
+    module load python2.7
+  
+    %_(JOB_COMMAND)s
+
+QUEUES = {
+        "Casper": [
+             ["JOB_QUEUE","all.q","Queue Name:","Select the proper queue (fast.q | all.q)"],
+             ["JOB_SLOTS","16","N. Core:","Select the proper number of cores (select 4,8,16,32,68)"],  
+             ["JOB_PE","orte", "Parallel Environment (PE):","Select the proper Parallel Environment (orte for mpi, shared single node run)"],
+             ["JOB_HOURS","1", "Hours:","Maximum amount of time required by execution (max 2hrs on fast.q)"],
+             ["JOB_MAX_MEM","64","Mem.(GB):","Set the maximum amount of usable memory"]
+          ]
+    }
+-----
