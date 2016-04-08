@@ -7,7 +7,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 *Note*: Use *dnf install* instead of *yum* if your Fedora is recent
 
 === CentOS7
-`yum install wget gcc-c++  glibc-headers gcc gcc-g++ cmake java-1.8.0-openjdk-devel.x86_64 libXft-devel.x86_64  openssl-devel.x86_64 libXext-devel.x86_64  libxml++.x86_64 libquadmath-devel.x86_64 libxslt.x86_64 openmpi-devel.x86_64  gsl-devel.x86_64  libX11.x86_64  gcc-gfortran.x86_64`
+`yum install wget gcc-c++l  glibc-headers gcc gcc-g++ cmake java-1.8.0-openjdk-devel.x86_64 libXft-devel.x86_64  openssl-devel.x86_64 libXext-devel.x86_64  libxml++.x86_64 libquadmath-devel.x86_64 libxslt.x86_64 openmpi-devel.x86_64  gsl-devel.x86_64  libX11.x86_64  gcc-gfortran.x86_64`
 
 *Note*: The MPI directories in CentOS are not in the PATH, so after the config you will need to edit the config/scipion.conf file and set something like:
 ----
