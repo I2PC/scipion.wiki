@@ -184,8 +184,6 @@ PARALLEL_COMMAND = mpirun -np %_(JOB_NODES)d -bynode %_(COMMAND)s
 NAME = PBS/TORQUE
 MANDATORY = False
 SUBMIT_COMMAND = qsub %_(JOB_SCRIPT)s
-CANCEL_COMMAND = canceljob %_(JOB_ID)s
-CHECK_COMMAND = qstat %_(JOB_ID)s
 SUBMIT_TEMPLATE = #!/bin/bash
         ### Inherit all current environment variables
         #PBS -V
@@ -196,10 +194,11 @@ SUBMIT_TEMPLATE = #!/bin/bash
         ### Standard output and standard error messages
         #PBS -k eo
         ### Specify the number of nodes and thread (ppn) for your job.
-        #PBS -l nodes=%_(JOB_NODES)d:ppn=%_(JOB_THREADS)d
+        #PBS -l nodes=%_(JOB_REAL_NODES)s:ppn=%_(CPUS_PER_NODE)s
         ### Tell PBS the anticipated run-time for your job, where walltime=HH:MM:SS
-        ### (note we use %_(JOB_HOURS)s, even though JOB_HOURS is an integer)
         #PBS -l walltime=%_(JOB_HOURS)s:00:00
+        # Memory per node
+        #PBS -l mem=%_(JOB_MEM)sg
         # Use as working dir the path where qsub was launched
         WORKDIR=$PBS_O_WORKDIR
         #################################
@@ -222,9 +221,9 @@ SUBMIT_TEMPLATE = #!/bin/bash
         cat $PBS_NODEFILE
         #################################
         %_(JOB_COMMAND)s
-QUEUES = {
-       "mypbsqueue": [["JOB_HOURS", "120", "Time (hours)", "Select the time expected (in hours) for this job"]]
-         }
+CANCEL_COMMAND = canceljob %_(JOB_ID)s
+CHECK_COMMAND = qstat %_(JOB_ID)s
+QUEUES = { "mypbsqueue": [ ["JOB_HOURS", "120", "Time (hours)", "Select the expected job time"], ["JOB_REAL_NODES", "1", "Nodes", "How many nodes the job needs"], ["CPUS_PER_NODE", "8", "CPUs", "How many CPUs/node to use"], ["JOB_MEM", "16", "Memory (GB)", "Define the memory per node for the job"] ] }
 ---------------------------------------------------------------------------------------------------------------
 
 
