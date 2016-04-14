@@ -14,12 +14,23 @@ Madrid (Spain)
 
 === Past
 
+* _April 11-15_ link:https://www.structuralbiology.eu/support/whats-on/calendar-events/instruct-practical-course-advanced-methods-integration-diverse[INSTRUCT practical course: Advanced methods for the integration of diverse structural data with NMR data – 2nd Edition] +
+Utrecht, Netherlands
+
+* _March 23_ link:http://event.twgrid.org/isgc2016/cryo.html[Scipion one-day ] 
+One day practical workshop with Scipion at the National Center for Protein Sciences Shanghai (NCPSS) +
+Shanghai, China
+
 * _March 14-17_ link:http://event.twgrid.org/isgc2016/cryo.html[Cryo EM solving the structure of macromolecular complexes: A hands on workshop] 
 One day practical workshop with Scipion in the "International Symposium on Grids and Clouds" +
 Taipei, Taiwan
 
-* _April 11-15_ link:https://www.structuralbiology.eu/support/whats-on/calendar-events/instruct-practical-course-advanced-methods-integration-diverse[INSTRUCT practical course: Advanced methods for the integration of diverse structural data with NMR data – 2nd Edition] +
-Utrecht, Netherlands
+* _February 23-24_ Scipion presentation, installation and one-day practical workshop at link:http://www.scilifelab.se/[SciLifeLab] +
+Stockholm, Sweden
+
+* _February 15-19_ link:https://www.structuralbiology.eu/support/whats-on/news/integrative-methods-structural-biology-enhance-high-impact-research-health-and[Integrative methods in Structural Biology to enhance high impact research in health and disease] 
+One/two days of practical session using Cry-EM single particles technique through Scipion. +
+Montevideo, Uruguay.
 
 Check out more of older link:Past-Events[Scipion Courses and Events in the Past].
 
