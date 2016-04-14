@@ -3,13 +3,6 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 == 2016
 
-* _March 14-17_ link:http://event.twgrid.org/isgc2016/cryo.html[Cryo EM solving the structure of macromolecular complexes: A hands on workshop] 
-One day practical workshop with Scipion in the "International Symposium on Grids and Clouds" +
-Taipei, Taiwan
-
-* _April 11-15_ link:https://www.structuralbiology.eu/support/whats-on/calendar-events/instruct-practical-course-advanced-methods-integration-diverse[INSTRUCT practical course: Advanced methods for the integration of diverse structural data with NMR data – 2nd Edition] +
-Utrecht, Netherlands
-
 * _May 2-6_ link:http://www.itqb.unl.pt/events/courses/course-combstruct-2016[Integrating X-ray crystallography and scattering with electron microscopy] +
 Lisbon (Portugal)
 
@@ -19,7 +12,15 @@ Madrid (Spain)
 * _October 17-20_ link:http://i2pc.cnb.csic.es/hands-on-course-october-2016.html[I2PC-FEI “hands on” course on image processing] +
 Madrid (Spain)
 
-== Past
-Check some of the link:Past-Events[Scipion Courses and Events in the Past].
+=== Past
+
+* _March 14-17_ link:http://event.twgrid.org/isgc2016/cryo.html[Cryo EM solving the structure of macromolecular complexes: A hands on workshop] 
+One day practical workshop with Scipion in the "International Symposium on Grids and Clouds" +
+Taipei, Taiwan
+
+* _April 11-15_ link:https://www.structuralbiology.eu/support/whats-on/calendar-events/instruct-practical-course-advanced-methods-integration-diverse[INSTRUCT practical course: Advanced methods for the integration of diverse structural data with NMR data – 2nd Edition] +
+Utrecht, Netherlands
+
+Check out more of older link:Past-Events[Scipion Courses and Events in the Past].
 
 
