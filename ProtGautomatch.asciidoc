@@ -6,12 +6,12 @@ image:scipion_logo.gif[Scipion Logo, width=300]
 [[gautomatch---auto-picking]]
 = gautomatch - auto-picking
 
-http://www.mrc-lmb.cam.ac.uk/kzhang/Gautomatch[gautomatch] is a GPU accelerated program for accurate, fast, flexible and fully automatic particle picking from cryo-EM micrographs with or without templates, developed by Kai Zhang at MRC Laboratory of Molecular Biology (<<1>>). An old version of Gautomatch was originally developed in Dr. Fei Sun's lab 6 years ago. The basic concept was based on local cross-correlation (as described in FindEM paper) at that time.
+http://www.mrc-lmb.cam.ac.uk/kzhang/Gautomatch[gautomatch] is a GPU accelerated program for accurate, fast, flexible and fully automatic particle picking from cryo-EM micrographs with or without templates, developed by Kai Zhang at MRC Laboratory of Molecular Biology <<1>>. An old version of Gautomatch was originally developed in Dr. Fei Sun's lab 6 years ago. The basic concept was based on local cross-correlation (as described in FindEM paper) at that time.
 However, the concept and usage of newer version has been largely updated, which now requires only a single and simple command for accurate and 'smart' whole-dataset processing.
 
 Brief manual describing program options and use cases can be found http://www.mrc-lmb.cam.ac.uk/kzhang/Gautomatch/Gautomatch_v0.53/Gautomatch_Brief_Manual.pdf[here].
 
-At this moment some advanced options related to exclusive picking (--exclusive_picking, --excluded_suffix, --global_excluded_box) are not supported yet by the protocol.
+At this moment some advanced options related to exclusive picking (--exclusive_picking, --excluded_suffix, --global_excluded_box) are not supported by the protocol yet.
 
 [[input-parameters]]
 = Input parameters
@@ -20,9 +20,7 @@ To launch auto-picking you will need to select on the Input tab first the **Inpu
 
 Among other options the most important one is the _Threshold_: cross-correlation peaks only above this value will be selected as particles. Usually, you should first run the protocol on a few micrographs with different defocus level to optimize threshold and other parameters before starting auto-picking on a whole dataset.
 
-The protocol provides interactive wizards for choosing the particle size and for optimizing threshold value. The last one allows you to adjust threshold and immediately display the results of the picking. 
-
-Additionally, you can provide a mask for the references, either a circular (you might use a wizard for this) or a custom one.
+The protocol provides interactive wizards for choosing the particle size and for optimizing threshold value. The last one allows you to adjust threshold and immediately display the results of the picking.
 
 .GUI input form of the gautomatch protocol
 image::protocols/gautomatch/01.ProtGautomatch.png[width="500"]
