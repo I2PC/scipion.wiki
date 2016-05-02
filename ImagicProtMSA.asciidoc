@@ -1,0 +1,14 @@
+:imagesdir: https://github.com/I2PC/scipion/wiki/images
+image:scipion_logo.gif[Scipion Logo, width=300]
+
+***
+
+[[imagic---msa]]
+= imagic - msa
+
+test.
+
+[[imagic---msa-classify]]
+= imagic - msa-classify
+
+test.
