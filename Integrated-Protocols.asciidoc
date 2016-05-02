@@ -70,7 +70,7 @@ toc::[]
 === 2D
 
 * link:ImagicProtMSA[imagic - msa]: Multivariate Statistical Analysis module of IMAGIC.
-* link:ImagicProtMSAClassify[imagic - msa-classify]: This classification protocol is a post-processor to the MSA.
+* link:ImagicProtMSA#imagic---msa-classify[imagic - msa-classify]: This classification protocol is a post-processor to the MSA.
 * link:ProtRelionClassify2D[relion - 2D classification]: Wrapper around the Relion 2D classification program
 * link:ProtAlignmentAssign[scipion - alignment assign]: Assigns the alignment calculated for a set of particles to another set
 * link:ProtClassesConsensus[scipion - classes consensus]: Compares two sets of 2D classes
@@ -266,7 +266,7 @@ toc::[]
 ===  imagic (2 protocols)
 
 * link:ImagicProtMSA[imagic - msa]: Multivariate Statistical Analysis module of IMAGIC.
-* link:ImagicProtMSAClassify[imagic - msa-classify]: This classification protocol is a post-processor to the MSA.
+* link:ImagicProtMSA#imagic---msa-classify[imagic - msa-classify]: This classification protocol is a post-processor to the MSA.
 
 ===  bsoft (2 protocols)
 
