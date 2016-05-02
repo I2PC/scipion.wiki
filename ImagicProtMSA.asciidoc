@@ -15,6 +15,14 @@ image:scipion_logo.gif[Scipion Logo, width=300]
 * a
 * a
 * a
+* a
+* a
+* a
+* a
+* a
+* a
+* a
+* a
 
 [[imagic---msa-classify]]
 = imagic - msa-classify
