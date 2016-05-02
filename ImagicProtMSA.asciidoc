@@ -6,25 +6,19 @@ image:scipion_logo.gif[Scipion Logo, width=300]
 [[imagic---msa]]
 = imagic - msa
 
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
-* a
+in progress...
 
 [[imagic---msa-classify]]
 = imagic - msa-classify
 
-test.
+in progress...
+
+{zwsp} +
+
+[[references]]
+= References
+- [[[1]]] M van Heel and W Keegstra (1981). IMAGIC: A fast, flexible and friendly image analysis software system. Ultramicroscopy 7: 113-130.
+- [[[2]]] M van Heel, G Harauz, EV Orlova, R Schmidt and M Schatz (1996). A new generation of the IMAGIC image processing system. J. Struct. Biol. 116: 17-24.
+- [[[3]]] M van Heel, R Portugal, A Rohou, C Linnemayr, C Bebeacua, R Schmidt, T Grant and M Schatz (2012). Four-Dimensional Cryo Electron Microscopy at Quasi Atomic Resolution: "IMAGIC 4D”. International Tables for Crystallography, vol. F, ch. 19.9: 624-628.
+- [[[4]]] M van Heel (1984). Multivariate statistical classification of noisy images (randomly oriented biological macromolecules). Ultramicroscopy 13(1-2): 165-183.
+- [[[5]]] Lisa Borland and Marin van Heel (1990). Classification of image data in conjugate representation spaces. Journal of the Optical Society of America A 7(4): 601-610.
