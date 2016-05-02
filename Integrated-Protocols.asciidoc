@@ -22,6 +22,7 @@ toc::[]
 
 === Micrographs
 
+* link:ProtGctf[gctf - CTF estimation on GPU]: Estimates CTF on a set of micrographs
 * link:ProtSummovie[grigoriefflab - Summovie]: Generates frame sums that can be used in subsequent image processing steps and optionally applies an exposure-dependent filter to maximize the signal at all resolutions in the frame averages.
 * link:ProtUnblur[grigoriefflab - Unblur]: Aligns the frames of movies recorded on direct detector cameras to reduce image blurring caused by beam-induced motion.
 * link:ProtCTFFind[grigoriefflab - ctffind]: Estimates CTF on a set of micrographs using either *ctffind3* or *ctffind4* program.
@@ -39,6 +40,7 @@ toc::[]
 * link:BsoftProtParticlePicking[bsoft - particle picking]: Picks particles in a set of micrographs using *Bsoft*
 * link:EmanProtBoxing[eman2 - boxer]: Picks particles in a set of micrographs using the EMAN2 *e2boxer.py* program
 * link:SparxGaussianProtPicking[eman2 - sparx gaussian picker]: Picks particles automatically in a set of micrographs using *Sparx* gaussian picker
+* link:ProtGautomatch[gautomatch - auto-picking]: Gautomatch is a GPU accelerated program for fully automatic particle picking.
 * link:ProtGemPicker[igbmc - auto-picking]: *gEMpicker* is a GPU-driven template-based particle picking program that uses cross-correlation approach.
 * link:ProtRelionAutopickFom[relion - auto-picking (step 1)]: This Relion protocol uses 2D class averages as templates to run the auto-picking. In this first stage, the auto-picking will be run just in few micrographs to optimize two main parameters: _Picking threshold_ and _Minimum inter-particle distance_. It will write out so-called FOM maps: two large (micrograph-sized) files per reference.
 * link:ProtRelionAutopick[relion - auto-picking (step 2)]: This Relion protocol uses 2D class averages as templates to run the auto-picking. In this second stage, the protocol reads the FOM maps to optimize the _Threshold_ and _Minimum inter-particle distance_.
@@ -67,6 +69,8 @@ toc::[]
 
 === 2D
 
+* link:ImagicProtMSA[imagic - msa]: Multivariate Statistical Analysis module of IMAGIC.
+* link:ImagicProtMSAClassify[imagic - msa-classify]: This classification protocol is a post-processor to the MSA.
 * link:ProtRelionClassify2D[relion - 2D classification]: Wrapper around the Relion 2D classification program
 * link:ProtAlignmentAssign[scipion - alignment assign]: Assigns the alignment calculated for a set of particles to another set
 * link:ProtClassesConsensus[scipion - classes consensus]: Compares two sets of 2D classes
@@ -259,10 +263,19 @@ toc::[]
 * link:ProtFrealign[grigoriefflab - frealign]: Refines a 3D map using Frealign.
 * link:ProtFrealignClassify[grigoriefflab - frealign classify]: Classifies in 3D using Frealign.
 
+===  imagic (2 protocols)
+
+* link:ImagicProtMSA[imagic - msa]: Multivariate Statistical Analysis module of IMAGIC.
+* link:ImagicProtMSAClassify[imagic - msa-classify]: This classification protocol is a post-processor to the MSA.
+
 ===  bsoft (2 protocols)
 
 * link:BsoftProtBfilter[bsoft - bfilter]: Wrapper around the Bsoft *bfilter* program
 * link:BsoftProtParticlePicking[bsoft - particle picking]: Picks particles in a set of micrographs using *Bsoft*
+
+===  gctf (1 protocols)
+
+* link:ProtGctf[gctf - CTF estimation on GPU]: Estimates CTF on a set of micrographs
 
 ===  appion (1 protocols)
 
@@ -291,6 +304,10 @@ toc::[]
 ===  atsas (1 protocols)
 
 * link:AtsasProtConvertPdbToSAXS[atsas - convert PDB to SAXS curve]: Protocol for converting a PDB file (true atoms or pseudoatoms) into a SAXS curve
+
+===  gautomatch (1 protocols)
+
+* link:ProtGautomatch[gautomatch - auto-picking]: Gautomatch is a GPU accelerated program for fully automatic particle picking.
 
 ---
 This list was generated with ```scipion protocols --with-doc --asciidoc``` command
