@@ -20,6 +20,9 @@ There are many things you can do with Scipion using just the command line, like 
 * Check what can be reused from here: http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/DebuggingProfiling, check with Juan if he has some NOTES about profiling
 * Debugging in Python: with PyCharm and WinPdb
 
+=== Virtualization
+* link:Scipion-image[Preparing a Scipion image]
+
 === References
 
 * The http://scipion.cnb.csic.es/old-docs/bin/view/TWiki/WebHome[original Scipion Wiki]
