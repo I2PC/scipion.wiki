@@ -48,12 +48,12 @@ Sometimes the CTF estimation algorithm may fail to find the rings even if they c
 It is possible to analyze the CTF profiles by right-click on a micrograph row and selecting the _Show CTF profile_ option which should open a window shown in fig. 6. It is also possible to analyze the CTF fitting by selecting the _Display CTF Analysis_ option. A plot should appear with the 1D profiles calculated by gctf (fig. 7). This is an interactive plot that can be zoomed to specific regions among other things.
 
 .CTF profile
-image::protocols/gctf/05.ProtGctfResults.png[width="500"]
+image::protocols/gctf/06.ProtGctfCTFProfile.png[width="500"]
 
 {zwsp} +
 
 .CTF fitting
-image::protocols/gctf/06.ProtGctfCTFProfile.png[width="500"]
+image::protocols/gctf/07.CTFFitting.png[width="500"]
 
 {zwsp} +
 
