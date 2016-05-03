@@ -50,3 +50,33 @@ We recommend the preinstallation of the following packages (since they are the m
 ----
 ./scipion install -j 4  chimera ctffind4 eman2.12 frealign motioncorr relion-1.4 resmap spider 
 ----
+
+== Nice extras 
+
+Usually, the VM is far away from the client computer (typically, in the cloud). Therefore, one needs some solution to enjoy low latency remote graphics display ("remote desktop").
+
+Additionally, is pretty uncommon that the VM has a GPU for rendering. Therefore, one needs some solution to use OpenGL applications (like chimera or boxer) without graphics card ("software rendering")
+
+The data disk is available after the image is created. Therefore, one needs some solution that allows the end user to have access to that disk easily.
+
+=== Remote desktop
+
+=== Software rendering
+
+We recommend Guacamole.
+
+== Snapshots
+
+From the working image, you can take a snapshot anytime. In Amazon, these snapshots are the base for creating the final image (AMI)
+
+== Publishing 
+
+Once the image is finished, the user should be able to download it.
+
+In cloud scenarios, there are "image repositories".
+
+Amazon: register the AMI
+
+FedCloud
+
+For Virtualbox, just copy the ova file to Scipion web server.
