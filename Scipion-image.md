@@ -8,4 +8,4 @@ We recommend Debian/Ubuntu, although you may use any Linux. You can start with o
 
 === Libraries
 
-* See link:How-to-Install["How to install: step 3"] for a list of the packages you will need.
+* See "link:How-to-Install[How to install: step 3]" for a list of the packages you will need.
