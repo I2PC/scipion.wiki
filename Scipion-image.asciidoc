@@ -28,9 +28,10 @@ The CUDA switch will be enabled later in scipion.conf.
 
 == Scipion
 
-Proceed with a Scipion installation from GitHub:
+Proceed with a Scipion installation at /usr/local from GitHub:
 
 ----
+cd /usr/local
 git clone https://github.com/I2PC/scipion.git
 cd scipion 
 ./scipion config
