@@ -61,9 +61,11 @@ The data disk is available after the image is created. Therefore, one needs some
 
 === Remote desktop
 
+We recommend Guacamole.
+
 === Software rendering
 
-We recommend Guacamole.
+We recommend MESA.
 
 == Snapshots
 
