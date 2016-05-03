@@ -38,6 +38,8 @@ Table of Contents:
 * [FAQ](FAQ): Frequently Asked Questions
 * [Relion in Scipion](Relion-in-Scipion): Check how to use Relion inside Scipion. Some of the original Relion FAQ are addressed.
 
+### [Troubleshooting](Troubleshooting)
+
 ### Presentations 
 
 -   **2015 - 05**: Presentation at IGBMC, Strasbourg.
