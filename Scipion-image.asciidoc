@@ -4,7 +4,7 @@ In short, you need the OS (Debian/Ubuntu), the libraries, Scipion itself, and th
 
 == Preliminary considerations
 
-Disk space: one want an image small enough to be manageable, while having space enough for installing everything (excluding user data). Therefore, we recommend a 2 virtual disk setup: the system image (root disk) with 16 GB and the data disk (with enough disk space for all user data)
+Disk space: one wants an image small enough to be manageable, while having space enough for installing everything (excluding user data). Therefore, we recommend a 2 virtual disk setup: the system image (root disk) with 16 GB and the data disk (with enough disk space for all user data)
 
 == Operating system
 
