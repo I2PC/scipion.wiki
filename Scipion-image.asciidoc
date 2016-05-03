@@ -20,6 +20,8 @@ Then, install CUDA (we recommend version 5.5)
 
 The last requisite is OpenCV, which can be installed with scipion install script.
 
+The CUDA switch will be enabled later in scipion.conf.
+
 == Scipion
 
 Proceed with a Scipion installation from GitHub:
@@ -28,8 +30,10 @@ Proceed with a Scipion installation from GitHub:
 git clone https://github.com/I2PC/scipion.git
 cd scipion 
 ./scipion config
-# (GPU features require manual change in config/scipion.conf):
+
+# (Optional) GPU features require manual change in config/scipion.conf:
 CUDA = True
+
 ./scipion install -j 4
 ----
 
