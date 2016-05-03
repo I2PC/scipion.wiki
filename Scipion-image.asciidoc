@@ -21,5 +21,12 @@ cd scipion
 ./scipion install -j 4
 ----
 
-
 (see link:How-to-Install[How to install])
+
+==== EM packages
+
+We recommend the preinstallation of the following packages (since they are the most popular among users):
+
+----
+./scipion install -j 4  chimera ctffind4 eman2.12 frealign motioncorr relion-1.4 resmap spider 
+----
