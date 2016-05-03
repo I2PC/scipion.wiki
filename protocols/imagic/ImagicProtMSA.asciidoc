@@ -8,6 +8,15 @@ image:scipion_logo.gif[Scipion Logo, width=300]
 
 in progress...
 
+.GUI input form of the imagic - msa protocol
+image::protocols/imagic/01.ImagicMsa.png[width="500"]
+
+{zwsp} +
+
+.Advanced protocol parameters
+image::protocols/imagic/02.ImagicMsaAdvanced.png[width="500"]
+
+{zwsp} +
 [[imagic---msa-classify]]
 = imagic - msa-classify
 
