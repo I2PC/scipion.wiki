@@ -65,6 +65,14 @@ We recommend the preinstallation of the following packages (since they are the m
 ./scipion install -j 4  chimera ctffind4 eman2.12 frealign motioncorr relion-1.4 resmap spider 
 ----
 
+=== Postinstall
+
+Free some system disk space by removing temporary files:
+
+----
+rm -rf /usr/local/scipion/software/tmp/* /usr/local/scipion/software/em/*.tgz
+----
+
 == Nice extras 
 
 Usually, the VM is far away from the client computer (typically, in the cloud). Therefore, one needs some solution to enjoy low latency remote graphics display ("remote desktop").
