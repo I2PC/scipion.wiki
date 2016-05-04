@@ -47,7 +47,7 @@ chmod u+x NVIDIA-Linux-x86_64-361.42.run
 ./NVIDIA-Linux-x86_64-361.42.run
 ----
 
-Then, install CUDA (we recommend version 5.5)
+Then, install CUDA (we recommend link:https://developer.nvidia.com/cuda-toolkit-55-archive[CUDA 5.5])
 
 The last requisite is OpenCV, which can be installed with scipion install script.
 
