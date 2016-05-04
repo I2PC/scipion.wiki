@@ -17,7 +17,7 @@ mkfs -t ext4 /dev/vdc
 mount /data
 # "Automount": add next line to crontab
 @reboot sudo mount /data
-
+----
 
 == Operating system
 
