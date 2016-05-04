@@ -47,7 +47,7 @@ chmod u+x NVIDIA-Linux-x86_64-361.42.run
 ./NVIDIA-Linux-x86_64-361.42.run
 ----
 
-Then, install CUDA. We recommend link:https://developer.nvidia.com/cuda-toolkit-55-archive[CUDA 5.5] (which requires link:http://www.tranquilinho.com/informatica/linux/compilar-gcc/[gcc 4.7])
+Then, install CUDA. We recommend link:https://developer.nvidia.com/cuda-toolkit-55-archive[CUDA 5.5] (which requires link:http://www.tranquilinho.com/informatica/linux/compilar-gcc/[gcc 4.6])
 
 ----
 ./cuda_5.5.22_linux_64.run -toolkit -silent
