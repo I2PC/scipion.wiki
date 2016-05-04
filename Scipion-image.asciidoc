@@ -38,8 +38,13 @@ First, NVidia driver:
 # Disable nouveau:
 echo "blacklist nouveau" > /etc/modprobe.d/disable-nouveau.conf
 # Update init disk 
-update-initramfs -u"
-# reboot & run the binary installer.
+update-initramfs -u
+# reboot
+# install dependencies
+apt-get install linux-headers-$(uname -r) build-essential
+# run the binary installer
+chmod u+x NVIDIA-Linux-x86_64-361.42.run
+./NVIDIA-Linux-x86_64-361.42.run
 ----
 
 Then, install CUDA (we recommend version 5.5)
