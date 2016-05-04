@@ -6,6 +6,19 @@ In short, you need the OS (Debian/Ubuntu), the libraries, Scipion itself, and th
 
 Disk space: one wants an image small enough to be manageable, while having space enough for installing everything (excluding user data). Therefore, we recommend a 2 virtual disk setup: the system image (root disk) with 16 GB and the data disk (with enough disk space for all user data)
 
+Note that the data disk will not be always available, so you can not include it in /etc/fstab "as is". See example below.
+
+Example: setup disk /dev/vdc as data
+
+----
+mkfs -t ext4 /dev/vdc
+# Add it as "not automounted" filesystem at /data
+/dev/vdc       /data   ext4    defaults,noauto 0 0
+mount /data
+# "Automount": add next line to crontab
+@reboot sudo mount /data
+
+
 == Operating system
 
 We recommend Debian/Ubuntu, although you may use any Linux. You can start with one of the Ubuntu images available in cloud environments. You can also install your own Ubuntu (for example, when preparing a Virtualbox image)
@@ -63,6 +76,8 @@ The data disk is available after the image is created. Therefore, one needs some
 === Remote desktop
 
 We recommend Guacamole.
+
+On boot, these services must be started: guacamole server (guacd), tomcat, apache, VNC. With link:Portable Services[https://github.com/tranquilinho/ps-scripts], it is very easy: just run service-manager start (add it to /etc/init.d)
 
 === Software rendering
 
