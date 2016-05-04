@@ -77,7 +77,7 @@ The data disk is available after the image is created. Therefore, one needs some
 
 We recommend Guacamole.
 
-On boot, these services must be started: guacamole server (guacd), tomcat, apache, VNC. With link:Portable Services[https://github.com/tranquilinho/ps-scripts], it is very easy: just run service-manager start (add it to /etc/init.d)
+On boot, these services must be started: guacamole server (guacd), tomcat, apache, VNC. With link:https://github.com/tranquilinho/ps-scripts[Portable Services], it is very easy: just run service-manager start (add it to /etc/init.d)
 
 === Software rendering
 
