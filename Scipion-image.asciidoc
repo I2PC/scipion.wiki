@@ -31,7 +31,7 @@ See "link:How-to-Install#step3-install[How to install: step 3]" for a list of th
 
 If you foresee that the end user will have access to a GPU when using the image, then you should prepare all the GPU-related stuff.
 
-First, NVidia driver. Download the latest stable driver. Disable nouveau (modprobe blacklist). Update init disk ("update-initramfs -u"). Run the binary installer.
+First, NVidia driver. Download the latest stable driver. Disable nouveau (echo "blacklist nouveau" > /etc/modprobe.d/disable-nouveau.conf). Update init disk ("update-initramfs -u"). Run the binary installer.
 
 Then, install CUDA (we recommend version 5.5)
 
@@ -83,7 +83,14 @@ The data disk is available after the image is created. Therefore, one needs some
 
 === Remote desktop
 
-We recommend Guacamole.
+We recommend Guacamole. Installing Guacamole with Portable Services is very easy - just follow link:https://github.com/tranquilinho/ps-scripts/blob/master/recipes/guacamole[guacamole recipe]:
+
+----
+mkdir -p /services/guacamole
+cd /services/guacamole/
+git clone https://github.com/tranquilinho/ps-scripts.git scripts
+/services/guacamole/scripts/recipes/guacamole
+----
 
 On boot, these services must be started: guacamole server (guacd), tomcat, apache, VNC. With link:https://github.com/tranquilinho/ps-scripts[Portable Services], it is very easy: just run service-manager start (add it to /etc/init.d)
 
