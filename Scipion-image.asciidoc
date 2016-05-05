@@ -106,7 +106,7 @@ The data disk is available after the image is created. Therefore, one needs some
 
 === Remote desktop
 
-We recommend Guacamole. Installing Guacamole with Portable Services is very easy - just follow link:https://github.com/tranquilinho/ps-scripts/blob/master/recipes/guacamole[guacamole recipe]:
+We recommend Guacamole. Installing Guacamole with link:https://github.com/tranquilinho/ps-scripts[Portable Services] is very easy - just follow link:https://github.com/tranquilinho/ps-scripts/blob/master/recipes/guacamole[guacamole recipe]:
 
 ----
 mkdir -p /services/guacamole
