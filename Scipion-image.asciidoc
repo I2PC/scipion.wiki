@@ -53,7 +53,7 @@ Then, install CUDA. We recommend link:https://developer.nvidia.com/cuda-toolkit-
 ./cuda_5.5.22_linux_64.run -toolkit -silent
 ----
 
-The last requisite is OpenCV, which can be installed with scipion install script.
+The last requisite is OpenCV, which can be installed with scipion install script (you may need to specify gcc/g++ 4.6 in CMakeCache.txt).
 
 The CUDA switch will be enabled later in scipion.conf.
 
