@@ -19,6 +19,8 @@ mount /data
 @reboot sudo mount /data
 ----
 
+User accounts: cloud images typically include a standard user account (ubuntu, cloudadm...) with sudo privileges. In most scenarios (single user without strict authorization requirements) it is enough with that account.
+
 == Operating system
 
 We recommend Debian/Ubuntu, although you may use any Linux. You can start with one of the Ubuntu images available in cloud environments. You can also install your own Ubuntu (for example, when preparing a Virtualbox image)
@@ -62,7 +64,10 @@ The CUDA switch will be enabled later in scipion.conf.
 Proceed with a Scipion installation at /usr/local from GitHub:
 
 ----
+# we asume you run these commands with the standard account
 cd /usr/local
+sudo mkdir scipion 
+sudo chown ${USER} scipion
 git clone https://github.com/I2PC/scipion.git
 cd scipion 
 ./scipion config
@@ -114,7 +119,17 @@ On boot, these services must be started: guacamole server (guacd), tomcat, apach
 
 === Software rendering
 
-We recommend MESA.
+We recommend link:http://www.mesa3d.org/[Mesa]. You can reuse the Portable Services at /services/guacamole to install Mesa easily:
+
+----
+/services/guacamole/scripts/build/mesa
+----
+
+Once you have Mesa installed, you need to include it in LD_LIBRARY_PATH (for example, in /etc/bash.bashrc):
+
+----
+export LD_LIBRARY_PATH=
+
 
 == Snapshots
 
