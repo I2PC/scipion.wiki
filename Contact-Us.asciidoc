@@ -3,6 +3,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 === Mailing list
 The easiest way to reach us is by writing to our mailing list: scipion-users@lists.sourceforge.net
+You can also link:https://lists.sourceforge.net/lists/listinfo/scipion-users[subscribe to the list here], to get all the notifications.
 
 === Creating Issues in GitHub
 If you have an account at link:http://github.com[GitHub] (It is very quick to create a new one), you can link:https://github.com/biocompwebs/scipion/issues/new[Open a New Issue] to report a bug or suggest a new feature 
