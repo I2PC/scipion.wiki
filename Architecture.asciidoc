@@ -77,6 +77,13 @@ the objects in the EM Domain. Read more more details about the link:Object-Model
 We have used this basic model wrapping basic Python types to facilitate the
 development of the _Mapper_ layer to automatically store any type of object (derived from Object).
 
+There are 2 types of Mappers which main responsibility is to persist (store), and retrieve **any** Object derived from Object . Currently, both mappers in use are SQLite mappers and date ends up in SQLite databases.
+
+The 2 mappers are:
+
+* SqliteMapper: Used to store any complex object like a project or a protocol. In general heterogeneous and complex objects. It's a key value storage approach where the key is an attribute of an object, and the value is it's value. It's very flexible but not optimal for large sets like particles, averages, classes, ...
+* link:SqliteFlatMapper[SqliteFlatMapper]: This is another approach to persist, in a more optima way sets. 
+
 == Protocol and Execution Engine
 
 
