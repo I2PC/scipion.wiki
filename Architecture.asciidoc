@@ -82,7 +82,7 @@ There are 2 types of Mappers which main responsibility is to persist (store), an
 The 2 mappers are:
 
 * SqliteMapper: Used to store any complex object like a project or a protocol. In general heterogeneous and complex objects. It's a key value storage approach where the key is an attribute of an object, and the value is it's value. It's very flexible but not optimal for large sets like particles, averages, classes, ...
-* link:SqliteFlatMapper[SqliteFlatMapper]: This is another approach to persist, in a more optima way sets. 
+* link:SqliteFlatMapper[Sqlite-flat-mapper]: This is another approach to persist, in a more optima way sets. 
 
 == Protocol and Execution Engine
 
