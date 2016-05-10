@@ -128,8 +128,8 @@ We recommend link:http://www.mesa3d.org/[Mesa]. You can reuse the Portable Servi
 Once you have Mesa installed, you need to include it in LD_LIBRARY_PATH (for example, in /etc/bash.bashrc):
 
 ----
-export LD_LIBRARY_PATH=
-
+export LD_LIBRARY_PATH=/services/guacamole/usr/mesa/lib
+----
 
 == Snapshots
 
