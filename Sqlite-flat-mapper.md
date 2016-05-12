@@ -41,7 +41,16 @@ Therefore, let's assume we have in our code something like this:
 
 ## Persisting process
 
-### Setup
+### Mapper creation
+First thing to use the flat mapper is to instantiate it.
+
+    persistSetOfParticles(mySetOfLegoParticles)
+
+    def persistSetOfParticles(setOfParticles):
+
+       flatMapper = SqliteFlatMapper('legoparticles.sqlite', globals())
+
+
 
 
 
