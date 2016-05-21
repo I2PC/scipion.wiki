@@ -1,5 +1,5 @@
 :imagesdir: https://github.com/I2PC/scipion/wiki/images
-image:scipion_logo.gif[Scipion Logo, width=300]
+image:scipion_logo.gif[Scipion Logo, width=250]
 
 ***
 

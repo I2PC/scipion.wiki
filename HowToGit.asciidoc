@@ -1,6 +1,6 @@
 :toc:
 :toc-placement!: 
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=300]
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 We manage our development through issues tracking in Scipion GitHub project. +
