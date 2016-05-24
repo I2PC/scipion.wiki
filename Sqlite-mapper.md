@@ -10,7 +10,7 @@ All object attributes are stored in the same database and every object attribute
 	
 * _id_: unique identifier of the attribute.	
 * _parent_id_: parent identifier of the attribute.
-* _name_: name of the attribute in the object. If the attribute is a child then this field is built concatenating the ancestors of the attribute and ending with its name (see Figure X). If the attribute is the root (first row in the 	image) then the name of the object is stored.	
+* _name_: name of the attribute in the object. If the attribute is a child then this field is built concatenating the ancestors of the attribute and ending with its name (see figure below). If the attribute is the root (first row in the 	image) then the name of the object is stored.	
 * _classname_: class type of the attribute.
 * _value_: value of the attribute.
 * _label:free_ text to tag the attribute.
