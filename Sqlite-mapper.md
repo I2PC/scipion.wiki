@@ -8,14 +8,14 @@ The image shown below describes the object structure:
 
 All object attributes are stored in the same database and every object attribute is stored in a single row. For every row a set of fields are stored for every attribute:
 	
-* id: unique identifier of the attribute.	
-* parent_id: parent identifier of the attribute.
-* name: name of the attribute in the object. If the attribute is a child then this field is built concatenating the ancestors of the attribute and ending with its name (see Figure X). If the attribute is the root (first row in the 	image) then the name of the object is stored.	
-* classname: class type of the attribute.
-* value: value of the attribute.
-* label:free text to tag the attribute.
-* comment: free text to describe the attribute.
-* creation: creation date of the object.
+* _id_: unique identifier of the attribute.	
+* _parent_id_: parent identifier of the attribute.
+* _name_: name of the attribute in the object. If the attribute is a child then this field is built concatenating the ancestors of the attribute and ending with its name (see Figure X). If the attribute is the root (first row in the 	image) then the name of the object is stored.	
+* _classname_: class type of the attribute.
+* _value_: value of the attribute.
+* _label:free_ text to tag the attribute.
+* _comment_: free text to describe the attribute.
+* _creation_: creation date of the object.
 
 When storing the object, the value of the column “name” of a child attribute is built dynamically to keep trace of the child-parent relationship.
 
