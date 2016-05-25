@@ -7,8 +7,10 @@ More information can be found on [EGI Federated Cloud](http://www.egi.eu/infrast
 ## How to use the EGI Federated Cloud
 
 To access the Federated Cloud you need to:
-* Own a X509 certificate.
-* Be part of a supported Virtual Organization (VO).
+* Own a X509 certificate  
+To request a new one from [IRISgrid](https://pki.irisgrid.es/rat26/new/csr.php?eet=usr)
+* Be part of a supported Virtual Organization (VO)
+In our case we belong to enmr.eu. To request access [here](https://voms2.cnaf.infn.it:8443/voms/enmr.eu/)
 * Install and configure OCCI client.
 * Have an access endpoint:  
   There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we can    access the following:
@@ -26,7 +28,7 @@ Below you can find the list of the most common operations and the commands used:
 
 * Show the list of owned storage resources (Block Storage)  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource storage`  
-(Note: This command shows not only the owned Block Storage but also the disks associated with the different appliances endorsed by the VO on this particular site)
+This command shows not only the owned Block Storage but also the disks associated with the different VM images endorsed by the VO on this particular site.
 
 * Show the list of possible OS templates (VM images) to use to instantiate a Virtual Machine (VM)  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource os_tpl`
@@ -51,22 +53,23 @@ In our dedicated machine we have a _tmpfedcloud.login_ script to create a clouda
 
 * Detach a BS from a VM  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action unlink --resource /link/storagelink/compute_66567_disk_2`  
-(Note: The storage link can be found describing the VM)
+The storage link can be found describing the VM.
 
 * Show the list of available networks  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource network`
 
 * Attach a VM to a given network  
-Sites such as CESNET always attach new VMs to the public network hence providing a public IP address (if available), but other as INFN do not automatically do it. Besides you might want to add a VM to a private network.  
+Sites such as CESNET always attach new VMs to the public network hence providing a public IP address (if available) while others as INFN do not automatically do so. Besides you might want to add a VM to a private network.  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action link --resource https://carach5.ics.muni.cz:11443/compute/70594 -j /network/24`
 
 * Detach a VM from a given network  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action unlink --resource /link/networkinterface/compute_70541_nic_0`  
-(Note: The network link can be found describing the VM)
+The network link can be found describing the VM.
 
 * Access a VM  
-`ssh -i tmpfedcloud cloudadm@147.228.242.55`
+`ssh -i tmpfedcloud cloudadm@147.228.242.55`  
+The VM images that we use are configured to not allow password access but this can modified touching the proper configuration files.
 
 * Start, stop or reboot a VM  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action trigger --resource https://carach5.ics.muni.cz:11443/compute/68207 --trigger-action http://schemas.ogf.org/occi/infrastructure/compute/action#stop`  
-(Note: possible actions to be triggered on a VM can be found describing the VM)
+Possible actions to be triggered on a VM can be found describing the VM.
