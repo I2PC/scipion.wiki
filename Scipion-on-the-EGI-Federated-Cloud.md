@@ -9,10 +9,10 @@ More information can be found on [EGI Federated Cloud](http://www.egi.eu/infrast
 To access the Federated Cloud you need to:
 * Own a X509 certificate  
 To request a new one from [IRISgrid](https://pki.irisgrid.es/rat26/new/csr.php?eet=usr)
-* Be part of a supported Virtual Organization (VO)
+* Be part of a supported Virtual Organization (VO)  
 In our case we belong to enmr.eu. To request access [here](https://voms2.cnaf.infn.it:8443/voms/enmr.eu/)
-* Install and configure OCCI client.
-* Have an access endpoint:  
+* Install and configure [OCCI client](https://wiki.egi.eu/wiki/HOWTO11)
+* Choose an access endpoint:  
   There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we can    access the following:
   * CESNET: [Access Endpoint](https://carach5.ics.muni.cz:11443/)
   * INFN-PADOVA: [Access Endpoint](https://egi-cloud.pd.infn.it:8787/)  
@@ -73,3 +73,6 @@ The VM images that we use are configured to not allow password access but this c
 * Start, stop or reboot a VM  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action trigger --resource https://carach5.ics.muni.cz:11443/compute/68207 --trigger-action http://schemas.ogf.org/occi/infrastructure/compute/action#stop`  
 Possible actions to be triggered on a VM can be found describing the VM.
+
+## What we currently have on the EGI Federated Cloud
+
