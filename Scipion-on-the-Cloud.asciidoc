@@ -12,6 +12,10 @@ _"Bring the world of complex data analysis in Structural Biology to a simple Web
 
 The group is responsible for **Task 2: Integration of existing Cryo-EM web services, Scipion Web Tools, on the VRE**.
 
+Project web site can be accessed https://portal.west-life.eu[here]
+
+Scipion has been chosen as the main use case to design Westlife architecture as described http://internal-wiki.west-life.eu/w/index.php?title=WP4_Scipion_Usecase[here].
+
 == Instruct Research and Development pilot project
 _Pilot EM cloud Computing_.
 
