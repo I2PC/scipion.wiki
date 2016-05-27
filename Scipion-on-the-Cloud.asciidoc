@@ -5,17 +5,30 @@ _â€œA Competence Center to Serve Translational Research from Molecule to Brainâ€
 
 We are involved on **Task 2: Cryo-EM in the cloud: bringing clouds to the data**.
 
-The following cloud deployments have been done in the context of this project.
-
-image:images/cloud/ScipionDeploymentFC.jpg
-image::https://github.com/I2PC/scipion/images/cloud/ScipionDeploymentFC.jpg[align="center",width="800"]
-
 Information about the project can be found https://wiki.egi.eu/wiki/CC-MoBrain[here]
+
+The following cloud deployments have been done in the context of the MoBrain project.
+
+=== Scipion Cluster on the Federated Cloud: CryoEM processing in the group
+image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionDeploymentFC.jpg[align="left",width="600"]
+
+=== Scipion for Instruct on the Federated Cloud: Weizmann testing Scipion
+image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionDeploymentFC2.jpg[align="left",width="600"]
+
+=== Scipion fat node on SurfSARA: CryoEM processing in the group
+image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionDeploymentSS.jpg[align="left",width="600"]
+
+=== Scipion deployment on SurfSARA: Instruct training in Utrecht
+image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionDeploymentSS.jpg[align="left",width="600"]
 
 == WestLife 
 _"Bring the world of complex data analysis in Structural Biology to a simple Web browser-based Virtual Research Environment"_.
 
 The group is responsible for **Task 2: Integration of existing Cryo-EM web services, Scipion Web Tools, on the VRE**.
+
+SWT have been deployed on the Federated Cloud with the following configuration.
+image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionSWTDeploymentFC.jpg[align="left",width="600"]
+
 
 == Instruct Research and Development pilot project
 _Pilot EM cloud Computing_.
