@@ -12,3 +12,6 @@ image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionDeploymentSS.jpg
 === Scipion deployment on SurfSARA: Instruct training in Utrecht
 image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionDeploymentSS.jpg[align="left",width="600"]
 
+Scipion Web Tools have been deployed on the Federated Cloud in the context of the WestLife project.
+
+image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionSWTDeploymentFC.jpg[align="left",width="600"]
