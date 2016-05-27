@@ -1,4 +1,4 @@
-The following cloud deployments have been done in the context of the MoBrain project.
+The following deployments have been done in the context of the MoBrain project.
 
 === Scipion Cluster on the Federated Cloud: CryoEM processing in the group
 image::https://github.com/I2PC/scipion/wiki/images/cloud/ScipionDeploymentFC.jpg[align="left",width="600"]
