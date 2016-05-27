@@ -19,4 +19,6 @@ Deploy and test Scipion software on AWS EC2 platform and create a public Scipion
 
 = Accessing the Cloud
 
+== https://github.com/I2PC/scipion/wiki/Scipion-on-the-EGI-Federated-Cloud[Scipion on the Federated Cloud]
 
+== Scipion on Amazon Web Services EC2
