@@ -8,6 +8,7 @@ We are involved on **Task 2: Cryo-EM in the cloud: bringing clouds to the data**
 The following cloud deployments have been done in the context of this project.
 
 image:images/cloud/ScipionDeploymentFC.jpg
+image::https://github.com/I2PC/scipion/images/cloud/ScipionDeploymentFC.jpg[align="center",width="800"]
 
 Information about the project can be found https://wiki.egi.eu/wiki/CC-MoBrain[here]
 
