@@ -133,6 +133,12 @@ To see differences between branch A and B:
 git diff --name-status A..B
 ---------------------------
 
+To see differences in a particular file between branch A and B:
+
+---------------------------
+git diff A B myFile
+---------------------------
+
 == List the files that are changed between the local and the official repository
 
 ----------------------------------
