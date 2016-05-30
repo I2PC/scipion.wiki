@@ -1,0 +1,50 @@
+= Introduction to GPU
+
+In short, you need the OS (Debian/Ubuntu), the libraries, Scipion itself, and the extra features
+
+=== Enable GPU in Scipion
+
+If you foresee that the end user will have access to a GPU when using the image, then you should prepare all the GPU-related stuff.
+
+First, NVidia driver:
+
+----
+# Download the latest stable driver.
+# Disable nouveau:
+echo "blacklist nouveau" > /etc/modprobe.d/disable-nouveau.conf
+# Update init disk 
+update-initramfs -u
+# reboot
+# install dependencies
+apt-get install linux-headers-$(uname -r) build-essential
+# run the binary installer
+chmod u+x NVIDIA-Linux-x86_64-361.42.run
+./NVIDIA-Linux-x86_64-361.42.run
+----
+
+Then, install CUDA. We recommend link:https://developer.nvidia.com/cuda-toolkit-55-archive[CUDA 5.5] (which requires link:http://www.tranquilinho.com/informatica/linux/compilar-gcc/[gcc 4.6])
+
+----
+./cuda_5.5.22_linux_64.run -toolkit -silent
+----
+
+The last requisite is OpenCV, which can be installed with scipion install script (you may need to specify gcc/g++ 4.6 in CMakeCache.txt).
+
+The CUDA switch will be enabled later in scipion.conf.
+
+----
+# GPU features require manual change in config/scipion.conf:
+CUDA = True
+----
+
+(see link:How-to-Install[How to install])
+
+=== EM packages that benefit from GPU
+
+Motioncorr
+
+----
+./scipion install -j 4  motioncorr
+----
+
+=== GPU purchase guide
