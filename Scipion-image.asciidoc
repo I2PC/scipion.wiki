@@ -89,6 +89,12 @@ git clone https://github.com/tranquilinho/ps-scripts.git scripts
 /services/guacamole/scripts/recipes/guacamole
 ----
 
+By default, guacamole service listens to port 8080. If you want to use other port (like 80), update the port number in/services/guacamole/etc/apache2/service.conf:
+----
+Listen 80
+<VirtualHost *:80>
+----
+
 On boot, these services must be started: guacamole server (guacd), tomcat, apache, VNC. With link:https://github.com/tranquilinho/ps-scripts[Portable Services], it is very easy: just run service-manager start (add it to /etc/init.d)
 
 === Software rendering
