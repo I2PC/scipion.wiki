@@ -23,6 +23,9 @@ There are many things you can do with Scipion using just the command line, like 
 === Virtualization
 * link:Scipion-image[Preparing a Scipion image]
 
+=== GPU
+* link:GPU[GPU purchase guide. Enabling GPU in Scipion]
+
 === References
 
 * The http://scipion.cnb.csic.es/old-docs/bin/view/TWiki/WebHome[original Scipion Wiki]
