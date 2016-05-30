@@ -103,6 +103,7 @@ readonly vnc_on_demand=0
 # the VNC server password. 
 ----
 Check guacamole config, /services/guacamole/etc/guacamole/user-mapping.xml:
+
 . Check that the VNC server password is properly set
 . Set up guacamole user and password
 
