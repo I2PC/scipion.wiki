@@ -43,7 +43,7 @@ This command shows not only the owned Block Storage but also the disks associate
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource storage -t occi.storage.size='num(30)',occi.core.title='ScipionBS'`
 
 * Instantiate a VM using a particular VM image and hardware flavor  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource compute --attribute occi.core.title="ScipionVM" --mixin os_tpl#uuid_enmr_egi_ubuntu_server_14_04_lts_fedcloud_warg_135 resource_tpl#http://fedcloud.egi.eu/occi/compute/flavour/1.0#small --context user_data="file://$PWD/tmpfedcloud.login"`  
+`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource compute --attribute occi.core.title="ScipionVM" --mixin os_tpl#uuid_enmr_egi_ubuntu_server_14_04_lts_fedcloud_warg_135 --mixin resource_tpl#http://fedcloud.egi.eu/occi/compute/flavour/1.0#small --context user_data="file://$PWD/tmpfedcloud.login"`  
 
 The user_data file is a contextualization script that follows _cloud-init_ syntax and can be used to set up user accounts on the VMs, specify public keys or passwords, launch postinstallation scripts  and many other tasks.
 In our dedicated machine we have a _tmpfedcloud.login_ script to create a cloudadm account and inject a public key to access it. There is also a _ctx-fedcloud.login_ that also adds user _scipion_ with a given password and launches a postinstallation script.
