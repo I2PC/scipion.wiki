@@ -89,10 +89,16 @@ git clone https://github.com/tranquilinho/ps-scripts.git scripts
 /services/guacamole/scripts/recipes/guacamole
 ----
 
-By default, guacamole service listens to port 8080. If you want to use other port (like 80), update the port number in/services/guacamole/etc/apache2/service.conf:
+By default, guacamole service listens to port 8080. If you want to use other port (like 80), update the port number in /services/guacamole/etc/apache2/service.conf:
 ----
 Listen 80
 <VirtualHost *:80>
+----
+
+By default, guacamole service keeps the guacamole password and does not start VNC session :1 automatically. You can modify this behavior in /services/guacamole/etc/service.cfg:
+----
+readonly guacamole_keep_pass=0
+readonly vnc_on_demand=0
 ----
 
 On boot, these services must be started: guacamole server (guacd), tomcat, apache, VNC. With link:https://github.com/tranquilinho/ps-scripts[Portable Services], it is very easy: just run service-manager start (add it to /etc/init.d)
