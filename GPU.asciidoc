@@ -1,6 +1,6 @@
 = Introduction to GPU
 
-In short, you need the OS (Debian/Ubuntu), the libraries, Scipion itself, and the extra features
+Vector processing units in graphic cards (GPU) allow for very fast processing, provided the program makes the most of its parallel features. The most popular platform for GPU computing is Nvidia CUDA.
 
 === Enable GPU in Scipion
 
