@@ -103,8 +103,8 @@ readonly vnc_on_demand=0
 # the VNC server password. 
 ----
 Check guacamole config, /services/guacamole/etc/guacamole/user-mapping.xml:
-1. Check that the VNC server password is properly set
-2. Set up guacamole user and password
+. Check that the VNC server password is properly set
+. Set up guacamole user and password
 
 On boot, these services must be started: guacamole server (guacd), tomcat, apache, VNC. With link:https://github.com/tranquilinho/ps-scripts[Portable Services], it is very easy: just run service-manager start (add it to /etc/init.d)
 
