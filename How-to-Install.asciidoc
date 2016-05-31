@@ -56,7 +56,7 @@ to check link:Host-Configuration[how to configure an execution host].
 === Step3: Install
 *From Pre-compiled Binaries*
 
-If you have download the Scipion binary version, you need only to install some dependencies (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora]):
+If you have download the Scipion binary version, you need only to install some dependencies (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora] and link:Installing-Dependencies#suse[SuSE]):
 
 `sudo apt-get install openjdk-7-jdk libopenmpi-dev openmpi-bin gfortran`
 
