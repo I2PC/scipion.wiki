@@ -65,7 +65,7 @@ After that you can go to link:How-to-Install#installing-other-em-packages[Instal
 *From Source Code*
 
 To install Scipion from source, some development libraries are required.
-You can install them with (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora]):
+You can install them with (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora] and link:Installing-Dependencies#suse[SuSE]):
 
 `sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
 
