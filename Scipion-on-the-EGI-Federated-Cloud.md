@@ -74,6 +74,11 @@ The VM images that we use are configured to not allow password access but this c
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action trigger --resource https://carach5.ics.muni.cz:11443/compute/68207 --trigger-action http://schemas.ogf.org/occi/infrastructure/compute/action#stop`  
 Possible actions to be triggered on a VM can be found describing the VM.
 
+* Delete a VM  
+`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action delete --resource https://carach5.ics.muni.cz:11443/compute/68207`
+
+When deleting a VM any block storage linked to it will remain and can be either deleted or attached to other VM.
+
 ## What we currently have on the EGI Federated Cloud
 
 |                   Description                  	| Cloud site 	|           OCCI ID           	|                          IP                         	| CPUs 	| RAM (Gb) 	|     Disk    	|      External Storage      	|                OS               	| Software installed           	| Accounts                     	| In use by...                      	|
