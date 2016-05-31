@@ -101,6 +101,8 @@ readonly guacamole_keep_pass=0
 readonly vnc_on_demand=0
 # if vnc_on_demand is 0, the first time you start the service you will be asked
 # the VNC server password. 
+# you can specify what user will run VNC server (default: "ubuntu"):
+readonly vnc_user=scipion
 ----
 Check guacamole config, /services/guacamole/etc/guacamole/user-mapping.xml:
 
