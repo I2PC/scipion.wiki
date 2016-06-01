@@ -49,4 +49,8 @@ Motioncorr
 
 === GPU purchase guide
 
+Most popular GPU card brand is NVidia. It has different lines: 
 
+. Tesla: optimized for scientific computing and reliavility
+. Quadro: also high-quality components, but more focused on CAD applications
+. GeForce: marketed for gaming, they can also be used as GPU, like Quadro and Tesla.
