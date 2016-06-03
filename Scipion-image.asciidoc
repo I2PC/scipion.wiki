@@ -125,6 +125,15 @@ Once you have Mesa installed, you need to include it in LD_LIBRARY_PATH (for exa
 export LD_LIBRARY_PATH=/services/guacamole/usr/mesa/lib
 ----
 
+=== Cleaning up
+
+Remove history
+
+----
+rm -rf ~/.bash_history
+history -c
+----
+
 == Snapshots
 
 From the working image, you can take a snapshot anytime. In Amazon, these snapshots are the base for creating the final image (AMI)
