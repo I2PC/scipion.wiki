@@ -25,4 +25,4 @@ We aim to have a standalone Scipion AMI plus other to deploy a cluster, most lik
 
 == https://github.com/I2PC/scipion/wiki/Scipion-on-the-EGI-Federated-Cloud[Scipion on the Federated Cloud]
 
-== Scipion on Amazon Web Services EC2
+== https://github.com/I2PC/scipion/wiki/Scipion-on-Amazon-Web-Services-EC2[Scipion on Amazon Web Services EC2]
