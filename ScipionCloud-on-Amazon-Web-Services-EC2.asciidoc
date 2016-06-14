@@ -23,3 +23,7 @@ Step-by-step guide:
 ... Number of instances: 1
 ... Shutdown behavior: stop
 .. Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size. 
+.. Tag instance: you may leave it blank
+.. Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to add 2 rules:
+... Custom TCP Rule. Protocol: TCP. Port range: 80. Source: custom. CIDR, IP: 0.0.0.0
+... Custom TCP Rule. Protocol: TCP. Port range: 443. Source: custom. CIDR, IP: 0.0.0.0
