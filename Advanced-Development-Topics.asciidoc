@@ -26,6 +26,11 @@ There are many things you can do with Scipion using just the command line, like 
 === GPU
 * link:GPU[GPU purchase guide. Enabling GPU in Scipion]
 
+=== Scipion ubiquity
+
+ * link:Scipion-demo[Scipion demo]
+ * Scipion live
+
 === References
 
 * The http://scipion.cnb.csic.es/old-docs/bin/view/TWiki/WebHome[original Scipion Wiki]
