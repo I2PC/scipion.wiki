@@ -6,4 +6,4 @@ If you need fast, simple, free, short-term use of Scipion, then ScipionDemo is y
 
 . Enjoy!
 
-If you do not have a voucher, you can ask for one in https://scipiondemo.cnb.csic.es/co/request[Scipion demo account request] page.
+If you do not have a voucher, you can ask for one in https://scipiondemo.cnb.csic.es/co/request[ScipionDemo account request] page.
