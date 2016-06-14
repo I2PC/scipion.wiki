@@ -4,6 +4,11 @@ Currently, the biggest instance in Amazon EC2 is m4.10xlarge, with 40 vCPU and 1
 
 = Single instance
 
+One of the advantages of cloud is that you can easily create and destroy instances. To create a new instance, you use the "launch" command (see below). When destroying an instance, you have two options:
+ - to terminate it: the instance is turned off, and all non-permanent storage is deleted. You should make sure all your data is safe before terminating an instance
+ - to stop it: the instance is turned off, but everything related to it is kept. You can power it on again with the start command. While an instance is off, you are only charged for disk use.
+
 . Connect to https://console.aws.amazon.com/console/home[Amazon Web Services (AWS) console]
 
 . Open the EC2 dashboard
+
