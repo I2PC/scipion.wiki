@@ -1,6 +1,6 @@
 = How to use ScipionCloud
 
-https://github.com/I2PC/scipion/wiki/Scipion-on-Amazon-Web-Services-EC2[ScipionCloud on Amazon Web Services EC2]
+link:ScipionCloud-on-Amazon-Web-Services-EC2[ScipionCloud on Amazon Web Services EC2]
 
 https://github.com/I2PC/scipion/wiki/Scipion-on-the-EGI-Federated-Cloud[Scipion on the Federated Cloud]
 
