@@ -18,6 +18,12 @@ Step-by-step guide:
 
 . Launch a ScipionCloud instance. Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
 .. Choose the ScipionCloud AMI: in "Community AMIs" section, search for "scipion"
-.. Choose the instance type, according to how much CPU and RAM you want to use, and also if you will use a GPU. Press "Next: Configure instance details"
-
-.. 
+.. Choose the instance type, according to how much resources (CPU, RAM, GPU, disk) you want to use. Regarding disk, you can use an integrated SSD disk, or attach an EBS Volumen. Press "Next: Configure instance details"
+.. Configure instance: 
+... Number of instances: 1
+... Shutdown behavior: stop
+.. Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size. 
+.. Tag instance: you may leave it blank
+.. Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to add 2 rules:
+... Custom TCP Rule. Protocol: TCP. Port range: 80. Source: custom. CIDR, IP: 0.0.0.0
+... Custom TCP Rule. Protocol: TCP. Port range: 443. Source: custom. CIDR, IP: 0.0.0.0
