@@ -81,10 +81,29 @@ The main table that will hold all the values of the set is the **Objects** table
 
 Going back to our case, since our Lego Particle objects have 14 attributes (5 of them are the fixed ones), the Objects table should have 14 fields: 5 fixed + 9 variables (named from c1 to c9).
 
-Let's have a look to the table:
+Let's have a look at the table:
 <img src="https://github.com/biocompwebs/scipion/wiki/images/mappers/sqlflatmapper_objects_fields.png" align="center"> 
 
-If you pay attention, you'll find there is one more variable field than expected (we see 10 "c" columns). The reason for this is because our particle object contains another object (_acquisition) and this is generates an extra column.
+If you pay attention, you'll find there is one more variable field than expected (we see 10 "c" columns). The reason for this is because our particle object contains another object (_acquisition) and this generates an extra column.
+
+After inserting the first particle you will see something like this:
+
+<img src="https://github.com/biocompwebs/scipion/wiki/images/mappers/sqlflatmapper_1row.png" align="center"> 
+
+As you can see, the values for the first particle object are stored there, the "fixed" ones and the variable ones too in thee "c" columns. We can guess that on "c2" the mapper has stored the _filename ("Runs/000002_ProtImportParticles/extra/micrograph.xmp") but it's not that obvious for other values. The mapper maps the columns "cx" to the object properties and stores it in the *Classes* table.
+
+#### Classes table
+This table serves as a map between the object attributes and the "c" columns present in the Objects table.
+
+<img src="https://github.com/biocompwebs/scipion/wiki/images/mappers/flatmapper_classes.png" align="center"> 
+
+The "label_property" column corresponds to each of the attributes of our "Particle" objects, and the "column_name" column with the "c" column used in the Objects table to store the value of that property.
+
+NOTE: The first row (C00) is not present in the Objects table. This corresponds to the class of the object to instantiate (Particle)
+
+NOTE1: Also, C06 (in our case), corresponds to another object (Acquisition) that is contained in our Particle object. This field is present in the Objects table, but its value will always be empty.
+
+
 
 
 
