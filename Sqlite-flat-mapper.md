@@ -54,7 +54,7 @@ First thing to use the flat mapper is to instantiate it.
 
 The constructor of the SqliteFlatMapper needs a dbName parameter ('legoparticles.sqlite' here) that will be the file name for the sqlite database. During the creation, a connection is established and the database is created with an empty schema.
 
-### Store the set
+### Storing the set
 Now that we have the mapper and and empty database. We can proceed to store our lego data:
 
     persistSetOfParticles(mySetOfLegoParticles)
@@ -104,6 +104,35 @@ NOTE: The first row (C00) is not present in the Objects table. This corresponds 
 NOTE1: Also, C06 (in our case), corresponds to another object (Acquisition) that is contained in our Particle object. This field is present in the Objects table, but its value will always be empty.
 
 
+#### Properties table
+Our SetOfParticle, itself, has some attributes that also need to be persisted.
+
+        self._samplingRate = Float()
+        self._hasCtf = Boolean(kwargs.get('ctf', False))
+        self._alignment = String(ALIGN_NONE)
+        self._isPhaseFlipped = Boolean(False)
+        self._isAmplitudeCorrected = Boolean(False)
+        self._acquisition = Acquisition()
+        self._firstDim = ImageDim() # Dimensions of the first image
+
+For a single SetOfParticles (regardless the number of particles in the set) we have a few values to persist. For this purpose, the "Properties" table is created, to store those attributes. 
+
+<img src="https://github.com/biocompwebs/scipion/wiki/images/mappers/flatMapper_properties.png" align="center"> 
+
+
+With this our SetOfParticles should have been persisted in an sqlLite file.
+
+
+## Retrieving process
+Imagine now that you need to retrieve the SetOfParticles. For that we again need an instance of the mapper and ask it to retrieve the set.
+
+
+    myParticles = retrieveSetOfParticles()
+
+    def retrieveSetOfParticles():
+
+       flatMapper = SqliteFlatMapper('legoparticles.sqlite', globals())
+       return flatMapper.selectAll()
 
 
 
