@@ -23,7 +23,22 @@ Step-by-step guide:
 ... Number of instances: 1
 ... Shutdown behavior: stop
 .. Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size. 
-.. Tag instance: you may leave it blank
+.. Tag instance: type a descriptive name.
 .. Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to add 2 rules:
 ... Custom TCP Rule. Protocol: TCP. Port range: 80. Source: custom. CIDR, IP: 0.0.0.0
 ... Custom TCP Rule. Protocol: TCP. Port range: 443. Source: custom. CIDR, IP: 0.0.0.0
+.. Click "Review and Launch", then "Launch"
+. In the "Select an existing key pair" panel, select "Create new key pair", type the key pair name and click "Download" key pair. Finally, click "Launch instances" and then "View instances"
+
+Select your instance within the list of instances, and copy its IP address (for example, 12.34.56.78). You will need this address to connect to the instance, whether via ssh or Remote Desktop.
+
+After a minute the instance will be available. First, connect with SSH to discover the Remote Desktop password:
+
+chmod 600 path/to/key.pem
+ssh -i path/to/key.pem ubuntu@12.34.56.78
+
+Now you can use your web browser to connect to the Remote Desktop:
+
+https://12.34.56.78/scipion
+
+If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception"
