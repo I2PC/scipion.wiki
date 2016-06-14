@@ -22,7 +22,8 @@ Step-by-step guide:
 .. Configure instance: 
 ... Number of instances: 1
 ... Shutdown behavior: stop
-.. Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size.  In the first case (system disk), by default there is only a / partition with 16 GB. In order to use the rest of the disk, you will need to either resize the / partition, or create a new partition.
+.. Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size. In the second case (new volume), use this parameters:
+... Volume type: EBS. Device: /dev/sdf. Delete on termination: No.
 .. Tag instance: type a descriptive name.
 .. Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to add 2 rules:
 ... Custom TCP Rule. Protocol: TCP. Port range: 80. Source: custom. CIDR, IP: 0.0.0.0
