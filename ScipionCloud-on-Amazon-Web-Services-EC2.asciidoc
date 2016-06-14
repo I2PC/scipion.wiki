@@ -16,3 +16,8 @@ Step-by-step guide:
 
 . Open the EC2 dashboard
 
+. Launch a ScipionCloud instance. Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
+.. Choose the ScipionCloud AMI: in "Community AMIs" section, search for "scipion"
+.. Choose the instance type, according to how much CPU and RAM you want to use, and also if you will use a GPU. Press "Next: Configure instance details"
+
+.. 
