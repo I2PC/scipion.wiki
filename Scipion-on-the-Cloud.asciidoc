@@ -1,28 +1,29 @@
-= Cloud related projects
+= How to use ScipionCloud
+
+https://github.com/I2PC/scipion/wiki/Scipion-on-Amazon-Web-Services-EC2[ScipionCloud on Amazon Web Services EC2]
+
+https://github.com/I2PC/scipion/wiki/Scipion-on-the-EGI-Federated-Cloud[Scipion on the Federated Cloud]
+
+= Cloud-related projects
 
 == MoBrain 
 _“A Competence Center to Serve Translational Research from Molecule to Brain”_.
 
 We are involved on **Task 2: Cryo-EM in the cloud: bringing clouds to the data**.
 
-Information about the project can be found https://wiki.egi.eu/wiki/CC-MoBrain[here]
+https://wiki.egi.eu/wiki/CC-MoBrain[Information about the project]
 
 == WestLife 
+
 _"Bring the world of complex data analysis in Structural Biology to a simple Web browser-based Virtual Research Environment"_.
 
 The group is responsible for **Task 2: Integration of existing Cryo-EM web services, Scipion Web Tools, on the VRE**.
 
-Project web site can be accessed https://portal.west-life.eu[here]
+https://portal.west-life.eu[Westlife Project web site]
 
 Scipion has been chosen as the main use case to design Westlife architecture as described http://internal-wiki.west-life.eu/w/index.php?title=WP4_Scipion_Usecase[here].
 
 == Instruct Research and Development pilot project
 Pilot EM cloud Computing is a project to deploy and test Scipion software on AWS EC2 platform and create a public Scipion AMI that could be used by EM users to easily instantiate its own Scipion Virtual Machine on the AWS cloud.
 
-We aim to have a standalone Scipion AMI plus other to deploy a cluster, most likely using http://star.mit.edu/cluster/docs/latest/index.html[StarCluster] utility.
-
-= Accessing the Cloud
-
-== https://github.com/I2PC/scipion/wiki/Scipion-on-the-EGI-Federated-Cloud[Scipion on the Federated Cloud]
-
-== https://github.com/I2PC/scipion/wiki/Scipion-on-Amazon-Web-Services-EC2[Scipion on Amazon Web Services EC2]
+We aim to have a standalone Scipion AMI that can be used stand-alone or as a elastic cluster
