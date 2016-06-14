@@ -10,6 +10,8 @@ One of the advantages of cloud is that you can easily create and destroy instanc
 
 * to stop it: the instance is turned off, but everything related to it is kept. You can power it on again with the start command. While an instance is off, you are only charged for disk use.
 
+Step-by-step guide:
+
 . Connect to https://console.aws.amazon.com/console/home[Amazon Web Services (AWS) console]
 
 . Open the EC2 dashboard
