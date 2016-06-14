@@ -32,13 +32,17 @@ Step-by-step guide:
 
 Select your instance within the list of instances, and copy its IP address (for example, 12.34.56.78). You will need this address to connect to the instance, whether via ssh or Remote Desktop.
 
-After a minute the instance will be available. First, connect with SSH to discover the Remote Desktop password:
+After a minute the instance will be available. First, connect with SSH to your instance:
 
 chmod 600 path/to/key.pem
 ssh -i path/to/key.pem ubuntu@12.34.56.78
+
+Copy the guacamole password that appears.
 
 Now you can use your web browser to connect to the Remote Desktop:
 
 https://12.34.56.78/scipion
 
 If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception"
+
+Log in as "scipion" user, with the password you copied 
