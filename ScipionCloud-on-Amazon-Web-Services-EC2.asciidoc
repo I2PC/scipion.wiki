@@ -4,3 +4,6 @@ Currently, the biggest instance in Amazon EC2 is m4.10xlarge, with 40 vCPU and 1
 
 = Single instance
 
+. Connect to https://console.aws.amazon.com/console/home[Amazon Web Services (AWS) console]
+
+. Open the EC2 dashboard
