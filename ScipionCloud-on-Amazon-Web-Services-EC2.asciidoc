@@ -56,7 +56,7 @@ ScipionCloud can be deployed using Starcluster, a utility for creating and manag
 
 Detailed information about Starcluster can be found at his http://star.mit.edu/cluster[website] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
 
-. First you need to install Starcluster client on your  machine, which is needed to create and manage the clusters. Follow instructions on the Starcluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page].
+* First you need to install Starcluster client on your  machine, which is needed to create and manage the clusters. Follow instructions on the Starcluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page].
 It is recommended to install it using git since it is the most updated version.
 
 ----
@@ -65,7 +65,7 @@ cd StarCluster
 python setup.py install
 ----
 
-. Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is enough to start, although extensive documentation can be found at his site.
+* Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is enough to start, although extensive documentation can be found at his site.
 
 The following example shows how to customize it for a ScipionCloud cluster with 2 t2.medium nodes (only some parameters are shown, the others can be left with their default value).
 
@@ -108,8 +108,8 @@ KEY_LOCATION=~/scipion-key.rsa
 ----
 
 Define the scipioncluster template.
-.. Do not create a cluster user since template will use default ubuntu user.
-.. If you want you can choose a prefix for the machine names
+* Do not create a cluster user since template will use default ubuntu user.
+* If you want you can choose a prefix for the machine names
 
 ----
 [cluster scipioncluster]
@@ -140,19 +140,19 @@ FROM_PORT = 443
 TO_PORT = 443
 ----
 
-. Start the cluster:
+* Start the cluster:
 ----
 starcluster start my-scipion-cluster
 ----
 
-. Log in to the cluster using ubuntu account
+* Log in to the cluster using ubuntu account
 Your current guacamole password will be printed on the terminal, do not forget it!
 
 ----
 starcluster sshmaster -u ubuntu my-scipion-cluster
 ----
 
-. As explained for a single scipion instance, you can now go to your browser and access the virtual machine through a remote desktop:
+* As explained for a single scipion instance, you can now go to your browser and access the virtual machine through a remote desktop:
 
 https:///master-ip/scipion
 
