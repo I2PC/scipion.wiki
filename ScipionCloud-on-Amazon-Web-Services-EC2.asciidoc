@@ -46,9 +46,11 @@ https://12.34.56.78/scipion
 
 If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception"
 
-Log in as "scipion" user, with the password you copied 
+Log in as "scipion" user, with the password you copied.
 
-= Elastic cluster
+The machine has a LXDE desktop installed. You can open a terminal and type _scipion_ to launch the application. 
+
+= HPC cluster
 
 ScipionCloud can be deployed using Starcluster, a utility for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2).
 
@@ -68,7 +70,7 @@ python setup.py install
 The following example shows how to customize it for a ScipionCloud cluster with 2 t2.medium nodes (only some parameters are shown, the others can be left with their default value).
 
 Add a scipioncluster template (or other name you like) that will be used as default template.
-Also, enable experimental features (load balancer, explained later)
+Also, enable experimental features (load balancer for elastic clusters, explained later)
 
 ----
 ####################################
@@ -176,5 +178,27 @@ Cluster nodes:
     my-scipion-cluster-node001 running i-99351813 ec2-54-229-182-132.eu-west-1.compute.amazonaws.com
 Total nodes: 2
 ----
+
+== Elastic cluster
+Starcluster provides a experimental feature, called Load Balancer, that can be used to balance clusters dynamically depending on the .
+To use it you need a cluster running as explained above.
+Detailed documentation can be found http://star.mit.edu/cluster/docs/latest/manual/load_balancer.html[here] but the basic usage is as follows:
+
+. To start balancing:
+----
+starcluster loadbalance my-scipion-cluster
+----
+This will keep the cluster size between 1 and CLUSTER_SIZE configuration parameter limits depending on the batch system workload.
+This limits can be changed by passing them as parameters of the loadbalance command, for instance:
+----
+starcluster loadbalance -m 20 -n 2 my-scipion-cluster
+----
+This will create up to 20 nodes if the load requires it keeping a minimum of 2 nodes.
+
+To see a list of all the parameters that can be passed to the loadbalance just type:
+----
+starcluster loadbalance --help
+----
+
 
 
