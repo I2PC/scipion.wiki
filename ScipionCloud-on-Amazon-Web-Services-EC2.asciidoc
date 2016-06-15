@@ -63,10 +63,9 @@ cd StarCluster
 python setup.py install
 ----
 
-
 . Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is enough to start, although extensive documentation can be found at his site.
 
-The following example shows how to customize it for a ScipionCloud cluster with 4 t2.medium nodes.
+The following example shows how to customize it for a ScipionCloud cluster with 2 t2.medium nodes (only some parameters are shown, the others can be left with their default value).
 
 Add a scipioncluster template (or other name you like) that will be used as default template.
 Also, enable experimental features (load balancer, explained later)
@@ -76,11 +75,10 @@ Also, enable experimental features (load balancer, explained later)
 ## StarCluster Configuration File ##
 ####################################
 [global]
-DEFAULT_TEMPLATE=scipionscluster
+DEFAULT_TEMPLATE=scipioncluster
 # enable experimental features for this release
 ENABLE_EXPERIMENTAL=True
 ----
-
 
 Replace AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_USER_ID with yours, and select AWS Ireland region (AMI not yet migrated).
 ----
@@ -112,10 +110,10 @@ Define the scipioncluster template.
 .. If you want you can choose a prefix for the machine names
 
 ----
-[cluster scipionscluster]
+[cluster scipioncluster]
 KEYNAME = scipion-key
 # number of ec2 instances to launch
-CLUSTER_SIZE = 4
+CLUSTER_SIZE = 2
 DNS_PREFIX = True
 NODE_IMAGE_ID = ami-e462fd97
 NODE_INSTANCE_TYPE = t2.medium
@@ -140,6 +138,43 @@ FROM_PORT = 443
 TO_PORT = 443
 ----
 
+. Start the cluster:
+----
+starcluster start my-scipion-cluster
+----
 
+. Log in to the cluster using ubuntu account
+Your current guacamole password will be printed on the terminal, do not forget it!
+
+----
+starcluster sshmaster -u ubuntu my-scipion-cluster
+----
+
+. As explained for a single scipion instance, you can now go to your browser and access the virtual machine through a remote desktop:
+
+https:///master-ip/scipion
+
+where master-ip can be seen either on the EC2 console or executing the following command:
+
+----
+starcluster listclusters
+----
+Look for your cluster and on the list of cluster nodes take the master IP (in this example 54-229-188-230).
+
+----
+my-scipion-cluster (security group: @sc-my-scipion-cluster)
+-----------------------------------------------------------
+Launch time: 2016-06-15 14:16:49
+Uptime: 0 days, 00:19:47
+VPC: vpc-8f99f4ea
+Subnet: subnet-36480d41
+Zone: eu-west-1a
+Keypair: scipion-key
+EBS volumes: N/A
+Cluster nodes:
+    my-scipion-cluster-master running i-98351812 ec2-54-229-188-230.eu-west-1.compute.amazonaws.com
+    my-scipion-cluster-node001 running i-99351813 ec2-54-229-182-132.eu-west-1.compute.amazonaws.com
+Total nodes: 2
+----
 
 
