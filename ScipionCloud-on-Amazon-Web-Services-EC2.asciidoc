@@ -56,8 +56,8 @@ ScipionCloud can be deployed using Starcluster, a utility for creating and manag
 
 Detailed information about Starcluster can be found at his http://star.mit.edu/cluster[website] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
 
-* First you need to install Starcluster client on your  machine, which is needed to create and manage the clusters. Follow instructions on the Starcluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page].
-It is recommended to install it using git since it is the most updated version.
+* First you need to install Starcluster client on your  machine, which is used to create and manage the clusters.
+Follow instructions on the Starcluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page] (it is recommended to install it using git since it is the most updated version).
 
 ----
 git clone https://github.com/jtriley/StarCluster.git
@@ -108,8 +108,8 @@ KEY_LOCATION=~/scipion-key.rsa
 ----
 
 Define the scipioncluster template.
-* Do not create a cluster user since template will use default ubuntu user.
-* If you want you can choose a prefix for the machine names
+Do not create a cluster user since template will use default ubuntu user.
+If you want you can choose a prefix for the machine names.
 
 ----
 [cluster scipioncluster]
