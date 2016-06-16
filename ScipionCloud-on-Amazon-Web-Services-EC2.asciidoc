@@ -207,5 +207,11 @@ image::http://star.mit.edu/cluster/docs/latest/_images/balancer_decision_diagram
 
 Another interesting parameter to tun up is the maximum time to wait until a node is added (-w option). The default value is 900 seconds (15  minutes) which might be too long.
 
+= Using external EBS volumes
+
+Scipion image has a default disk of 16 Gb, which is cleary insufficient for storing real processing EM data.
+When creating a Virtual Machine through the EC2 console, it is possible to specify a bigger disk for the VM, but you have to take into account that this disk will disappear when the VM is terminated.
+To avoid this problem we suggest to create an external EBS volume and attach it to the VM, which can be used to store data and Scipion projects.
+
 
 
