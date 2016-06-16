@@ -49,6 +49,7 @@ If you see a "Your connection is not secure" warning, click on "Advanced", "Add 
 Log in as "scipion" user, with the password you copied.
 
 The machine has a LXDE desktop installed. You can open a terminal and type _scipion_ to launch the application. 
+Scipion v1.0 installation is located at _/usr/local/scipion_.
 
 = HPC cluster
 
@@ -180,7 +181,7 @@ Total nodes: 2
 ----
 
 == Elastic cluster
-Starcluster provides a experimental feature, called Load Balancer, that can be used to balance clusters dynamically depending on the .
+Starcluster provides a experimental feature, called Load Balancer, that can be used to balance clusters dynamically depending on the batch system workload (Sun Grid Engine).
 To use it you need a cluster running as explained above.
 Detailed documentation can be found http://star.mit.edu/cluster/docs/latest/manual/load_balancer.html[here] but the basic usage is as follows:
 
@@ -188,7 +189,7 @@ Detailed documentation can be found http://star.mit.edu/cluster/docs/latest/manu
 ----
 starcluster loadbalance my-scipion-cluster
 ----
-This will keep the cluster size between 1 and CLUSTER_SIZE configuration parameter limits depending on the batch system workload.
+This will keep the cluster size between 1 and CLUSTER_SIZE limits depending on the batch system workload.
 This limits can be changed by passing them as parameters of the loadbalance command, for instance:
 ----
 starcluster loadbalance -m 20 -n 2 my-scipion-cluster
@@ -199,6 +200,12 @@ To see a list of all the parameters that can be passed to the loadbalance just t
 ----
 starcluster loadbalance --help
 ----
+
+The following image, extracted from Starcluster documentation, shows the workflow for each loadbalance loop.
+
+image::http://star.mit.edu/cluster/docs/latest/_images/balancer_decision_diagram.jpg[Starcluster Loadbalance]
+
+Another interesting parameter to tun up is the maximum time to wait until a node is added (-w option). The default value is 900 seconds (15  minutes) which might be too long.
 
 
 
