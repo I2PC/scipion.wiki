@@ -209,7 +209,7 @@ starcluster terminate my-scipion-cluster
 ----
 
 == Elastic cluster
-Starcluster provides a experimental feature, called Load Balancer, that can be used to balance clusters dynamically depending on the batch system workload (Sun Grid Engine).
+Starcluster provides a experimental feature, called Elastic Load Balancer, that can be used to balance clusters dynamically depending on the batch system workload (Sun Grid Engine).
 To use it you need a cluster running as explained above.
 Detailed documentation can be found http://star.mit.edu/cluster/docs/latest/manual/load_balancer.html[here] but the basic usage is as follows:
 
@@ -218,7 +218,7 @@ Detailed documentation can be found http://star.mit.edu/cluster/docs/latest/manu
 starcluster loadbalance my-scipion-cluster
 ----
 This will keep the cluster size between 1 and CLUSTER_SIZE limits depending on the batch system workload.
-This limits can be changed by passing them as parameters of the loadbalance command, for instance:
+This limits can be changed by passing them as parameters to the loadbalance command, for instance:
 ----
 starcluster loadbalance -m 20 -n 2 my-scipion-cluster
 ----
