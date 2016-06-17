@@ -44,7 +44,7 @@ Now you can use your web browser to connect to the Remote Desktop:
 
 https://12.34.56.78/scipion
 
-If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception"
+If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception".
 
 Log in as "scipion" user, with the password you copied.
 
@@ -71,7 +71,7 @@ python setup.py install
 The following example shows how to customize it for a ScipionCloud cluster with 2 t2.medium nodes (only some parameters are shown, the others can be left with their default value).
 
 Add a scipioncluster template (or other name you like) that will be used as default template.
-Also, enable experimental features (load balancer for elastic clusters, explained later)
+Also, enable experimental features (load balancer for elastic clusters, explained later).
 
 ----
 ####################################
@@ -191,6 +191,21 @@ Cluster nodes:
     my-scipion-cluster-master running i-98351812 ec2-54-229-188-230.eu-west-1.compute.amazonaws.com
     my-scipion-cluster-node001 running i-99351813 ec2-54-229-182-132.eu-west-1.compute.amazonaws.com
 Total nodes: 2
+----
+
+* To stop the cluster (and stop being charged) use starcluster too (if you do it through the EC2 console you mess up starcluster own record!).
+----
+starcluster stop my-scipion-cluster
+----
+
+* To restart the cluster you just need to type:
+----
+starcluster start -x my-scipion-cluster
+----
+
+* To terminate the cluster (and delete machines)
+----
+starcluster terminate my-scipion-cluster
 ----
 
 == Elastic cluster
