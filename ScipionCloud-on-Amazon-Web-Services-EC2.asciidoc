@@ -66,7 +66,7 @@ cd StarCluster
 python setup.py install
 ----
 
-* Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is enough to start, although extensive documentation can be found at his site.
+* Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
 
 The following example shows how to customize it for a ScipionCloud cluster with 2 t2.medium nodes (only some parameters are shown, the others can be left with their default value).
 
@@ -110,7 +110,9 @@ KEY_LOCATION=~/scipion-key.rsa
 
 Define the scipioncluster template.
 Do not create a cluster user since template will use default ubuntu user.
+Set the cluster size and the instance type (can be different for master and node).
 If you want you can choose a prefix for the machine names.
+If you want to attach an external EBS storage (recommended) uncomment the VOLUMES parameter and see detailed explanation on the section below.
 
 ----
 [cluster scipioncluster]
@@ -118,9 +120,11 @@ KEYNAME = scipion-key
 # number of ec2 instances to launch
 CLUSTER_SIZE = 2
 DNS_PREFIX = True
-NODE_IMAGE_ID = ami-e462fd97
-NODE_INSTANCE_TYPE = t2.medium
+# image id correspoding to Scipion_v1.1-beta AMI
+NODE_IMAGE_ID = ami-fba33d88
+NODE_INSTANCE_TYPE = t2.medium 
 PERMISSIONS = http, https
+#VOLUMES = scipion_data
 ----
 
 Configuring Security Group permissions
@@ -146,6 +150,15 @@ TO_PORT = 443
 starcluster start my-scipion-cluster
 ----
 
+* Currently there is a problem between Starcluster and Guacamole automatic configuration that prevent graphical applications to start on guacamole first session. This can be solved by restarting the VNC daemon as follows:
+
+----
+starcluster sshmaster my-scipion-cluster
+service guacamole stop
+pkill vnc
+service guacamole start
+----
+
 * Log in to the cluster using ubuntu account
 Your current guacamole password will be printed on the terminal, do not forget it!
 
@@ -158,10 +171,10 @@ starcluster sshmaster -u ubuntu my-scipion-cluster
 https:///master-ip/scipion
 
 where master-ip can be seen either on the EC2 console or executing the following command:
-
 ----
 starcluster listclusters
 ----
+
 Look for your cluster and on the list of cluster nodes take the master IP (in this example 54-229-188-230).
 
 ----
@@ -194,7 +207,7 @@ This limits can be changed by passing them as parameters of the loadbalance comm
 ----
 starcluster loadbalance -m 20 -n 2 my-scipion-cluster
 ----
-This will create up to 20 nodes if the load requires it keeping a minimum of 2 nodes.
+This will create up to 20 nodes if the load requires it and will keep a minimum of 2 nodes.
 
 To see a list of all the parameters that can be passed to the loadbalance just type:
 ----
@@ -212,6 +225,34 @@ Another interesting parameter to tun up is the maximum time to wait until a node
 Scipion image has a default disk of 16 Gb, which is cleary insufficient for storing real processing EM data.
 When creating a Virtual Machine through the EC2 console, it is possible to specify a bigger disk for the VM, but you have to take into account that this disk will disappear when the VM is terminated.
 To avoid this problem we suggest to create an external EBS volume and attach it to the VM, which can be used to store data and Scipion projects.
+
+For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above.
+
+For the cluster approach the use of an external EBS volume has to be defined on the starcluster configuration file since the attached volume should be shared by all nodes on the cluster.
+
+First it has to be added to the cluster template (if more than one volume is added separate it by commas):
+----
+VOLUMES = scipion_data
+----
+and also defined:
+----
+#############################
+## Configuring EBS Volumes ##
+#############################
+[volume scipion_data]
+VOLUME_ID = vol-3be6f5c9
+MOUNT_PATH = /data
+----
+
+Then any cluster created will mount that volume on the path selected.
+When the cluster is terminated the EBS volume will persist and could be attached to another cluster.
+
+By default Scipion projects and tests data are stored on /home/data/. If you want to use the external EBS disk instead you have to move those folders (if they do not exist on the external disk yet) and create symbolic links:
+----
+mv /home/data/* /data/
+ln -s /data/ScipionUserData /home/data/
+ln -s /data/scipion /home/data/
+----
 
 
 
