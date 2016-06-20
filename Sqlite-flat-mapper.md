@@ -124,6 +124,8 @@ With this our SetOfParticles should have been persisted in an sqlLite file.
 
 
 ## Retrieving process
+
+### Retrieving all
 Imagine now that you need to retrieve the SetOfParticles. For that we again need an instance of the mapper and ask it to retrieve the set.
 
 
@@ -135,7 +137,10 @@ Imagine now that you need to retrieve the SetOfParticles. For that we again need
        return flatMapper.selectAll()
 
 
+### Retrieving one
+If you only want to retrieve one object you can do so using
 
+   myParticle = flatMapper.selectById(1234)
 
 
 
