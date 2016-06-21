@@ -243,7 +243,27 @@ Scipion image has a default disk of 16 Gb, which is cleary insufficient for stor
 When creating a Virtual Machine through the EC2 console, it is possible to specify a bigger disk for the VM, but you have to take into account that this disk will disappear when the VM is terminated.
 To avoid this problem we suggest to create an external EBS volume and attach it to the VM, which can be used to store data and Scipion projects.
 
+== Single instance
+
 For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above.
+Then log in the machine and follow these instructions:
+. If the EBS volume has not been formatted run:
+----
+sudo mkfs -t ext4 /dev/xvdf
+----
+. Create the folder where you want to mount the disk and change the ownership to ubuntu account
+----
+sudo mkdir /data
+sudo chown ubuntu.ubuntu /data
+----
+. Mount the EBS disk
+----
+sudo mount /dev/xvdf /data
+----
+
+If the EBS volume was already existing and formatted start from point 2.
+
+== Scipion cluster
 
 For the cluster approach the use of an external EBS volume has to be defined on the starcluster configuration file since the attached volume should be shared by all nodes on the cluster.
 
