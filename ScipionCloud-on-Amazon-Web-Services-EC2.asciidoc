@@ -57,7 +57,7 @@ Scipion v1.0 installation is located at _/usr/local/scipion_.
 
 ScipionCloud can be deployed using Starcluster, a utility for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2).
 
-Detailed information about Starcluster can be found at his http://star.mit.edu/cluster[website] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
+Detailed information about Starcluster can be found http://star.mit.edu/cluster[here] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
 
 * First you need to install Starcluster client on your  machine, which is used to create and manage the clusters.
 Follow instructions on the Starcluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page] (it is recommended to install it using git since it is the most updated version).
