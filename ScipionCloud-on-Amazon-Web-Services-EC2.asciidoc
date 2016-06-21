@@ -53,7 +53,7 @@ Log in as "scipion" user, with the password you copied.
 The machine has a LXDE desktop installed. You can open a terminal and type _scipion_ to launch the application. 
 Scipion v1.0 installation is located at _/usr/local/scipion_.
 
-= link:Scipion_HPC_cluster_on_AWS[HPC cluster]
+= larali
 
 = Using external EBS volumes
 
