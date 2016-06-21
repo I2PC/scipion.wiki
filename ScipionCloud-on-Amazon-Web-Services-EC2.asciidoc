@@ -10,7 +10,7 @@ One of the advantages of cloud is that you can easily create and destroy instanc
 
 * to terminate it: the instance is turned off, and all non-permanent storage is deleted. You should make sure all your data is safe before terminating an instance
 
-* to stop it: the instance is turned off, but everything related to it is kept. You can power it on again with the start command. While an instance is off, you are only charged for disk use.
+* to stop it: the instance is turned off, but everything related to it is kept (IP address change unless you pay for a fix IP). You can power it on again with the start command. While an instance is off, you are only charged for disk use.
 
 Step-by-step guide:
 
