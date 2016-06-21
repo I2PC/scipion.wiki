@@ -35,7 +35,7 @@ Step-by-step guide:
 
 Select your instance within the list of instances, and copy its IP address (replace the example IP 12.34.56.78 with the IP of your instance). You will need this address to connect to the instance, whether via ssh or Remote Desktop.
 
-After a minute the instance will be available. First, connect with SSH to your instance:
+Wait until the instance is initialized. First, connect with SSH to your instance:
 
 chmod 600 path/to/key.pem
 ssh -i path/to/key.pem ubuntu@12.34.56.78
