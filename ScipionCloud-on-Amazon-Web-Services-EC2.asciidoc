@@ -248,25 +248,29 @@ To avoid this problem we suggest to create an external EBS volume and attach it 
 For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above.
 Then log in the machine and follow these instructions:
 
-. If the EBS volume has not been formatted run:
+* If the EBS volume has not been formatted run:
 ----
 sudo mkfs -t ext4 /dev/xvdf
 ----
-. Create the folder where you want to mount the disk and change the ownership to ubuntu account
+
+* Create the folder where you want to mount the disk and change the ownership to ubuntu account
 ----
 sudo mkdir /data
 sudo chown ubuntu.ubuntu /data
 ----
-. Mount the EBS disk
+
+* Mount the EBS disk
 ----
 sudo mount /dev/xvdf /data
 ----
 
-If the EBS volume was already existing and formatted start from point 2.
+If the EBS volume was already existing and formatted skip first step.
 
 == Scipion cluster
 
 For the cluster approach the use of an external EBS volume has to be defined on the starcluster configuration file since the attached volume should be shared by all nodes on the cluster.
+
+The volume has to exist and be formatted before it can be attached to the cluster. This can be done through EC2 dashboard or using starcluster client as explained http://star.mit.edu/cluster/docs/latest/manual/volumes.html#create-and-format-a-new-ebs-volume[here].
 
 First it has to be added to the cluster template (if more than one volume is added separate it by commas):
 ----
