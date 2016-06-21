@@ -247,6 +247,7 @@ To avoid this problem we suggest to create an external EBS volume and attach it 
 
 For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above.
 Then log in the machine and follow these instructions:
+
 . If the EBS volume has not been formatted run:
 ----
 sudo mkfs -t ext4 /dev/xvdf
