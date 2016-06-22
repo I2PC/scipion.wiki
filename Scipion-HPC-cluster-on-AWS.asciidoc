@@ -7,7 +7,7 @@ Follow instructions on the Starcluster http://star.mit.edu/cluster/docs/latest/i
 ----
 git clone https://github.com/jtriley/StarCluster.git
 cd StarCluster
-python setup.py install
+sudo python setup.py install
 ----
 - Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
 
