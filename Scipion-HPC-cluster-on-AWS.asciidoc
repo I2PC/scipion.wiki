@@ -59,7 +59,7 @@ Do not create a cluster user since AMI will use default ubuntu user. +
 Set the cluster size and the instance image and type (although starcluster allows different images and types for master and node, current Scipion AMI is unique for both). +
 The list of instance types might not be updated on the config file, you can check them https://github.com/I2PC/scipion/wiki/AWS-Instance-Types-for-Starcluster[here]. +
 You might also want to choose a prefix for the machine names. +
-Although not necessary it is recommended to attach an external EBS storage. Just uncomment the VOLUMES parameter and create a volume section as explained below. +
+Although not necessary it is recommended to attach an external EBS storage. Just uncomment the VOLUMES parameter and create a volume section as explained https://github.com/I2PC/scipion/wiki/ScipionCloud-on-Amazon-Web-Services-EC2/_edit#using-external-ebs-volumes[here]. +
 
 ----
 [cluster scipioncluster]
