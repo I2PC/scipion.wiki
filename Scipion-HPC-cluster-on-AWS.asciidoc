@@ -57,8 +57,9 @@ KEY_LOCATION=~/scipion-key.rsa
 Define the scipioncluster template.
 Do not create a cluster user since AMI will use default ubuntu user.
 Set the cluster size and the instance image and type (although starcluster allows different images and types for master and node, current Scipion AMI is unique for both).
-If you want you can choose a prefix for the machine names.
-If you want to attach an external EBS storage (recommended) uncomment the VOLUMES parameter and see detailed explanation on the section.
+The list of instance types might not be updated on the config file, you can check it here.
+You might also want to choose a prefix for the machine names.
+Although not necessary it is recommended to attach an external EBS storage. Just uncomment the VOLUMES parameter and create a volume section as explained below.
 
 ----
 [cluster scipioncluster]
