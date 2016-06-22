@@ -13,7 +13,7 @@ python setup.py install
 
 * Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
 
-The following example shows how to customize it for a ScipionCloud cluster with 2 t2.medium nodes (only some parameters are shown, the others can be left with their default value).
+The following example shows how to customize it for a ScipionCloud cluster with two t2.medium nodes (only some parameters are shown, the rest can be left with their default value).
 
 Add a scipioncluster template (or other name you like) that will be used as default template.
 Also, enable experimental features (load balancer for elastic clusters, explained later).
@@ -28,13 +28,14 @@ DEFAULT_TEMPLATE=scipioncluster
 ENABLE_EXPERIMENTAL=True
 ----
 
-Replace AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_USER_ID with yours, and select AWS Ireland region (AMI not yet migrated).
+Replace AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_USER_ID with yours, managed on Security Credentials/Access keys and Account settings.
+Select AWS Ireland region (AMI not yet migrated to other regions).
 ----
 #############################################
 ## AWS Credentials and Connection Settings ##
 #############################################
 [aws info]
-# replace these with your AWS keys (managed on AIM Security Credentials / Access keys)
+# replace these with your AWS keys
 AWS_ACCESS_KEY_ID = XXXXXXXXXXXX
 AWS_SECRET_ACCESS_KEY = XXXXXXXXXXXXXXXXXXXXXX
 # replace this with your account number (found on account settings)
@@ -54,10 +55,10 @@ KEY_LOCATION=~/scipion-key.rsa
 ----
 
 Define the scipioncluster template.
-Do not create a cluster user since template will use default ubuntu user.
-Set the cluster size and the instance type (can be different for master and node).
+Do not create a cluster user since AMI will use default ubuntu user.
+Set the cluster size and the instance image and type (although starcluster allows different images and types for master and node, current Scipion AMI is unique for both).
 If you want you can choose a prefix for the machine names.
-If you want to attach an external EBS storage (recommended) uncomment the VOLUMES parameter and see detailed explanation on the section below.
+If you want to attach an external EBS storage (recommended) uncomment the VOLUMES parameter and see detailed explanation on the section.
 
 ----
 [cluster scipioncluster]
@@ -72,7 +73,7 @@ PERMISSIONS = http, https
 #VOLUMES = scipion_data
 ----
 
-Configuring Security Group permissions
+Configure Security Group permissions
 ----
 ############################################
 ## Configuring Security Group Permissions ##
@@ -112,7 +113,7 @@ Your current guacamole password will be printed on the terminal, do not forget i
 starcluster sshmaster -u ubuntu my-scipion-cluster
 ----
 
-* As explained for a single scipion instance, you can now go to your browser and access the virtual machine through a remote desktop:
+* As explained for a single Scipion instance, you can now go to your browser and access the virtual machine through a remote desktop:
 
 https:///master-ip/scipion
 
