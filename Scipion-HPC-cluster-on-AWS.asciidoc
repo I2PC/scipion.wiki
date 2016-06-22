@@ -2,16 +2,14 @@ ScipionCloud can be deployed using Starcluster, a utility for creating and manag
 
 Detailed information about Starcluster can be found http://star.mit.edu/cluster[here] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
 
-* First you need to install Starcluster client on your  machine, which is used to create and manage the clusters.
+- First you need to install Starcluster client on your  machine, which is used to create and manage the clusters.
 Follow instructions on the Starcluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page] (it is recommended to install it using git since it is the most updated version).
-
 ----
 git clone https://github.com/jtriley/StarCluster.git
 cd StarCluster
 python setup.py install
 ----
-
-* Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
+- Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
 
 The following example shows how to customize it for a ScipionCloud cluster with two t2.medium nodes (only some parameters are shown, the rest can be left with their default value).
 
@@ -28,8 +26,8 @@ DEFAULT_TEMPLATE=scipioncluster
 ENABLE_EXPERIMENTAL=True
 ----
 
-Replace AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_USER_ID with yours, managed on Security Credentials/Access keys and Account settings. +
-Select AWS Ireland region (AMI not yet migrated to other regions).
+* Replace AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_USER_ID with yours, managed on Security Credentials/Access keys and Account settings. +
+* Select AWS Ireland region (AMI not yet migrated to other regions).
 ----
 #############################################
 ## AWS Credentials and Connection Settings ##
