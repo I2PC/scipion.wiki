@@ -96,6 +96,7 @@ starcluster start my-scipion-cluster
 ----
 
 * Currently there is a problem between Starcluster and Guacamole automatic configuration that prevent graphical applications to start on guacamole first session. This can be solved by restarting the VNC daemon as follows:
+(This problem will be solved on next Scipion AMI release)
 
 ----
 starcluster sshmaster my-scipion-cluster
@@ -158,7 +159,7 @@ Starcluster provides a experimental feature, called Elastic Load Balancer, that 
 To use it you need a cluster running as explained above.
 Detailed documentation can be found http://star.mit.edu/cluster/docs/latest/manual/load_balancer.html[here] but the basic usage is as follows:
 
-. To start balancing:
+To start balancing:
 ----
 starcluster loadbalance my-scipion-cluster
 ----
