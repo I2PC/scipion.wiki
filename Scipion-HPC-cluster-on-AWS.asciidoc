@@ -1,15 +1,41 @@
-ScipionCloud can be deployed using Starcluster, a utility for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2).
+ScipionCloud can be deployed using StarCluster, a utility for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2).
 
-Detailed information about Starcluster can be found http://star.mit.edu/cluster[here] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
+Detailed information about StarCluster can be found http://star.mit.edu/cluster[here] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
 
-- First you need to install Starcluster client on your  machine, which is used to create and manage the clusters.
-Follow instructions on the Starcluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page] (it is recommended to install it using git since it is the most updated version).
+- First you need to install StarCluster client on your  machine, which is used to create and manage the clusters.
+Follow instructions on the StarCluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page] 
+The fastest way is to use Python PIP:
+----
+sudo easy_install StarCluster
+----
+
+It is recommended to update it to the latest version from git:
 ----
 git clone https://github.com/jtriley/StarCluster.git
 cd StarCluster
 sudo python setup.py install
 ----
-- Then you need to edit Starcluster configuration file and customize it for your needs. Starcluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
+You might need to install the following packages: python-dev, libffi-dev, libssl-dev.
+
+Execute StarCluster help and choose second option to create the configuration file:
+----
+starcluster help
+StarCluster - (http://star.mit.edu/cluster)
+Software Tools for Academics and Researchers (STAR)
+Please submit bug reports to starcluster@mit.edu
+
+cli.py:87 - ERROR - config file /home/user/.starcluster/config does not exist
+
+Options:
+--------
+[1] Show the StarCluster config template
+[2] Write config template to /home/user/.starcluster/config
+[q] Quit
+
+Please enter your selection:
+----
+
+- Then you need to edit StarCluster configuration file and customize it for your needs. StarCluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
 
 The following example shows how to customize it for a ScipionCloud cluster with two t2.medium nodes (only some parameters are shown, the rest can be left with their default value).
 
@@ -95,7 +121,7 @@ TO_PORT = 443
 starcluster start my-scipion-cluster
 ----
 
-* Currently there is a problem between Starcluster and Guacamole automatic configuration that prevent graphical applications to start on guacamole first session. This can be solved by restarting the VNC daemon as follows:
+* Currently there is a problem between StarCluster and Guacamole automatic configuration that prevent graphical applications to start on guacamole first session. This can be solved by restarting the VNC daemon as follows:
 (This problem will be solved on next Scipion AMI release)
 
 ----
@@ -121,7 +147,7 @@ where master-ip can be seen either on the EC2 console or executing the following
 starcluster listclusters
 ----
 
-Look for your cluster and on the list of cluster nodes take the master IP (in this example 54-229-188-230).
+Look for your cluster and get the master IP address from the list of cluster nodes (in this example 54-229-188-230).
 
 ----
 my-scipion-cluster (security group: @sc-my-scipion-cluster)
@@ -155,7 +181,7 @@ starcluster terminate my-scipion-cluster
 ----
 
 == Elastic cluster
-Starcluster provides a experimental feature, called Elastic Load Balancer, that can be used to balance clusters dynamically depending on the batch system workload (Sun Grid Engine).
+StarCluster provides a experimental feature, called Elastic Load Balancer, that can be used to balance clusters dynamically depending on the batch system workload (Sun Grid Engine).
 To use it you need a cluster running as explained above.
 Detailed documentation can be found http://star.mit.edu/cluster/docs/latest/manual/load_balancer.html[here] but the basic usage is as follows:
 
