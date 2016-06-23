@@ -1,4 +1,5 @@
 ScipionCloud can be deployed using StarCluster, a utility for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2).
+AMI to use this functionality is still under testing and not yet public, if you want to use it contact us.
 
 Detailed information about StarCluster can be found http://star.mit.edu/cluster[here] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
 
