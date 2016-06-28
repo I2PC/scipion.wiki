@@ -1,5 +1,6 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250, link=http://scipion.cnb.csic.es]
 ***
+= Events
 
 == 2016
 
@@ -33,4 +34,10 @@ Montevideo, Uruguay.
 
 Check out more of older link:Past-Events[Scipion Courses and Events in the Past].
 
+
+== News letters
+
+Here you can find all newsletters we have sent. Even the one in progress!!
+
+link:July 2016 newsletter[July 2016 newsletter].
 
