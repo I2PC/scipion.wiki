@@ -1,0 +1,10 @@
+=Development notes
+
+== Labels and graph visualization improvements
+We have added labels to our main Scipion project window. We hope it will help you to locate and identify easily the protocols inside you big projects. You will be able to create labes and assign a name and a color. Then you can assign labels to each protocol.
+
+== Linear/helical picking
+There is now a new picking mode in Xmipp picker: the "Linear mode". We believe it will help you to pick filaments or helix like structures.
+
+
+=Others
