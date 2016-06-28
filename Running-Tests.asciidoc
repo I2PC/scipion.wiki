@@ -5,7 +5,9 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 
 From early stages in the development of Scipion, we have included a
-number of automatic tests.
+number of automatic tests. There is an automatic tool (buildbot) that
+executes periodically those tests and those executions can be 
+examined in http://heisenberg.cnb.csic.es:9980/builders 
 
 Some of these tests run very quick. Their main goal is to validate the
 behavior of some important classes and functions (in the spirit of unit
