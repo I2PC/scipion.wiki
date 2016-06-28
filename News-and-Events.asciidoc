@@ -39,5 +39,5 @@ Check out more of older link:Past-Events[Scipion Courses and Events in the Past]
 
 Here you can find all newsletters we have sent. Even the one in progress!!
 
-link:July 2016 newsletter[July 2016 newsletter].
+link:July-2016-newsletter[July 2016 newsletter].
 
