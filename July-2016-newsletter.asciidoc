@@ -6,10 +6,10 @@ We have added labels to our main Scipion project window. We hope it will help yo
 image::https://cloud.githubusercontent.com/assets/785633/14885342/28ab1edc-0d4b-11e6-971c-40ab3d2c6244.png[Labels feature]
 
 
-== Linear/helical picking
+== Linear/helical picking and new cursors.
 There is now a new picking mode in Xmipp picker: the "Linear mode". We believe it will help you to pick filaments or helix like structures.
 
-You can easily pick particles in a linear mode like this
+You can easily pick particles in a linear mode like this (well, I'm sure you will not use this feature to pick viruses, ;-)).
 
 image::https://cloud.githubusercontent.com/assets/785633/16414519/541d4708-3d38-11e6-9c56-31e0d7e5b960.png[linear picking]
 
