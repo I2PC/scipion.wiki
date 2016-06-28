@@ -120,8 +120,9 @@ selected. The values must be set with the Key = Value inside braces.
 
 == Example configurations
 
-=== Example for Slurm
+=== Example for http://slurm.schedmd.com/slurm.html[Slurm]
 
+https://thehatteronline.com/2014/11/18/turn-your-workstation-into-a-mini-grid-with-slurm/[Here] you can find a very simple tutorial about installing slurm in ubuntu
 ---------------------------------------------------------------------------------------------------------------------------
 [localhost]
 PARALLEL_COMMAND = mpirun -np %_(JOB_NODES)d -bynode %_(COMMAND)s
