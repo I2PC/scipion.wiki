@@ -1,10 +1,35 @@
-= Development notes
+= Development notes (or features to come in the future!)
 
 == Labels and graph visualization improvements
-We have added labels to our main Scipion project window. We hope it will help you to locate and identify easily the protocols inside you big projects. You will be able to create labes and assign a name and a color. Then you can assign labels to each protocol.
+We have added labels to our main Scipion project window. We hope it will help you to locate and identify easily the protocols inside you big projects. You will be able to create labels and assign a name and a color. Then you can assign labels to each protocol.
+
+image::https://cloud.githubusercontent.com/assets/785633/14885342/28ab1edc-0d4b-11e6-971c-40ab3d2c6244.png[Labels feature]
+
 
 == Linear/helical picking
 There is now a new picking mode in Xmipp picker: the "Linear mode". We believe it will help you to pick filaments or helix like structures.
+
+You can easily pick particles in a linear mode like this
+
+image::https://cloud.githubusercontent.com/assets/785633/16414519/541d4708-3d38-11e6-9c56-31e0d7e5b960.png[linear picking]
+
+We thought we could improve the cursors, we hope you like the new "look and feel".
+
+Linear picking cursor
+
+image::https://cloud.githubusercontent.com/assets/785633/16414551/8f89999a-3d38-11e6-8959-64db0d4ed0a9.png[linear picking cursor]
+
+Eraser cursor
+
+image::https://cloud.githubusercontent.com/assets/785633/16414562/9afd727e-3d38-11e6-831a-c533d6620755.png[eraser cursor]
+
+Normal picking cursor
+
+image::https://cloud.githubusercontent.com/assets/785633/16414583/b9048eb0-3d38-11e6-9472-b220e6db5e81.png[normal picking cursor]
+
+
+We've also created some shortcuts to easy change from one mode to another. If you press "E" it will activate deactivate the eraser. If you press "L" it will activate/deactivate the linear picking. See the picking help window to discover many other keyboard shortcuts.
+
 
 
 = Others
