@@ -78,11 +78,3 @@ Possible actions to be triggered on a VM can be found describing the VM.
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action delete --resource https://carach5.ics.muni.cz:11443/compute/68207`
 
 When deleting a VM any block storage linked to it will remain and can be either deleted or attached to other VM.
-
-## What we currently have on the EGI Federated Cloud
-
-|                   Description                  	| Cloud site 	|           OCCI ID           	|                          IP                         	| CPUs 	| RAM (Gb) 	|     Disk    	|      External Storage      	|                OS               	| Software installed           	| Accounts                     	| In use by...                      	|
-|:----------------------------------------------:	|:----------:	|:---------------------------:	|:---------------------------------------------------:	|:----:	|:--------:	|:-----------:	|:--------------------------:	|:-------------------------------:	|------------------------------	|------------------------------	|-----------------------------------	|
-|    Scipion HPC installation MoBrain project    	|   CESNET   	| #67002 #67004 #67080 #67081 	| 147.228.242.43:10.4.2.2  10.4.2.4 10.4.2.5 10.4.2.6 	|  32  	|    128   	| 7.6 Gb / VM 	|  2 Tb en /scipionSD(#1944) 	| Ubuntu 14.04.4 LTS, Trusty Tahr 	| scipion (varios) x2go + xfce 	| cloudadm & scipion & roberto 	| Roberto & Mosen                   	|
-| Scipion Web Tools installation MoBrain project 	|   CESNET   	|            #65026           	|                    147.228.242.55                   	|   4  	|    16    	|    7.6 Gb   	| 512 Gb en /services(#1947) 	| Ubuntu 14.04.4 LTS, Trusty Tahr 	| SWT en /services             	| cloudadm & scipionweb        	| Pablo                             	|
-|          Scipion Image MoBrain project         	|   CESNET   	|            #70541           	|                   147.228.242.175                   	|   2  	|     8    	|    7.6 Gb   	|  100 Gb sin montar(#2802)  	| Ubuntu 14.04.4 LTS, Trusty Tahr 	|                              	| cloudadm & scipion           	| Laura & Jesus to create EGI image 	|
