@@ -1,8 +1,8 @@
 = How to use ScipionCloud
 
-link:ScipionCloud-on-Amazon-Web-Services-EC2[ScipionCloud on Amazon Web Services EC2]
+== link:ScipionCloud-on-Amazon-Web-Services-EC2[ScipionCloud on Amazon Web Services EC2]
 
-link:Scipion-on-the-EGI-Federated-Cloud[ScipionCloud on the EGI Federated Cloud]
+== link:Scipion-on-the-EGI-Federated-Cloud[ScipionCloud on the EGI Federated Cloud]
 
 = Cloud-related projects
 
