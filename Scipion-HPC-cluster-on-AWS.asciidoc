@@ -81,7 +81,7 @@ KEY_LOCATION=~/scipion-key.rsa
 ----
 
 Define the scipioncluster template: +
-Do not create a cluster user since AMI will use default ubuntu user. +
+Create a cluster user named ubuntu. +
 Set the cluster size and the instance image and type (although starcluster allows different images and types for master and node, current Scipion AMI is unique for both). +
 The list of instance types might not be updated on the config file, you can check them https://github.com/I2PC/scipion/wiki/AWS-Instance-Types-for-Starcluster[here]. +
 You might also want to choose a prefix for the machine names. +
@@ -92,6 +92,12 @@ Although not necessary it is recommended to attach an external EBS storage. Just
 KEYNAME = scipion-key
 # number of ec2 instances to launch
 CLUSTER_SIZE = 2
+# create the following user on the cluster
+CLUSTER_USER = ubuntu
+# Uncomment to prepent the cluster tag to the dns name of all nodes created
+# using this cluster config.  ie: mycluster-master and mycluster-node001
+# If you choose to enable this option, it's recommended that you enable it in
+# the DEFAULT_TEMPLATE so all nodes will automatically have the prefix
 DNS_PREFIX = True
 # image id correspoding to Scipion_v1.1-beta AMI
 NODE_IMAGE_ID = ami-fba33d88
