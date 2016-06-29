@@ -117,3 +117,5 @@ link:Running-Tests[running tests page].
 * Update a previous installation (from git): `git pull && ./scipion install -j 5`. You will get the latest changes without installing everything that is already in place (like the external libraries and Python modules).
 * Complete some of the link:User-Documentation#Tutorials[Scipion Tutorials].
 
+== https://github.com/I2PC/scipion/wiki/Scipion-on-the-Cloud[Deploying Scipion on the Cloud]
+
