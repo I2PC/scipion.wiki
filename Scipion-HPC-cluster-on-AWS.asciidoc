@@ -100,7 +100,7 @@ CLUSTER_USER = ubuntu
 # the DEFAULT_TEMPLATE so all nodes will automatically have the prefix
 DNS_PREFIX = True
 # image id correspoding to Scipion_v1.1-beta AMI
-NODE_IMAGE_ID = ami-fba33d88
+NODE_IMAGE_ID = ami-463aa835
 NODE_INSTANCE_TYPE = t2.medium 
 PERMISSIONS = http, https
 #VOLUMES = scipion_data
