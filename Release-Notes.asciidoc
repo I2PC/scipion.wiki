@@ -15,7 +15,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ** some additional validations and removed unused code
 * Bugfixes and inprovements in Xmipp protocols:
 ** Protocols screen-classes merged into one: compare-reprojections
-** Complete refactoring of operate-particles and operate-volumes protocols (previously called 2D and 3D calculator). ** Tests added
+** Complete refactoring of operate-particles and operate-volumes protocols (previously called 2D and 3D calculator).  Tests added
 * Picking and Viewer:
 ** Warning if particles are picked in a temporary folder and the SetOfParticles was not created
 ** Improved implementation of assign-tiltpairs protocol in Xmipp and some refactoring of picking methods
