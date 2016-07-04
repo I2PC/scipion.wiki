@@ -1,5 +1,3 @@
-== Update Scipion from version v1.0.0 to v1.0.1
-
 === From downloaded binaries
 
 Download the Scipion v1.0.1 binaries in the same folder where you have 
@@ -38,7 +36,7 @@ If you have install Scipion using git before, just make sure you are in the **ma
 
 ----
 $ cd scipion 
-$ git co master
+$ git checkout master
 $ git pull
 $ ./scipion install -j 5
 ----
