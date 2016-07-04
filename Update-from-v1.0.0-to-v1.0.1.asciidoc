@@ -1,6 +1,6 @@
 === From downloaded binaries
 
-Download the Scipion v1.0.1 binaries in the same folder where you have 
+Download the Scipion v1.0.1 binaries to the same folder where you have 
 scipion installed (not inside scipion).
 If your current Scipion folder is named **scipion**, you only need to extract the tar file
 there, the files will be updated and the configuration files will be kept.
@@ -14,7 +14,7 @@ $ tar xvzf scipion_v1.0.1_2016-06-30_linux64.tgz
 
 === From downloaded source-code
 
-Download the Scipion v1.0.1 source code in the same folder where you have 
+Download the Scipion v1.0.1 source code to the same folder where you have 
 scipion installed (not inside scipion).
 If your current Scipion folder is named **scipion**, you need to extract the tar file
 there, the new files will be updated and the configuration files will be kept. After that, 
