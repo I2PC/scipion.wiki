@@ -23,8 +23,7 @@ From this machine, you can create a proxy certificate (which gives you access to
 
 List commands
 
-`
-# Show own compute resources (Virtual Machines)  
+`# Show own compute resources (Virtual Machines)  
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource compute
 # Show own storage resources (Block Storage)  
 # Note: this command shows not only the owned Block Storage,
