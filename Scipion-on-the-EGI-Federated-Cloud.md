@@ -23,15 +23,16 @@ From this machine, you can create a proxy certificate (which gives you access to
 
 List commands
 
-`# Show own compute resources (Virtual Machines)  
-occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource compute`
-
-* Show the list of owned storage resources (Block Storage)  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource storage`  
-This command shows not only the owned Block Storage but also the disks associated with the different VM images endorsed by the VO on this particular site.
-
-* Show the list of possible OS templates (VM images) to use to instantiate a Virtual Machine (VM)  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource os_tpl`
+`
+# Show own compute resources (Virtual Machines)  
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource compute
+# Show own storage resources (Block Storage)  
+# Note: this command shows not only the owned Block Storage,
+# but also the disks associated with the different VM images endorsed by the VO on this particular site.
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource storage
+# Show OS templates (VM images) available 
+# You can use one of these templates to instantiate a Virtual Machine (VM)  
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource os_tpl`
 
 * Show the list of possible resource templates (flavors) to use to instantiate a VM  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource resource_tpl`
