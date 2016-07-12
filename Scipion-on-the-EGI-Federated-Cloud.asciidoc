@@ -45,13 +45,6 @@ occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred mypro
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action describe --resource RESOURCE_URL
 ----
 
-Storage command
-
-----
-# Create a Block Storage (BS). occi.storage.size is measured in GB  
-occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource storage -t occi.storage.size='num(30)',occi.core.title='ScipionBS'
-----
-
 Instantiation command
 
 ----
@@ -72,33 +65,48 @@ In our case, we use two contextualization scripts:
 * `tmpfedcloud.login`: creates a cloudadm account and injects a public key to access it
 * `ctx-fedcloud.login`: adds _scipion_ account with a predefined password and launches a postinstallation script.
 
-* Attach an existing BS to an existing VM  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action link --resource https://carach5.ics.muni.cz:11443/compute/70594 -j /storage/2861`
+Storage commands
 
-* Detach a BS from a VM  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action unlink --resource /link/storagelink/compute_66567_disk_2`  
-The storage link can be found describing the VM.
+----
+# Create a Block Storage (BS). occi.storage.size is measured in GB  
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource storage -t occi.storage.size='num(30)',occi.core.title='ScipionBS'
+# Attach BS to VM  
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action link --resource VM_URL -j BS_ID
+# Detach BS from VM  
+# Note: the storage link can be found in VM description
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action unlink --resource STORAGE_LINK
+----
 
-* Show the list of available networks  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource network`
+Network commands
 
-* Attach a VM to a given network  
-Sites such as CESNET always attach new VMs to the public network hence providing a public IP address (if available) while others as INFN do not automatically do so. Besides you might want to add a VM to a private network.  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action link --resource https://carach5.ics.muni.cz:11443/compute/70594 -j /network/24`
+----
+# Show available networks  
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource network
+# Attach VM to network  
+# Note: sites such as CESNET attach new VMs to the public network by default.
+# This provides a public IP address (if available) for the VM. Other sites, like INFN do not automatically do so.
+# Besides, you might want to include a VM in a private network.  
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action link --resource VM_URL -j NETWORK_ID
 
-* Detach a VM from a given network  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action unlink --resource /link/networkinterface/compute_70541_nic_0`  
-The network link can be found describing the VM.
+# Detach VM from network  
+# Note: the network link can be found in the VM description
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action unlink --resource NETWORK_LINK
+----
 
-* Access a VM  
-`ssh -i tmpfedcloud cloudadm@147.228.242.55`  
-The VM images that we use are configured to not allow password access but this can modified touching the proper configuration files.
+Connect to VM  
+----
+ssh -i tmpfedcloud cloudadm@VM_IP
+----
+Note: the VM images we use are configured to not to allow password access. This can modified in SSH config files.
 
-* Start, stop or reboot a VM  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action trigger --resource https://carach5.ics.muni.cz:11443/compute/68207 --trigger-action http://schemas.ogf.org/occi/infrastructure/compute/action#stop`  
-Possible actions to be triggered on a VM can be found describing the VM.
+Life cycle (trigger action)
+----
+# Start/stop/reboot VM 
+# Note: actions to be triggered can be found in the VM description
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action trigger --resource VM_URL --trigger-action ACTION_URL
 
-* Delete a VM  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action delete --resource https://carach5.ics.muni.cz:11443/compute/68207`
-
-When deleting a VM any block storage linked to it will remain and can be either deleted or attached to other VM.
+# Delete  VM  
+# Note: when deleting a VM, any block storage linked to it will remain.
+# Such BS can be either deleted, or attached to other VM.
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action delete --resource VM_URL
+----
