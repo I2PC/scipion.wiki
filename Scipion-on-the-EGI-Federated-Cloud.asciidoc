@@ -45,19 +45,32 @@ occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred mypro
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action describe --resource RESOURCE_URL
 ----
 
+Storage command
 
+----
+# Create a Block Storage (BS). occi.storage.size is measured in GB  
+occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource storage -t occi.storage.size='num(30)',occi.core.title='ScipionBS'
+----
 
+Instantiation command
 
-
-* Create a Block Storage (BS) of a given size (in Gbs)  
-`occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource storage -t occi.storage.size='num(30)',occi.core.title='ScipionBS'`
-
+----
 # Instantiate a VM
 # You have to specify OS template and hardware flavor as mixin parameters (see list commands above)
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource compute --attribute occi.core.title="ScipionVM" --mixin OS_TEMPLATE --mixin FLAVOUR  --context user_data="file://$PWD/tmpfedcloud.login"
+----
+The `user_data` file is a contextualization script that follows _cloud-init_ syntax.
+You can use it...
 
-The `user_data` file is a contextualization script that follows _cloud-init_ syntax and can be used to set up user accounts on the VMs, specify public keys or passwords, launch postinstallation scripts  and many other tasks.
-In our dedicated machine we have a _tmpfedcloud.login_ script to create a cloudadm account and inject a public key to access it. There is also a _ctx-fedcloud.login_ that also adds user _scipion_ with a given password and launches a postinstallation script.
+* to set up user accounts on the VMs
+* specify public keys or passwords
+* launch postinstallation scripts
+* ... and many other tasks.
+
+In our case, we use two contextualization scripts:
+
+* `tmpfedcloud.login`: creates a cloudadm account and injects a public key to access it
+* `ctx-fedcloud.login`: adds _scipion_ account with a predefined password and launches a postinstallation script.
 
 * Attach an existing BS to an existing VM  
 `occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action link --resource https://carach5.ics.muni.cz:11443/compute/70594 -j /storage/2861`
