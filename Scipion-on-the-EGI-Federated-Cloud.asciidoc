@@ -5,17 +5,18 @@ More information can be found on link:http://www.egi.eu/infrastructure/cloud/[EG
 == How to use the EGI Federated Cloud
 
 To access the Federated Cloud you need to:
+
 * Own a X509 certificate  
-To request a new one from [IRISgrid](https://pki.irisgrid.es/rat26/new/csr.php?eet=usr)
+To request a new one from link:https://pki.irisgrid.es/rat26/new/csr.php?eet=usr[IRISgrid]
 
 * Be part of a supported Virtual Organization (VO)  
-In our case we belong to enmr.eu. To request access [here](https://voms2.cnaf.infn.it:8443/voms/enmr.eu/)
+In our case we belong to enmr.eu. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
 
-* Install and configure [OCCI client](https://wiki.egi.eu/wiki/HOWTO11)
+* Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
 * Choose an access endpoint:  
   There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we can    access the following:
-  * CESNET: [Access Endpoint](https://carach5.ics.muni.cz:11443/)
-  * INFN-PADOVA: [Access Endpoint](https://egi-cloud.pd.infn.it:8787/)  
+  * CESNET link:https://carach5.ics.muni.cz:11443/[Access Endpoint]
+  * INFN-PADOVA link:https://egi-cloud.pd.infn.it:8787/[Access Endpoint]()  
   We normally use CESNET because operation is easier and resources are always available.
 
 In our group we have a dedicated machine where we have installed and configured all of this using a personal X509 IrisGrid certificate and the enmr.eu VO.  
