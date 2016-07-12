@@ -10,8 +10,8 @@ To access the Federated Cloud you need to:
 * Be part of a supported Virtual Organization (VO). In our case, we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
 * Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
 * Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we can access the following:
-   * CESNET link:https://carach5.ics.muni.cz:11443/[Access Endpoint]
-   * INFN-PADOVA link:https://egi-cloud.pd.infn.it:8787/[Access Endpoint]  
+** CESNET link:https://carach5.ics.muni.cz:11443/[Access Endpoint]
+** INFN-PADOVA link:https://egi-cloud.pd.infn.it:8787/[Access Endpoint]  
 
 We normally use CESNET because operation is easier and resources are always available.
 
