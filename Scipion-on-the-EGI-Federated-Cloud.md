@@ -17,7 +17,7 @@ In our case we belong to enmr.eu. To request access [here](https://voms2.cnaf.in
   We normally use CESNET because operation is easier and resources are always available.
 
 In our group we have a dedicated machine where we have installed and configured all of this using a personal X509 IrisGrid certificate and the enmr.eu VO.  
-Once you ssh into the machine you should create a voms proxy that will allow you to access the federated cloud resources. Just type`voms-enmr` (alias) and enter the certificate passphrase, this will create a proxy certificate myproxy-enmr.pem on the user home folder.
+From this machine, you can create a proxy certificate (which gives you access to FedCloud resources) using the `voms-enmr` alias (`voms-proxy-init --cert CERT.p12 -voms enmr.eu --rfc --out myproxy-enmr.pem`).
 
 Below you can find the list of the most common operations and the commands used:
 
