@@ -5,7 +5,7 @@ link:labels[Labels and graph visualization improvements]
 == Linear/helical picking and new cursors.
 There is now a new picking mode in Xmipp picker: the "Linear mode". We believe it will help you to pick filaments or helix like structures.
 
-You can easily pick particles in a linear mode like this (well, I'm sure you will not use this feature to pick viruses, ;-)).
+You can easily pick particles in a linear mode like this.
 
 image::https://cloud.githubusercontent.com/assets/785633/16800379/52579784-48f5-11e6-9de7-03a8a916c99c.png[linear picking]
 
