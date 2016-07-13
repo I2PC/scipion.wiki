@@ -31,6 +31,6 @@ Shhh!! This month we have release 2 new web tools, but the paper is not out yet.
 The reliability tool will assess the reliability of your images compared to your map, using http://dx.doi.org/10.3934/biophy.2015.1.21["Phantom in the noise"] and the "alignment reliability"
 
 == Juha and Serban visited us
-We were very pleased to have here Juha and Serban (from https://www.strubi.ox.ac.uk/strubi/research/huiskonen/[STRUBI]) working on ...
+We were very pleased to have here Juha and Serban (from https://www.strubi.ox.ac.uk/research/juha-huiskonen[STRUBI]) working on ...
 
 = Others
