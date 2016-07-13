@@ -7,7 +7,7 @@ There is now a new picking mode in Xmipp picker: the "Linear mode". We believe i
 
 You can easily pick particles in a linear mode like this (well, I'm sure you will not use this feature to pick viruses, ;-)).
 
-image::https://cloud.githubusercontent.com/assets/785633/16414519/541d4708-3d38-11e6-9c56-31e0d7e5b960.png[linear picking]
+image::https://cloud.githubusercontent.com/assets/785633/16800379/52579784-48f5-11e6-9de7-03a8a916c99c.png[linear picking]
 
 We thought we could improve the cursors, we hope you like the new "look and feel".
 
