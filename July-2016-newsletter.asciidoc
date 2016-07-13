@@ -28,7 +28,7 @@ We've also created some shortcuts to easy change from one mode to another. If yo
 
 == Reliability web tool and protein interaction released
 This month we have released 2 new web tools, but the paper is not out yet...Shhh!!
-The "My reliability tool" will assess the reliability of your images compared to your map, using http://dx.doi.org/10.3934/biophy.2015.1.21["Phantom in the noise"] and the https://doi.org/10.1038/srep21626["alignment reliability"]. The "protein interaction tool" will analyze the domain-domain interactions of your protein.
+The *My reliability tool* will assess the reliability of your images compared to your map, using http://dx.doi.org/10.3934/biophy.2015.1.21["Phantom in the noise"] and the https://doi.org/10.1038/srep21626["alignment reliability"]. The *protein interaction tool* will analyze the domain-domain interactions of your protein.
 
 http://scipion.cnb.csic.es/m/services/[Do not dare to check them out!]
 
