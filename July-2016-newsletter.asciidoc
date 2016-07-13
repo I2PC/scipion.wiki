@@ -27,8 +27,8 @@ image::https://cloud.githubusercontent.com/assets/785633/16414583/b9048eb0-3d38-
 We've also created some shortcuts to easy change from one mode to another. If you press "E" it will activate deactivate the eraser. If you press "L" it will activate/deactivate the linear picking. See the picking help window to discover many other keyboard shortcuts.
 
 == Reliability web tool and protein interaction released
-This month we have release 2 new web tools, but the paper is not out yet...Shhh!!
-The reliability tool will assess the reliability of your images compared to your map, using http://dx.doi.org/10.3934/biophy.2015.1.21["Phantom in the noise"] and the https://doi.org/10.1038/srep21626["alignment reliability"]. The protein interaction webtool will analyze the domain-domain interactions of your protein.
+This month we have released 2 new web tools, but the paper is not out yet...Shhh!!
+The "My reliability tool" will assess the reliability of your images compared to your map, using http://dx.doi.org/10.3934/biophy.2015.1.21["Phantom in the noise"] and the https://doi.org/10.1038/srep21626["alignment reliability"]. The "protein interaction tool" will analyze the domain-domain interactions of your protein.
 
 http://scipion.cnb.csic.es/m/services/[Do not dare to check them out!]
 
