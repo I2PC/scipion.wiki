@@ -2,9 +2,9 @@ EGI Federated Cloud is a seamless grid of academic private clouds and virtualise
 
 More information can be found on link:http://www.egi.eu/infrastructure/cloud/[EGI Federated Cloud] web site
 
-== How to use the EGI Federated Cloud
+== How to access the EGI Federated Cloud
 
-To access the Federated Cloud you need to:
+You will need to:
 
 * Own a X509 certificate. link:https://pki.irisgrid.es/rat26/new/csr.php?eet=usr[Request a new one from IRISgrid]
 * Be part of a supported Virtual Organization (VO). In our case, we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
@@ -18,7 +18,9 @@ We normally use CESNET because operation is easier and resources are always avai
 In our group we have a dedicated machine where we have installed and configured all of this using a personal X509 IrisGrid certificate and the enmr.eu VO.  
 From this machine, you can create a proxy certificate (which gives you access to FedCloud resources) using the `voms-enmr` alias (`voms-proxy-init --cert CERT.p12 -voms enmr.eu --rfc --out myproxy-enmr.pem`).
 
-## Command reference
+## occi Command reference
+
+For troubleshooting, you can add "--debug" to any of the commands.
 
 List commands
 
