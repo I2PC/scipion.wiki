@@ -20,7 +20,7 @@ From this machine, you can create a proxy certificate (which gives you access to
 
 ## occi Command reference
 
-For troubleshooting, you can add "--debug" to any of the commands.
+For troubleshooting, you can add "--debug" to any of the commands. More info in link:https://wiki.egi.eu/wiki/HOWTO11_How_to_use_the_rOCCI_Client[FedCloud OCCI tutorial]
 
 List commands
 
@@ -29,8 +29,8 @@ List commands
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource compute
 
 # Show own storage resources (Block Storage)  
-# Note: this command shows not only the owned Block Storage,
-# but also the disks associated with the different VM images endorsed by the VO on this particular site.
+# Note: this command shows both the owned Block Storage (data),
+# and disks associated with the VM images that are endorsed by the VO on this particular site.
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource storage
 
 # Show OS templates (VM images) available 
@@ -64,7 +64,7 @@ In our case, we use two contextualization scripts:
 * `tmpfedcloud.login`: creates a cloudadm account and injects a public key to access it
 * `ctx-fedcloud.login`: adds _scipion_ account with a predefined password and launches a postinstallation script.
 
-Storage commands
+Storage commands (see link:https://wiki.egi.eu/wiki/HOWTO09_How_to_use_Federated_Cloud_Storage[FedCloud Storage Howto])
 
 ----
 # Create a Block Storage (BS). occi.storage.size is measured in GB  
@@ -74,6 +74,9 @@ occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred mypro
 # Detach BS from VM  
 # Note: the storage link can be found in VM description
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action unlink --resource STORAGE_LINK
+# Delete BS
+# Note: you cannot delete the disks that contain VM images
+occi --endpoint https://carach5.ics.muni.cz:11443 --auth x509 --user-cred myproxy-enmr.pem --voms --action delete --resource STORAGE_LINK
 ----
 
 Network commands
