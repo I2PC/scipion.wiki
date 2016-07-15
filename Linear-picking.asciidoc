@@ -9,15 +9,15 @@ We thought we could improve the cursors, we hope you like the new "look and feel
 
 
 = New cursors
-== Linear picking cursor
+Linear picking cursor
 
 image::https://cloud.githubusercontent.com/assets/785633/16414551/8f89999a-3d38-11e6-8959-64db0d4ed0a9.png[linear picking cursor]
 
-== Eraser cursor
+Eraser cursor
 
 image::https://cloud.githubusercontent.com/assets/785633/16414562/9afd727e-3d38-11e6-831a-c533d6620755.png[eraser cursor]
 
-== Normal picking cursor
+Normal picking cursor
 
 image::https://cloud.githubusercontent.com/assets/785633/16414583/b9048eb0-3d38-11e6-9472-b220e6db5e81.png[normal picking cursor]
 
