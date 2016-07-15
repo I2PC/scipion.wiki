@@ -2,7 +2,7 @@
 
 link:labels[Now you can label your protocols!]
 
-link:linear_picking[Need to pick helix or filaments? linear picking implemented.]
+link:Linear_picking[Need to pick helix or filaments? linear picking implemented.]
 
 
 == Reliability web tool and protein interaction released
