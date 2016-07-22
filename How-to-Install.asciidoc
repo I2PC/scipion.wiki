@@ -104,7 +104,7 @@ You can also install multiple packages with a single install command:
 -------------------------------------------------------------------
 ./scipion install --no-xmipp bsoft ctffind ctffind4 eman2.12 frealign
 or
-./scipion install --no-xmipp -j 5 relion-1.4 relion-1.4-float resmap spider 
+./scipion install --no-xmipp -j 5 relion-1.4 relion-1.4_float resmap spider 
 -------------------------------------------------------------------
 
 *Note*: some EM packages may have extra requirements that needs to 
