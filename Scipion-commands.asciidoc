@@ -17,7 +17,7 @@ To get the list of outdated projects you can run:
 
 ----------------
 
-scipion python scripts/clean_projects.py [USER DATA FOLDER] 
+scipion run python scripts/clean_projects.py [USER DATA FOLDER] 
 
 ----------------
 
