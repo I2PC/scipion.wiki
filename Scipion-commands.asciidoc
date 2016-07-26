@@ -31,7 +31,7 @@ To delete outdated projects, you can run:
 
 ----------------
 
-scipion python scripts/clean_projects.py [USER DATA FOLDER] --delete
+scipion run python scripts/clean_projects.py [USER DATA FOLDER] --delete
 
 ----------------
 
@@ -46,28 +46,28 @@ NOTE: Deleting a project is basically deleting a project folder.
 You can list some project attributes with: 
 
 -----------------
-scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME]
+scipion --config [SCIPION CONFIG FILE] run python scripts/config_project.py [PROJECT NAME]
 -----------------
 
 === Setting lifeTime
 You can also make a project eternal:
 
 -----------------
-scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME] lifeTime=None
+scipion --config [SCIPION CONFIG FILE] run python scripts/config_project.py [PROJECT NAME] lifeTime=None
 -----------------
 
 === Setting readOnly
 You can also make a project read-only:
 
 ------------
-scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME] readOnly=True
+scipion --config [SCIPION CONFIG FILE] run python scripts/config_project.py [PROJECT NAME] readOnly=True
 ------------
 
 === Both
 Both at the same time:
 
 ------------
-scipion --config [SCIPION CONFIG FILE] python scripts/config_project.py [PROJECT NAME] readOnly=True  lifeTime=None
+scipion --config [SCIPION CONFIG FILE] run python scripts/config_project.py [PROJECT NAME] readOnly=True  lifeTime=None
 ------------
 
 
