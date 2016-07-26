@@ -1,0 +1,51 @@
+:imagesdir: https://github.com/I2PC/scipion/wiki/images
+image:scipion_logo.gif[Scipion Logo, width=250]
+
+***
+
+The following three Spider protocols (Ward, Diday and K-means) provide means for clustering and classification of input particles, assuming that correspondance analysis (link:SpiderProtCAPCA[CA/PCA]) was already done. All three protocols need input particle set, the output file from previous CA/PCA analysis and number of eigenfactors to use. K-means additionally requires desired number of classes.
+
+[[spider---classify-ward]]
+= spider - classify-ward
+
+This protocol finds clusters of images/elements in factor space (or a selected subspace) by using Diday’s method of moving centers, and applies hierarchical ascendant classification (HAC) (using Ward’s method) to the resulting cluster centers. Uses the Spider link:http://spider.wadsworth.org/spider_doc/spider/docs/man/clhc.html[CL HC] program.
+
+[[spider---classify-diday]]
+= spider - classify-diday
+
+Performs automatic clustering using Diday’s method and Hierarchical Ascendant Classification (HAC) using Ward’s criterion on factors produced by CA or PCA. Uses the Spider link:http://spider.wadsworth.org/spider_doc/spider/docs/man/clcla.html[CL CLA] program.
+
+[[spider---classify-kmeans]]
+= spider - classify-kmeans
+
+Performs automatic K-Means clustering and classification on factors produced by CA or PCA. Uses the Spider link:http://spider.wadsworth.org/spider_doc/spider/docs/man/clkm.html[CL KM] program. K-Means is a method of classification that divides the data into a user specified number of clusters. Two random images "seeds" are chosen, and their centers of gravity are computed. A partition is drawn down the middle between the centers, the new centers of gravity are computed, and the process is repeated for a given number of times. The final result is VERY dependent on which image seeds are the first chosen.
+
+{zwsp} +
+
+[[analyzing-results]]
+= Analyzing results
+
+When the protocol is finished you may click on the *Analyze Results* button. The main results are:
+
+* dendrogram (fig. 1). The class relationships are represented in the form of a dendrogram (tree structure) for both Ward and Diday protocols. Every vertical line at the bottom of the dendrogram (with no cut-off) represents an input particle. Each vertical line is an average of the images, or vertical lines, below it. The threshold is a scaled value from 0 to 100 (default is 0.5) that informs the viewer how far "up" the dendrogram you wish it to look. A threshold set at the bottom would result in the number of classes being equal to the number of input images. A median threshold value of 50 results in fewer classes. And a top level threshold gives a single class containing of all the inputs.
+
+* class averages (fig. 2). While K-means protocol allows to simply display produced class averages, Ward and Diday protocols can produce class averages as an alternative to the dendrogram for evaluation of clustering results. The key parameter _maximum level_ defines how many clusters levels will be displayed, with a class average calculated for each cluster. You can imagine this as looking at your dendrogram from the top, when all clusters below _maximum level_ will be merged.
+
+.Dendrogram of clusters, showing class number and number of particles in it.
+image::protocols/spider/01.SpiderProtClassify.png[width="700"]
+
+{zwsp} +
+
+.Class averages dendrogram.
+image::protocols/spider/02.SpiderProtClassify.png[width="700"]
+
+{zwsp} +
+
+[[references]]
+= References
+- [[[1]]] http://spider.wadsworth.org/spider_doc/spider/docs/techs/classification/tutorial.html
+- [[[2]]] http://spider.wadsworth.org/spider_doc/spider/docs/techs/classification/ca-otherops.html
+- [[[3]]] http://spider.wadsworth.org/spider_doc/spider/docs/man/clhc.html
+- [[[4]]] http://spider.wadsworth.org/spider_doc/spider/docs/man/clkm.html
+- [[[5]]] http://spider.wadsworth.org/spider_doc/spider/docs/man/clcla.htmla
+
