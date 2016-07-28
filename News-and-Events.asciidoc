@@ -32,12 +32,9 @@ Stockholm, Sweden
 One/two days of practical session using Cry-EM single particles technique through Scipion. +
 Montevideo, Uruguay.
 
-Check out more of older link:Past-Events[Scipion Courses and Events in the Past].
+== Newsletters
+
+Here you can find all link:Newsletters[Newsletters] we have. Even the one in progress!!
 
 
-== News letters
-
-Here you can find all newsletters we have sent. Even the one in progress!!
-
-link:July-2016-newsletter[July 2016 newsletter].
 
