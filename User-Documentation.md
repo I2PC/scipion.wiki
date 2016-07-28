@@ -15,7 +15,7 @@ Table of Contents:
 
 ***
 
-**Initial model estimation** <img src="https://github.com/biocompwebs/scipion/wiki/images/00.ReconstructedVolume.png" alt="00.ReconstructedVolume.png" height="96" align="right">This tutorial uses different methods to obtain an initial 3D map. Methods covered are RCT, Ransac, and Eman.
+**Initial model estimation** <img src="https://github.com/biocompwebs/scipion/wiki/images/00.ReconstructedVolume.png" alt="00.ReconstructedVolume.png" height="96" align="right">This tutorial uses different methods to obtain an initial 3D map. Methods covered are RCT, Ransac, Eman and Reconstruct Significant.
 <br> *Guide*: [scipion\_tutorial\_initialvolume.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_initialvolume.pdf)<br>
 
 ***
