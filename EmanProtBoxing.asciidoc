@@ -1,0 +1,26 @@
+:imagesdir: https://github.com/I2PC/scipion/wiki/images
+image:scipion_logo.gif[Scipion Logo, width=250]
+
+***
+
+[[eman2---boxer]]
+= eman2 - boxer
+
+This protocol is essentially a wrapper around EMAN2 **e2boxer.py** program. EMAN2 <<1>> currently provides two algorithms for particle picking: implementation of SWARM <<2>> and Gaussian based approach (see another link:SparxGaussianProtPicking[protocol]) implemented through SPARX (but shared with EMAN2) <<3>>.
+
+The SWARM algorithm is based on template-matching, where the template is a rotational average of several (translationally aligned) manually picked particles. While this usually works for more or less spherical particles, you might have problems picking elongated ones. The key parameters are box size and threshold (cross-correlation metric). Other advanced parameters are quite self-explanatory, you can hover the mouse over any of them in EMAN2 interface to see the help message. EMAN2.1 recommends that the box size be **1.5–2.5 times larger** than the maximum dimension of the particle to perform accurate SSNR (spectral signal to noise ratio) estimations. There is
+a full discussion of box size issue, and a list of good sizes in the link:http://blake.bcm.edu/emanwiki/EMAN2/BoxSize[online documentation].
+
+To start picking particles, use _Left_ mouse button to click on them. You can adjust particle position by clicking on it and dragging the mouse. To remove a particle use _Shift + left click_. To zoom in and out of the micrograph, use mouse wheel. To shift/move the micrograph use _Right click + drag_. After several manually picked particles (black boxes), e2boxer will start to autopicking (green boxes). The reference is updated automatically at each step, when new particle is picked/removed or adjusted.
+After you are finished, click on _Done_ button in main e2boxer window, a Scipion window will pop up to confirm whether you want to save the coordinates.
+
+.GUI interface of e2boxer
+image::protocols/eman2/01.e2boxerGUI.png[width="1000"]
+
+{zwsp} +
+
+[[references]]
+= References
+- [[[1]]] Tang et al. (2007). EMAN2: an extensible image processing suite for electron microscopy. JSB, 157 (1): 38 - 46.
+- [[[2]]] Woolford D. et al. (2007). SwarmPS: Rapid, semi-automated single particle selection software. JSB, 157 (1): 174 - 188.
+- [[[3]]] Hohn M et al. (2007). SPARX, a new environment for Cryo-EM image processing.. JSB, 157(1): 47 – 55.
