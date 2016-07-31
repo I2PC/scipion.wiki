@@ -40,6 +40,10 @@ In GUI protocol form import can be set to auto so that Scipion will try to detec
 ## Micrographs
 ## Particles
 ## Movies, volumes, averages, masks etc.
+All other Scipion objects are imported directly from files. Look at the list of [supported image formats](http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/ImageFormats). Right now, DM4 files and new IMAGIC format are not supported yet, but we are working on it.
+
+Also, movies are expected to be in stack files (e.g., **mrc**, **mrcs** etc.) and importing individual frames is not supported (yet?).
+
 
 ## Import/export Scipion projects and workflows
 The ability to export/import workflows in Scipion is a great way to reproduce previous processing steps. It is particularly useful to repeat steps for similar samples or to share knowledge between users. Scipion stores workflow in a text file in JSON format that is human-readable and easily editable.
