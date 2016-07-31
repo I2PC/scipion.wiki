@@ -1,6 +1,29 @@
 # Importing Data
 
+In Scipion the import is almost the only place where the user needs to deal directly
+with files. In our model each protocol has very well defined inputs and outputs, which
+are data objects. These objects (_SetOfMovies_, _SetOfParticles_, _Volume_, _CTFModel_,
+etc.) encapsulate the underlying files and formats.
+When importing data like _SetOfMovies_, _SetOfMicrographs_ or _SetOfParticles_, the
+user provides critical information (such as the **Pixel Size**). This information will not
+be requested any more and should be properly propagated.
+
+>
+Since important information is provided during the import step, it is recommended
+to take your time to check that all input parameters are correct.
+When importing, the binary files are not copied to the project to avoid data
+duplication. Instead, soft links are created pointing to the files location. If you
+move your project to another computer these links may be broken. There is
+an advanced option where you can set _Copy files?_ to **Yes**. In this case, the
+project is more self-contained at the price of using more disk space.
+
+The following paragraphs describe supported formats for different import objects.
+
 ## CTFs
+Import of CTF estimation results is possible for:
+* **.ctfparam** files from Xmipp.
+* **.log**/**.txt**/**.out** files from CTFFind3/4. Typically user has to have _MicName_ctffind3.log_ and _MicName.ctf_ files in the import folder so that both CTF parameters and power spectrum could be detected.
+* **.log** files from Gctf. Similarly to CTFFind, the log files are usually _MicName_ctffind3.log_ or _MicName_gctf.log_.
 
 ## Coordinates
 Scipion can import coordinates from several picking programs:
@@ -17,5 +40,12 @@ In GUI protocol form import can be set to auto so that Scipion will try to detec
 ## Micrographs
 ## Particles
 ## Movies, volumes, averages, masks etc.
-## Importing Scipion projects and workflows
+
+## Import/export Scipion projects and workflows
+The ability to export/import workflows in Scipion is a great way to reproduce previous processing steps. It is particularly useful to repeat steps for similar samples or to share knowledge between users. Scipion stores workflow in a text file in JSON format that is human-readable and easily editable.
+
+To import existing workflow, in main project window select **Project > Import workflow** and choose a **.json** file. If you want to export certain protocols, select >=2 protocol boxes in main project window and click **Export**.
+
+Importing whole projects is not yet implemented.
+
 ## Export to EMX
