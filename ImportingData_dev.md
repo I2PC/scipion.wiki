@@ -28,15 +28,11 @@ project is more self-contained at the price of using more disk space.
 
 The following paragraphs describe supported formats for different import objects.
 
-***
-
 ### CTFs
 Import of CTF estimation results is possible for:
 * **.ctfparam** files from Xmipp.
 * **.log**/**.txt**/**.out** files from CTFFind3/4. Typically user has to have _MicName_ctffind3.log_ and _MicName.ctf_ files in the import folder so that both CTF parameters and power spectrum could be detected.
 * **.log** files from Gctf. Similarly to CTFFind, the log files are usually _MicName_ctffind3.log_ or _MicName_gctf.log_.
-
-***
 
 ### Coordinates
 Scipion can import coordinates from several picking programs:
@@ -50,15 +46,11 @@ In GUI protocol form import can be set to auto so that Scipion will try to detec
 
 ![box coordinates](https://github.com/I2PC/scipion/wiki/images/etc/box_coord.png "Box coordinates")
 
-***
-
 ### Micrographs
 Micrographs can be imported either from files (default option, see the list of [supported formats](http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/ImageFormats)) or:
 * **emx** - EMX files follow Electron Microscopy Exchange format (details can be found [here](http://i2pc.cnb.csic.es/emx/LoadHome.htm))
 * **scipion** - you can provide **.sqlite** database file created previously with Scipion and containing all associated micrograph metadata
 * **xmipp** - Xmipp metadata files (**.md**) are usually produced by import or preprocess protocols.
-
-***
 
 ### Particles
 Scipion will try to automatically read metadata associated with particles (alignment, CTF etc. if available). Besides particle set, Scipion might create _SetOfClasses_ or/and _SetOfMicrographs_ that are associated with imported particles. The following formats are currently supported:
@@ -69,14 +61,10 @@ Scipion will try to automatically read metadata associated with particles (align
 * **scipion** - **.sqlite** file created previously with Scipion, e.g. _particles.sqlite_
 * **xmipp3** - Xmipp metadata file, e.g. _images.xmd_
 
-***
-
 ### Movies, volumes, averages, masks etc.
 All other Scipion objects are imported directly from files. Look at the list of [supported image formats](http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/ImageFormats). Right now, DM4 files and new IMAGIC format are not supported yet, but we are working on it.
 
 Also, movies are expected to be in stack files (e.g., **mrc**, **mrcs** etc.) and importing individual frames is not supported (yet?).
-
-***
 
 ### Import/export Scipion projects and workflows
 The ability to export/import workflows in Scipion is a great way to reproduce previous processing steps. It is particularly useful to repeat steps for similar samples or to share knowledge between users. Scipion stores workflow in a text file in JSON format that is human-readable and easily editable.
