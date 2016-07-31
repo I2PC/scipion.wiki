@@ -61,7 +61,13 @@ Micrographs can be imported either from files (default option, see the list of [
 ***
 
 ### Particles
-abcabcabc
+Scipion will try to automatically read metadata associated with particles (alignment, CTF etc. if available). Besides particle set, Scipion might create _SetOfClasses_ or/and _SetOfMicrographs_ that are associated with imported particles. The following formats are currently supported:
+* **files** - default import mode
+* **emx** - EMX files follow Electron Microscopy Exchange format (details can be found [here](http://i2pc.cnb.csic.es/emx/LoadHome.htm))
+* **frealign** - FReAlign files. You need to provide both stack file and **.par** file
+* **relion** - Relion STAR file, e.g. _itXX_data.star_
+* **scipion** - **.sqlite** file created previously with Scipion, e.g. _particles.sqlite_
+* **xmipp3** - Xmipp metadata file, e.g. _images.xmd_
 
 ***
 
