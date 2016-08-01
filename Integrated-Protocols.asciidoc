@@ -9,16 +9,16 @@ toc::[]
 
 === Imports
 
-* link:ProtImportAverages[scipion - import averages]: Imports a set of averages into the project
-* link:ProtImportCoordinates[scipion - import coordinates]: Imports a set of coordinates into the project
-* link:ProtImportCTF[scipion - import ctf]: Imports a set of CTFs into the project
-* link:ProtImportMask[scipion - import mask]: Imports masks from existing files into the project
-* link:ProtImportMicrographs[scipion - import micrographs]: Imports a set of micrographs into the project
-* link:ProtImportMovies[scipion - import movies]: Imports a set of movies (from direct detector cameras) into the project
-* link:ProtImportParticles[scipion - import particles]: Imports a set of particles into the project
-* link:ProtImportPdb[scipion - import pdb volumes]: Imports a set of PDB volumes into the project
-* link:ProtImportMicrographsTiltPairs[scipion - import tilted micrographs]: Imports untilted-tilted pairs of micrographs into the project
-* link:ProtImportVolumes[scipion - import volumes]: Imports a set of volumes into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import averages]: Imports a set of averages into the project
+* link:ImportingData#coordinates[scipion - import coordinates]: Imports a set of coordinates into the project
+* link:ImportingData#ctfs[scipion - import ctf]: Imports a set of CTFs into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import mask]: Imports masks from existing files into the project
+* link:ImportingData#micrographs[scipion - import micrographs]: Imports a set of micrographs into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import movies]: Imports a set of movies (from direct detector cameras) into the project
+* link:ImportingData#particles[scipion - import particles]: Imports a set of particles into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import pdb volumes]: Imports a set of PDB volumes into the project
+* link:ImportingData#tilt-pairs[scipion - import tilted micrographs]: Imports untilted-tilted pairs of micrographs into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import volumes]: Imports a set of volumes into the project
 
 === Micrographs
 
@@ -207,20 +207,20 @@ toc::[]
 * link:ProtUserSubSet[scipion - create subset]: Creates subsets from the GUI
 * link:ProtCTFAssign[scipion - ctf assign]: Assigns a CTF estimation to a particular set of particles producing a new set.
 * link:ProtExtractCoords[scipion - extract coordinates]: Extracts the coordinates information from a set of particles.
-* link:ProtImportAverages[scipion - import averages]: Imports a set of averages into the project
-* link:ProtImportCoordinates[scipion - import coordinates]: Imports a set of coordinates into the project
-* link:ProtImportCTF[scipion - import ctf]: Imports a set of CTFs into the project
-* link:ProtImportMask[scipion - import mask]: Imports masks from existing files into the project
-* link:ProtImportMicrographs[scipion - import micrographs]: Imports a set of micrographs into the project
-* link:ProtImportMovies[scipion - import movies]: Imports a set of movies (from direct detector cameras) into the project
-* link:ProtImportParticles[scipion - import particles]: Imports a set of particles into the project
-* link:ProtImportPdb[scipion - import pdb volumes]: Imports a set of PDB volumes into the project
-* link:ProtImportMicrographsTiltPairs[scipion - import tilted micrographs]: Imports untilted-tilted pairs of micrographs into the project
-* link:ProtImportVolumes[scipion - import volumes]: Imports a set of volumes into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import averages]: Imports a set of averages into the project
+* link:ImportingData#coordinates[scipion - import coordinates]: Imports a set of coordinates into the project
+* link:ImportingData#ctfs[scipion - import ctf]: Imports a set of CTFs into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import mask]: Imports masks from existing files into the project
+* link:ImportingData#micrographs[scipion - import micrographs]: Imports a set of micrographs into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import movies]: Imports a set of movies (from direct detector cameras) into the project
+* link:ImportingData#particles[scipion - import particles]: Imports a set of particles into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import pdb volumes]: Imports a set of PDB volumes into the project
+* link:ImportingData#tilt-pairs[scipion - import tilted micrographs]: Imports untilted-tilted pairs of micrographs into the project
+* link:ImportingData#movies-volumes-averages-masks-etc[scipion - import volumes]: Imports a set of volumes into the project
 * link:ProtTestParallel[scipion - parallel test]: A parallel test protocol.
 * link:ProtSplitSet[scipion - split sets]: Splits a set into two or more subsets.
 * link:ProtSubSet[scipion - subset]: Creates a set with the elements of an original set that are also referenced in another set.
-* link:ProtUnionSet[scipion - union sets]: Joins two or more sets of images.
+* link:ProtUnionSet[scipion - join sets]: Joins two or more sets of images.
 
 ===  spider (10 protocols)
 
