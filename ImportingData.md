@@ -1,4 +1,3 @@
-# Importing Data
 Table of Contents:
 * [Introduction](#introduction)
 * [CTFs](#ctfs) 
