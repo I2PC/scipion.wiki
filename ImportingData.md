@@ -4,6 +4,7 @@ Table of Contents:
 * [Coordinates](#coordinates)
 * [Micrographs](#micrographs) 
 * [Particles](#particles)
+* [Tilt pairs](#tilt-pairs)
 * [Movies, volumes, averages, masks etc.](#movies-volumes-averages-masks-etc)
 * [Import/export Scipion projects and workflows](#importexport-scipion-projects-and-workflows)
 
@@ -61,6 +62,12 @@ Scipion will try to automatically read metadata associated with particles (align
 * **relion** - Relion STAR file, e.g. _itXX_data.star_
 * **scipion** - **.sqlite** file created previously with Scipion, e.g. _particles.sqlite_
 * **xmipp3** - Xmipp metadata file, e.g. _images.xmd_
+
+###Tilt pairs
+Protocol **scipion - import tilted micrographs** allows to import tilt pair images, e.g. from RCT dataset. In this first version of the protocol, pairs assignment is done by micrograph order but in next versions a wizard will be provided.
+
+This means the patterns for tilt pair images should be i.e. **img_untilt_*.tif** and **img_tilt_*.tif**, corresponding to micrographs **img_untilt_01.tif**, **img_untilt_02.tif** etc. and **img_tilt_01.tif**, **img_tilt_02.tif** etc.
+
 
 ### Movies, volumes, averages, masks etc.
 All other Scipion objects are imported directly from files. Look at the list of [supported image formats](http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/ImageFormats). Right now, DM4 files and new IMAGIC format are not supported yet, but we are working on it.
