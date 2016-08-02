@@ -41,6 +41,10 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Webpage: https://github.com/OPIC-Oxford/localrec, http://www.opic.ox.ac.uk/wiki/index.php/Localized_reconstruction
 * Supported versions: *1.1.0* (Jul 2016)
 
+==== Magdistortion: estimate and correct*
+* Webpage: http://grigoriefflab.janelia.org/magdistortion
+* Supported versions: *1.0.1* (Jan 2016)
+
 ==== Motioncorr/dosefgpu
 * Webpage: http://cryoem.ucsf.edu/software/driftcorr.html
 * Supported versions: *2.1* (Nov 21, 2013)
