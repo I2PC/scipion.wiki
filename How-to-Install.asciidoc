@@ -80,7 +80,7 @@ compilation. You should adjust this value according to your system.
 
 By default, Scipion installs *opencv* and **scipy**, which are big libraries
 and are only used by few programs. It is possible skip the installation of opencv and scipy by
-using the `--no-opencv` and `--no-scipy` options. See ScipionBuildTimesDistribution for more details on how long each step of the installation takes.
+using the `--no-opencv` and `--no-scipy` options. See ScipionBuildTimesDistribution for more details on how long each step of the installation takes. If you have problems compiling Scipion, see https://github.com/I2PC/scipion/wiki/Troubleshooting[Troubleshooting] page.
 
 ==== Installing other EM Packages
 
