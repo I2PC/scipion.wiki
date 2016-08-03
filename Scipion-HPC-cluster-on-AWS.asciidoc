@@ -81,7 +81,6 @@ KEY_LOCATION=~/scipion-key.rsa
 ----
 
 Define the scipioncluster template: +
-Create a cluster user named ubuntu. +
 Set the cluster size and the instance image and type (although starcluster allows different images and types for master and node, current Scipion AMI is unique for both). +
 The list of instance types might not be updated on the config file, you can check them https://github.com/I2PC/scipion/wiki/AWS-Instance-Types-for-Starcluster[here]. +
 You might also want to choose a prefix for the machine names. +
@@ -92,15 +91,13 @@ Although not necessary it is recommended to attach an external EBS storage. Just
 KEYNAME = scipion-key
 # number of ec2 instances to launch
 CLUSTER_SIZE = 2
-# create the following user on the cluster
-CLUSTER_USER = ubuntu
 # Uncomment to prepent the cluster tag to the dns name of all nodes created
 # using this cluster config.  ie: mycluster-master and mycluster-node001
 # If you choose to enable this option, it's recommended that you enable it in
 # the DEFAULT_TEMPLATE so all nodes will automatically have the prefix
 DNS_PREFIX = True
-# image id correspoding to Scipion_v1.1-beta AMI
-NODE_IMAGE_ID = ami-463aa835
+# image id correspoding to scipion-1.0.2 AMI
+NODE_IMAGE_ID = ami-70c3a303
 NODE_INSTANCE_TYPE = t2.medium 
 PERMISSIONS = http, https
 #VOLUMES = scipion_data
@@ -129,18 +126,8 @@ TO_PORT = 443
 starcluster start my-scipion-cluster
 ----
 
-* Currently there is a problem between StarCluster and Guacamole automatic configuration that prevent graphical applications to start on guacamole first session. This can be solved by restarting the VNC daemon as follows:
-(This problem will be solved on next Scipion AMI release)
-
-----
-starcluster sshmaster my-scipion-cluster
-service guacamole stop
-pkill vnc
-service guacamole start
-----
-
 * Log in to the cluster using ubuntu account
-Your current guacamole password will be printed on the terminal, do not forget it!
+Your current guacamole password will be printed on the terminal.
 
 ----
 starcluster sshmaster -u ubuntu my-scipion-cluster
@@ -183,7 +170,7 @@ starcluster stop my-scipion-cluster
 starcluster start -x my-scipion-cluster
 ----
 
-* To terminate the cluster (and delete machines)
+* To terminate the cluster (and delete VMs but not EBS external volumes)
 ----
 starcluster terminate my-scipion-cluster
 ----
