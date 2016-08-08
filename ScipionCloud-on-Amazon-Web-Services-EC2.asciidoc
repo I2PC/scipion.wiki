@@ -4,7 +4,7 @@ Depending on your computing needs, you can run ScipionCloud on a single node ("i
 
 Currently, the biggest instance in Amazon EC2 is m4.10xlarge, with 40 vCPU and 160 GB of RAM. If you need to scale beyond that, we recommend to switch to a cluster of instances.
 
-= Single instance
+== Single instance
 
 One of the advantages of cloud is that you can easily create and destroy instances. To create a new instance, you use the "launch" command (see below). When destroying an instance, you have two options:
 
@@ -53,15 +53,15 @@ Log in as "scipion" user, with the password you copied.
 The machine has a LXDE desktop installed. You can open a terminal and type _scipion_ to launch the application. 
 Scipion v1.0 installation is located at _/usr/local/scipion_.
 
-= https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS[HPC cluster]
+== https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS[HPC cluster]
 
-= Using external EBS volumes
+== Using external EBS volumes
 
 Scipion image has a default disk of 16 Gb, which is cleary insufficient for storing real processing EM data.
 When creating a Virtual Machine through the EC2 console, it is possible to specify a bigger disk for the VM, but you have to take into account that this disk will disappear when the VM is terminated.
 To avoid this problem we suggest to create an external EBS volume and attach it to the VM, which can be used to store data and Scipion projects.
 
-== Single instance
+=== Single instance
 
 For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above.
 Then log in the machine and follow these instructions:
@@ -84,7 +84,7 @@ sudo mount /dev/xvdf /data
 
 If the EBS volume was already existing and formatted skip first step.
 
-== Scipion cluster
+=== Scipion cluster
 
 For the cluster approach the use of an external EBS volume has to be defined on the starcluster configuration file since the attached volume should be shared by all nodes on the cluster.
 
