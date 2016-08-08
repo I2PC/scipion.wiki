@@ -50,8 +50,11 @@ If you see a "Your connection is not secure" warning, click on "Advanced", "Add 
 
 Log in as "scipion" user, with the password you copied.
 
-The machine has a LXDE desktop installed. You can open a terminal and type _scipion_ to launch the application. 
-Scipion v1.0 installation is located at _/usr/local/scipion_.
+The machine has a XFCE desktop installed. You can open a terminal and type _scipion_ to launch the application. 
+Scipion v1.0.1 installation is located at _/usr/local/scipion_.
+
+Another interesting option provided by AWS is the possibility to change instance type of a Virtual Machine. This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps.
+In order to change the type the VM needs to be stopped first, then on the EC2 console, select the VM, click on "Options" and select "Instance settings / Change instance type".
 
 == https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS[HPC cluster]
 
