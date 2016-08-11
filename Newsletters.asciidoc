@@ -1,6 +1,6 @@
 == Development notes (or features to come in the future!)
 
-=== July 2016
+=== August 2016
 
 ==== Graphical interface improvements
 We are always working to improve the graphical tools in order to enhance the user experience. Two new improvement planned to the next release are:
@@ -18,6 +18,6 @@ http://scipion.cnb.csic.es/m/services/[Do not dare to check them out!]
 During the first week of July we received the visit of Serban Ilca and https://www.strubi.ox.ac.uk/research/juha-huiskonen[Juha Huiskonen]  from the http://www.opic.ox.ac.uk/[Oxford Particle Imaging Centre] to integrate their recent http://www.opic.ox.ac.uk/wiki/index.php/Localized_reconstruction[Localized Reconstruction] method into Scipion. Now the steps proposed into the method are smoothly integrate into the whole Scipion framework.
 
 
-=== August 2016
+=== September 2016
 ==== Visit of Hans Elmlund
 ==== Release to devel of Scipion-Box (maybe install?)
