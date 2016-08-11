@@ -15,7 +15,7 @@ The *My reliability tool* will assess the reliability of your images compared to
 http://scipion.cnb.csic.es/m/services/[Do not dare to check them out!]
 
 ==== Localized Reconstruction in Scipion
-During the first week of July we received the visit of Serban Ilca and https://www.strubi.ox.ac.uk/research/juha-huiskonen[Juha Huiskonen]  from the http://www.opic.ox.ac.uk/[Oxford Particle Imaging Centre] to integrate their recent http://www.opic.ox.ac.uk/wiki/index.php/Localized_reconstruction[Localized Reconstruction] method into Scipion. Now the steps proposed into the method are smoothly integrated into the whole Scipion framework.
+During the first week of July we received the visit of Serban Ilca and https://www.strubi.ox.ac.uk/research/juha-huiskonen[Juha Huiskonen]  from the http://www.opic.ox.ac.uk/[Oxford Particle Imaging Centre] to integrate their recent https://github.com/OPIC-Oxford/localrec/wiki[Localized Reconstruction] method into Scipion. Now the steps proposed into the method are smoothly integrated into the whole Scipion framework.
 
 
 === September 2016
