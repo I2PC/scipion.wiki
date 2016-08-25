@@ -1,0 +1,27 @@
+:imagesdir: https://github.com/I2PC/scipion/wiki/images
+image:scipion_logo.gif[Scipion Logo, width=250]
+
+***
+This group of protocols is designed to perform filtering operations on particles (2D images) or 3D volumes.
+
+[[bsoft---bfilter]]
+= bsoft - bfilter
+
+Wrapper around the Bsoft link:http://lsbr.niams.nih.gov/bsoft/programs/bfilter.html[bfilter] program
+
+[[spider---filter-particles]]
+= spider - filter particles
+
+Applies Fourier filters to an image(s) using the Spider link:http://spider.wadsworth.org/spider_doc/spider/docs/man/fq.html[FQ] or link:http://spider.wadsworth.org/spider_doc/spider/docs/man/fqnp.html[FQ NP] programs.
+
+[[xmipp3---filter]]
+= xmipp3 - filter particles and xmipp3 - filter volumes
+
+Applies Fourier filters to a set of particles or volume(s). link:http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/Transform_filter_v31[link]
+
+{zwsp} +
+
+[[references]]
+= References
+- [[[1]]] http://spider.wadsworth.org/spider_doc/spider/docs/man/fq.html
+
