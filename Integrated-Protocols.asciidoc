@@ -60,7 +60,7 @@ toc::[]
 * link:XmippProtDenoiseParticles[xmipp3 - denoise particles]: Removes particles noise by filtering them. This filtering process is based on a projection over a basis created from some averages (extracted from classes). This filtering is not intended for processing particles. The huge filtering they will be passed through is known to remove part of the signal with the noise. However this is a good method for clearly see which particle are we going to process before it's done.
 * link:XmippProtExtractParticlesPairs[xmipp3 - extract particle pairs]: Extracts particles from a set of tilted pairs' coordinates
 * link:XmippProtExtractParticles[xmipp3 - extract particles]: Extracts particles from a set of coordinates
-* link:FilterProtocols#xmipp3---filter-particles[xmipp3 - filter particles]: Applies Fourier filters to a set of particles
+* link:FilterProtocols#xmipp3---filter-particles-and-xmipp3---filter-volumes[xmipp3 - filter particles]: Applies Fourier filters to a set of particles
 * link:XmippProtParticlePicking[xmipp3 - manual-picking (step 1)]: Picks particles in a set of micrographs using Xmipp, either manually or using supervised picking support
 * link:XmippProtExtractMovieParticles[xmipp3 - movie extract particles]: Extracts a set of particles from each frame of a set of movies
 * link:XmippProtPreprocessParticles[xmipp3 - preprocess particles]: Preprocesses a set of particles. Can remove dust, normalize, apply threshold, etc.
@@ -118,7 +118,7 @@ toc::[]
 * link:XmippProtConvertToPseudoAtoms[xmipp3 - convert to pseudoatoms]: Converts an EM volume into pseudoatoms
 * link:XmippProtCreateMask3D[xmipp3 - create 3d mask]: Creates a 3D mask. The mask can be created with a given geometrical shape (Sphere, Box, Cylinder...) or it can be obtained from operating on a 3D volume or a previous mask.
 * link:XmippProtCropResizeVolumes[xmipp3 - crop/resize volumes]: Crops or resizes a set of volumes
-* link:FilterProtocols#xmipp3---filter-volumes[xmipp3 - filter volumes]: Applies Fourier filters to a set of volumes
+* link:FilterProtocols#xmipp3---filter-particles-and-xmipp3---filter-volumes[xmipp3 - filter volumes]: Applies Fourier filters to a set of volumes
 * link:XmippProtHelicalParameters[xmipp3 - helical symmetry]: Estimates helical parameters and symmetries
 * link:XmippProtReconstructHighRes[xmipp3 - highres]: 3D refinement protocol whose main input is a volume and a set of particles. The set of particles has to be at full size (the finer sampling rate available), but the rest of inputs (reference volume and masks) can be at any downsampling factor.
 * link:XmippProtMultiRefAlignability[xmipp3 - multireference_aligneability]: Performs soft alignment validation of a set of particles confronting them against a given 3DEM map. This protocol produces particle alignment precision and accuracy parameters.
@@ -168,8 +168,8 @@ toc::[]
 * link:XmippProtDenoiseParticles[xmipp3 - denoise particles]: Removes particles noise by filtering them. This filtering process is based on a projection over a basis created from some averages (extracted from classes). This filtering is not intended for processing particles. The huge filtering they will be passed through is known to remove part of the signal with the noise. However this is a good method for clearly see which particle are we going to process before it's done.
 * link:XmippProtExtractParticlesPairs[xmipp3 - extract particle pairs]: Extracts particles from a set of tilted pairs' coordinates
 * link:XmippProtExtractParticles[xmipp3 - extract particles]: Extracts particles from a set of coordinates
-* link:FilterProtocols#xmipp3---filter-particles[xmipp3 - filter particles]: Applies Fourier filters to a set of particles
-* link:FilterProtocols#xmipp3---filter-volumes[xmipp3 - filter volumes]: Applies Fourier filters to a set of volumes
+* link:FilterProtocols#xmipp3---filter-particles-and-xmipp3---filter-volumes[xmipp3 - filter particles]: Applies Fourier filters to a set of particles
+* link:FilterProtocols#xmipp3---filter-particles-and-xmipp3---filter-volumes[xmipp3 - filter volumes]: Applies Fourier filters to a set of volumes
 * link:XmippProtHelicalParameters[xmipp3 - helical symmetry]: Estimates helical parameters and symmetries.
 * link:XmippProtReconstructHighRes[xmipp3 - highres]: 3D refinement protocol whose main input is a volume and a set of particles. The set of particles has to be at full size (the finer sampling rate available), but the rest of inputs (reference volume and masks) can be at any downsampling factor.
 * link:XmippProtKerdensom[xmipp3 - kerdensom]: Classifies a set of images using Kohonen's Self-Organizing Feature Maps (SOM) and Fuzzy c-means clustering technique (FCM)
