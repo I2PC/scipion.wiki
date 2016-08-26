@@ -7,21 +7,30 @@ This group of protocols is designed to perform filtering operations on particles
 [[bsoft---bfilter]]
 = bsoft - bfilter
 
-Wrapper around the Bsoft link:http://lsbr.niams.nih.gov/bsoft/programs/bfilter.html[bfilter] program
+Wrapper around the Bsoft link:http://lsbr.niams.nih.gov/bsoft/programs/bfilter.html[bfilter] program.
+Available filters:
+
+* median
+* peak
+* gradient (3x3x3)
+* laplacian (3x3x3)
+* denoise
 
 [[spider---filter-particles]]
 = spider - filter particles
 
-Applies Fourier filters to an image(s) using the Spider link:http://spider.wadsworth.org/spider_doc/spider/docs/man/fq.html[FQ] or link:http://spider.wadsworth.org/spider_doc/spider/docs/man/fqnp.html[FQ NP] programs.
+Applies Fourier filters to an image(s) using the Spider link:http://spider.wadsworth.org/spider_doc/spider/docs/man/fq.html[FQ] or link:http://spider.wadsworth.org/spider_doc/spider/docs/man/fqnp.html[FQ NP] programs. To improve boundary quality the image is padded with the average boundary value to twice the original size during filtration (this can be switched off if you select _Use padding: No_).
+
+List of available filters (can be lowpass of highpass):
+
+* top-hat
+* Gaussian
+* Fermi
+* Butterworth
+* raised cosine
 
 [[xmipp3---filter]]
 = xmipp3 - filter particles and xmipp3 - filter volumes
 
-Applies Fourier filters to a set of particles or volume(s). link:http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/Transform_filter_v31[link]
-
-{zwsp} +
-
-[[references]]
-= References
-- [[[1]]] http://spider.wadsworth.org/spider_doc/spider/docs/man/fq.html
+Applies Fourier filters to a set of particles or volume(s). List of available filters and their parameters can be found  link:http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/Transform_filter_v31[here].
 
