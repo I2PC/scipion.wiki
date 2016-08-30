@@ -17,7 +17,7 @@ https://wiki.egi.eu/wiki/CC-MoBrain[Information about the project]
 
 _"Bring the world of complex data analysis in Structural Biology to a simple Web browser-based Virtual Research Environment"_.
 
-The group is responsible for **Task 2: Integration of existing Cryo-EM web services, Scipion Web Tools, on the VRE**.
+The group is responsible for the **Integration of existing Cryo-EM web services, Scipion Web Tools, on the VRE**.
 
 https://portal.west-life.eu[Westlife Project web site]
 
