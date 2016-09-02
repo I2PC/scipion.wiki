@@ -26,7 +26,7 @@ To execute this anlysis the tool parameter must be set to “memcheck”:
 
 _valgrind --tool=memcheck [memcheck options] dummy [program options]_
 
-The execution of memcheck is printed to the standard output and it must be redirected to a file in order to store the report. This report includes all possible problems related to memory, that is, not all issues included in the report are true problems. Memcheck reports all possible but some of the are just hints to the user that must review them.
+The execution of memcheck is printed to the standard output and it must be redirected to a file in order to store the report. This report includes all possible problems related to memory, that is, not all issues included in the report are true problems. Memcheck reports all possible but some of them are just hints to the user that must review them.
 
 **Cachegrind** (http://valgrind.org/docs/manual/cg-manual.html )
 
