@@ -3,8 +3,11 @@ The **Valgrind** suite tools (http://valgrind.org/) is a set of tools that are e
 Depdending on the type of analysis to be performed, a different tool must be invoked from valgrind to analyze the execution. Current valgrind set include the following tools:
 
 _Memcheck_: memory management analysis (i.e. memory leaks, invalid access).
+
 _Cachegrind_: cache accesses analysis (instruction and data caches).
+
 _Callgrind_: cycle estimation (time analysis).
+
 _Massif_: memory usage analysis.
 _Helgrind_: synchronization problems.
 _DRD_: like helgrind but using less memory.
