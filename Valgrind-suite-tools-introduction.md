@@ -1,12 +1,19 @@
 The **Valgrind** suite tools (http://valgrind.org/) is a set of tools that are executed to perform different analysis of a program execution: time analysis, memory usage analysis, synchronization analysis and others. 
 
 Depdending on the type of analysis to be performed, a different tool must be invoked from valgrind to analyze the execution. Current valgrind set include the following tools:
+
 **Memcheck**: memory management analysis (i.e. memory leaks, invalid access).
+
 **Cachegrind**: cache accesses analysis (instruction and data caches).
+
 **Callgrind**: cycle estimation (time analysis).
+
 **Massif**: memory usage analysis.
+
 **Helgrind**: synchronization problems.
+
 **DRD**: like helgrind but using less memory.
+
 **Other tools.**
 
 In this section we have included a brief description of some of the tools and the most common way to invoke them. Every tool include several options that could be helpful, but it is out of the scope of this section to detail every option for every tool. If more information is required for the analysis then it is recommended to check the full manual and specific sections for every tool.
