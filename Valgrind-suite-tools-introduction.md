@@ -1,4 +1,4 @@
-The Valgrind suite tools (http://valgrind.org/) is a set of tools that are executed to perform different analysis of a program execution: time analysis, memory usage analysis, synchronization analysis and others. 
+The **Valgrind** suite tools (http://valgrind.org/) is a set of tools that are executed to perform different analysis of a program execution: time analysis, memory usage analysis, synchronization analysis and others. 
 
 Depdending on the type of analysis to be performed, a different tool must be invoked from valgrind to analyze the execution. Current valgrind set include the following tools:
 
@@ -12,7 +12,7 @@ Other tools.
 
 In this section we have included a brief description of some of the tools and the most common way to invoke them. Every tool include several options that could be helpful, but it is out of the scope of this section to detail every option for every tool. If more information is required for the analysis then it is recommended to check the full manual and specific sections for every tool.
 
-Memcheck (http://valgrind.org/docs/manual/mc-manual.html )
+**Memcheck** (http://valgrind.org/docs/manual/mc-manual.html )
 
 This tool performs memory analysis of the program: memory usage, memory leaks and others. This tool detects reads and writes of invalid memory, using uninitialised values, deallocating invalid memory, memory leaks, and others.
 
@@ -22,7 +22,7 @@ valgrind --tool=memcheck [memcheck options] dummy [program options]
 
 The execution of memcheck is printed to the standard output and it must be redirected to a file in order to store the report. This report includes all possible problems related to memory, that is, not all issues included in the report are true problems. Memcheck reports all possible but some of the are just hints to the user that must review them.
 
-Cachegrind (http://valgrind.org/docs/manual/cg-manual.html )
+**Cachegrind** (http://valgrind.org/docs/manual/cg-manual.html )
 
 This tool performs memory analysis of the program by simulating the cache behavior (instruction and data caches). This is a very detailed analysis of the memory usage of a program and it is used to detect sections of the source code that potentially causes a lot of memory transfers that could degrade the program performance.
 
@@ -40,7 +40,7 @@ cg_annotate filename
 
 The cg_annotate command accepts several options to format the output data. Check the cachegrind manual for further details.
 
-Callgrind (http://valgrind.org/docs/manual/cl-manual.html)
+**Callgrind** (http://valgrind.org/docs/manual/cl-manual.html)
 
 This tool analyzes the execution of a program by counting the number of machine cycles spent by the program source code. This tool generates by default (can be changed using the callgrind option --callgrind-out-file) an output file named “callgrind.out.XXX”, where XXX is the program process id. 
 
@@ -70,7 +70,7 @@ Valgrind generates a separated output file for evey MPI node and the reports mus
 
 These are the most common ways to invoke valgrind, depending on the type of execution (sequential, threads or MPI). For further information the callgrind manual should be reviewed.
 
-Massif (http://valgrind.org/docs/manual/ms-manual.html )
+**Massif** (http://valgrind.org/docs/manual/ms-manual.html )
 
 Massif is a heap profiler. It measures how much heap memory your program uses. This tool is useful to analyze the amount of memory used by a program and to detect peaks of usage and where the memory can be deallocated as it is no longer used. By reducing the amount of memory allocated by a program the performance can be improved and also the memory requirements of the program can be reduced. This tool creates a report where the user can detect how much memory is in use and also what part of the source code allocated such memory.
 
@@ -88,7 +88,7 @@ The graph printed is based in several snapshot taken by the program and differen
 
 The detailed report contains the amount of memory allocated at every snapshot and for the detailed snapshots ('@' and '#') it also includes the source code that allocated the memory. If a snapshot is identified in the graph as a peak, then it is necessary to find its snapshot id and find it in the detailed report included below the graph.
 
-Helgrind (http://valgrind.org/docs/manual/hg-manual.html)
+**Helgrind** (http://valgrind.org/docs/manual/hg-manual.html)
 
 This tool performs synchronization analysis of the program by detecting synchronization problems that could arise by executing several threads. Helgrind can detect three type of errors: race conditions, deadlocks and misuses of the pthreads API (i.e. locking an invalid mutex). Problems like these often result in unreproducible, timing-dependent crashes, deadlocks and other misbehaviour, and can be difficult to find by other means.
 
