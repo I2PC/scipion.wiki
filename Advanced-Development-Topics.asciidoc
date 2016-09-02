@@ -18,7 +18,7 @@ There are many things you can do with Scipion using just the command line, like 
 
 === Profiling and Debugging
 * Check what can be reused from here: http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/DebuggingProfiling, check with Juan if he has some NOTES about profiling
-* link:GPU[Profiling in C/C++: Valgrind]
+* link:Valgrind-suite-tools-introduction[Profiling in C/C++: Valgrind]
 * Debugging in Python: with PyCharm and WinPdb
 
 === Virtualization
