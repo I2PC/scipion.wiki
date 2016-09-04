@@ -1,3 +1,6 @@
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+***
+
 The **Valgrind** suite tools (http://valgrind.org/) is a set of tools that are executed to perform different analysis of a program execution: time analysis, memory usage analysis, synchronization analysis and others. 
 
 Depdending on the type of analysis to be performed, a different tool must be invoked from valgrind to analyze the execution. Current valgrind set include the following tools:
@@ -60,7 +63,7 @@ To visualize the output of the callgrind tool it is necessary to use the Kcacheg
 
 The figure depicted below shows an example of a profiling displayed by Kcachegrind:
 
-INCLUDE KCachegrind.png PICTURE
+image::https://github.com/biocompwebs/scipion/wiki/images/profiling-kcachegrind.png[]
 
 If the program being analyzed has created threads then one output file can be created for each thread. To generate them it is necessary to use a callgrind option called “--separate-threads” setting its value to “yes”.
 
@@ -92,7 +95,7 @@ _ms_print filename_
 
 The graph printed is based in several snapshots taken by the valgrind at different time steps. The more snapshots taken the slower the analysis is executed (the default number of snapshots is 100).  The image depicted below shows a graph created by massif:
 
-INCLUDE Graph.png PICTURE
+image::https://github.com/biocompwebs/scipion/wiki/images/profiling-massif-graph.png[]
 
 The detailed report contains the amount of memory allocated at every snapshot and for the detailed snapshots ('@' and '#') it also includes the source code that allocated the memory, displaying a calling tree. If a snapshot is identified in the graph as a peak or it has allocated too much memory then it is necessary to find its snapshot id and find it in the detailed report included below the graph.
 
