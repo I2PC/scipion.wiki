@@ -17,7 +17,7 @@ Lisbon (Portugal)
 * _April 11-15_ link:https://www.structuralbiology.eu/support/whats-on/calendar-events/instruct-practical-course-advanced-methods-integration-diverse[INSTRUCT practical course: Advanced methods for the integration of diverse structural data with NMR data – 2nd Edition] +
 Utrecht, Netherlands
 
-* _March 23_ link:http://event.twgrid.org/isgc2016/cryo.html[Scipion one-day ] 
+* _March 23_ link:http://www.ncpss.org/newsDetail.action?lang=cn&id=1144&item=1[Scipion one-day ] 
 One day practical workshop with Scipion at the National Center for Protein Sciences Shanghai (NCPSS) +
 Shanghai, China
 
