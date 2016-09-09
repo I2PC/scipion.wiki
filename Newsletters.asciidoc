@@ -9,7 +9,7 @@ We are glad to see the first two publications using Scipion!
 
 ==== New protocols integrated
 * At the end of July, we received the visit of Hans Elmlund, the main developer of link:http://simplecryoem.com/[Simple]. We developed a first version of Scipion protocols for most of the Simple2.0 programs. We are doing more testing and we plan to release them for the next Scipion version.
-* Some new protocols added: MotionCorr2, etc...
+* Some new protocols added: MotionCor2 for movie processing, estimation/correction of magnification distortion (Grigorieff's lab). See details link:Integrated-Packages[here]
 
 ==== Processing in Streaming
 In the last months we have been working in an extension of Scipion to process data in streaming, i.e, at the same time movies (or micrographs) are coming out of the microscope. This allows to overlap computing time with acquisition (reducing computing needs) and also detect problems at early stages. This idea is implemented in different places mainly by using custom-made scripts. The advantage of the Scipion solution, is that you have the usual flexibility to choose what operations to do and the traceability for later re-process of some of the steps. It is basically the same Scipino interface, but one main change: the outputs are produced as soon as the first element is available, and it is later updated with new ones. This allows to concatenate several operations before the first one is completely finished. 
