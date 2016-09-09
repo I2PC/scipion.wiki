@@ -1,23 +1,18 @@
 == Development notes (or features to come in the future!)
 
-=== August 2016
-
-==== Graphical interface improvements
-We are always working to improve the graphical tools in order to enhance the user experience. Two new improvements are planned for the next release:
-
-* link:labels[Now you can label your protocols in the Project Window!]. 
-* link:Linear-picking[Need to pick helix or filaments? linear picking implemented.] 
-
-
-==== New web tools released
-Last month we have released two new web tools, but the paper is not out yet...Shhh!!
-The *My reliability tool* will assess the reliability of your images compared to your map, using http://dx.doi.org/10.3934/biophy.2015.1.21["Phantom in the noise"] and the https://doi.org/10.1038/srep21626["alignment reliability"]. The *protein interaction tool* will analyze the domain-domain interactions of your protein. 
-http://scipion.cnb.csic.es/m/services/[Do not dare to check them out!]
-
-==== Localized Reconstruction in Scipion
-During the first week of July we received the visit of Serban Ilca and https://www.strubi.ox.ac.uk/research/juha-huiskonen[Juha Huiskonen]  from the http://www.opic.ox.ac.uk/[Oxford Particle Imaging Centre] to integrate their recent https://github.com/OPIC-Oxford/localrec/wiki[Localized Reconstruction] method into Scipion. Now the steps proposed into the method are smoothly integrated into the whole Scipion framework.
-
-
 === September 2016
-==== Visit of Hans Elmlund
-==== Release to devel of Scipion-Box (maybe install?)
+==== Published results using Scipion
+We are glad to see the first two publications using Scipion!
+
+* link:http://www-ibmc.u-strasbg.fr/spip-arn/spip.php?rubrique151&lang=en[The Yaser Hasem group] in Strasbourg reported the structure of a mammalian 48S initiation complex at 5.8 Å resolution, showing the relocation of subunits eIF3i and eIF3g to the 40S intersubunit face on the GTPase binding site, at a late stage in initiation.  
+* In collaboration with link:https://www.lumc.nl/org/moleculaire-celbiologie/medewerkers/RomanKoning?setlanguage=English&setcountry=en[Roman Koning in Leiden], the asymmetric virion structure of bacteriophage MS2 was determined and it was found that, in situ, the viral RNA genome can form a branched network of stem-loops that almost all allocate near the capsid inner surface, while predominantly binding to coat protein dimers that are located in one-half of the capsid.
+
+==== New protocols integrated
+* At the end of July, we received the visit of Hans Elmlund, the main developer of link:http://simplecryoem.com/[Simple]. We developed a first version of Scipion protocols for most of the Simple2.0 programs. We are doing more testing and we plan to release them for the next Scipion version.
+* Some new protocols added: MotionCorr2, etc...
+
+==== Processing in Streaming
+In the last months we have been working in an extension of Scipion to process data in streaming, i.e, at the same time movies (or micrographs) are coming out of the microscope. This allows to overlap computing time with acquisition (reducing computing needs) and also detect problems at early stages. This idea is implemented in different places mainly by using custom-made scripts. The advantage of the Scipion solution, is that you have the usual flexibility to choose what operations to do and the traceability for later re-process of some of the steps. It is basically the same Scipino interface, but one main change: the outputs are produced as soon as the first element is available, and it is later updated with new ones. This allows to concatenate several operations before the first one is completely finished. 
+
+On top of that, we have added the concept of monitors, that are special protocols that constantly checks how the execution of other protocols are going. The idea of monitors is to provide quick feedback about how the processing is going. We have developed some GUI that are refreshed periodically, given a graphical summary (e.g, CTF defocus values, system load, etc). A summary is also produced in HTML form, that can be easily copied to a public site to give access from outside the facility (link:http://scipion.cnb.csic.es/scipionbox/Tails_ANA/[See an example here]).
+
