@@ -16,3 +16,5 @@ In the last months we have been working in an extension of Scipion to process da
 
 On top of that, we have added the concept of monitors, that are special protocols that constantly checks how the execution of other protocols are going. The idea of monitors is to provide quick feedback about how the processing is going. We have developed some GUI that are refreshed periodically, given a graphical summary (e.g, CTF defocus values, system load, etc). A summary is also produced in HTML form, that can be easily copied to a public site to give access from outside the facility (link:http://scipion.cnb.csic.es/scipionbox/Tails_ANA/[See an example here]).
 
+== Past Newsletters
+link:Past-Newsletters[Past Newsletters can be found here]
