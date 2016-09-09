@@ -1,5 +1,3 @@
-== Past Newsletters
-
 === August 2016
 
 ==== Graphical interface improvements
