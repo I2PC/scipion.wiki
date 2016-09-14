@@ -237,6 +237,15 @@ git co `git rev-list -n 1 --before="2011-06-21 13:37" master`
 git log origin/master..master
 -----------------------------
 
+[[Undo a commit]]
+== Revert the changes introduced by a commit
+
+If you have committed and pushed some changes, you may undo them by
+
+-------------------------------------------------------------
+git revert [commitHash]
+-------------------------------------------------------------
+
 [[other-useful-commands]]
 = Other useful commands
 
