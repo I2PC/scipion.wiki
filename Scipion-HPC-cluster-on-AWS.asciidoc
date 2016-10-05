@@ -55,7 +55,7 @@ ENABLE_EXPERIMENTAL=True
 ----
 
 * Replace AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_USER_ID with yours, managed on Security Credentials/Access keys and Account settings. +
-* Select AWS Ireland region (AMI not yet migrated to other regions).
+* Select AWS region (AMI currently exists only on AWS EU Ireland and AWS US East regions).
 ----
 #############################################
 ## AWS Credentials and Connection Settings ##
