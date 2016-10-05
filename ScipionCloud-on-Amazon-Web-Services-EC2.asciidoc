@@ -85,7 +85,11 @@ sudo chown ubuntu.ubuntu /data
 sudo mount /dev/xvdf /data
 ----
 
-If the EBS volume was already existing and formatted skip first step.
+You could also create the EBS volume once the VM is up and running and attach it.
+Go to the EC2 console and click on Elastic Block Store / Volumes, select Create Volume and choose size and the same Availability region where the VM is running.
+Once the volume is created select it and choose Attach Volume action. Select the VM to which the volume will be attached and device /dev/sdf (this is important if we want the automount on the ScipionCloud image to properly work).
+
+Then we can proceed with the same instructions as explained above.
 
 === Scipion cluster
 
