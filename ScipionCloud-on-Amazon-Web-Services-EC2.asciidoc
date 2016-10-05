@@ -77,12 +77,12 @@ sudo mkfs -t ext4 /dev/xvdf
 * Create the folder where you want to mount the disk and change the ownership to ubuntu account
 ----
 sudo mkdir /data
-sudo chown ubuntu.ubuntu /data
 ----
 
 * Mount the EBS disk
 ----
 sudo mount /dev/xvdf /data
+sudo chown ubuntu.ubuntu /data
 ----
 
 You could also create the EBS volume once the VM is up and running and attach it.
