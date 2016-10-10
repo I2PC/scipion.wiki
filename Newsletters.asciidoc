@@ -1,19 +1,7 @@
 == Development notes (or features to come in the future!)
-
-=== September 2016
-==== Published results using Scipion
-We are glad to see the first three publications using Scipion!
-
-* link:http://www-ibmc.u-strasbg.fr/spip-arn/spip.php?rubrique151&lang=en[The Yaser Hasem group] in Strasbourg reported the structure of a mammalian 48S initiation complex at 5.8 Å resolution, showing the relocation of subunits eIF3i and eIF3g to the 40S intersubunit face on the GTPase binding site, at the late stage in initiation.  
-* In collaboration with link:https://www.lumc.nl/org/moleculaire-celbiologie/medewerkers/RomanKoning?setlanguage=English&setcountry=en[Roman Koning in Leiden], the asymmetric virion structure of bacteriophage MS2 was determined and it was found that, in situ, the viral RNA genome can form a branched network of stem-loops that almost all allocate near the capsid inner surface, while predominantly binding to coat protein dimers that are located in one-half of the capsid.
-* Also from Roman Koning group the link:http://dx.doi.org/10.1016/j.jmb.2016.08.025[Structure of AP205 (single RNA stranded phage) Coat Protein]  is been reconstructed to 6.0-Å.
-
-==== New protocols integrated
-* At the end of July, we received the visit of Hans Elmlund, the main developer of link:http://simplecryoem.com/[Simple]. We have created a set of protocols for most of the Simple2.0 programs. We are doing more testing and plan to release them in the next Scipion version.
-* Two new protocols were added: MotionCor2 for movie processing on multi-GPU (from D. Agard lab), estimation/correction of magnification distortion (from N. Grigorieff's lab). They are available in devel version of Scipion. See the details link:Integrated-Packages[here]
-
-=== October 2016 (Under construction)
+=== October 2016
 ==== Processing in Streaming
+==== Scipion box (streaming) running at http://www.diamond.ac.uk/Home.html[Diamon]
 
 == Past Newsletters
 * link:Newsletter-2016-September[Newsletter 2016-September]
