@@ -16,5 +16,5 @@ We are glad to see the first three publications using Scipion!
 ==== Processing in Streaming
 
 == Past Newsletters
-link:Newsletter-2016-September[Newsletter 2016-September]
-link:Newsletter-2016-August[Newsletter 2016-August]
+* link:Newsletter-2016-September[Newsletter 2016-September]
+* link:Newsletter-2016-August[Newsletter 2016-August]
