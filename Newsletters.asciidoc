@@ -1,9 +1,13 @@
 == Development notes (or features to come in the future!)
-=== October 2016
+=== October/November 2016
 ==== Processing in Streaming
 ==== Scipion box (streaming) running at http://www.diamond.ac.uk/Home.html[Diamon] synchrotron
 ==== Scipion Web Tools: NGL volume renderer
 We have improved out volume visualization on the web. Thank you to https://doi.org/10.1093/nar/gkv402[NGL viewer] javascript component, we could easily display "volume files" in the browser, improving the loading time threshold edition. Actually, you change now the https://www.quora.com/What-does-the-sigma-level-refer-to-in-electron-density-mapping[sigma value] and not the threshold anymore. And this is already deployed at http://scipion.cnb.csic.es[our server] 
+
+==== More papers citing Scipion
+Scipion helped to get the http://doi.org/10.1093/nar/gkw933[structure of the 70S ribosome from human pathogen Staphylococcus aureus]
+
 
 == Past Newsletters
 * link:Newsletter-2016-September[Newsletter 2016-September]
