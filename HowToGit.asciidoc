@@ -266,7 +266,7 @@ git blame
 Since January-2016, we started to follow the *git-flow* development methodology using git.
 
 Summarizing, there are two main branches: *master* and *devel*. New branches should be opened
-from devel for each new feature that will be included in the next release. Feature-branches should be merged back through Pull Requests in GitHub to allow peer-review and discussions. Master branch should always contains a released status. We we are ready for a new release, we should create a release-branch from devel and only commit bug-fixes to it. When this release-branch is merged (also through Pull Request) to master, it means a new release that should be tagged in master. 
+from devel for each new feature that will be included in the next release. Feature-branches should be merged back through Pull Requests in GitHub to allow peer-review and discussions. Master branch should always contains a released status. When we are ready for a new release, we should create a release-branch from devel and only commit bug-fixes to it. When this release-branch is merged (also through Pull Request) to master, it means a new release that should be tagged in master. 
 
 The following image illustrate very well this workflow and a very nice explanation can be found 
 http://nvie.com/posts/a-successful-git-branching-model/[here].
