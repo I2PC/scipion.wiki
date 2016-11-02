@@ -3,11 +3,14 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 = Events
 
 == 2016
+* _November 3-4_ link:http://www.cens.de/calendar/workshops-events/spider-scipion-workshop-image-processing-of-electron-micrographs/[CeNS workshop "SPIDER & Scipion: Image-processing of electron micrographs"] +
+Munich (Germany)
 
+
+=== Past
 * _October 17-20_ link:http://i2pc.cnb.csic.es/hands-on-course-october-2016.html[I2PC-FEI “hands on” course on image processing] +
 Madrid (Spain)
 
-=== Past
 * _May 16-20_ link:http://i2pc.cnb.csic.es/hands-on-course-may-2016.html[From 2D images to 3D structures: A practical course on Electron Microscopy Single Particle Analysis] +
 Madrid (Spain)
 
