@@ -48,6 +48,8 @@ In GUI protocol form import can be set to _Auto_ so that Scipion will try to det
 
 ![box coordinates](https://github.com/I2PC/scipion/wiki/images/etc/box_coord.png "Box coordinates")
 
+For details about import of coordinates inside Xmipp picker interface, see [here](https://github.com/I2PC/scipion/wiki/Picker#import-coordinates)
+
 ### Micrographs
 Micrographs can be imported either directly from files (default option, see the list of [supported formats](http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/ImageFormats)) or:
 * **emx** - EMX files follow Electron Microscopy Exchange format (details can be found [here](http://i2pc.cnb.csic.es/emx/LoadHome.htm))
@@ -70,13 +72,13 @@ This means the patterns for tilt pair images should be i.e. **img_untilt_*.tif**
 
 
 ### Movies, volumes, averages, masks etc.
-All other Scipion objects are imported directly from files. Look at the list of [supported image formats](http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/ImageFormats). Right now, DM4 files and new IMAGIC format are not supported yet, but we are working on it.
+All other Scipion objects are imported directly from files. Look at the list of [supported image formats](http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/ImageFormats). Right now, DM4 files and new IMAGIC format are not fully supported yet (you still can import such files), but we are working on it.
 
-Also, movies are expected to be in stack files (e.g., **mrc**, **mrcs** etc.) since importing individual frames is not supported (yet?).
+Movies are expected to be in stack files (e.g., **mrc**, **mrcs** etc.). However, import of individual frames is also possible (see **Frames** tab in Import movies protocol GUI).
 
 ### Import/export Scipion projects and workflows
 The ability to export/import workflows in Scipion is a great way to reproduce previous processing steps. It is particularly useful to repeat steps for similar samples or to share knowledge between users. Scipion stores workflow in a text file in JSON format that is human-readable and easily editable.
 
 To import existing workflow, in main project window select **Project > Import workflow** and choose a **.json** file. If you want to export certain protocols, select >=2 protocol boxes in main project window and click **Export**.
 
-Importing whole projects is not yet implemented.
+It is also possible to import whole projects, e.g. from other computer. To do so, click on *Import project* button in the main Project window  and provide a path to the project folder (usually in ScipionUserData/Projects). By default, Scipion will copy the folder and try to fix broken links. You can help it by providing raw files location.
