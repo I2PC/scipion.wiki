@@ -1,7 +1,9 @@
 == Development notes (or features to come in the future!)
 === October/November 2016
 ==== Processing in Streaming
-==== Scipion box (streaming) running at http://www.diamond.ac.uk/Home.html[Diamon] synchrotron
+We have added a "streaming" option to some of the protocols, mainly those usually executed right after image acquisition (import movies, movie alignment methods and ctf). The main idea behind this is to get feedback about the image acquisition quality as soon as possible, even while microscope is still generating movies. Since this is an extensive topic, we will write a more detailed page soon. We have called this *Scipion box!*.
+
+==== Scipion box running at http://www.diamond.ac.uk/Home.html[Diamon] synchrotron
 ==== Scipion Web Tools: NGL volume renderer
 We have improved out volume visualization on the web. Thank you to https://doi.org/10.1093/nar/gkv402[NGL viewer] javascript component, we could easily display "volume files" in the browser, improving the loading time threshold edition. Actually, you change now the https://www.quora.com/What-does-the-sigma-level-refer-to-in-electron-density-mapping[sigma value] and not the threshold anymore. And this is already deployed at http://scipion.cnb.csic.es[our server] 
 
