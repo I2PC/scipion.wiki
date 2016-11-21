@@ -6,7 +6,7 @@
 
 == Cloud-related projects
 
-ScipionCloud is being developed thanks to the following projects financed by the H2020:
+ScipionCloud development has been possible thanks to the European Horizon 2020, the biggest EU Research and Innovation programme, which has financed the following projects:
 
 === MoBrain 
 _“A Competence Center to Serve Translational Research from Molecule to Brain”_.
