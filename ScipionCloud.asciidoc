@@ -4,9 +4,9 @@
 
 === link:Scipion-on-the-EGI-Federated-Cloud[ScipionCloud on the EGI Federated Cloud]
 
-ScipionCloud is being developed thanks to the following projects financed by the H2020:
-
 == Cloud-related projects
+
+ScipionCloud is being developed thanks to the following projects financed by the H2020:
 
 === MoBrain 
 _“A Competence Center to Serve Translational Research from Molecule to Brain”_.
