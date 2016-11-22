@@ -17,7 +17,8 @@ Scipion helped to get the http://doi.org/10.1093/nar/gkw933[structure of the 70S
 ==== Zoom is coming!
 Yes, we know that zooming the project graph was necessary for medium large projects. We've been working on it. 
 
-image::https://cloud.githubusercontent.com/assets/785633/20528148/56c3f572-b0cb-11e6-85bf-a83d1f126173.png[project zoomed screenshot]
+image::https://cloud.githubusercontent.com/assets/785633/20528655/55601772-b0cd-11e6-907d-2f48788f6a2d.png[project zoomed screenshot]
+
 
 
 == Past Newsletters
