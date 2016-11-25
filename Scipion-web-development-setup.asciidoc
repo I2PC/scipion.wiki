@@ -80,7 +80,11 @@ After this you should have it running at http://localhost:8000/
 (Note: the script starts the web server listening to 0.0.0.0, so it
 might be accessible from other computers too)
 
+If it is the first time you start the server you first need to run:
 
+----
+./scipion webserver collectstatic
+---- 
 
 The recommended procedure is to setup a replica of the production
 environment on your development machine. Actually it takes little work,
