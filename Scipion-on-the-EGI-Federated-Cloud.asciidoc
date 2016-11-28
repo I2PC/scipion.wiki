@@ -7,7 +7,7 @@ More information can be found on link:http://www.egi.eu/infrastructure/cloud/[EG
 You will need to:
 
 * Own a X509 certificate. 
-Yo can obtain a certificate from your national link:https://www.igtf.net/[IGTF Certificate Authority (CA)]
+Yo can obtain a certificate from your national link:https://www.eugridpma.org/members/worldmap/[IGTF Certificate Authority (CA)].
 For example in Spain, link:https://pki.irisgrid.es/rat26/new/csr.php?eet=usr[request a new one from IRISgrid]
 * Be part of a supported Virtual Organization (VO). In our case, we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
 * Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
