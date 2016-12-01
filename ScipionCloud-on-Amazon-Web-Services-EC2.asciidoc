@@ -26,7 +26,7 @@ Step-by-step guide:
 . Open the EC2 dashboard
 
 . Launch a ScipionCloud instance. Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
-.. Choose the ScipionCloud AMI: in "Community AMIs" section, search for "scipion"
+.. Choose the ScipionCloud AMI: in "Community AMIs" section, search for "scipion". The ScipionCloudAMI is currently available in Oregon, Ohio and Ireland zones. If you are using a different AWS zone let us know.
 .. Choose the instance type, according to how much resources (CPU, RAM, GPU, disk) you want to use. Regarding disk, you can use an integrated SSD disk, or attach an EBS Volumen. Press "Next: Configure instance details"
 .. Configure instance: 
 ... Number of instances: 1
