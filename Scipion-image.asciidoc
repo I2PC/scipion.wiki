@@ -111,6 +111,11 @@ Check guacamole config, /services/guacamole/etc/guacamole/user-mapping.xml:
 
 On boot, these services must be started: guacamole server (guacd), tomcat, apache, VNC. With link:https://github.com/tranquilinho/ps-scripts[Portable Services], it is very easy: just run service-manager start (add it to /etc/init.d)
 
+If you experience problems with autocomplete (using XFCE desktop), in the file ~/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-keyboard-shortcuts.xml change the line
+      <property name="&lt;Super&gt;Tab" type="string" value="switch_window_key"/>
+to...
+      <property name="&lt;Super&gt;Tab" type="string" value="empty"/>
+
 === Software rendering
 
 We recommend link:http://www.mesa3d.org/[Mesa]. You can reuse the Portable Services at /services/guacamole to install Mesa easily:
