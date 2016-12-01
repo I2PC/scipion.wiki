@@ -1,4 +1,4 @@
-__If you need assistance using ScipionCloud, do not hesitate to contact the Cloud Support team:  and Jesús Cuenca (jcuenca@cnb.csic.es)__ or Laura del Caño (ldelcano@cnb.csic.es)
+__If you need assistance using ScipionCloud, do not hesitate to contact the Cloud Support team:  Jesús Cuenca (jcuenca@cnb.csic.es)__ or Laura del Caño (ldelcano@cnb.csic.es)
 
 Depending on your computing needs, you can run ScipionCloud on a single node ("instance", in Amazon terminology, or using an elastic cluster.
 
