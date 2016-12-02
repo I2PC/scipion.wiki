@@ -11,7 +11,7 @@ at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== CTFFIND
 * Webpage: http://grigoriefflab.janelia.org/ctf
-* Supported versions: *3.5* (?), *4.0.15* (Jun 2015)
+* Supported versions: *3.5* (?), *4.0.15* (Jun 2015), *4.1.5 (Sep 2016)*
 
 ==== EMAN
 * Webpage: http://blake.bcm.edu/emanwiki/EMAN2
@@ -27,7 +27,7 @@ at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== gCTF*
 * Webpage: http://www.mrc-lmb.cam.ac.uk/kzhang/Gctf
-* Supported versions: *0.50* (Mar 2016)
+* Supported versions: *0.50* (Mar 2016), *1.06* (Nov 2016)
 
 ==== gEMpicker
 * Webpage: http://gem.loria.fr/gEMpicker
@@ -51,7 +51,7 @@ at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== Motioncor2*
 * Webpage: http://msg.ucsf.edu/em/software/motioncor2.html
-* Supported versions: *03-16-2016* (Mar 2016)
+* Supported versions: *03-16-2016* (Mar 2016), *10-19-2016* (Nov 2016)
 
 ==== Relion
 * Webpage: http://www2.mrc-lmb.cam.ac.uk/relion/index.php/Main_Page
