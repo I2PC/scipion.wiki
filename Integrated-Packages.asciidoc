@@ -11,7 +11,7 @@ at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== CTFFIND
 * Webpage: http://grigoriefflab.janelia.org/ctf
-* Supported versions: *3.5* (?), *4.0.15* (Jun 2015), *4.1.5 (Sep 2016)*
+* Supported versions: *3.5* (?), *4.0.15* (Jun 2015), *4.1.5* (Sep 2016)
 
 ==== EMAN
 * Webpage: http://blake.bcm.edu/emanwiki/EMAN2
