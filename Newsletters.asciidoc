@@ -1,5 +1,5 @@
 == Development notes (or features to come in the future!)
-=== October/November 2016
+=== October/November/December 2016
 ==== Processing in Streaming
 We have added a "streaming" option to some of the protocols, mainly those usually executed right after image acquisition (import movies, movie alignment methods and ctf). The main idea behind this is to get feedback about the image acquisition quality as soon as possible, even while microscope is still generating movies. Since this is an extensive topic, we will write a more detailed page soon. We have called this *Scipion box!*.
 
