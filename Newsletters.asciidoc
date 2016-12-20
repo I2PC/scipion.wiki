@@ -13,6 +13,8 @@ xmipp3 - movie gain - Estimates the gain image of a camera, directly analyzing o
 
 ==== More papers citing Scipion
 Scipion helped to get the http://doi.org/10.1093/nar/gkw933[structure of the 70S ribosome from human pathogen Staphylococcus aureus]
+Also Xmipp and Scipion helped to get the http://doi.org/10.15252/embr.201643353[architecture of the yeast elongator complex]
+
 
 ==== Zoom is coming!
 Yes, we know that zooming the project graph was necessary for medium large projects. We've been working on it. 
