@@ -1,0 +1,1 @@
+# Xmipp3 - Local resolution (monogenic resolution)
