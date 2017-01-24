@@ -37,14 +37,14 @@ you do not need to create it manually.
 
 If you have download the Scipion binary version, you need only to install some dependencies (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora] and link:Installing-Dependencies#suse[SuSE]):
 
-`sudo apt-get install openjdk-7-jdk libopenmpi-dev openmpi-bin gfortran`
+`sudo apt-get install openjdk-8-jdk libopenmpi-dev openmpi-bin gfortran`
 
 *From Source Code*
 
 To install Scipion from source, some development libraries are required.
 You can install them with (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora] and link:Installing-Dependencies#suse[SuSE]):
 
-`sudo apt-get install gcc g++ cmake openjdk-7-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
+`sudo apt-get install gcc g++ cmake openjdk-8-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
 
 === Step3: Configure and Install
 
