@@ -21,7 +21,7 @@ SCIPION_NOTIFY to True/False is you wish to activate/deactive the collection of 
 ##Information collected
 
 The information we collect is anonymous and cannot be used to identify you, your machine or your data. 
-If allowed Scipion will transmit just the name of the protocols used without including
+If activated, Scipion will transmit just the name of the protocols used without including
 the parameters. The following line is an example of the data transmitted.
 
 > ["ProtImportVolumes", "XmippProtConvertPdb", "XmippProtCropResizeVolumes", "XmippProtConvertPdb", "ProtImportVolumes", "XmippProtCreateMask3D", "XmippProtMaskVolumes"]
