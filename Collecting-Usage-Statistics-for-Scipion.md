@@ -30,7 +30,7 @@ the parameters. The following line is an example of the data transmitted.
 ##Mechanism Used to Send Information
 
 Scipion tries to connect once per day with one of our  webservice (at present installed 
-at URL: http://calm-shelf-73264.herokuapp.com/report_protocols/) and report all the protocols used since the last connection. The process is run in the background and will not try to reconnect if it fails.
+at URL: http://calm-shelf-73264.herokuapp.com/report_protocols/) and reports all the protocols used since the last connection. The process is run in the background and will not try to reconnect if it fails.
 
 <a name="usage"></a>
 ##Usage Statistics
