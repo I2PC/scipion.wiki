@@ -26,6 +26,10 @@ the parameters. The following line is an example of the data transmitted.
 
 > ["ProtImportVolumes", "XmippProtConvertPdb", "XmippProtCropResizeVolumes", "XmippProtConvertPdb", "ProtImportVolumes", "XmippProtCreateMask3D", "XmippProtMaskVolumes"]
 
+If you want to know the information sent regarding a particular project you may 
+check the projects Logs directory. There you will find a file called
+**data.log** with all the information sent.
+
 <a name="mechanism"></a>
 ##Mechanism Used to Send Information
 
