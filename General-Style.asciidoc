@@ -42,7 +42,7 @@ unless it was extremely necessary.
 
 image::https://github.com/biocompwebs/scipion/wiki/images/colors.png"[width="699", height="50"]
 
-Firebrick: Red color for background label
+Firebrick (b22222): Red color for background label
 
 F3CBCB: Very light red for row selection
 
