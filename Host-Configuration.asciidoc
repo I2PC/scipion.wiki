@@ -109,10 +109,10 @@ that users can use to know the meaning of this queue parameter.
 Keep in mind that the parameters defined here (like "JOB_TIME", in the example) will be returned from the GUI dialog as a string. Hence, in the template you will need to declare them as string (%s), even if they are integers (%d). See the Torque example (JOB_HOURS parameter).
 
 ------------------------------------
-QUEUES_DEFAULTS = {"JOB_GPUS": "0" }
+QUEUES_DEFAULT = {"JOB_GPUS": "0" }
 ------------------------------------
 
-The QUEUE_DEFAULTS variable is optional. It is only useful if you have
+The QUEUES_DEFAULT variable is optional. It is only useful if you have
 configured more than one queue, and some of the queue have distinct
 parameters than the others. In this case, you need to provide a default
 value (to be used in the template script) when other queues are
