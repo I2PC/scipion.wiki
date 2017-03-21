@@ -18,11 +18,12 @@ SCIPION_NOTIFY to True/False is you wish to activate/deactive the collection of 
 
 
 <a name="information"></a>
-##Information collected
+## Information collected
 
-The information we collect is anonymous and cannot be used to identify you, your machine or your data. 
+The information we collect is anonymous and cannot be used to identify you or your data. In addition to the data sent, the http header is used to guess  [the country in which Scipion has been installed](http://calm-shelf-73264.herokuapp.com/report_protocols/scipionUsage/).
 If activated, Scipion will transmit just the name of the protocols used without including
 the parameters. The following line is an example of the data transmitted.
+
 
 > ["ProtImportVolumes", "XmippProtConvertPdb", "XmippProtCropResizeVolumes", "XmippProtConvertPdb", "ProtImportVolumes", "XmippProtCreateMask3D", "XmippProtMaskVolumes"]
 
