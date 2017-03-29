@@ -124,7 +124,7 @@ After Scipion is installed and properly working (see how to run tests in the nex
 Remove the files under `software/tmp` folder:
 
 ------------------------
-rm -rf sofware/tmp
+rm -rf sofware/tmp/*
 ------------------------
 
 The downloaded .tgz files of the EM packages can also be removed:
