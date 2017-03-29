@@ -117,6 +117,22 @@ or
 be installed or that you can use existing EM packages installations.
 For more information please check link:Installing-EM-Packages[how to install EM packages]. 
 
+==== Cleaning up
+
+After Scipion is installed and properly working (see how to run tests in the next section) one could clean some temporary files to free some disk space after installation. 
+
+Remove the files under `software/tmp` folder:
+
+------------------------
+rm -rf sofware/tmp
+------------------------
+
+The downloaded .tgz files of the EM packages can also be removed:
+
+------------------------
+rm -rf sofware/em/*.tgz
+------------------------
+
 === Next Steps
 * Test your installation by running at least the _Small_ and _Medium_ tests mentioned in
 link:Running-Tests[running tests page].
