@@ -10,9 +10,7 @@ If activate by the user, Scipion will collect information on the usage of the di
 
 <a name="enabling"></a>
 ## Enabling or Disabling the Collection of Information
-We understand, of course, that some people do not wish to have any information collected from them. You can enable or disable the collection of information at any time, and set other preferences.
-
-If you wish to modify the default preference edit the file
+You can enable or disable the collection of information at any time. If you wish to modify the default preference edit the file
 $HOME/.config/scipion/scipion.conf and set the variable 
 SCIPION_NOTIFY to True/False is you wish to activate/deactive the collection of information.
 
