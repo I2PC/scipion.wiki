@@ -4,7 +4,10 @@
 
 ### Getting started
 
-* Download PyCharm's community version [here](https://www.jetbrains.com/pycharm/download/#section=linux). Install following the instructions for your platform. Once installed, open it and create a new Scipion project (File -> New Project. Enter your Scipion directory in Location).
+* Download PyCharm's community version [here](https://www.jetbrains.com/pycharm/download/#section=linux). Install following the instructions for your platform. 
+* Clone Scipion git repository in your machine:
+  `git clone https://github.com/I2PC/scipion.git`
+* Create a new Scipion project (File -> New Project. Enter your Scipion directory in Location).
 
 ## Debugging
 Start PyCharm from your terminal with the following commands:
