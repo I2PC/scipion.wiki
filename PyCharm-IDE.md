@@ -20,7 +20,7 @@ $ which charm
 ```
 $ sudo vim /usr/local/bin/charm
 ```
-3. In the function ``` def process_args(argv):```, add the code in **bold**. Remember to replace ```<your-scipion-home>``` with the right path:
+3. In the function ``` def process_args(argv):```, add the code in **bold**. Remember to replace ```<your-scipion-home>``` with the right path and save your changes:
 <pre>
 ...
 elif arg == 'merge' and i == 0:
@@ -36,4 +36,4 @@ elif arg == '-l' or arg == '--line':
 $ charm debug
 [sudo] password for <your-user>:
 ```
-5. Happy debugging!:alien:
+5. Happy debugging! :alien:
