@@ -10,10 +10,30 @@
 * Create a new Scipion project (File -> New Project. Enter your Scipion directory in Location).
 
 ## Debugging
-Start PyCharm from your terminal with the following commands:
+There is a couple of commands that we need to run before starting PyCharm in order to be able to debug and use the "Attach to local process" option. A handy way is to modify PyCharm's init script:
+1. Find PyCharm's init script
 ```
-export LD_LIBRARY_PATH=<your-scipion-dir>/software/lib/
-echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
-charm
+$ which charm
+/usr/local/bin/charm
 ```
-You will need to start debugging (Run -> Debug Scipion) and select the specific process (Run -> Attach to local process).
+2. Open the init script as root
+```
+$ sudo vim /usr/local/bin/charm
+```
+3. In the function ``` def process_args(argv):```, add the code in **bold**. Remember to replace ```<your-scipion-home>``` with the right path:
+<pre>
+...
+elif arg == 'merge' and i == 0:
+    args.append(arg)
+<b>elif arg == 'debug':
+    os.system("export LD_LIBRARY_PATH=&lt;your-scipion-home&gt;/software/lib/")
+    os.system("echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope")</b>
+elif arg == '-l' or arg == '--line':
+...
+</pre>
+4. Start pycharm from your terminal with your new debug option - will prompt you to enter your password.
+```
+$ charm debug
+[sudo] password for <your-user>:
+```
+5. Happy debugging!:alien:
