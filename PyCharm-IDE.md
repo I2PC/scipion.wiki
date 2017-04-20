@@ -36,4 +36,4 @@ elif arg == '-l' or arg == '--line':
 $ charm debug
 [sudo] password for <your-user>:
 ```
-5. Happy debugging! :alien:
+5. Happy debugging!
