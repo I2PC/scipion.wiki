@@ -9,29 +9,39 @@ toc::[]
 
 To install automatically the packages used by scipion, run
 `scipion install PACKAGENAME`, where `PACKAGENAME` can be any of the
-items that `scipion install --help` lists as "Available packages":
+items that `scipion install --help` lists as "Available packages" (see below).
+By default, the latest available version of a package will be installed.
+To specify a different version simply use `scipion install PACKAGENAME-VERSION` 
 
 ----
 ./scipion install --help
-usage: ./scipion install [<target>] [--no-scipy] [--no-opencv] [--show]
+Usage: /home/gsharov/soft/scipion/scipion install [<target>] [--no-scipy] [--no-opencv] [--show]
 
 Installs Scipion. Also used to install only part of it, as specified
 in the <target>, or to add extra em packages to Scipion.
 
 Arguments:
-  <target>      a library, a python module, an em package or a xmipp file
+  <target>      a library, a python module, an em package or a xmipp file.
+                Version can be specified after a hyphen (-)
+   -j N         where N is the number of processors to use during installation
+  --help        show this help message
   --show        just show what would be done, without actually installing
   --no-opencv   do not install opencv (big) or anything that depends on it
   --no-scipy    do not install scipy or anything that depends on it
+  --no-xmipp    use this option only after a successful compilation of Xmipp
+                to save some time when installing other packages
 
-Available packages (*: seems already installed)
-  bsoft 
-  chimera
-  cryoem
+Example: scipion install eman-2.12
+
+
+Available packages: ([ ] not installed, [X] seems already installed)
+     Gautomatch      0.53 [ ]
+           Gctf      0.50 [ ]     1.06 [ ]
 ...
-  spider
-  motioncorr
-  simple
+         simple       2.1 [X]
+         spider     21.13 [X]    24.02 [X]
+       summovie     1.0.2 [X]
+         unblur    1.0.15 [ ]    1.0.2 [X]
 ----
 
 Below you can find additional information on each package specifics. For
