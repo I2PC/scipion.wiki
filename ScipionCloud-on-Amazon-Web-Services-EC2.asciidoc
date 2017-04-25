@@ -2,7 +2,6 @@
 
 __If you need assistance using ScipionCloud, or want to report a bug, do not hesitate to contact the Cloud Support team__:
 
-* Jesús Cuenca (jcuenca@cnb.csic.es)
 * Laura del Caño (ldelcano@cnb.csic.es)
 
 = Initial setup =
