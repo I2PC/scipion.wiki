@@ -68,9 +68,7 @@ clusters that use a Queue System. If you are installing Scipion on a cluster, yo
 to check link:Host-Configuration[how to configure an execution host].
 
 
-*Install (only required if installing from sources)*
-
-If you have downloaded the pre-compiled binary, you can skip this step and go to link:How-to-Install#installing-other-em-packages[Installing other EM Packages] section.
+*Compile*
 
 To compile and install Scipion, just run:
 
@@ -82,7 +80,7 @@ To compile and install Scipion, just run:
 compilation. You should adjust this value according to your system.
 
 By default, Scipion installs *opencv* and **scipy**, which are big libraries
-and are only used by few programs. It is possible skip the installation of opencv and scipy by
+and are only used by few programs. It is possible to skip the installation of opencv and scipy by
 using the `--no-opencv` and `--no-scipy` options. See ScipionBuildTimesDistribution for more details on how long each step of the installation takes. If you have problems compiling Scipion, see https://github.com/I2PC/scipion/wiki/Troubleshooting[Troubleshooting] page.
 
 ==== Installing other EM Packages
