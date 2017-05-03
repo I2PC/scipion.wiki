@@ -3,16 +3,13 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 == Installing Scipion in 3 Steps
 
-=== Step1: Download  
+=== Step 1: Download  
 You can install Scipion anywhere, as long as you have write permissions.
 If you want to share Scipion installation among different users
 you can use `/usr/local` or a similar path. If it is only for you, you can
 use your home directory as well. 
 
-Go to the directory where you want to install Scipion, and download it
-using one of the following ways:
-
-*From Scipion Webpage*
+Go to the directory where you want to install Scipion, and download it:
 
 Go to link:http://scipion.cnb.csic.es/m/download_form/[Scipion Download Page], select either precompiled binaries or source code and fill the download form (this information is only used for download statistics). When the download is completed, you should have a compressed file like `scipion_v1.0.0_150130.tgz`. Move that file to the installation directory and decompress using *tar*:
 
@@ -20,31 +17,12 @@ Go to link:http://scipion.cnb.csic.es/m/download_form/[Scipion Download Page], s
 tar xvzf scipion_v1.0.0_150130.tgz
 ----
 
-*From GitHub*
+=== Step 2: Dependencies
 
-Clone Scipion repository (install *git* if not present in your system):
-
-----
-git clone https://github.com/I2PC/scipion.git
-cd scipion 
-----
-
-Git will create a `scipion` directory under your current path;
-you do not need to create it manually.
-
-=== Step2: Dependencies
-*From Pre-compiled Binaries*
-
-If you have download the Scipion binary version, you need only to install some dependencies (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora] and link:Installing-Dependencies#suse[SuSE]):
+If you have download the Scipion binary version, you only need to install some dependencies (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora] and link:Installing-Dependencies#suse[SuSE]):
 
 `sudo apt-get install openjdk-8-jdk libopenmpi-dev openmpi-bin gfortran`
 
-*From Source Code*
-
-To install Scipion from source, some development libraries are required.
-You can install them with (this example is for Debian/Ubuntu distros. See for link:Installing-Dependencies#fedora[Fedora] and link:Installing-Dependencies#suse[SuSE]):
-
-`sudo apt-get install gcc g++ cmake openjdk-8-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
 
 === Step3: Configure and Install
 
@@ -69,24 +47,6 @@ The file `config/hosts.conf` contains
 some properties of the execution machine. This configuration file is particularly important for
 clusters that use a Queue System. If you are installing Scipion on a cluster, you probably will want 
 to check link:Host-Configuration[how to configure an execution host].
-
-
-*Install (only required if installing from sources)*
-
-If you have downloaded the pre-compiled binary, you can skip this step and go to link:How-to-Install#installing-other-em-packages[Installing other EM Packages] section.
-
-To compile and install Scipion, just run:
-
-----------------------
-./scipion install -j 5
-----------------------
-
-`-j 5` tells the Scipion installer to use 5 processors (cores) for
-compilation. You should adjust this value according to your system.
-
-By default, Scipion installs *opencv* and **scipy**, which are big libraries
-and are only used by few programs. It is possible skip the installation of opencv and scipy by
-using the `--no-opencv` and `--no-scipy` options. See ScipionBuildTimesDistribution for more details on how long each step of the installation takes. If you have problems compiling Scipion, see https://github.com/I2PC/scipion/wiki/Troubleshooting[Troubleshooting] page.
 
 ==== Installing other EM Packages
 
