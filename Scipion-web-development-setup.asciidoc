@@ -24,7 +24,7 @@ save it
 
 == Webtools setup
 
-You will need to set up your machine to be able to run the webtools, so far you will need to create dome forders and add some files to those folders
+You will need to set up your machine to be able to run the web-tools, so far you will need to create some folders and add some files to those folders
 
 === Create web tools folders
 
@@ -47,7 +47,7 @@ From the $SCIPION_HOME:
 === Install necessary packages
 
 ----
-$SCIPION_HOME/scipion install eman2.12 resmap
+$SCIPION_HOME/scipion install eman-2.12 resmap
 ----
 
 
