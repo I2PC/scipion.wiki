@@ -2,10 +2,16 @@
 ***
 This page compiles a list of common errors that can appear when using Scipion.
 
-* When launching Eman boxing protocol:
-If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
+* [Launching Eman Boxer](#Launching-Eman-boxer-protocol)
+* [Compiling Scipion with OpenCV](#Compiling-Scipion-with-OpenCV)
+* [Scipion freezes after click on open bibtex](#scipion-freezes-after-click-on-open-bibtex)
 
-* If you have problems compiling Scipion with OpenCV support (CUDA version >=6.5), e.g. opencv-2.4.9 compilation fails with an error:
+###  Launching Eman boxer protocol
+If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
+***
+
+### Compiling Scipion with OpenCV
+If you have problems compiling Scipion with OpenCV support (CUDA version >=6.5), e.g. opencv-2.4.9 compilation fails with an error:
 
 ```
 Error: target 'software/lib/libopencv_core.so' not built (after running 'make install > /home/user/soft/scipion/software/log/opencv_make_install.log 2>&1')
@@ -31,3 +37,12 @@ Then:
 3. Run `cmake -DCUDA_GENERATION=Kepler -DWITH_CUDA:BOOL=ON -DCMAKE_INSTALL_PREFIX:PATH=/path/to/scipion/software . > /path/to/scipion/software/log/opencv_cmake.log 2>&1` substituting correct path and micro-architecture
 4. Modify source files in opencv-2.4.9 folder according to [this](https://github.com/opencv/opencv/pull/2975/files) and [this fix](https://github.com/guysoft/opencv/commit/0a48b9ae776a03e1c4f09e7e3cd0e1c21f3ca75c)
 5. Re-run `scipion install`, opencv now should compile cleanly
+***
+
+### Scipion freezes after click on open bibtex
+This likely happens because your machine doesn't have a default program to open bibtex. Type this in your terminal to set gedit as your default program for bibtex files:
+
+```
+xdg-mime default gedit.desktop text/x-bibtex
+```
+
