@@ -1,6 +1,6 @@
 # Xmipp3 - Local resolution (MonoRes)
 
-Reference: ([Manuscript](https://www.dropbox.com/s/kfr795nls1dzoto/MonoResManuscript.pdf?dl=0))
+Reference: ([Manuscript](https://www.dropbox.com/s/6oqntd4ecwlvjyz/MonoResManuscript.pdf?dl=0))
 
 MonoRes is a fully automatic method for determining the local resolution of a 3D map. Moreover, MonoRes adds a local filtering of the original map based on the calculated local resolution.
 
