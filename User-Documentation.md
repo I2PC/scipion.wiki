@@ -11,7 +11,7 @@ Table of Contents:
 ***
 
 **Introduction to Scipion**:  <img src="https://github.com/biocompwebs/scipion/wiki/images/12.VolumeChimera.png" alt="12.VolumeChimera.png" height="96" align="right"> This tutorial provides a quick introduction to processing with Scipion. It is designed to take a short time while illustrating the main concepts. The tutorial uses 3 micrographs from the Grigorieff [BPV dataset](http://grigoriefflab.janelia.org/papillomavirus). A final virus 3D map is obtained.  
-*Guide*: [scipion\_tutorial\_intro.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_intro.pdf)
+*Guide*: [scipion\_tutorial\_intro.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_intro_v1.1.pdf)
 
 ***
 
