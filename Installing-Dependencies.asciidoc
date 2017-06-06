@@ -22,5 +22,5 @@ MPI_INCLUDE = /usr/include/openmpi-x86_64
 
 === Suse
 ....
-zypper install gcc gcc-c++ gcc-gfortran cmake java-1_7_0-openjdk-devel libXft-devel libXext-devel libxml2-devel libreadline6 libquadmath0 libxslt-devel libXss-devel libX11-devel freetype-devel gsl-devel openmpi-devel
+zypper install gcc gcc-c++ gcc-fortran cmake java-1_7_0-openjdk-devel libXft-devel libXext-devel libxml2-devel libreadline6 libquadmath0 libxslt-devel libXss-devel libX11-devel freetype-devel gsl-devel openmpi-devel
 ....
