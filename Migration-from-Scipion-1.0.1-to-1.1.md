@@ -14,7 +14,7 @@ In both cases you also need to install the required EM packages, please run ```s
 If your current Scipion was installed from the git repository you should follow the next steps:
 First update your code by doing ```git pull```
 Then run ```scipion config --update``` to update Scipion configuration files. This will add new variables and give you some useful warning on possible changes or conflicts. A copy of your previous file will be kept on the backups directory.
-After you have reviewed and maybe changed the configuration files you can execute 'scipion install --j N'.
+After you have reviewed and maybe changed the configuration files you can execute `scipion install --j N`.
 The last step is to upgrade existing EM packages to follow the new name convention (package-version). To facilitate this step there is a script, _scripts/upgrade_release.py_, that will create symbolic links with the correct naming.
 
-From the point of view of a user the only thing to do is running `scipion config --update`, which will update the user scipion.conf file. This will warn the user of existing changes and manual intervention on the file might be needed to adapt location of packages to the new name convention.
+From the point of view of a user the only thing to do is running `scipion config --update`, which will update the user _scipion.conf_ file. This will warn the user of existing changes and manual intervention on the file might be needed to adapt location of packages to the new name convention.
