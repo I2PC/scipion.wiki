@@ -1,4 +1,4 @@
-This page intends to help users that are already using Scipion to minimize the effort of migrating from version 1.0.1 to 1.1.
+This page will guide users that are already using Scipion v1.0 or v1.0.1 to minimize the effort of migrating from version 1.0 to 1.1.
 There are different scenarios for the migration from the point of view of a sysadmin in charge of a central Scipion installation (later we will explain changes from a user point of view):
 
 1. Installation from binaries
@@ -8,7 +8,7 @@ You should then verify configuration files on _$SCIPION_HOME/config/_, in partic
 2. Installation from source
 Procedure is the same as above but besides you need to compile Scipion by running ```scipion install --j N``` (where N is the number of threads for compilation).
 
-In both cases you also need to install the required EM packages, please run ```scipion install --help``` to see the list of available packages. If you wish to use already installed packages then you should create the appropriate symlinks taking into account that they should be named package-version (again, running ```config install --help``` can help with that).
+In both cases you also need to install the required EM packages, please run ```scipion install --help``` to see the list of available packages. If you wish to use already installed packages then you should create the appropriate symlinks taking into account that they should be named package-version (again, running ```scipion install --help``` can help with that).
 
 3. Update using git
 If your current Scipion was installed from the git repository you should follow the next steps:
