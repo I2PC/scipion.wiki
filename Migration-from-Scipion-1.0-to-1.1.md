@@ -6,7 +6,7 @@ There are different scenarios for the migration from the point of view of a sysa
 * [Updating from git](#updating-from-git)
 * [Additional step for users](#additional-step-for-users)
 
-# Installation from binaries
+## Installation from binaries
 In this case the normal procedure is to download the compressed binaries [here](http://scipion.cnb.csic.es/m/download_form/), extract them in a different location and run ```scipion config```.
 You should then verify configuration files on _$SCIPION_HOME/config/_, in particular _scipion.conf_ and _hosts.conf_, comparing them with the old ones.
 
@@ -22,5 +22,5 @@ Then run ```scipion config --update``` to update Scipion configuration files. Th
 After you have reviewed and maybe changed the configuration files you can execute `scipion install --j N`.
 The last step is to upgrade existing EM packages to follow the new name convention (package-version). To facilitate this step there is a script, _scripts/upgrade_release.py_, that will create symbolic links with the correct naming.
 
-## 4 Additional step for users
+## Additional step for users
 From the point of view of a user the only thing to do is running `scipion config --update`, which will update the user _scipion.conf_ file. This will warn the user of existing changes and manual intervention on the file might be needed to adapt location of packages to the new name convention.
