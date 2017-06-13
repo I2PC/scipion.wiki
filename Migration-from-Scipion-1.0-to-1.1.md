@@ -11,7 +11,7 @@ In this case the normal procedure is to download the compressed binaries [here](
 You should then verify configuration files on _$SCIPION_HOME/config/_, in particular _scipion.conf_ and _hosts.conf_, comparing them with the old ones.
 
 ## Installation from source
-Follow the same procedure as above and compile Scipion by running ```scipion install --j N``` (where N is the number of threads for compilation).
+Follow the same procedure as above and compile Scipion by running ```scipion install -j N``` (where N is the number of threads for compilation).
 
 In both cases you also need to install the required EM packages, please run ```scipion install --help``` to see the list of available packages. If you wish to use already installed packages then you should create the appropriate symlinks taking into account that they should be named package-version (again, running ```scipion install --help``` can help with that).
 
@@ -19,7 +19,7 @@ In both cases you also need to install the required EM packages, please run ```s
 If your current Scipion was installed from the git repository you should follow the next steps:
 First update your code by doing ```git pull```
 Then run ```scipion config --update``` to update Scipion configuration files. This will add new variables and give you some useful warning on possible changes or conflicts. A copy of your previous file will be kept on the backups directory.
-After you have reviewed and maybe changed the configuration files you can execute `scipion install --j N`.
+After you have reviewed and maybe changed the configuration files you can execute `scipion install -j N`.
 The last step is to upgrade existing EM packages to follow the new name convention (package-version). To facilitate this step there is a script, _scripts/upgrade_release.py_, that will create symbolic links with the correct naming.
 
 ## Additional step for users
