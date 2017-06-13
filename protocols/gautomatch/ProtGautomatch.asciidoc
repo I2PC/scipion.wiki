@@ -11,7 +11,6 @@ However, the concept and usage of newer version has been largely updated, which 
 
 Brief manual describing program options and use cases can be found http://www.mrc-lmb.cam.ac.uk/kzhang/Gautomatch/Gautomatch_v0.53/Gautomatch_Brief_Manual.pdf[here].
 
-At this moment some advanced options related to exclusive picking (--exclusive_picking, --excluded_suffix, --global_excluded_box) are not supported by the protocol yet.
 
 [[input-parameters]]
 = Input parameters
