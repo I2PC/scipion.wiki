@@ -17,6 +17,10 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Webpage: http://blake.bcm.edu/emanwiki/EMAN2
 * Supported versions: *2.11* (Jun 2015), *2.12* (Oct 2015)
 
+==== ETHAN
+* Automated detection of spherical particles from electron micrographs
+* Supported versions: *1.2* (Oct 2001)
+
 ==== Frealign
 * Webpage: http://grigoriefflab.janelia.org/frealign
 * Supported versions: *9.07* (Apr 2014)
