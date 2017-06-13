@@ -11,7 +11,7 @@ at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== CTFFIND
 * Webpage: http://grigoriefflab.janelia.org/ctf
-* Supported versions: *3.6* (?), *4.0.15* (Jun 2015), *4.1.5* (Sep 2016)
+* Supported versions: *3.6* (?), *4.0.15* (Jun 2015), *4.1.5* (Sep 2016), *4.1.8* (Apr 2017)
 
 ==== EMAN
 * Webpage: http://blake.bcm.edu/emanwiki/EMAN2
@@ -21,11 +21,11 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Webpage: http://grigoriefflab.janelia.org/frealign
 * Supported versions: *9.07* (Apr 2014)
 
-==== Gautomatch*
+==== Gautomatch
 * Webpage: http://www.mrc-lmb.cam.ac.uk/kzhang/Gautomatch
 * Supported versions: *0.53* (Apr 2016)
 
-==== gCTF*
+==== gCTF
 * Webpage: http://www.mrc-lmb.cam.ac.uk/kzhang/Gctf
 * Supported versions: *0.50* (Mar 2016), *1.06* (Nov 2016)
 
@@ -33,15 +33,15 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Webpage: http://gem.loria.fr/gEMpicker
 * Supported versions: *1.1* (Dec 2015)
 
-==== IMAGIC-4D*
+==== IMAGIC-4D
 * Webpage: https://imagescience.de
 * Supported versions: *110308* (Mar 2011), *160418* (Apr 2016)
 
-==== Localrec*
+==== Localrec
 * Webpage: https://github.com/OPIC-Oxford/localrec
 * Supported versions: *1.1.0* (Jul 2016), *1.2.0* (Nov 2016)
 
-==== Magdistortion: estimate and correct*
+==== Magdistortion: estimate and correct
 * Webpage: http://grigoriefflab.janelia.org/magdistortion
 * Supported versions: *1.0.1* (Jan 2016)
 
@@ -49,13 +49,13 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Webpage: http://cryoem.ucsf.edu/software/driftcorr.html
 * Supported versions: *2.1* (Nov 21, 2013)
 
-==== Motioncor2*
+==== Motioncor2
 * Webpage: http://msg.ucsf.edu/em/software/motioncor2.html
 * Supported versions: *03-16-2016* (Mar 2016), *10-19-2016* (Nov 2016), *01-30-2017* (Jan 2017)
 
 ==== Relion
 * Webpage: http://www2.mrc-lmb.cam.ac.uk/relion/index.php/Main_Page
-* Supported versions: *1.3* (Aug 2014), *1.4*, *1.4-float* (Sep 2015), *2.0.3* (Jan 2017)*
+* Supported versions: *1.3* (Aug 2014), *1.4*, *1.4-float* (Sep 2015), *2.0.4* (Mar 2017)
 
 ==== ResMap
 * Webpage: http://resmap.sourceforge.net/
