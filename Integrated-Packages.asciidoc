@@ -73,5 +73,9 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Webpage: http://xmipp.cnb.csic.es
 * Supported versions: *3.2* (Jan-2016)
 
+==== Unblur & summovie
+* Webpage: http://grigoriefflab.janelia.org/unblur
+* Supported versions: *1.0.150529* (unblur), *1.0.2* (unblur & summovie, Jul 2015)
+
 ***
 Asterisk (*) marks the software available only in https://github.com/I2PC/scipion/tree/devel[devel] version of Scipion.
