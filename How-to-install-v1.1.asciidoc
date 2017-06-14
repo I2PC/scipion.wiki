@@ -2,10 +2,10 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 ***
 
 == Installing Scipion v1.1
-Basically you have 2 options:
+We have prepared 2 different guides depending on the mode you want to install scipion
 
-* install from Sources or github
-* install using binaries.
+* link:How-to-Install-1.1-sources[Installing from Sources or github].
+* link:How-to-Install-1.1-bin[Installing using binaries].
 
 == Upgrading from Scipion v1.0 or v1.0.1
-if you are updating your scipion installation, we recommend you to proceed as a new scipion installation and then follow our migration guide.
+If you are updating your scipion installation, we recommend you to proceed as a new scipion installation in a separate folder and then follow our link:Migration-from-Scipion-1.0-to-1.1[migration guide].
