@@ -1,5 +1,6 @@
 * link:Home[Home]
-** link:How-to-Install[How to Install]
+** link:How-to-Install-v1.1[How to Install V1.1]
+** link:How-to-Install[How to Install V1.0]
 ** link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols]
 * link:User-Documentation[Users]
 ** link:User-Documentation#tutorials[Tutorials]
