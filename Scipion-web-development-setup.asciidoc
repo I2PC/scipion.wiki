@@ -32,7 +32,7 @@ Open a console a run these commands
 ----
 mkdir ~/.config/scipion/myfirstmap
 mkdir ~/.config/scipion/myresmap
-mkdir ~/.config/scipion/mymovies
+mkdir ~/.config/scipion/movies
 ----
 
 You will also need to have a host.conf file on each of those folders, let's copy the main one from scipion.
@@ -41,7 +41,14 @@ From the $SCIPION_HOME:
 ----
  cp config/hosts.conf ~/.config/scipion/myfirstmap/
  cp config/hosts.conf ~/.config/scipion/myresmap/
- cp config/hosts.conf ~/.config/scipion/mymovies/
+ cp config/hosts.conf ~/.config/scipion/movies/
+----
+
+Create a /services folder for the movie alignment project samples and give it x permissions:
+
+----
+sudo mkdir /services
+sudo chmod 777 services
 ----
 
 === Install necessary packages
