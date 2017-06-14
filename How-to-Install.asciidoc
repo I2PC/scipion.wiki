@@ -3,7 +3,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 NOTE: For installation of Scipion v1.1 go link:How-to-install-v1.1[here]
 
-== Installing Scipion in 3 Steps
+== Installing Scipion V1.0 in 3 Steps
 
 === Step1: Download  
 You can install Scipion anywhere, as long as you have write permissions.
