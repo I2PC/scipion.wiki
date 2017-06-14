@@ -69,17 +69,6 @@ ProtResMap = {"useQueue": 0, "numberOfThreads": 1, "numberOfMpi": 1, "queueParam
 
 == Run the webserver
 
-The simplest way to test your installation is to run Scipion in webserver mode:
-
-----
-./scipion webserver
-----
-
-After this you should have it running at http://localhost:8000/
-
-(Note: the script starts the web server listening to 0.0.0.0, so it
-might be accessible from other computers too)
-
 If it is the first time you start the server you first need to run:
 
 ----
@@ -97,6 +86,16 @@ To generate the database that Django will use (used when uploading a file), run
 ./scipion webserver syncdb
 ----
 
+The simplest way to test your installation is to run Scipion in web-server mode:
+
+----
+./scipion webserver
+----
+
+After this you should have it running at http://localhost:8000/
+
+(Note: the script starts the web server listening to 0.0.0.0, so it
+might be accessible from other computers too)
 
 == Other useful commands
 
