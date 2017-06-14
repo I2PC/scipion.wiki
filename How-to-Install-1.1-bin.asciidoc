@@ -4,17 +4,15 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 == Installing Scipion in 3 Steps
 
 === Step 1: Download  
-You can install Scipion anywhere, as long as you have write permissions.
-If you want to share Scipion installation among different users
-you can use `/usr/local` or a similar path. If it is only for you, you can
-use your home directory as well. 
+You can install Scipion anywhere, as long as you have write permissions. If you want to share Scipion installation among different users you can use `/usr/local` or a similar path. If it is only for you, you can
+use your home directory as well.
 
 Go to the directory where you want to install Scipion, and download it:
 
-Go to link:http://scipion.cnb.csic.es/m/download_form/[Scipion Download Page], select either precompiled binaries or source code and fill the download form (this information is only used for download statistics). When the download is completed, you should have a compressed file like `scipion_v1.0.0_150130.tgz`. Move that file to the installation directory and decompress using *tar*:
+Go to link:http://scipion.cnb.csic.es/m/download_form/[Scipion Download Page], select precompiled binaries and fill the download form (this information is only used for download statistics). When the download is completed, you should have a compressed file like `scipion_v1.1_2017-06-14_linux64.tgz`. Move that file to the installation directory and decompress using *tar*:
 
 ----
-tar xvzf scipion_v1.0.0_150130.tgz
+tar xvzf scipion_v1.1_2017-06-14_linux64.tgz
 ----
 
 === Step 2: Dependencies
@@ -50,10 +48,7 @@ to check link:Host-Configuration[how to configure an execution host].
 
 ==== Installing other EM Packages
 
-Scipion can use the following EM software packages: Xmipp3, Relion,
-Spider, Eman2.1, frealign, ctffind, Resmap, unblur and summovie, among
-others. You can see the up-to-date list of available packages with this
-command:
+Scipion can use the following EM software packages: Xmipp3, Relion,Spider, Eman2.1, frealign, ctffind, Resmap, unblur and summovie, among others. You can see the up-to-date list of available packages with this command:
 
 ------------------------
 ./scipion install --help
@@ -68,9 +63,9 @@ To install one of the packages from the list (by default, all packages are insta
 You can also install multiple packages with a single install command:
 
 -------------------------------------------------------------------
-./scipion install --no-xmipp bsoft ctffind ctffind4 eman2.12 frealign
+./scipion install --no-xmipp bsoft ctffind ctffind4 eman-2.12 frealign
 or
-./scipion install --no-xmipp -j 5 relion-1.4 relion-1.4_float resmap spider 
+./scipion install --no-xmipp -j 5 relion-1.4 relion-1.4f resmap spider 
 -------------------------------------------------------------------
 
 *Note*: some EM packages may have extra requirements that needs to 
