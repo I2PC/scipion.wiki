@@ -48,7 +48,7 @@ Create a /services folder for the movie alignment project samples and give it x 
 
 ----
 sudo mkdir /services
-sudo chmod 777 services
+sudo chmod 777 /services
 ----
 
 === Install necessary packages
