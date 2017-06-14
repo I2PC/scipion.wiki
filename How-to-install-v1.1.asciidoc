@@ -3,6 +3,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipi
 
 == Installing Scipion v1.1
 Basically you have 2 options:
+
 * install from Sources or github
 * install using binaries.
 
