@@ -23,7 +23,7 @@ A 3D refinement protocol.
 === local monoRes: local resolution estimation
 Estimates the local resolutions to each voxel of a given map or half maps.
 
-image::images/protocols/xmipp/monores.png
+image::images/protocols/xmipp/monores.png[monores ochimera output]
 
 === movie gain estimation
 Estimates the gain image of a DDD camera, directly analyzing one of the movies.
