@@ -16,13 +16,13 @@ In Spain the CA in charge of issuing these types of certificates is TCS and the 
        . Click on "Request  Certificate" and the certificate will be automatically generated and installed on the browser
 * Be part of a supported Virtual Organization (VO). In our case, we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
 * Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
-* Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we can access the following:
+* Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we normally access the following:
 ** CESNET link:https://carach5.ics.muni.cz:11443/[Access Endpoint]
-** INFN-PADOVA link:https://egi-cloud.pd.infn.it:8787/[Access Endpoint]  
+** link:https://accelerated.ui.sav.sk/?page_id=52[IISAS] link:https://nova3.ui.savba.sk:8787/occi1.1/[Access Endpoint]  
 
-We normally use CESNET because operation is easier and resources are always available.
+We normally use CESNET for CPU VMs and IISAS for GPU VMs.
 
-In our group we have a dedicated machine where we have installed and configured all of this using a personal X509 IrisGrid certificate and the enmr.eu VO.  
+In our group we have a dedicated machine where we have installed and configured all of this using a personal X509 TCS certificate and the enmr.eu VO.  
 From this machine, you can create a proxy certificate (which gives you access to FedCloud resources) using the `voms-enmr` alias (`voms-proxy-init --cert CERT.p12 -voms enmr.eu --rfc --out myproxy-enmr.pem`).
 
 ## occi Command reference
