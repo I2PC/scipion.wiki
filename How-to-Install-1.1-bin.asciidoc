@@ -1,7 +1,7 @@
 image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250, link=http://scipion.cnb.csic.es]
 ***
 
-== Installing Scipion in 3 Steps
+== Installing Scipion v1.1 in 3 Steps
 
 === Step 1: Download  
 You can install Scipion anywhere, as long as you have write permissions. If you want to share Scipion installation among different users you can use `/usr/local` or a similar path. If it is only for you, you can
