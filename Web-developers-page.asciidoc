@@ -8,7 +8,7 @@ As a Scipion web developer you might be interested in:
 
 * link:Scipion-web-development-setup[Setting-your-web-development-environment]
 * link:Scipion-web-production-setup[Setting a production environment]
-* [Scipion web volume map visualization](Scipion web volume map visualization)
-* [Creating a new web tool](Creating a new webtool)
+* link:Scipion-web-volume-map-visualization[Scipion web volume map visualization]
+* link:Creating-a-new-webtool[Creating a new web tool]
 
-Legacy: [How to install drupal in sourceforge](How to install drupal in sourceforge)
+Legacy: link:How-to-install-drupal-in-sourceforge[How to install drupal in sourceforge]
