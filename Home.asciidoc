@@ -10,7 +10,7 @@ conversions. Additionally, all steps are tracked and can be reproduced
 later on.
 
 ==== Getting Started
-* Follow this step-by-step guide about link:How-to-Install-v1.1[How to Install Scipion].
+* Follow this step-by-step guide about link:How-to-Install[How to Install Scipion].
 * Complete the https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
 * Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols] (more than 100).
 
