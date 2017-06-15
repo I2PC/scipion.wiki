@@ -8,7 +8,7 @@ The following two protocols provide wrappers around Multivariate Statistical Ana
 [[Installation]]
 = Installation
 
-You will need to use https://github.com/I2PC/scipion/tree/devel[devel] git branch of Scipion to be able to run these protocols. Don't forget to set *IMAGIC_DIR* in `scipion.conf` file to the folder where the IMAGIC is installed (it is the same as *IMAGIC_ROOT* variable in your shell environment). If you want to use MPI-based parallel job execution, make sure you have `openmpi` directory inside IMAGIC installation folder.
+You will need to use https://github.com/I2PC/scipion/releases/tag/v1.1[1.1] version of Scipion to be able to run these protocols. Don't forget to set *IMAGIC_HOME* in `scipion.conf` file to the folder where the IMAGIC is installed (it is the same as *IMAGIC_ROOT* variable in your shell environment). If you want to use MPI-based parallel job execution, make sure you have `openmpi` directory inside IMAGIC installation folder.
 To check the installation, simply run the following Scipion test:
 ```
 scipion test tests.em.workflows.test_workflow_imagicMSA.TestImagicWorkflow
