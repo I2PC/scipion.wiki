@@ -1,0 +1,56 @@
+image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+***
+= Xmipp (Scipion v1.1) release notes
+Release date: 14-06-2017
+
+ 
+== Release note
+We are very pleased to announce the release of a new version of Xmipp. It’s been over a year since the previous and first version and we have been working on new EM methods and improving Scipion as well.
+ 
+== New features
+Xmipp team have been working on new methods.
+
+=== add noise (to volumes or particles)
+Adds noise to particles or volumes of different types: Uniform, Student or Gaussian.
+
+=== apply transformation matrix
+Applies transformation matrix  of an aligned volume on a set of particles to modify their angular assignment.
+
+=== create gallery
+Creates a gallery of projections from a volume. This gallery of projections may help to understand the images observed in the microscope.
+
+=== highres
+A 3D refinement protocol.
+
+=== local monoRes: local resolution estimation
+Estimates the local resolutions to each voxel of a given map or half maps.
+
+=== movie gain estimation
+Estimates the gain image of a DDD camera, directly analyzing one of the movies.
+
+=== multiple fsc
+Computes the FSCs between a reference volume and a set of input volumes.
+
+=== multireference alignability
+Performs soft alignment validation of a set of particles confronting them against a given 3DEM map, estimating the alignment precision and accuracy for each particle.
+
+=== normalize strain
+Normalize the local strain and rotations amongst several runs.
+
+=== rotational symmetry
+Estimates the orientation of a rotational axis and symmetrize.
+
+=== solid angles
+Construct image groups based on the angular assignment. All images assigned within a solid angle are assigned to a class. Classes are not exclusive and an image may be assigned to multiple classes.
+
+=== structure mapping
+A quantitative analysis of dissimilarities (distances) among the EM maps that placing the entire set of density maps into a common space of comparison.The approach is based on statistical analysis of distance among elastically aligned EM maps, and results in visualizing those maps as points in a lower dimensional distance space.
+
+=== subtract projection
+Subtracts volume projections from the experimental particles.
+
+=== validate overfitting
+Checks how the resolution changes with the number of projections used for 3D reconstruction. This method has been proposed by B. Heymann "Validation of 3D EM Reconstructions", 2015. 
+
+=== volume homogenizer
+Method to get two volume from different classes (with different conformation) and correcting (deforming) all images of one of the volumes (input volume) with respect to the another one as a reference, using optical flow algorithm.
