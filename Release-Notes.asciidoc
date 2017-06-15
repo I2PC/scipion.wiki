@@ -27,7 +27,7 @@ GPU-accelerated particle picking program developed by K. Zhang allows template-b
 GPU-accelerated program for CTF determination, refinement and evaluation. At this moment movie options, CTF refinement for particles and tilt refinement options are not supported yet.
 
 ==== link:https://www.imagescience.de/smi.html[Imagic]
-We have added Imagic MSA classification method. Further information is available from our wiki.
+We have added Imagic MSA classification method. Further information is available from our link:https://github.com/I2PC/scipion/wiki/ImagicProtMSA[wiki].
 
 ==== link:https://github.com/OPIC-Oxford/localrec/wiki[Localized reconstruction]
 A general method for the localized three-dimensional reconstruction of substructures bound to a larger particle. After determination of the particle orientations via conventional methods, local areas corresponding to the subunits ('subparticles') can be extracted and treated as single particles.
@@ -69,7 +69,7 @@ We have also done a lot of work to consolidate Scipion, improving the usability 
 * Scipion install script now provides a possibility to choose package version for installation.
 * Export bibliographic references into bibtext file.
 * Notebook: write project notes in your favourite text editor.
-* link:https://github.com/I2PC/scipion/wiki/labels[Labels]: any protocol can now be labelled with a name and/or color. This helps to orient within a protocol tree * in large projects. (Use Ctrl+T to loop through modes)
+* link:https://github.com/I2PC/scipion/wiki/labels[Labels]: any protocol can now be labelled with a name and/or color. This helps to orient within a protocol tree in large projects. (Use Ctrl+T to loop through modes)
 * Age mode: Coloring the boxes by “age”, the younger the bluest. (Use Ctrl+T to loop through modes)
 * Zooming and panning a project’s protocol tree (Use “Shift + mouse wheel”)
 * link:https://github.com/I2PC/scipion/wiki/Linear-picking[Linear picking] mode, eraser size modification are now available in xmipp particle picker.
