@@ -8,7 +8,12 @@ You will need to:
 
 * Own a X509 certificate. 
 Yo can obtain a certificate from your national link:https://www.eugridpma.org/members/worldmap/[IGTF Certificate Authority (CA)].
-For example in Spain, link:https://pki.irisgrid.es/rat26/new/csr.php?eet=usr[request a new one from IRISgrid]
+In Spain the CA in charge of issuing these types of certificates is TCS and the steps for CSIC are:
+       . Go to https://digicert.com/sso
+       . Write "csic" in the field and select the option with the institution full name. Click on "Start single sign-on"
+       . Provide your CSIC intranet credentials
+       . Fill up the form, select Grid Premium as the certificate type, expiration date and e-mail
+       . Click on "Request  Certificate" and the certificate will be automatically generated and installed on the browser
 * Be part of a supported Virtual Organization (VO). In our case, we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
 * Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
 * Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we can access the following:
