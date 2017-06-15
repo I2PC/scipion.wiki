@@ -17,8 +17,8 @@ In Spain the CA in charge of issuing these types of certificates is TCS and the 
 * Be part of a supported Virtual Organization (VO). In our case, we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
 * Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
 * Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we normally access the following:
-** CESNET: Access Endpoint-> link:https://carach5.ics.muni.cz:11443/
-** link:https://accelerated.ui.sav.sk/?page_id=52[IISAS]: Access Endpoint-> link:https://nova3.ui.savba.sk:8787/occi1.1/
+** CESNET: Access Endpoint-> https://carach5.ics.muni.cz:11443/
+** link:https://accelerated.ui.sav.sk/?page_id=52[IISAS]: Access Endpoint-> https://nova3.ui.savba.sk:8787/occi1.1/
 
 We normally use CESNET for CPU VMs and IISAS for GPU VMs.
 
