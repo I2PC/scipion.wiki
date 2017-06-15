@@ -6,8 +6,8 @@ First of all check out our link:Introduction-to-Scipion-web[Introduction to Scip
 
 As a Scipion web developer you might be interested in:
 
-* link:Setting-your-web-development-environment[Scipion web development setup]
-* [Setting a production environment](Scipion web production setup)
+* link:Scipion-web-development-setup[Setting-your-web-development-environment]
+* link:Scipion-web-production-setup[Setting a production environment]
 * [Scipion web volume map visualization](Scipion web volume map visualization)
 * [Creating a new web tool](Creating a new webtool)
 
