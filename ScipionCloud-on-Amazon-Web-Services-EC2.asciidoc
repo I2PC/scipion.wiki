@@ -8,7 +8,7 @@ __If you need assistance using ScipionCloud, or want to report a bug, do not hes
 
 Depending on your computing needs, you can run ScipionCloud on a single node ("instance", in Amazon terminology, or using an elastic cluster.
 
-Currently, the biggest instance in Amazon EC2 is m4.10xlarge (40 vCPU and 160 GB of RAM), and r3.8xlarge (32 vCPU and 244 GB RAM) for memory demanding needs. If you wish to scale beyond that, we recommend to switch to a cluster of instances.
+Amazon EC2 offers a wide range of instance types, that can be check on https://aws.amazon.com/ec2/instance-types/[AWS instance types].
 
 == Single instance
 
