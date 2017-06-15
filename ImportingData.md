@@ -8,7 +8,7 @@ Table of Contents:
 * [Movies, volumes, averages, masks etc.](#movies-volumes-averages-masks-etc)
 * [Import/export Scipion projects and workflows](#importexport-scipion-projects-and-workflows)
 
-###Introduction
+### Introduction
 In Scipion the import is almost the only place where the user needs to deal directly
 with files. In our model each protocol has very well defined inputs and outputs, which
 are data objects. These objects (_SetOfMovies_, _SetOfParticles_, _Volume_, _CTFModel_,
@@ -17,7 +17,7 @@ When importing data like _SetOfMovies_, _SetOfMicrographs_ or _SetOfParticles_, 
 user provides critical information (such as the **Pixel Size**). This information will not
 be requested any more and should be properly propagated.
 
->
+
 Since important information is provided during the import step, it is recommended
 to take your time to check that all input parameters are correct.
 When importing, the binary files are not copied to the project to avoid data
@@ -65,7 +65,7 @@ Scipion will try to automatically read metadata associated with particles (align
 * **scipion** - **.sqlite** file created previously with Scipion, e.g. _particles.sqlite_
 * **xmipp3** - Xmipp metadata file, e.g. _images.xmd_
 
-###Tilt pairs
+### Tilt pairs
 Protocol **scipion - import tilted micrographs** allows to import tilt pair images, e.g. from RCT dataset. In this first version of the protocol, pairs assignment is done by micrograph order but in next versions a wizard will be provided.
 
 This means the patterns for tilt pair images should be i.e. **img_untilt_*.tif** and **img_tilt_*.tif**, corresponding to micrographs **img_untilt_01.tif**, **img_untilt_02.tif** etc. and **img_tilt_01.tif**, **img_tilt_02.tif** etc.
