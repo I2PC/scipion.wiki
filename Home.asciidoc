@@ -1,4 +1,4 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250, link=http://scipion.cnb.csic.es]
+image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250, link=http://scipion.cnb.csic.es]
 ***
 
 Scipion is an image processing framework for obtaining 3D models of
@@ -11,7 +11,7 @@ later on.
 
 ==== Getting Started
 * Follow this step-by-step guide about link:How-to-Install[How to Install Scipion].
-* Complete the https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
+* Complete the https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
 * Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols] (more than 100).
 
 ==== How to Contribute
