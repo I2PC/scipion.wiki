@@ -10,4 +10,4 @@ We have prepared 2 different guides depending on the mode you want to install sc
 == Upgrading from Scipion v1.0 or v1.0.1
 If you are updating your scipion installation, we recommend you to proceed as a new scipion installation in a separate folder and then follow our link:Migration-from-Scipion-1.0-to-1.1[migration guide].
 
-NOTE: For installation of previous Scipion version (v1.0) go link:How-to-install[here]
+NOTE: For installation of previous Scipion version (v1.0) go link:How-to-install-v1.0[here]
