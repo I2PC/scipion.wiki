@@ -2,11 +2,11 @@ Work in progress!
 
 On this page you will find information for developers who need to deal with Scipion Web.
 
-First of all check out our [Introduction to Scipion web](Introduction to Scipion web).
+First of all check out our link:Introduction-to-Scipion-web[Introduction to Scipion web].
 
 As a Scipion web developer you might be interested in:
 
-* [Setting your web development environment](Scipion web development setup)
+* link:Setting-your-web-development-environment[Scipion web development setup]
 * [Setting a production environment](Scipion web production setup)
 * [Scipion web volume map visualization](Scipion web volume map visualization)
 * [Creating a new web tool](Creating a new webtool)
