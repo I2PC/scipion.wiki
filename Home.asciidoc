@@ -21,3 +21,4 @@ later on.
 ==== More Documentation
 * Extra documentation is divided into two main categories: link:User-Documentation[Users] and link:Developers-Page[Developers].
 
+==== https://github.com/I2PC/scipion/wiki/ScipionCloud[Scipion on the Cloud]
