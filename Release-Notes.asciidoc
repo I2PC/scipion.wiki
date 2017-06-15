@@ -15,7 +15,7 @@ We are very pleased to announce the release of a new version of link:http://scip
 === EM Packages
 
 ==== Xmipp
-Xmipp has been also improved and new methods have been added. Please see xmipp release notes for details.
+Xmipp has been also improved and new methods have been added. Please see link:xmipp_release_notes[xmipp release notes] for details.
 
 ==== link:http://www.sciencedirect.com/science/article/pii/S1047847700942795[Ethan picker]
 Automated detection of spherical particles from electron micrographs.
