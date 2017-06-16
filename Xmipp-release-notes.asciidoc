@@ -1,12 +1,7 @@
 = Xmipp (Scipion v1.1) release notes
 Release date: 14-06-2017
-
  
-== Release note
 We are very pleased to announce the release of a new version of Xmipp. It’s been over a year since the previous and we have been working on new EM methods and improving Scipion as well. Some of the new developments are listed below.
- 
-== New features
-Xmipp team have been working on new methods.
 
 === add noise (to volumes or particles)
 Adds noise to particles or volumes of different types: Uniform, Student or Gaussian.
