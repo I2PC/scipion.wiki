@@ -26,6 +26,9 @@ A new 3D refinement protocol for solving the problem of reconstructing the 3D st
 
 image::images/protocols/xmipp/highresf.png[figure, comparing highres output]
 
+=== Assignment of tilt pairs
+
+
 === link:https://github.com/I2PC/scipion/wiki/XmippProtMonoRes[local monoRes]: local resolution estimation
 Estimates the local resolutions to each voxel of a given map or half maps.
 
