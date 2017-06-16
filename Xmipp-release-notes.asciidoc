@@ -18,7 +18,7 @@ Applies transformation matrix  of an aligned volume on a set of particles to mod
 Creates a gallery of projections from a volume. This gallery of projections may help to understand the images observed in the microscope.
 
 === highres
-A 3D refinement protocol.
+A new 3D refinement protocol for solving the problem of reconstructing the 3D structure of a macromolecule from an homogeneous population of images. It is based on a subproblem decomposition: 1) Angular assignment in which an experimental image can occupy multiple orientations; 2) 3D Reconstruction with weights; 3) Volume restoration. The algorithm is normally used in the so-called "gold-standard" paradigm. However, this is not a requirement of the algorithm. 
 
 === link:https://github.com/I2PC/scipion/wiki/XmippProtMonoRes[local monoRes]: local resolution estimation
 Estimates the local resolutions to each voxel of a given map or half maps.
@@ -26,7 +26,7 @@ Estimates the local resolutions to each voxel of a given map or half maps.
 image::images/protocols/xmipp/monores.png[monores ochimera output, height=400, width=550]
 
 === movie gain estimation
-Estimates the gain image of a DDD camera, directly analyzing one of the movies.
+Estimates the gain image of a DDD camera, directly analyzing the movies. This gain is needed to have the set of recorded frames into a coherent gray level range, homogeneous  over the whole image. The algorithm does not need any other input than the DED movie itself, being capable of providing an estimate of the camera gain image, helping to identify dead pixels and cases of incorrectly calibrated cameras. We propose the algorithm to be used either to validate the experimentally acquired gain image (for instance, to follow its possible change over time) or to verify that there is no residual gain image after experimentally correcting for the camera gain.
 
 === multiple fsc
 Computes the FSCs between a reference volume and a set of input volumes.
