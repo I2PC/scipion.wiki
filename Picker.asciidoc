@@ -1,4 +1,4 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 [[overview]]
@@ -14,16 +14,16 @@ Shift + mouse scroll. After some training we can activate autopick to
 pick particles automatically. 
 
 .Picker main GUI
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/picker.png[]
+image::https://github.com/I2PC/scipion/wiki/images/guis/picker.png[]
 
 [[toolbar]]
 = Toolbar
 
 From the toolbar we can select particle size, color and shapes: circle,
 square, center. Also to speed the picking process up we can use 
-image:https://github.com/biocompwebs/scipion/wiki/images/guis/center.png[height=20px]. This
+image:https://github.com/I2PC/scipion/wiki/images/guis/center.png[height=20px]. This
 tool centers particles automatically, using templates (see section
-Window: Particles and Templates). The image:https://github.com/biocompwebs/scipion/wiki/images/guis/zoom.png[height=20px] button, when activated, allows the user to retain magnification and source
+Window: Particles and Templates). The image:https://github.com/I2PC/scipion/wiki/images/guis/zoom.png[height=20px] button, when activated, allows the user to retain magnification and source
 rectangle when switching from one micrograph to another.
 
 [[menu]]
@@ -41,7 +41,7 @@ If required, we can also invert X or Y axis, or apply some scale factor
 to coordinates.
 
 .Import particles dialog
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/import.png[width="400"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/import.png[width="400"]
 
 [[filters]]
 == Filters
@@ -64,12 +64,12 @@ calculated automatically as we pick particles (using cross-correlation)
 autopicking.
 
 .Templates
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/templates.png[width="400"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/templates.png[width="400"]
 Particles picked can be displayed and centered using particles
 window, shown below, since this window provides more detail. 
 
 .Templates
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/particles.png[width="400"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/particles.png[width="400"]
 
 [[help]]
 == Help
@@ -77,7 +77,7 @@ image::https://github.com/biocompwebs/scipion/wiki/images/guis/particles.png[wid
 From the help menu the user can access this url or visualize help tips.
 
 .Help tips
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/tips.png[width="600"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/tips.png[width="600"]
 
 [[autopick]]
 == Autopick

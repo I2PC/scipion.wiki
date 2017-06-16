@@ -1,4 +1,4 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 Electron microscopy image processing follows a common workflow.
@@ -6,18 +6,18 @@ Protocols for the different image processing steps are represented below
 (click on image to see full size image).
 
 .General EM protocols hierarchy
-image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_protocol.svg[width="900" height ="300"]
+image::https://cdn.rawgit.com/wiki/I2PC/scipion/images/classes_protocol.svg[width="900" height ="300"]
 
 
 Data objects processed on these protocols are the following:
 
 .Electron microscopy data objects
-image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_data.svg[width="900"]
+image::https://cdn.rawgit.com/wiki/I2PC/scipion/images/classes_data.svg[width="900"]
 
 Each package provides its own implementation of the different protocols, e.g.: Xmipp.
 
 .Xmipp EM protocols hierarchy
-image::https://cdn.rawgit.com/wiki/biocompwebs/scipion/images/classes_xmipp_protocols.svg[width="900",height="300"]
+image::https://cdn.rawgit.com/wiki/I2PC/scipion/images/classes_xmipp_protocols.svg[width="900",height="300"]
 
 *Note:* These diagrams were generated using *pyreverse* in the following
 way:

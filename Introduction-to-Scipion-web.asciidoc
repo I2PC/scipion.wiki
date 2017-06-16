@@ -1,7 +1,7 @@
 :toc:
 :toc-placement!: 
 
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 toc::[]
 
@@ -26,7 +26,7 @@ To understand the right works for the templates in Django, firstly, it
 is necessary to explain the model-view-controller pattern applied to
 Django.
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/DjangoGeneral.png[DjangoGeneral.png]
+image::https://github.com/I2PC/scipion/wiki/images/wd/DjangoGeneral.png[DjangoGeneral.png]
 
 To render a template Django, follow these steps:
 
@@ -90,7 +90,7 @@ structure; here the MVC diagram is applied to the Scipion code.
 [[mvc-diagram-applied-to-the-scipion-code]]
 == MVC diagram applied to the scipion code
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagramMVC.png[diagramMVC]
+image::https://github.com/I2PC/scipion/wiki/images/wd/diagramMVC.png[diagramMVC]
 
 [[templates-diagram]]
 == Templates diagram
@@ -100,7 +100,7 @@ The template architecture is organized inside Scipion code as follows:
 [[general-templates]]
 === General templates
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates.png[]
+image::https://github.com/I2PC/scipion/wiki/images/wd/diagram_templates.png[]
 
 This templates can be found under 'web/pages/templates' folder.
 
@@ -137,7 +137,7 @@ but used to render groups.
 [[wizard-templates]]
 === Wizard templates
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates_wiz.png[]
+image::https://github.com/I2PC/scipion/wiki/images/wd/diagram_templates_wiz.png[]
 
 * _wiz__base.html__: template base with a static style used just for
 wizard templates. All the others wizard templates extend from this base
@@ -165,7 +165,7 @@ inner and outer radius of a volume for a list of 100 volumes.
 [[showj-templates]]
 === Showj templates
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_templates_showj.png[]
+image::https://github.com/I2PC/scipion/wiki/images/wd/diagram_templates_showj.png[]
 
 * _showj__base.html__: template base with a flex style used just for
 showj templates.
@@ -214,7 +214,7 @@ at this new language, visit https://docs.djangoproject.com/en/1.4/topics/templat
 The architecture for javascript libraries organized inside the Scipion code
 is next:
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_libraries.png[]
+image::https://github.com/I2PC/scipion/wiki/images/wd/diagram_libraries.png[]
 
 [[template-libraries]]
 == Template Libraries
@@ -410,7 +410,7 @@ function auxMethod1(elm1, elm2){
 
 The organization chosen by the CSS files has to be explained taking the template pages as a reference. 
 
-image::https://github.com/biocompwebs/scipion/wiki/images/wd/diagram_css.png[CSS diagram, width=600]
+image::https://github.com/I2PC/scipion/wiki/images/wd/diagram_css.png[CSS diagram, width=600]
 
 
 

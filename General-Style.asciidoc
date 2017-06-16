@@ -1,4 +1,4 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 [[branding-guidelines]]
@@ -40,7 +40,7 @@ find some other colors in Scipion they are usually used with purpose
 design. Therefore you should not use these or any other new colors
 unless it was extremely necessary.
 
-image::https://github.com/biocompwebs/scipion/wiki/images/colors.png"[width="699", height="50"]
+image::https://github.com/I2PC/scipion/wiki/images/colors.png"[width="699", height="50"]
 
 Firebrick (b22222): Red color for background label
 

@@ -1,6 +1,6 @@
 :toc:
 :toc-placement!:
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 [[ide-eclipse-standard]]
@@ -101,7 +101,7 @@ In this case the process is the same as above, but you have to select
 *URI* instead of **Local**, being all this process equivalent to
 download from **command line**. You have to use the "Clone URI" link according to
 your permission as seen on **How to Git**, for example type directly
-https://github.com/biocompwebs/scipion.git in the URI field. The different
+https://github.com/I2PC/scipion.git in the URI field. The different
 fields should be fulfilled automatically. Click on Next. In Branch
 Selection window mark the branches you want to download (by default, as for now, master, stable and v1.0 should be enough). Click on
 **Next**. Type the folder where the scipion code is going to be

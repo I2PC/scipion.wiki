@@ -1,4 +1,4 @@
-<img src="https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif" align="left" vspace="6" width="250"> <br><br>
+<img src="https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif" align="left" vspace="6" width="250"> <br><br>
 ***
 This page compiles a list of common errors that can appear when using Scipion.
 

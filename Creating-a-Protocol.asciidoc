@@ -1,7 +1,7 @@
 :toc:
 :toc-placement!:
 
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 In Scipion, we define _Protocol_ as a processing task that involves the
 execution of several steps. Each step can execute Python code or call
@@ -223,7 +223,7 @@ Parallelization].
 The above definition will generate a desktop GUI as shown in the
 following figure:
 
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/ml2d_form.png[]
+image::https://github.com/I2PC/scipion/wiki/images/guis/ml2d_form.png[]
 
 
 === Defining Steps
@@ -443,7 +443,7 @@ link:HowToDevelopPackage[Developers - How to add a new package].
 In this case, there is a reference for the whole protocol and some extra
 references are added depending on whether some variants are activated. The
 citation will be displayed in the GUI as links to each publication. They
-can be shown using the image:https://github.com/biocompwebs/scipion/wiki/images/guis/cite_icon.png[] from the protocol header in the form GUI or in the project windows in the _Methods_ tab of
+can be shown using the image:https://github.com/I2PC/scipion/wiki/images/guis/cite_icon.png[] from the protocol header in the form GUI or in the project windows in the _Methods_ tab of
 the selected protocol.
 
 [source,python]

@@ -1,4 +1,4 @@
-image::https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
+image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
 This page aims to introduce you in the usage of Scipion GUI. To start
@@ -11,7 +11,7 @@ tests.em.workflows.test_workflow_spiderMDA and
 tests.em.workflows.test_workflow_xmipp).
 
 .Create a new project
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/new_project.png[width="800"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/new_project.png[width="800"]
 
 
 ==== Spider Workflow
@@ -35,7 +35,7 @@ inputs and outputs, execution logs or documentation - also provides
 "Analyze Results" button to visualize outputs.
 
 .Project GUI in Protocols Mode
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/project.png[width="800"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/project.png[width="800"]
 
 If we switch to Data mode left panel displays EM objects registered for
 each type and right panel displays project data tree, with protocol
@@ -45,7 +45,7 @@ opened using double click. This mode allows us to track image processing
 emphasizing on data handling.
 
 .Project GUI in Data Mode.
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/datamode.png[width="800"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/datamode.png[width="800"]
 
 TestSpiderWorkflow project imports a set of particles, preprocess and
 aligns them to finally use it as input for different 2D classification
@@ -53,7 +53,7 @@ algorithms. If we open filter particles protocol (using edit) the
 following form is displayed:
 
 .Filter Particles Protocol Form
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/filter.png[]
+image::https://github.com/I2PC/scipion/wiki/images/guis/filter.png[]
 
 Protocol provides cite references and help util to introduce user on the
 subject (Fig. 4-5). Form possess two sections: Run and Input. Run
@@ -72,13 +72,13 @@ object (Fig. 6) or a wizard GUI (through eye button). Parameters are
 showed considering expert level selected (Normal, Advanced or Expert).
 
 .Protocol Cite
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/cite.png[width="600"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/cite.png[width="600"]
 
 .Protocol Help
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/protocol_help.png[width="600"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/protocol_help.png[width="600"]
 
 .List of SetOfParticles objects registered.
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/inputlist.png[width="600"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/inputlist.png[width="600"]
 
 
 We can visualize filtered particles using "Analyze Results" (Fig. 7).
@@ -90,7 +90,7 @@ In this project we use it to refine output from a 2D classification
 algorithm.
 
 .ShowJ displaying filtered particles
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/particles2.png[width="700"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/particles2.png[width="700"]
 
 If we select 2D classification protocol `spider-classify kmeans` and
 open output classes, we can see representative particle for each class
@@ -100,7 +100,7 @@ operation registers a subset protocol with this classes as input and the
 set of classes with enabled items as output.
 
 .ShowJ displaying a SetOfClasses
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/classes.png[width="700"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/classes.png[width="700"]
 
 * Xmipp Workflow*
 
@@ -108,7 +108,7 @@ If you open TestXmippWorkflow the following project GUI is displayed
 (Fig. 9):
 
 .TestXmippWorkflow Project GUI
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/xmipp-project.png[width="800"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/xmipp-project.png[width="800"]
 
 This project imports a set of micrographs (eg: Fig. 10), reduce its
 image size using downsample and estimates their CTF. Then, picks
@@ -118,14 +118,14 @@ rotational spectra. We use it to illustrate CTF and particle picking
 GUIs.
 
 .ShowJ displaying input micrograph with "gaussian blur" filter applied
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/micrograph.png[width="700"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/micrograph.png[width="700"]
 
 ShowJ GUI for single images is displayed above (see Showj)
 
 Screen micrographs produces this output:
 
 .CTF Recalculate Wizard.
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/ctf2.png[width="700"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/ctf2.png[width="700"]
 
 We can use CTF wizard to redefine input parameters to recalculate CTF on
 specific micrographs. Recalculate CTFs will register a new protocol that
@@ -136,7 +136,7 @@ Particle picking can be done in Scipion using Xmipp, Eman, Bsoft, etc.
 In this tutorial we chose Xmipp Particle Picker, see Fig. 12.
 
 .Xmipp Particle Picker GUI
-image::https://github.com/biocompwebs/scipion/wiki/images/guis/picking.png[width="1000"]
+image::https://github.com/I2PC/scipion/wiki/images/guis/picking.png[width="1000"]
 
 The Xmipp picker allows us to iterate over the micrographs to pick
 particles, see link:Picker[Xmipp Particle Picker]. After we have done

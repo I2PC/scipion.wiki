@@ -1,4 +1,4 @@
-<img src="https://github.com/biocompwebs/scipion/wiki/images/scipion_logo.gif" align="left" vspace="6" width="250"> <br><br>
+<img src="https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif" align="left" vspace="6" width="250"> <br><br>
 ***
 
 Table of Contents:
@@ -10,18 +10,18 @@ Table of Contents:
 ### Tutorials
 ***
 
-**Introduction to Scipion**:  <img src="https://github.com/biocompwebs/scipion/wiki/images/12.VolumeChimera.png" alt="12.VolumeChimera.png" height="96" align="right"> This tutorial provides a quick introduction to processing with Scipion. It is designed to take a short time while illustrating the main concepts. The tutorial uses 3 micrographs from the Grigorieff [BPV dataset](http://grigoriefflab.janelia.org/papillomavirus). A final virus 3D map is obtained.  
-*Guide*: [scipion\_tutorial\_intro.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_intro.pdf)
+**Introduction to Scipion**:  <img src="https://github.com/I2PC/scipion/wiki/images/12.VolumeChimera.png" alt="12.VolumeChimera.png" height="96" align="right"> This tutorial provides a quick introduction to processing with Scipion. It is designed to take a short time while illustrating the main concepts. The tutorial uses 3 micrographs from the Grigorieff [BPV dataset](http://grigoriefflab.janelia.org/papillomavirus). A final virus 3D map is obtained.  
+*Guide*: [scipion\_tutorial\_intro.pdf](https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_intro.pdf)
 
 ***
 
-**Initial model estimation** <img src="https://github.com/biocompwebs/scipion/wiki/images/00.ReconstructedVolume.png" alt="00.ReconstructedVolume.png" height="96" align="right">This tutorial uses different methods to obtain an initial 3D map. Methods covered are RCT, Ransac, Eman and Reconstruct Significant.
-<br> *Guide*: [scipion\_tutorial\_initialvolume.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_initialvolume.pdf)<br>
+**Initial model estimation** <img src="https://github.com/I2PC/scipion/wiki/images/00.ReconstructedVolume.png" alt="00.ReconstructedVolume.png" height="96" align="right">This tutorial uses different methods to obtain an initial 3D map. Methods covered are RCT, Ransac, Eman and Reconstruct Significant.
+<br> *Guide*: [scipion\_tutorial\_initialvolume.pdf](https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_initialvolume.pdf)<br>
 
 ***
 
-**Mix-and-match in Scipion**: <img src="https://github.com/biocompwebs/scipion/wiki/images/betagal.png" alt="00.ReconstructedVolume.png" height="96" align="right"> This tutorial presents a more complete workflow of Cryo-EM single particles inside Scipion. It is focused on demonstrate the combination of different EM-packages. This tutorial follows the processing pipeline described for [Relion 1.3 tutorial](http://www2.mrc-lmb.cam.ac.uk/groups/scheres/relion13_tutorial.pdf) with Beta-galactosidase data.
-<br>*Guide*: [scipion\_tutorial\_betagal.pdf](https://github.com/biocompwebs/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf) 
+**Mix-and-match in Scipion**: <img src="https://github.com/I2PC/scipion/wiki/images/betagal.png" alt="00.ReconstructedVolume.png" height="96" align="right"> This tutorial presents a more complete workflow of Cryo-EM single particles inside Scipion. It is focused on demonstrate the combination of different EM-packages. This tutorial follows the processing pipeline described for [Relion 1.3 tutorial](http://www2.mrc-lmb.cam.ac.uk/groups/scheres/relion13_tutorial.pdf) with Beta-galactosidase data.
+<br>*Guide*: [scipion\_tutorial\_betagal.pdf](https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf) 
 
 ***
  
@@ -42,6 +42,6 @@ Table of Contents:
 ### Presentations 
 
 -   **2015 - 05**: Presentation at IGBMC, Strasbourg.
--   **2015 - 04**: [Scipion\_20150428\_Cambridge.pdf](https://github.com/biocompwebs/scipion/wiki/presentations/Scipion_20150428_Cambridge.pdf) Scipion presentation at MRC-LMB, Cambridge.
--   **2014 - 09**: [Scipion\_20140915\_Scripps.pdf](https://github.com/biocompwebs/scipion/wiki/presentations/Scipion_20140915_Scripps.pdf) Scipion overview presented at Scripps.
+-   **2015 - 04**: [Scipion\_20150428\_Cambridge.pdf](https://github.com/I2PC/scipion/wiki/presentations/Scipion_20150428_Cambridge.pdf) Scipion presentation at MRC-LMB, Cambridge.
+-   **2014 - 09**: [Scipion\_20140915\_Scripps.pdf](https://github.com/I2PC/scipion/wiki/presentations/Scipion_20140915_Scripps.pdf) Scipion overview presented at Scripps.
 
