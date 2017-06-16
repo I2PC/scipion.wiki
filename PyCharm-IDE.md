@@ -7,7 +7,7 @@
 * Download PyCharm's community version [here](https://www.jetbrains.com/pycharm/download/#section=linux). Install following the instructions for your platform. 
 * Clone Scipion git repository in your machine:
   `git clone https://github.com/I2PC/scipion.git`
-* Create a new Scipion project (File -> New Project. Enter your Scipion directory in Location).
+* Create a new Scipion project (Choose "open" in the open project dialog and select your scipion directory).
 
 ## Debugging
 There is a couple of commands that we need to run before starting PyCharm in order to be able to debug and use the "Attach to local process" option. A handy way is to modify PyCharm's init script:
