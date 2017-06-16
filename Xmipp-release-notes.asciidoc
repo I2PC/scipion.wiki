@@ -11,6 +11,9 @@ Xmipp team have been working on new methods.
 === add noise (to volumes or particles)
 Adds noise to particles or volumes of different types: Uniform, Student or Gaussian.
 
+=== combine pdbs
+Combine two or more pdbs into a single file.
+
 === apply transformation matrix
 Applies transformation matrix  of an aligned volume on a set of particles to modify their angular assignment.
 
@@ -28,7 +31,7 @@ image::images/protocols/xmipp/highresf.png[figure, comparing highres output]
 
 === Assignment of tilt pairs
 
-Random Conical Tilt requires establishing the correspondence between untilted and tilted particles. This protocol allows automatic picking on the untilted, automatic picking on the tilted and the protocol will automatically find the correspondences.
+Random Conical Tilt requires establishing the correspondence between untilted and tilted particles. This protocol allows automatic picking on the untilted, automatic picking on the tilted and the protocol will automatically find the correspondences. See the paper http://www.sciencedirect.com/science/article/pii/S104784771630212X[here].
 
 === link:https://github.com/I2PC/scipion/wiki/XmippProtMonoRes[local monoRes]: local resolution estimation
 Estimates the local resolutions to each voxel of a given map or half maps.
@@ -52,9 +55,8 @@ Performs soft alignment validation of a set of particles confronting them agains
 
 image::images/protocols/xmipp/soft_validation.png[soft validation output, height=600, width=400]
 
-
-=== normalize strain
-Normalize the local strain and rotations amongst several runs. See the paper http://www.sciencedirect.com/science/article/pii/S1047847716300600[here].
+=== calculate strain and normalize strain
+Given two states of the same molecule, calculate the local forces that deform one state into the other. The analysis of these forces reveal local rotations and local stretches/compressions. See the paper http://www.sciencedirect.com/science/article/pii/S1047847716300600[here].
 
 === rotational symmetry
 Estimates the orientation of a rotational axis and symmetrize.
