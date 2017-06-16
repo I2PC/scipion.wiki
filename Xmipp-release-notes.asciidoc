@@ -18,7 +18,11 @@ Applies transformation matrix  of an aligned volume on a set of particles to mod
 Creates a gallery of projections from a volume. This gallery of projections may help to understand the images observed in the microscope.
 
 === highres
-A new 3D refinement protocol for solving the problem of reconstructing the 3D structure of a macromolecule from an homogeneous population of images. It is based on a subproblem decomposition: 1) Angular assignment in which an experimental image can occupy multiple orientations; 2) 3D Reconstruction with weights; 3) Volume restoration. The algorithm is normally used in the so-called "gold-standard" paradigm. However, this is not a requirement of the algorithm.
+A new 3D refinement protocol for solving the problem of reconstructing the 3D structure of a macromolecule from an homogeneous population of images. It is based on a subproblem decomposition:
+
+. Angular assignment in which an experimental image can occupy multiple orientations; 
+. 3D Reconstruction with weights;
+. Volume restoration. The algorithm is normally used in the so-called "gold-standard" paradigm. However, this is not a requirement of the algorithm.
 
 image::images/protocols/xmipp/highresf.png[figure, comparing highres output]
 
@@ -36,7 +40,11 @@ image::images/protocols/xmipp/gain.png[gain estimation output]
 Computes the FSCs between a reference volume and a set of input volumes.
 
 === link:http://www.biorxiv.org/content/early/2016/11/16/088062[multireference alignability]
-Performs soft alignment validation of a set of particles confronting them against a given 3DEM map, estimating the alignment precision and accuracy for each particle. This approach is able to quantify the alignment precision and accuracy of the 3D alignment process, which is then being used to help the reconstruction process in a number of ways, such as: (1) Providing quality indicators of the macromolecular map for soft validation, (2) Assessing the degree of homogeneity of the sample and, (3), Selecting subsets of representative images (pruning).
+Performs soft alignment validation of a set of particles confronting them against a given 3DEM map, estimating the alignment precision and accuracy for each particle. This approach is able to quantify the alignment precision and accuracy of the 3D alignment process, which is then being used to help the reconstruction process in a number of ways, such as: 
+
+. Providing quality indicators of the macromolecular map for soft validation
+. Assessing the degree of homogeneity of the sample 
+. Selecting subsets of representative images (pruning).
 
 image::images/protocols/xmipp/soft_validation.png[soft validation output, height=600, width=400]
 
