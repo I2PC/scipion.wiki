@@ -38,7 +38,7 @@ image::images/protocols/xmipp/soft_validation.png[soft validation output, height
 
 
 === normalize strain
-Normalize the local strain and rotations amongst several runs.
+Normalize the local strain and rotations amongst several runs. See the paper http://www.sciencedirect.com/science/article/pii/S1047847716300600[here].
 
 === rotational symmetry
 Estimates the orientation of a rotational axis and symmetrize.
@@ -47,7 +47,7 @@ Estimates the orientation of a rotational axis and symmetrize.
 Construct image groups based on the angular assignment. All images assigned within a solid angle are assigned to a class. Classes are not exclusive and an image may be assigned to multiple classes.
 
 === structure mapping
-A quantitative analysis of dissimilarities (distances) among the EM maps that placing the entire set of density maps into a common space of comparison.The approach is based on statistical analysis of distance among elastically aligned EM maps, and results in visualizing those maps as points in a lower dimensional distance space.
+A quantitative analysis of dissimilarities (distances) among the EM maps that placing the entire set of density maps into a common space of comparison.The approach is based on statistical analysis of distance among elastically aligned EM maps, and results in visualizing those maps as points in a lower dimensional distance space. See the paper http://www.sciencedirect.com/science/article/pii/S0006349516300704[here].
 
 === subtract projection
 Subtracts volume projections from the experimental particles.
