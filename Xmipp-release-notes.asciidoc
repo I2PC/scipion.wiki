@@ -28,6 +28,7 @@ image::images/protocols/xmipp/highresf.png[figure, comparing highres output]
 
 === Assignment of tilt pairs
 
+Random Conical Tilt requires establishing the correspondence between untilted and tilted particles. This protocol allows automatic picking on the untilted, automatic picking on the tilted and the protocol will automatically find the correspondences.
 
 === link:https://github.com/I2PC/scipion/wiki/XmippProtMonoRes[local monoRes]: local resolution estimation
 Estimates the local resolutions to each voxel of a given map or half maps.
