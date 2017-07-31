@@ -80,6 +80,11 @@ Supported versions: *2.11* (Jun 2015), *2.12* (Oct 2015)
 .Details:
 * Check that a link was properly created in `software/em/eman2.11` and/or `software/em/eman2.12`
 
+== CCP4
+Sice CCP4 instalation requires to sign a licence agreement we have not included in the 
+instalation script. Please install it as described in http://www.ccp4.ac.uk/download/#os=linux
+and then follow the instruction of the "Linking to existing package installations" section
+
 == Linking to existing package installations
 
 If you want to use existing installations of your packages instead of
