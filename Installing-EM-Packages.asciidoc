@@ -84,8 +84,10 @@ Supported versions: *2.11* (Jun 2015), *2.12* (Oct 2015)
 Since CCP4 installation requires to sign a licence agreement we have not included this package in the 
 installation script. Please install it as described in http://www.ccp4.ac.uk/download/#os=linux
 and then follow the instruction of the link[link] (Linking to existing package installations) section
+xref:anchor-1[anchor-link]
 
-== [link]Linking to existing package installations
+== Linking to existing package installations
+[[anchor-link]]
 
 If you want to use existing installations of your packages instead of
 having Scipion install them for you, just go to the `software/em`
