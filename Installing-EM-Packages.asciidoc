@@ -83,7 +83,7 @@ Supported versions: *2.11* (Jun 2015), *2.12* (Oct 2015)
 == CCP4
 Since CCP4 installation requires to sign a licence agreement we have not included this package in the 
 installation script. Please install it as described in http://www.ccp4.ac.uk/download/#os=linux
-and then follow the instruction of the [link](Linking to existing package installations) section
+and then follow the instruction of the link[link] (Linking to existing package installations) section
 
 == [link]Linking to existing package installations
 
