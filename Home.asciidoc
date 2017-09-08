@@ -12,7 +12,8 @@ later on.
 ==== Getting Started
 * Follow this step-by-step guide about link:How-to-Install[How to Install Scipion].
 * Complete the https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
-* Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols] (more than 100).
+* Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols] (more than 150).
+* Take a look at our link:https://www.youtube.com/user/BiocompWebs[tutorial videos].
 
 ==== How to Contribute
 * link:Contact-Us[Contact us] to report bugs or suggest new features. We would like to hear from you.
