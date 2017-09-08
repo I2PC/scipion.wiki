@@ -14,6 +14,7 @@ later on.
 * Complete the https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf[Mix-and-Match Tutorial] illustrating how to use several packages.
 * Take a look at the list of current integrated link:Integrated-Packages[Packages] and link:Integrated-Protocols[Protocols] (more than 150).
 * Take a look at our link:https://www.youtube.com/user/BiocompWebs[tutorial videos].
+* Know more about the link:http://i2pc.es/coss/Docencia/ImageProcessing/imageProcessingInEM.pdf[theory and practice] behind Image Processing in EM.
 
 ==== How to Contribute
 * link:Contact-Us[Contact us] to report bugs or suggest new features. We would like to hear from you.
