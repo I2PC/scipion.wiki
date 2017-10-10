@@ -4,6 +4,8 @@
 
 === link:Scipion-on-the-EGI-Federated-Cloud[ScipionCloud on the EGI Federated Cloud]
 
+== link:Scipion-Cloud-for-training[Scipion Cloud for training]
+
 == Cloud-related projects
 
 ScipionCloud development has been possible thanks to European Horizon 2020, the biggest EU Research and Innovation programme, which has financed the following projects:
