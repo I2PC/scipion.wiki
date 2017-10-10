@@ -23,11 +23,11 @@ The group is responsible for the **Integration of existing Cryo-EM web services,
 
 https://about.west-life.eu[Westlife Project web site]
 
-== link:Scipion-Cloud-for-training[Scipion Cloud for training]
-
 Scipion has been chosen as the main use case to design Westlife architecture as described http://internal-wiki.west-life.eu/w/index.php?title=WP4_Scipion_Usecase[here].
 
 === Instruct Research and Development pilot project
 Pilot EM cloud Computing was a project to deploy and test Scipion software on AWS EC2 platform and create a public Scipion AMI that could be used by EM users to easily instantiate its own Scipion Virtual Machine on the AWS cloud.
 
 The aim was to have a standalone Scipion AMI that could be used as a stand-alone or as a elastic cluster.
+
+== link:Scipion-Cloud-for-training[Scipion Cloud for training]
