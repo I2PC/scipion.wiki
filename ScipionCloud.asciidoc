@@ -4,8 +4,6 @@
 
 === link:Scipion-on-the-EGI-Federated-Cloud[ScipionCloud on the EGI Federated Cloud]
 
-== link:Scipion-Cloud-for-training[Scipion Cloud for training]
-
 == Cloud-related projects
 
 ScipionCloud development has been possible thanks to European Horizon 2020, the biggest EU Research and Innovation programme, which has financed the following projects:
@@ -24,6 +22,8 @@ _"Bring the world of complex data analysis in Structural Biology to a simple Web
 The group is responsible for the **Integration of existing Cryo-EM web services, Scipion Web Tools, on the VRE**.
 
 https://about.west-life.eu[Westlife Project web site]
+
+== link:Scipion-Cloud-for-training[Scipion Cloud for training]
 
 Scipion has been chosen as the main use case to design Westlife architecture as described http://internal-wiki.west-life.eu/w/index.php?title=WP4_Scipion_Usecase[here].
 
