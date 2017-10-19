@@ -112,9 +112,12 @@ GPU instances (IISAS)
 
 Currently there is not a proper image for Scipion training in the FedCloud, however there are two instances running that could be cloned if needed.
 These machine can be accessed at:
+
 https://scipiongpu-training-westlife.fedcloud.eu/scipion
+
 https://scipion-training-westlife.fedcloud.eu/scipion
+
 Guacamole user is scipion and password ask me :)
-That machine contains exactly the same software as the AWS image, with the exception of cuda 7.5 that is not installed.
-That machine is a gpu1cpu6 type on IISAS GPU-Cloud site (https://accelerated.ui.sav.sk/?page_id=355) with 1 GPU Nvidia Tesla K20 (4 GB RAM), 6 CPUs and 24 GB RAM.
+Those machines contains exactly the same software as the AWS image, with the exception of cuda 7.5 that is not installed.
+The GPU machine is a gpu1cpu6 type on IISAS GPU-Cloud site (https://accelerated.ui.sav.sk/?page_id=355) with 1 GPU Nvidia Tesla K20 (4 GB RAM), 6 CPUs and 24 GB RAM.
 ExtendedBetagal workflow runs ok except Optical Flow that is not compiled with GPU support.
