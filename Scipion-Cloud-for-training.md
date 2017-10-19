@@ -5,5 +5,5 @@ Only AWS admin user can do that, but these are the steps.
 * Go to EC2 services
 * Select AMIs on the left side menu
 * Select i2pc-training-2 and click on _Launch_
-image::https://github.com/I2PC/scipion/wiki/images/cloud/AWS console - AMIs.png[width="800"]
+![AWS console - AMIs](https://github.com/I2PC/scipion/wiki/images/cloud/AWS console - AMIs.png)
 
