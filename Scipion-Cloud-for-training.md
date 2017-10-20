@@ -104,12 +104,11 @@ If Elastic IPs were specified they might imply extra costs. Elastic IPs are free
 
 We could also use the FedCloud for training with the following considerations:
 * We normally operate through Virtual Organization enmr.eu (Westlife project) but we could also use VO training.egi.eu
-* The agreement to use the latest is:
-GPU instances (IISAS)
-** 2 VMs with 6 CPU cores, 1 GPU and 12GB of RAM (in normal condition)
-** 4 VMs with 6 CPU cores, 1 GPU and 12GB of RAM (require reservation)
-    Non GPU instances are not a problem.
-* They have a FedCloud Client UI (Ubuntu 16.04.02) already configured with 40 different training accounts. Every 6h, a cron job updates the proxy for each user with the PUSP generated from the robot. They can create an account for me on that UI. This is useful if we want students to start their own VMs but this is not the normal case.
+* The agreement to use the latest for GPU instances (IISAS) is:
+  * 2 VMs with 6 CPU cores, 1 GPU and 12GB of RAM (in normal condition)
+  * 4 VMs with 6 CPU cores, 1 GPU and 12GB of RAM (require reservation)
+* Non GPU instances are not that restricted using different providers (CESNET, IISAS)
+* They have a FedCloud Client UI (Ubuntu 16.04.02) already configured with 40 different training accounts. Every 6h, a cron job updates the proxy for each user with the PUSP generated from the robot. They can create an account for us on that UI. This is useful if we want students to start their own VMs but this is not the normal case.
 
 ## FedCloud instances for training
 
@@ -120,7 +119,11 @@ https://scipiongpu-training-westlife.fedcloud.eu/scipion
 
 https://scipion-training-westlife.fedcloud.eu/scipion
 
-Guacamole user is scipion and password ask me :)
+Guacamole user is scipion and password ask me :).
+
 Those machines contains exactly the same software as the AWS image, with the exception of cuda 7.5 that is not installed.
-The GPU machine is a gpu1cpu6 type on IISAS GPU-Cloud site (https://accelerated.ui.sav.sk/?page_id=355) with 1 GPU Nvidia Tesla K20 (4 GB RAM), 6 CPUs and 24 GB RAM.
+
+The GPU machine is a gpu1cpu6 type on IISAS GPU-Cloud site (https://accelerated.ui.sav.sk/?page_id=355) with 1 GPU Nvidia Tesla K20 (4 GB RAM), 6 CPUs, 24 GB RAM and 80 GB disk.
 ExtendedBetagal workflow runs ok except Optical Flow that is not compiled with GPU support.
+
+The non-GPU machine is a sym_mammoth type on CESNET MetaCloud site () with 32 CPUs, 32 GB RAM and 80 GB RAM.
