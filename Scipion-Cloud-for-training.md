@@ -95,6 +95,7 @@ So, for instance, for a typical two days course in Europe (AWS Ireland region) o
 * Instance: 16*1.09$ = 17.44$
 * EBS volume: 30*0.133*48/720 = 0.266$
 * The cost of downloading final results (maps) which are in order of MB are irrelevant.
+
 Total cost per machine for a 2 days course is around 18$ (tax included).
 
 If Elastic IPs were specified they might imply extra costs. Elastic IPs are free while they are allocated to a running instance, but if the instance is stopped or terminated the IP costs 0.006$/hour, which for a 2 days course might be considered irrelevant.
