@@ -73,6 +73,7 @@ The following software is installed on the machine:
   * resmap   1.1.5s2
   * Spider 21.13
   * Summovie 1.0.2
+
 Chimera is not installed because it hangs out the guacamole connection.
 * Nvidia driver version 375
 * CUDA 7.5 and 8.0 under /usr/local/ (default cuda links to 7.5).
