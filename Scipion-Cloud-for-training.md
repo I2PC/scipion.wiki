@@ -63,16 +63,16 @@ The following software is installed on the machine:
 
 * Scipion on /usr/local/scipion (git installation branch master but moving to other branches is possible)
 * EM Packages:
-** Bsoft 1.9.0
-** Ctffind4 4.1.5
-** Eman 2.12
-** Frealing 9.07
-** Motioncor2 16.10.19
-** Motioncorr 2.1
-** Relion 1.4 and 2.0
-** resmap   1.1.5s2
-** Spider 21.13
-** Summovie 1.0.2
+* * Bsoft 1.9.0
+* * Ctffind4 4.1.5
+* * Eman 2.12
+* * Frealing 9.07
+* * Motioncor2 16.10.19
+* * Motioncorr 2.1
+* * Relion 1.4 and 2.0
+* * resmap   1.1.5s2
+* * Spider 21.13
+* * Summovie 1.0.2
 Chimera is not installed because it hangs out the guacamole connection.
 * Nvidia driver version 375
 * CUDA 7.5 and 8.0 under /usr/local/ (default cuda links to 7.5).
