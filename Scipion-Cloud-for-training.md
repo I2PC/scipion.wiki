@@ -89,7 +89,8 @@ To logout from guacamole session it is advised to click on ‘Ctrl-Tab-alt’ se
 
 On AWS you pay for time you consume resources. In this case we have to pay for the time that instances are up running plus the disk space they occupy even when they are stopped. Also, we should pay for downloading data.
 Typical GPU instance type used for the course is p2.xlarge and it costs 1.09$/hour in AWS Ireland region.
-EBS volume costs 0.133$/GB/month. Downloads costs 0.11$/GB
+EBS volume costs 0.133$/GB/month. Downloads costs 0.11$/GB.
+
 So, for instance, for a typical two days course in Europe (AWS Ireland region) one p2.xlarge instance with a 30 GB disk assuming that machine is up for 16 hours but it exists during 48 hours will have the following cost:
 * Instance: 16*1.09$ = 17.44$
 * EBS volume: 30*0.133*48/720 = 0.266$
