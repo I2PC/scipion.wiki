@@ -63,7 +63,7 @@ The following software is installed on the machine:
 
 * Scipion on /usr/local/scipion (git installation branch master but moving to other branches is possible)
 * EM Packages:
-* * Bsoft 1.9.0
+- Bsoft 1.9.0
 * * Ctffind4 4.1.5
 * * Eman 2.12
 * * Frealing 9.07
