@@ -7,7 +7,7 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 From early stages in the development of Scipion, we have included a
 number of automatic tests. There is an automatic tool (buildbot) that
 executes periodically those tests and those executions can be 
-examined in http://scipion.cnb.csic.es/buildbot/
+examined in http://heisenberg.cnb.csic.es:9980/#/
 
 Some of these tests run very quick. Their main goal is to validate the
 behavior of some important classes and functions (in the spirit of unit
