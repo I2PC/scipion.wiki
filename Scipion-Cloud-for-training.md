@@ -81,7 +81,7 @@ Chimera is not installed because it hangs out the guacamole connection.
 
 The ExtendedBetagal finished project can be found under Scipion projects while project raw data is located at /data/relion13_tutorial.
 
-To logout from guacamole session it is advised to click on ‘Ctrl-Tab-alt’ select ‘Logout’ or ‘Disconnect’ from scipion submenu as shown below.
+To logout from guacamole session it is advised to click on ‘Ctrl-Shift-Alt’ select ‘Logout’ or ‘Disconnect’ from scipion submenu as shown below.
 
 ![Guacamole desktop - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/Guacamole%20desktop%20-%20disconnect.png)
 
