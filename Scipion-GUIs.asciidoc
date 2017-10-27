@@ -27,8 +27,8 @@ Conical Tilt (RCT).
 
 To the right the sequence of protocols executed by the user and its
 state (running, finished, aborted) is listed. We can visualize it using
-list or tree views. Also we can edit or copy a protocol (to rerun it),
-delete it, see steps or access execution database.
+list or tree views. Starting from Scipion version 1.1 it is possible to create labels associated with different protocols. You can find more details link:../labels[here]. Also we can edit or copy a protocol (to rerun it),
+delete it, see steps or access execution database. 
 
 Bottom right panel displays information for the selected run, such as
 inputs and outputs, execution logs or documentation - also provides
