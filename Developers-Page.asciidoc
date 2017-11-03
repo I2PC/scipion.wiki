@@ -11,6 +11,7 @@ On this page, you will find documentation about the Scipion architecture and how
 * link:Architecture[Architecture]. Take a look at the "big picture" of the Scipion architecture.
 * link:Scipion-EM-Classes[Scipion EM Classes] Diagram containing EM Classes and its relations.
 * link:Release-Notes[Release Notes] What has been done in each release.
+* link:Scipion-roadmap-2018[Road map 2018] What we want to do for the next release.
 
 ==== Extending Scipion
 * link:Adding-packages[Adding a Package]
