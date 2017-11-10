@@ -5,6 +5,37 @@ In the last months, we have been working on an extension of Scipion to process d
 
 On top of that, we have added the concept of monitors, the special protocols that constantly check how the execution of other protocols is going. We have developed several GUIs that are refreshed periodically and produce a graphical summary (e.g, CTF defocus values, system load etc). A summary is also generated in HTML format that can be easily copied to a public website to provide access for external users. (link:http://scipion.cnb.csic.es/scipionbox/lastHTMLReport/[See an example here]).
 
-=== Launching the demo
+== Launching the demo
 *NOTE: This information is only available since today at branch: release-1.1.facilities-devel.*
 
+=== Requirements
+To run the demo as it is you need to have installed:
+* motioncor2
+* ctffind4
+* eman
+* jmbFalconMovies dataset
+
+
+----
+scipion install motioncor2 ctffind4 eman
+scipion testdata --download jmbFalconMovies
+----
+
+
+=== Usage
+After installing all the requirements you just have to run:
+----
+scipion demo
+----
+
+This will pop up a small wizard like the one below ready to go.
+
+image::https://user-images.githubusercontent.com/785633/32671584-4592a404-c648-11e7-8602-2a5b4bde3d48.png[Cryo EM Streaming demo wizard]
+
+You can leave all the displayed data untouched since it goes right with the test data. Once you click on the "Start demo" button scipion should appear with the new project loaded running in streaming mode:
+
+image::https://user-images.githubusercontent.com/785633/32671892-61e856fc-c649-11e7-88bf-a161e2f3e2d1.png[Cryo EM workflow in streaming]
+
+Import is already importing files and the rest are scheduled. As soon as there is any input available, the protocols will start processing it and making it available for the next protocol in line.
+
+The "Monitor summary" is monitoring the progress and generating an HTML report with the outcome of the data.
