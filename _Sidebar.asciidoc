@@ -6,6 +6,7 @@
 ** link:User-Documentation#graphical-interface-manuals[GUI manuals]
 ** link:User-Documentation#processing-how-tos[Processing How-To's]
 ** link:User-Documentation#presentations[Presentations]
+* link:Streaming-Processing[Facilities]
 * link:Developers-Page[Developers]
 * link:http://scipion.cnb.csic.es/m/services/[Web Tools]
 * link:https://github.com/I2PC/scipion/wiki/ScipionCloud[Scipion on the Cloud]
