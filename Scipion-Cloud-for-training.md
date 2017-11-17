@@ -1,4 +1,4 @@
-# AWS for Scipion training
+# AWS for Scipion training (only for the i2pc group)
 ## Creating AWS instances for training
 Only AWS admin user can do that, but these are the steps.
 * Login to [AWS console](https://aws.amazon.com/)
