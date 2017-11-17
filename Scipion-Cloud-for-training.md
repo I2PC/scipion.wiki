@@ -115,11 +115,11 @@ We could also use the FedCloud for training with the following considerations:
 Currently there is not a proper image for Scipion training in the FedCloud, however there are two instances running that could be cloned if needed.
 These machine can be accessed at:
 
-https://scipiongpu-training-westlife.fedcloud.eu/vnc.html
+https://scipiongpu-training.westlife.fedcloud.eu/vnc.html
 
 This machine is not accessed through guacamole but using noVNC. It only requires password.
 
-https://scipion-training-westlife.fedcloud.eu/scipion
+https://scipion-training.westlife.fedcloud.eu/scipion
 
 Guacamole user is scipion and password ask me :).
 
