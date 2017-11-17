@@ -123,9 +123,11 @@ https://scipion-training.westlife.fedcloud.eu/scipion
 
 Guacamole user is scipion and password ask me :).
 
-Those machines contains exactly the same software as the AWS image, with the exception of cuda 7.5 that is not installed.
+Non-GPU machine contains exactly the same software as the AWS training image. 
+
+GPU machine uses release1.1-facilities-branch that contains the streaming demo. Both cuda 8.0 and cuda 7.5 are installed. Chimera is also installed and can be used via [TurboVNC/VirtualGL](https://docs.google.com/document/d/1zXvh5iAGk4k4pZSLdXcUYSKrtCplgUYfQ9INXjlbC1Y/edit?usp=sharing).
 
 The GPU machine is a gpu1cpu6 type on IISAS GPU-Cloud site (https://accelerated.ui.sav.sk/?page_id=355) with 1 GPU Nvidia Tesla K20 (4 GB RAM), 6 CPUs, 24 GB RAM and 80 GB disk.
 ExtendedBetagal workflow runs ok except Optical Flow that is not compiled with GPU support.
 
-The non-GPU machine is a sym_mammoth type on CESNET MetaCloud site () with 32 CPUs, 32 GB RAM and 80 GB RAM.
+The non-GPU machine is a sym_mammoth type on CESNET MetaCloud site () with 32 CPUs, 32 GB RAM and 80 GB disk.
