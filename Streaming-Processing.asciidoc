@@ -45,3 +45,9 @@ image::https://user-images.githubusercontent.com/785633/32671892-61e856fc-c649-1
 Import is already importing files and the rest are scheduled. As soon as there is any input available, the protocols will start processing it and making it available for the next protocol in line.
 
 The "Monitor summary" is monitoring the progress and generating an HTML report with the outcome of the data.
+
+To see the HTML summary report from Scipion you must first select (click) on the Summary monitor box, and once it is selected, click on the "Analyze result" button (down-right). A window like this will pop up:
+
+image::https://user-images.githubusercontent.com/785633/33026513-e0c59966-ce10-11e7-9850-2a4bda805247.png[Summary monitor results window]
+
+Then click on the "Open HTML report" button. A browser will show you something like (link:http://scipion.cnb.csic.es/scipionbox/lastHTMLReport/[this])
