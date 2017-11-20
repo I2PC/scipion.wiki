@@ -119,9 +119,9 @@ https://scipiongpu-training.westlife.fedcloud.eu/vnc.html
 
 https://scipion-training.westlife.fedcloud.eu/vnc.html
 
-This machines do not have guacamole installed, instead they use TurboVNC + noVNC. They only requires a password.
+These machines do not have guacamole installed, instead they use TurboVNC + noVNC. They only requires a password.
 
-Non-GPU machine contains exactly the same software as the AWS training image. Chimera is (slowly) working using [mesa package](www.mesa3d.org) (software acceleration).
+Non-GPU machine has Scipion 1.1 release installed. Chimera works (slowly) using [mesa package](www.mesa3d.org) (software acceleration).
 
 GPU machine uses release1.1-facilities-branch that contains the streaming demo. Both cuda 8.0 and cuda 7.5 are installed. Chimera is also installed and can be used via [TurboVNC/VirtualGL](https://docs.google.com/document/d/1zXvh5iAGk4k4pZSLdXcUYSKrtCplgUYfQ9INXjlbC1Y/edit?usp=sharing) (hardware acceleration).
 
