@@ -40,17 +40,17 @@ You can install them with (this example is for Debian/Ubuntu distros. See for [F
 
 **Configure**
 
-After installing the link:How-to-Install#Dependencies[dependencies], you can proceed to generate configuration files.
+After installing the [dependencies](How-to-Install#Dependencies), you can proceed to generate configuration files.
 
     cd scipion
     ./scipion config
 
-You will be asked to share **scipion usage only** data. Sharing https://github.com/I2PC/scipion/wiki/Collecting-Usage-Statistics-for-Scipion[usage data] will help to make Scipion better.
+You will be asked to share **scipion usage only** data. Sharing [usage data](https://github.com/I2PC/scipion/wiki/Collecting-Usage-Statistics-for-Scipion) will help to make Scipion better.
 
 This command will generate the configuration files (if not present)
 and will try to automatically find configuration paths. 
 
-If everything is OK (all green in the output) you can proceed to next step. If there
+If everything is OK (all green in the output) you can proceed to the next step. If there
 is a problem (red colored output), you will need to edit `config/scipion.conf`
 file in your preferred text editor and run `./scipion config` again.
 Read more about [editing the configuration file](Scipion-Configuration).
@@ -58,7 +58,7 @@ Read more about [editing the configuration file](Scipion-Configuration).
 The file `config/hosts.conf` contains
 some properties of the execution machine. This configuration file is particularly important for
 clusters that use a Queue System. If you are installing Scipion on a cluster, you probably will want 
-to check link:Host-Configuration[how to configure an execution host].
+to check [how to configure an execution host](Host-Configuration).
 
 
 **Compile**
@@ -72,7 +72,7 @@ compilation. You should adjust this value according to your system.
 
 By default, Scipion installs **opencv** and **scipy**, which are big libraries
 and are only used by few programs. It is possible to skip the installation of opencv and scipy by
-using the `--no-opencv` and `--no-scipy` options. See link:Scipion-build-times-distribution[Scipion build times chart] for more details on how long each step of the installation takes. If you have problems compiling Scipion, see https://github.com/I2PC/scipion/wiki/Troubleshooting[Troubleshooting] page.
+using the `--no-opencv` and `--no-scipy` options. See [Scipion build times chart](Scipion-build-times-distribution) for more details on how long each step of the installation takes. If you have problems compiling Scipion, see [Troubleshooting](https://github.com/I2PC/scipion/wiki/Troubleshooting) page.
 
 #### Installing other EM Packages
 
@@ -94,7 +94,7 @@ or
 
 **Note**: some EM packages may have extra requirements that need to 
 be installed or that you can use existing EM packages installations.
-For more information please check link:Installing-EM-Packages[how to install EM packages]. 
+For more information please check [how to install EM packages](Installing-EM-Packages). 
 
 #### Cleaning up
 
@@ -110,6 +110,6 @@ The downloaded .tgz files of the EM packages can also be removed:
 
 ### Next Steps
 * Test your installation by running at least the _Small_ and _Medium_ tests mentioned in
-link:Running-Tests[running tests page].
+[running tests page](Running-Tests).
 * Update a previous installation (from git): `git pull && ./scipion install -j 5`. You will get the latest changes without installing everything that is already in place (like the external libraries and Python modules).
-* Complete some of the link:User-Documentation#Tutorials[Scipion Tutorials].
+* Complete some of the [Scipion Tutorials](User-Documentation#Tutorials).
