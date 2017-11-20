@@ -117,15 +117,13 @@ These machine can be accessed at:
 
 https://scipiongpu-training.westlife.fedcloud.eu/vnc.html
 
-This machine is not accessed through guacamole but using noVNC. It only requires password.
+https://scipion-training.westlife.fedcloud.eu/vnc.html
 
-https://scipion-training.westlife.fedcloud.eu/scipion
+This machines do not have guacamole installed, instead they use TurboVNC + noVNC. They only requires a password.
 
-Guacamole user is scipion and password ask me :).
+Non-GPU machine contains exactly the same software as the AWS training image. Chimera is (slowly) working using [mesa package](www.mesa3d.org) (software acceleration).
 
-Non-GPU machine contains exactly the same software as the AWS training image. 
-
-GPU machine uses release1.1-facilities-branch that contains the streaming demo. Both cuda 8.0 and cuda 7.5 are installed. Chimera is also installed and can be used via [TurboVNC/VirtualGL](https://docs.google.com/document/d/1zXvh5iAGk4k4pZSLdXcUYSKrtCplgUYfQ9INXjlbC1Y/edit?usp=sharing).
+GPU machine uses release1.1-facilities-branch that contains the streaming demo. Both cuda 8.0 and cuda 7.5 are installed. Chimera is also installed and can be used via [TurboVNC/VirtualGL](https://docs.google.com/document/d/1zXvh5iAGk4k4pZSLdXcUYSKrtCplgUYfQ9INXjlbC1Y/edit?usp=sharing) (hardware acceleration).
 
 The GPU machine is a gpu1cpu6 type on IISAS GPU-Cloud site (https://accelerated.ui.sav.sk/?page_id=355) with 1 GPU Nvidia Tesla K20 (4 GB RAM), 6 CPUs, 24 GB RAM and 80 GB disk.
 ExtendedBetagal workflow runs ok except Optical Flow that is not compiled with GPU support.
