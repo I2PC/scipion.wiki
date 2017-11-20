@@ -12,14 +12,14 @@ use your home directory as well.
 Go to the directory where you want to install Scipion, and download it
 using one of the following ways:
 
-**From Scipion Webpage**
+#### From Scipion Webpage
 
 Go to [Scipion Download Page](http://scipion.cnb.csic.es/m/download_form/), select source code and fill the download form (this information is only used to generate download statistics). When the download is completed, you should have a compressed file like `scipion_v1.1_2017-06-14_source.tgz`. Move that file to the installation directory and decompress using **tar**:
 
     tar xvzf scipion_v1.1_2017-06-14_source.tgz
 
 
-**From GitHub**
+#### From GitHub
 
 Clone Scipion repository (install **git** if not present in your system):
 
@@ -88,7 +88,9 @@ You can also install multiple packages with a single install command:
 
 
     ./scipion install --no-xmipp bsoft ctffind ctffind4 eman-2.12 frealign
+
 or
+
     ./scipion install --no-xmipp -j 5 relion* -1.4 relion-1.4f resmap spider 
 
 
