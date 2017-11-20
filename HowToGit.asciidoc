@@ -218,6 +218,17 @@ the merging conflicts are unaffected by this command.
 git merge --abort
 -----------------
 
+[[avoid-merge-commits]]
+== Avoid merge commits
+
+If you want to avoid merge commits follow this http://kernowsoul.com/blog/2012/06/20/4-ways-to-avoid-merge-commits-in-git/[link]
+
+In summary use: 
+-----------------
+git pull --rebase
+-----------------
+or make it the default behavior in the config.
+
 [[commits-and-differences]]
 = Commits
 
