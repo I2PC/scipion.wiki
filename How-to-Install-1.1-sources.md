@@ -40,7 +40,7 @@ You can install them with (this example is for Debian/Ubuntu distros. See for [F
 
 **Configure**
 
-After installing the [dependencies](How-to-Install#Dependencies), you can proceed to generate configuration files.
+After installing the [dependencies](#Dependencies), you can proceed to generate configuration files.
 
     cd scipion
     ./scipion config
