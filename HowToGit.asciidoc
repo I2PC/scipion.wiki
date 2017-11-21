@@ -277,51 +277,60 @@ git blame
 Since January-2016, we started to follow the *git-flow* development methodology using git.
 
 Summarizing, there are two main branches: *master* and *devel*. New branches should be opened
-from devel for each new feature that will be included in the next release. Feature-branches should be merged back through Pull Requests in GitHub to allow peer-review and discussions. Master branch should always contains a released status. When we are ready for a new release, we should create a release-branch from devel and only commit bug-fixes to it. When this release-branch is merged (also through Pull Request) to master, it means a new release that should be tagged in master. 
+from devel for each new feature that will be included in the next release. Feature-branches should be merged back through Pull Requests in GitHub to allow peer-review and discussions. Master branch should always contain a released status. When we are ready for a new release, we should create a release-branch from devel and only commit bug-fixes to it. When this release-branch is merged (also through Pull Request) to master, it means a new release that should be tagged in master. 
 
-The following image illustrate very well this workflow and a very nice explanation can be found 
+The following image illustrates very well this workflow and a very nice explanation can be found 
 http://nvie.com/posts/a-successful-git-branching-model/[here].
 
 image:http://nvie.com/img/git-model@2x.png[Git-Flow, width=500, link=http://nvie.com/posts/a-successful-git-branching-model/]
 
-= Gitting in Scpion (experimental - 21-11-2017)
-This is a temptative approach about how to set up you git using scipion. Currently, there is one repo and all developers are mainly creating branches over 70 now making it, at least confusing.
+= Gitting in Scipion (experimental - 21-11-2017)
+This is a tentative approach about how to set up you git using scipion. Currently, there is one repo and all developers are mainly creating branches over 70 now making it, at least confusing.
 
-== For I2PC/scipion
+=== Fork I2PC/scipion
 
 Look for the fork icon (top-right) and make a Fork on your account o institutional account.
 image::https://help.github.com/assets/images/help/repository/fork_button.jpg[Fork icon]
 
-== Clone your fork
+=== Clone your fork
 
 +git clone git@github.com:YourUserNameHere/scipion.git --origin privatescipion+
 This should bring your repo to your machine with the remote name "privatescipion". Feel free to use a different name. It's yours!
 
-== Delete all branches, except master.
+=== Delete all branches, except master.
 You can keep them, but to avoid confusions, you might want to start with a branchless repo. Well, I guess you need to keep one: Keep master.
 
-== Add a I2PC/scipion remote
+=== Add a I2PC/scipion remote
 +git remote add https://github.com/I2PC/scipion.git I2PC+
 This adds a second remote name I2PC. Again feel free to name it your way.
 
-== Start your branch from I2PC/devel.
+=== Start your branch from I2PC/devel.
 Now, when you need a branch to work on something new, that branch should go to your "privatescipion" but start from, usually, I2PC/devel.
 +git checkout -b mynewfeature devel+
 now you can work locally as usual with your commits, etc.
 
-== Pushing your branch to your own repo
+=== Pushing your branch to your own repo
 Whenever you want to send changes, you must send them to your remote:
 +git push --set-upstream privatescipion mynewfeature+
 
+=== Sending changes back to I2PC
+Let's update your "mynewfeature" branch with possible devel changes.
++ git checkout devel+
++ git pull +
++ git checkout -+
++ git merge devel+
 
+Resolve conflicts if any. And push the branch again to your privatescipion with:
++git push+
 
+Finally, just create a PR across forks using as base I2PC/devel
 
 
 
 = Other useful resources
 
 ** http://nvie.com/posts/a-successful-git-branching-model/[gitflow: A successful Git branching model]
-** http://help.github.com/articles/generating-ssh-keys/[Use SSH keys in github and forget about passwords]
+** http://help.github.com/articles/generating-ssh-keys/[Use SSH keys in Github and forget about passwords]
 ** http://help.github.com/articles/changing-a-remote-s-url/[Changing a remote's URL]
 ** http://try.github.io/levels/1/challenges/1[online git tutorial]
 
