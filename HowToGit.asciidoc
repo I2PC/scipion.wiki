@@ -284,6 +284,40 @@ http://nvie.com/posts/a-successful-git-branching-model/[here].
 
 image:http://nvie.com/img/git-model@2x.png[Git-Flow, width=500, link=http://nvie.com/posts/a-successful-git-branching-model/]
 
+= Gitting in Scpion (experimental - 21-11-2017)
+This is a temptative approach about how to set up you git using scipion. Currently, there is one repo and all developers are mainly creating branches over 70 now making it, at least confusing.
+
+== For I2PC/scipion
+
+Look for the fork icon (top-right) and make a Fork on your account o institutional account.
+image::https://help.github.com/assets/images/help/repository/fork_button.jpg[Fork icon]
+
+== Clone your fork
+
++git clone git@github.com:YourUserNameHere/scipion.git --origin privatescipion+
+This should bring your repo to your machine with the remote name "privatescipion". Feel free to use a different name. It's yours!
+
+== Delete all branches, except master.
+You can keep them, but to avoid confusions, you might want to start with a branchless repo. Well, I guess you need to keep one: Keep master.
+
+== Add a I2PC/scipion remote
++git remote add https://github.com/I2PC/scipion.git I2PC+
+This adds a second remote name I2PC. Again feel free to name it your way.
+
+== Start your branch from I2PC/devel.
+Now, when you need a branch to work on something new, that branch should go to your "privatescipion" but start from, usually, I2PC/devel.
++git checkout -b mynewfeature devel+
+now you can work locally as usual with your commits, etc.
+
+== Pushing your branch to your own repo
+Whenever you want to send changes, you must send them to your remote:
++git push --set-upstream privatescipion mynewfeature+
+
+
+
+
+
+
 = Other useful resources
 
 ** http://nvie.com/posts/a-successful-git-branching-model/[gitflow: A successful Git branching model]
