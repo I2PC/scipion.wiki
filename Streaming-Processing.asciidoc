@@ -36,7 +36,7 @@ scipion demo
 
 This will pop up a small wizard like the one below ready to go.
 
-https://user-images.githubusercontent.com/785633/33311258-87304f44-d424-11e7-844a-8360708fa7ed.png[Cryo EM Streaming demo wizard]
+image::https://user-images.githubusercontent.com/785633/33311258-87304f44-d424-11e7-844a-8360708fa7ed.png[Cryo EM Streaming demo wizard]
 
 You can leave all the displayed data untouched since it goes right with the test data. Once you click on the "Start demo" button scipion should appear with the new project loaded running in streaming mode:
 
