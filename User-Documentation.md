@@ -24,7 +24,11 @@ Table of Contents:
 <br>*Guide*: [scipion\_tutorial\_betagal.pdf](https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf) 
 
 ***
- 
+
+**Full processing video tutorial**: 4 video tutorials in a [list](https://www.youtube.com/watch?v=LAwe9DroypI&list=PLyJiuGnB9hAyxHotd--gKMzCRFpXrSo15) to go from movies to a 3D volume using betagalactosidase data.
+
+***
+
 ### Graphical interface manuals
 * [Scipion GUI](Scipion-GUIs): Get familiar with the Scipion GUI. 
 * [ShowJ](ShowJ): The default viewer for Scipion objects. It can display data in gallery and table modes and navigate through different blocks of data. Single images are opened using Image Window. 
