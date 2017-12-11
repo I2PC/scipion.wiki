@@ -33,9 +33,9 @@ check the projects Logs directory. There, you will find a file called
 ## Mechanism Used to Send Information
 
 Scipion tries to connect once per day with one of our  webservice (at present installed 
-at URL: http://calm-shelf-73264.herokuapp.com/) and reports all the protocols used since the last connection. The process is run in the background and will not try to reconnect if it fails.
+at URL: http://scipion.i2pc.es/) and reports all the protocols used since the last connection. The process is run in the background and will not try to reconnect if it fails.
 
 <a name="usage"></a>
 ## Usage Statistics
 
-At URL http://calm-shelf-73264.herokuapp.com/report_protocols/protocolTable/ you may see the usage statistic that has been collected since this service has been activated. Protocols at the top of this table will receive prioritized support
+At URL http://scipion.i2pc.es/report_protocols/protocolTable/ you may see the usage statistic that has been collected since this service has been activated. Protocols at the top of this table will receive prioritized support
