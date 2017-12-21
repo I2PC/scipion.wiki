@@ -76,7 +76,8 @@ VBoxHeadless -startvm "CentOS_64" &
 * Access the VM from heisenberg (wait a bit till it starts)
 ssh -p 2222 xmipp@127.0.0.1
 (pass: 'V1rtu4l.')
-* Stop VM (after finishing)
+* Stop VM
 VBoxManage controlvm CentOS_64 poweroff
----------------------------------------
+
+It is recommended to stop the VM once bundles are done and copied out of the machine.
 
