@@ -6,7 +6,7 @@ as a whole and work in basically any machine without recompiling). The main diff
 
 In order to get the maximum libc compatibility, it is recommended to
 generate the binary package in a computer running an old Linux. One
-option is a Centos-6.5 virtual machine (`CentOS_64`, user: `xmipp` pass: `V1rtu4l.`).
+option is a Centos-6.5 virtual machine (see below for details).
 
 The following steps summarize how to generate the binaries in a Centos_64 virtual machine.
 
@@ -53,7 +53,7 @@ MPI_INCLUDE = /usr/include/openmpi-x86_64
 ----
 
 
-==== Install other EM packages 
+==== Install other EM packages (not for normal bundles)
 
 ----
 cd scipion
@@ -64,13 +64,19 @@ python scipion/scripts/tar.py linux64-em-packages
 ----
 
 
-Some useful commands to manage the virtual machines:
-
----------------------------------------
+We have set up a Centos 6.5 virtual machine to generate the Scipion bundles.
+This VM is on heisenberg (user scipion) and the following commands are useful to manage it:
+* List existing VMs
 VBoxManage list vms
+(machine is called "CentOS_64")
+* List running vms
 VBoxManage list runningvms
+* Start the VM
 VBoxHeadless -startvm "CentOS_64" &
-ssh xmipp@CentOS_64
+* Access the VM from heisenberg (wait a bit till it starts)
+ssh -p 2222 xmipp@127.0.0.1
+(pass: 'V1rtu4l.')
+* Stop VM (after finishing)
 VBoxManage controlvm CentOS_64 poweroff
 ---------------------------------------
 
