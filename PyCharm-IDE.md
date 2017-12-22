@@ -10,17 +10,26 @@
 * Create a new Scipion project (Choose "open" in the open project dialog and select your scipion directory).
 
 ## Debugging
-There is a couple of commands that we need to run before starting PyCharm in order to be able to debug and use the "Attach to local process" option. A handy way is to modify PyCharm's init script:
-1. Find PyCharm's init script
+There is a couple of commands that we need to run before starting PyCharm in order to be able to debug Scipion and use the "Attach to local process" option. A handy way is to generate PyCharm's command line launcher and modify it:
+
+1a. Generate Pycharm's command line launcher
+
+Click on `Tools > Create command line launcher...` and type the desired path to the script.
+
+1b. Find PyCharm's command line launcher if already have one
 ```
 $ which charm
 /usr/local/bin/charm
 ```
+
 2. Open the init script as root
+
 ```
 $ sudo vim /usr/local/bin/charm
 ```
+
 3. In the function ``` def process_args(argv):```, add the code in **bold**. Remember to replace ```<your-scipion-home>``` with the right path and save your changes:
+
 <pre>
 ...
 elif arg == 'merge' and i == 0:
