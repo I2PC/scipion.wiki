@@ -66,7 +66,7 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Supported versions: *1.1.5* (Aug 2014)
 
 ==== SIMPLE
-* Webpage: http://simplecryoem.com/2.0/index.html
+* Webpage: http://simplecryoem.com/
 * Supported versions: *2.0* (Aug 2013)
 
 ==== SPIDER
