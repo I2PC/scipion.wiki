@@ -7,11 +7,11 @@ at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== Bsoft
 * Webpage: http://lsbr.niams.nih.gov/bsoft/
-* Supported versions: *1.8.8* (?), *1.9.0* (Feb 2015)
+* Supported versions: *1.8.8* (Feb 2014), *1.9.0* (Feb 2015)
 
 ==== CTFFIND
 * Webpage: http://grigoriefflab.janelia.org/ctf
-* Supported versions: *3.6* (?), *4.0.15* (Jun 2015), *4.1.5* (Sep 2016), *4.1.8* (Apr 2017)
+* Supported versions: *3.6* (Jun 2014), *4.0.15* (Jun 2015), *4.1.5* (Sep 2016), *4.1.8* (Apr 2017)
 
 ==== EMAN
 * Webpage: http://blake.bcm.edu/emanwiki/EMAN2
@@ -51,7 +51,7 @@ at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== Motioncorr/dosefgpu
 * Webpage: http://cryoem.ucsf.edu/software/driftcorr.html
-* Supported versions: *2.1* (Nov 21, 2013)
+* Supported versions: *2.1* (Nov 2013)
 
 ==== Motioncor2
 * Webpage: http://msg.ucsf.edu/em/software/motioncor2.html
@@ -75,7 +75,7 @@ at the link:Integrated-Protocols[integrated protocols] page.
 
 ==== Xmipp
 * Webpage: http://xmipp.cnb.csic.es
-* Supported versions: *3.2* (Jan-2016)
+* Supported versions: *3.2* (Jan 2016)
 
 ==== Unblur & summovie
 * Webpage: http://grigoriefflab.janelia.org/unblur
