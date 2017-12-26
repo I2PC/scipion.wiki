@@ -66,18 +66,33 @@ python scipion/scripts/tar.py linux64-em-packages
 
 We have set up a Centos 6.5 virtual machine to generate the Scipion bundles.
 This VM is on heisenberg (user scipion) and the following commands are useful to manage it:
-* List existing VMs
+
+*List existing VMs*
+----
 VBoxManage list vms
+----
 (machine is called "CentOS_64")
-* List running vms
+
+*List running vms*
+----
 VBoxManage list runningvms
-* Start the VM
+----
+
+*Start the VM*
+----
 VBoxHeadless -startvm "CentOS_64" &
-* Access the VM from heisenberg (wait a bit till it starts)
+----
+
+*Access the VM from heisenberg (wait a bit till it starts)*
+----
 ssh -p 2222 xmipp@127.0.0.1
+----
 (pass: 'V1rtu4l.')
-* Stop VM
+
+*Stop VM*
+----
 VBoxManage controlvm CentOS_64 poweroff
+----
 
 It is recommended to stop the VM once bundles are done and copied out of the machine.
 
