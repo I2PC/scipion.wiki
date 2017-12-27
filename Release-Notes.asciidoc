@@ -1,5 +1,22 @@
 image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
+= v1.2.beta (2017-12-27) Caligula (work in progress)
+ 
+== Release note
+We are very pleased to announce the release of a new minor version of link:http://scipion.cnb.csic.es/m/home/[Scipion]. We have put our efforts in improving the Streaming functionality to work better in facilities. We have also updated some EM packages versions and done some bug-fixing and enhancements.
+ 
+== New features
+=== Picking and particle extraction in streaming
+We have push our streaming capabilities until particle extraction, this means that all pickings (not manual one of course) can run in streaming mode and the paticle extraction can be done also on the fly. Yep...we are getting closer to have 2D classification and and rough initial model on the fly.
+
+=== HTML Summary report redesigned
+We have revisited our HTML report and have added and polished it. We've added a table with details and images per micrograph/ctf and added a defocus coverage chart and a resolution histogram.
+
+=== EM Packages
+
+
+=== Others
+
 
 = v1.1 (2017-06-14) Balbino
  
