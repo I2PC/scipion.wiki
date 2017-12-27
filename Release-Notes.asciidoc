@@ -17,7 +17,8 @@ We have added phase shift, max. resolution and CTF fit quality to our Scipion CT
 
 === EM Packages
 * Added Relion v2.1.0 support: several new options in refinement & classification protocols, new local resolution and initial model protocols, refactored particle polishing protocol
-* Added dark/gain reference correction to Unblur protocol 
+* Added dark/gain reference correction to Unblur protocol
+* Motioncor2 package updated to version 1.0.4. Also, now input tif files are read directly by the program without any conversion. Moreover, we have fixed the bug causing wrong drift plots.
 
 === Others
 * New protocol (*xmipp3 - ctf selection*) to make a selection of meaningful CTFs in basis of the defocus values, the astigmatism, and the resolution
