@@ -16,7 +16,7 @@ We have revisited our HTML report and have polished it. We've added a table with
 We have added phase shift, max. resolution and CTF fit quality as global parameters to our Scipion CTF model. Old package-specific parameters are still kept for compatibility with previous versions.
 
 === EM Packages
-* Added Relion v2.1.0 support: several new options in refinement & classification protocols, new local resolution and initial model protocols, refactored particle polishing protocol
+* Added Relion v2.1.0 support: several new options in refinement & classification protocols, new local resolution, initial model and symmetry expansion protocols, refactored particle polishing protocol
 * Added dark/gain reference correction to Unblur protocol
 * Motioncor2 package updated to version 1.0.4. Also, now input tif files are read directly by the program without any conversion. Moreover, we have fixed the bug causing wrong drift plots.
 
