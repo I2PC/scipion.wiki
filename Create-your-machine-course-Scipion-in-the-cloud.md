@@ -83,7 +83,3 @@ The following software is installed on the machine:
 * noVNC
 
 The ExtendedBetagal finished project can be found under Scipion projects while project raw data is located at /data/relion13_tutorial.
-
-To logout from noVNC session you should click on the left side of the screen as shown below.
-
-![Guacamole desktop - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/Guacamole%20desktop%20-%20disconnect.png)
