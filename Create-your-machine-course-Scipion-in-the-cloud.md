@@ -45,7 +45,15 @@ The first time you will be warned that connection is not secure and will have to
 
 This is how Desktop on the new machine will look like:
 
-![Guacamole desktop](https://github.com/I2PC/scipion/wiki/images/cloud/Guacamole%20desktop.png)
+METER SCREENSHOT DEL DESKTOP
+
+To disconnect from the session click on the little arrow that appears on the left (see menu below) and click on the last option:
+
+![noVNC - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-menu.png)
+
+To resize screen clicks on the Settings icon:
+
+![noVNC - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-resize.png)
 
 ## **REVIEW THIS**
 
