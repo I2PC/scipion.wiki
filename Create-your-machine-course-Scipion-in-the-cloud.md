@@ -9,13 +9,13 @@
 * Click ‘Next: Add Storage’ and leave disk size 50 GB.
 * Click ‘Next: Add tags’ and specify the following tags:
 
-![AWS console - Add tags](https://github.com/I2PC/scipion/wiki/images/cloud/AWS%20console%20-%20Add%20Tags.png)
+![AWS console - Add tags](https://github.com/I2PC/scipion/wiki/images/cloud/aws-i2pc-training-tags.png)
 
 UserName must be your aws user (i2pc-training-x) and set i2pc-training-cloud-x as Name.
 
 * Click ‘Next: Configure Security group’ and select the one named ‘ScipionSG’.
 
-![AWS console - Security Groups](https://github.com/I2PC/scipion/wiki/images/cloud/AWS%20console%20-%20Security%20Groups.png)
+![AWS console - Security Groups](https://github.com/I2PC/scipion/wiki/images/cloud/aws-i2pc-training-sg.png)
 
 * Click on ‘Review and launch’ and press ‘Launch’.
 A pop-up window will appear to select or create a security key pair. Choose to create one.
