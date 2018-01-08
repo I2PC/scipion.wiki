@@ -24,7 +24,11 @@ A pop-up window will appear to select or create a security key pair. Choose to c
 
 * Click on ‘Launch Instances’ and go to ‘View Instances’ and wait until instances has been initialized (Status Checks)
 
-Instances are by default created with a dynamic IP address. This means that when the instance is restarted the IP changes. AWS allows to create ‘Elastic IPs’ that are fix IPs that can be assigned to an instance. We will NOT do this for this course.
+Instances are by default created with a dynamic IP address. This means that when the instance is restarted the IP changes. AWS allows to create ‘Elastic IPs’ that are fix IPs that can be assigned to an instance. In order to do this we will:
+* Go to Elastic IPs on the left side menu
+* Click on 'Allocate New Address' button
+* Once the new address is created select it and click on 'Associate
+
 
 ## Managing training instances
 Each user is allowed only to manage (start, stop and reboot) its training instances (tagged with UserName). The steps are:
