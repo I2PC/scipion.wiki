@@ -18,7 +18,7 @@ UserName must be your aws user (i2pc-training-x) and set i2pc-training-cloud-x a
 ![AWS console - Security Groups](https://github.com/I2PC/scipion/wiki/images/cloud/aws-i2pc-training-sg.png)
 
 * Click on ‘Review and launch’ and press ‘Launch’.
-A pop-up window will appear to select or create a security key pair. Choose to select an existing one (i2pc-training-key).
+A pop-up window will appear to select or create a security key pair. Choose to select an existing one (i2pc-training).
 
 ![AWS console - Key pairs](https://github.com/I2PC/scipion/wiki/images/cloud/AWS%20console%20-%20Key%20pairs.png)
 
