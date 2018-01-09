@@ -5,6 +5,7 @@ This page compiles a list of common errors that can appear when using Scipion.
 * [Launching Eman Boxer](#Launching-Eman-boxer-protocol)
 * [Compiling Scipion with OpenCV](#Compiling-Scipion-with-OpenCV)
 * [Scipion freezes after click on open bibtex](#scipion-freezes-after-click-on-open-bibtex)
+* [Compiling Scipion in Opensuse](#Compiling-Scipion-in-Opensuse)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
@@ -45,4 +46,16 @@ This likely happens because your machine doesn't have a default program to open 
 ```
 xdg-mime default gedit.desktop text/x-bibtex
 ```
+
+### Compiling Scipion in Opensuse
+Scipion instalationin Opensuse sometimes involves a few drawbacks.
+Once in the terminal the compilation has been launched, `./scipion install`, stop the installation (`Crtl+C`). It is neccesary to change the python version (download python 2.7.13). Copy the download file to `scipion\software\tmp\` and edit next file `scipion\software\install\script.py`
+
+The line in which the python version is specified must be modified by the downloaded version 2.7.13, it means to substitute the old version 2.7.8 by 2.7.13. Finally we can go to the terminal again and relaunch the installation by doing `./scipion install`.
+
+
+
+
+
+The python version
 
