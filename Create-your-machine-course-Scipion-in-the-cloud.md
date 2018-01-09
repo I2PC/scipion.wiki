@@ -40,7 +40,7 @@ Each user is allowed only to manage (start, stop and reboot) its training instan
 ![AWS console - manage training instances](https://github.com/I2PC/scipion/wiki/images/cloud/AWS%20console%20-%20manage%20training%20instances.png)
 
 ## Accessing training instances
-Once instances are up and running they can be accessed through the browser at https://PUB_IP/vnc.html (user scipion and password give to you :)
+Once instances are up and running they can be accessed through the browser at https://PUB_IP/vnc.html (user scipion and password given to you :)
 
 The first time you access the URL you will be warned that connection is not secure and will have to add a security exception. 
 
@@ -56,8 +56,6 @@ To resize screen clicks on the Settings icon:
 
 ![noVNC - resize](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-resize.png)
 
-## **REVIEW THIS**
-
 There is a shortcut for Scipion on the desktop.
 
 The following software is installed on the machine:
@@ -65,17 +63,17 @@ The following software is installed on the machine:
 * Ubuntu 16
 * Scipion on /usr/local/scipion (git installation branch master but moving to other branches is possible)
 * EM Packages:
-  * Bsoft 1.9.0
-  * Ctffind4 4.1.5
+  * Ctffind4 4.1.8
+  * Gctf 1.06
+  * Gautomatch 0.53
   * Eman 2.12
   * Frealing 9.07
-  * Motioncor2 16.10.19
+  * Motioncor2 1.0.2
   * Motioncorr 2.1
-  * Relion 1.4 and 2.0
+  * Relion 2.0
   * resmap   1.1.5s2
   * Spider 21.13
-  * Summovie 1.0.2
-  * chimera
+  * chimera 1.10.1
 
 * Nvidia driver version 384
 * CUDA 7.5 and 8.0 (default cuda links to 7.5).
@@ -83,4 +81,4 @@ The following software is installed on the machine:
 * VirtualGL 2.5.2
 * noVNC
 
-The ExtendedBetagal finished project can be found under Scipion projects while project raw data is located at /data/relion13_tutorial.
+The FEICourse finished project can be found under Scipion projects while project raw data is located at /data/relion13_tutorial.
