@@ -22,13 +22,13 @@ A pop-up window will appear to select or create a security key pair. Choose to s
 
 ![AWS console - Key pairs](https://github.com/I2PC/scipion/wiki/images/cloud/AWS%20console%20-%20Key%20pairs.png)
 
-* Click on ‘Launch Instances’ and go to ‘View Instances’ and wait until instances has been initialized (Status Checks)
+* Click on ‘Launch Instances’ and click on ‘Go to your instance’ and wait until the instance has been initialized (Status Checks)
 
 Instances are by default created with a dynamic IP address. This means that when the instance is restarted the IP changes. AWS allows to create ‘Elastic IPs’ that are fix IPs that can be assigned to an instance. In order to do this we will:
 * Go to Elastic IPs on the left side menu
 * Click on 'Allocate New Address' button
-* Once the new address is created select it and click on 'Associate
-
+* Once the new address is created select it and click on 'Associate'
+## **(FINISH THIS)**
 
 ## Managing training instances
 Each user is allowed only to manage (start, stop and reboot) its training instances (tagged with UserName). The steps are:
@@ -40,16 +40,13 @@ Each user is allowed only to manage (start, stop and reboot) its training instan
 ![AWS console - manage training instances](https://github.com/I2PC/scipion/wiki/images/cloud/AWS%20console%20-%20manage%20training%20instances.png)
 
 ## Accessing training instances
-Once instances are up and running they can be accessed either through ssh or noVNC.
+Once instances are up and running they can be accessed through the browser at https://PUB_IP/vnc.html (user scipion and password give to you :)
 
-* Ssh: user ubuntu with created pubkey
-* noVNC with user scipion and password on the following URL https://PUB_IP/vnc.html 
-
-The first time you will be warned that connection is not secure and will have to add a security exception). 
+The first time you access the URL you will be warned that connection is not secure and will have to add a security exception. 
 
 This is how Desktop on the new machine will look like:
 
-METER SCREENSHOT DEL DESKTOP
+![noVNC - desktop](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-desktop.png)
 
 To disconnect from the session click on the little arrow that appears on the left (see menu below) and click on the last option:
 
@@ -57,11 +54,11 @@ To disconnect from the session click on the little arrow that appears on the lef
 
 To resize screen clicks on the Settings icon:
 
-![noVNC - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-resize.png)
+![noVNC - resize](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-resize.png)
 
 ## **REVIEW THIS**
 
-There is a shortcut for Scipion and other for a Terminal.
+There is a shortcut for Scipion on the desktop.
 
 The following software is installed on the machine:
 
