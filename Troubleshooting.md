@@ -53,9 +53,3 @@ Once in the terminal the compilation has been launched, `./scipion install`, sto
 
 The line in which the python version is specified must be modified by the downloaded version 2.7.13, it means to substitute the old version 2.7.8 by 2.7.13. Finally we can go to the terminal again and relaunch the installation by doing `./scipion install`.
 
-
-
-
-
-The python version
-
