@@ -3,7 +3,7 @@
 * Login to [AWS console](https://aws.amazon.com/) with your user (i2pc-training-x)
 * Go to EC2 services
 * Select AMIs on the left side menu
-* Select i2pc-training-cloud and click on _Launch_
+* Select i2pc-cloud-training and click on _Launch_
 * Choose instance type p2.xlarge (GPU).
 * Click ‘Next: Configure instance details’ and leave everything by default.
 * Click ‘Next: Add Storage’ and leave disk size 50 GB.
