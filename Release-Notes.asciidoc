@@ -7,10 +7,10 @@ We are very pleased to announce the release of a new minor version of link:http:
  
 == New features
 === Picking and particle extraction in streaming
-We have pushed our streaming capabilities until particle extraction, this means that all pickings (not manual one of course) can run in streaming mode and the particle extraction can be done also on the fly. Yep...we are getting closer to have 2D classification and and rough initial model on the fly.
+We have pushed our streaming capabilities until particle extraction, this means that all pickings (not manual one of course) can run in streaming mode and the particle extraction can be done also on the fly. Yep...we are getting closer to have 2D classification and rough initial model on the fly.
 
 === HTML Summary report redesigned
-We have revisited our HTML report and have polished it. We've added a table with details and images per micrograph/ctf, a defocus coverage chart and a resolution histogram.
+We have revisited our HTML report and have polished it. We've added a table with details and images per micrograph/ctf, a defocus coverage chart and a resolution histogram. Check the latest version http://scipion.cnb.csic.es/scipionbox/lastHTMLReport/[here]
 
 === Improved CTF model
 We have added phase shift, max. resolution and CTF fit quality as global parameters to our Scipion CTF model. Old package-specific parameters are still kept for compatibility with previous versions.
