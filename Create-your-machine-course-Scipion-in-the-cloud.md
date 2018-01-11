@@ -58,8 +58,7 @@ There is a shortcut for Scipion on the desktop.
 The following software is installed on the machine:
 
 * Ubuntu 16
-* Scipion on /usr/local/scipion (git installation branch master but moving to other branches is possible)
-* EM Packages:
+* Scipion on /usr/local/scipion (alias scipion): git installation branch release-1.1.facilities-devel with the following EM Packages:
   * Ctffind4 4.1.8
   * Gctf 1.06
   * Gautomatch 0.53
@@ -71,7 +70,7 @@ The following software is installed on the machine:
   * resmap   1.1.5s2
   * Spider 21.13
   * chimera 1.10.1
-
+* Scipion devel on /usr/local/scipion_devel (alias scipion_devel): git installation branch model_04_chimerafit
 * Nvidia driver version 384
 * CUDA 7.5 and 8.0 (default cuda links to 7.5).
 * TurboVNC 2.1.1 on 
