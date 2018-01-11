@@ -1,6 +1,6 @@
 ## Creating AWS instance for course
 
-* Login to [AWS console](https://aws.amazon.com/) with your user (i2pc-training-x)
+* Login to [AWS console](https://510009172324.signin.aws.amazon.com/console) with your user (i2pc-training-x)
 * Go to EC2 services
 * Select AMIs on the left side menu
 * Select i2pc-cloud-training and click on _Launch_
