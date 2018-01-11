@@ -45,13 +45,13 @@ This is how Desktop on the new machine will look like:
 
 ![noVNC - desktop](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-desktop.png)
 
-To disconnect from the session click on the little arrow that appears on the left (see menu below) and click on the last option:
-
-![noVNC - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-menu.png)
-
 To resize screen clicks on the Settings icon:
 
 ![noVNC - resize](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-resize.png)
+
+To disconnect from the session click on the little arrow that appears on the left (see menu below) and click on the last option:
+
+![noVNC - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-menu.png)
 
 There is a shortcut for Scipion on the desktop.
 
