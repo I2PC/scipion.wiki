@@ -2,6 +2,7 @@
 
 * Login to [AWS console](https://510009172324.signin.aws.amazon.com/console) with your user (i2pc-course-x)
 * Go to EC2 services
+* Select Ireland region
 * Select AMIs on the left side menu
 * Select i2pc-cloud-training and click on _Launch_
 * Choose instance type p2.xlarge (GPU).
