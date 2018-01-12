@@ -11,7 +11,7 @@
 
 ![AWS console - Add tags](https://github.com/I2PC/scipion/wiki/images/cloud/aws-i2pc-training-tags.png)
 
-UserName must be your aws user (i2pc-training-x) and set i2pc-training-cloud-x as Name.
+UserName must be your aws user (i2pc-course-x) and set i2pc-training-cloud-x as Name.
 
 * Click ‘Next: Configure Security group’ and select the one named ‘i2pc-training-sg’.
 
