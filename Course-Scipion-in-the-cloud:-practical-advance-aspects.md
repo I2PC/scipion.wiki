@@ -7,4 +7,7 @@ In this practical work we will perform the typical operations with EBS volumes
 * Check the availability zone of your instance
 * Click on 'Create Volume'
 * Set Volume size to 1 GB and Availability Zone to the one of your instance (IMPORTANT)
+
+![AWS console - Create volume](https://github.com/I2PC/scipion/wiki/images/cloud/aws-i2pc-training-createvolume.png)
+
 * Click on 'Create volume' button
