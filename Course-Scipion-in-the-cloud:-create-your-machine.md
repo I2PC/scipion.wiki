@@ -39,6 +39,7 @@ Each user is allowed only to manage (start, stop and reboot) its training instan
 
 ## Accessing training instances
 Once instances are up and running they can be accessed through the browser at https://PUB_IP/vnc.html (user scipion and password given to you :)
+
 **IMPORTANT**: Write down the IP address cause you wont be able to access the console during the rest of the day
 
 The first time you access the URL you will be warned that connection is not secure and will have to add a security exception. 
