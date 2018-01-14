@@ -14,7 +14,7 @@
 
 ![AWS console - Add tags](https://github.com/I2PC/scipion/wiki/images/cloud/aws-i2pc-training-tags.png)
 
-UserName must be your aws user (i2pc-course-x) and set i2pc-training-cloud-x as Name.
+UserName must be your aws user (i2pc-course-x) and Name must be i2pc-machine-x.
 
 * Click ‘Next: Configure Security group’ and select the one named ‘i2pc-training-sg’.
 
@@ -34,7 +34,7 @@ Each user is allowed only to manage (start, stop and reboot) its training instan
 * Login to [AWS console](https://aws.amazon.com/) 
 * Go to EC2 services
 * Select Instances on the left side menu
-* We will filter the list to see only our instance and avoid confusion: Click on the small 'search icon' on top of the list and select Tag Key 'UserName'. Then write your user name (i2pc-training-x). 
+* We will filter the list to see only our instance and avoid confusion: Click on the small 'search icon' on top of the list and select Tag Key 'UserName'. Then write your user name (i2pc-course-x). 
 * Select the instance and either click on ‘Actions’ or Right-click on the instance and select Instance State and the action required.
 
 ![AWS console - manage training instances](https://github.com/I2PC/scipion/wiki/images/cloud/AWS%20console%20-%20manage%20training%20instances.png)
