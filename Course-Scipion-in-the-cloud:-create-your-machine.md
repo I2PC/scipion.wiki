@@ -3,8 +3,10 @@
 * Login to [AWS console](https://510009172324.signin.aws.amazon.com/console) with your user (i2pc-course-x)
 * Go to EC2 services
 * Select Ireland region
-* Select AMIs on the left side menu
-* Select i2pc-cloud-training and click on _Launch_
+* Select Instances on the left side menu
+* Click on 'Launch instance' button
+* Select 'My AMIs' on the left menu
+* Select i2pc-cloud-training AMI
 * Choose instance type p2.xlarge (GPU).
 * Click ‘Next: Configure instance details’ and leave everything by default.
 * Click ‘Next: Add Storage’ and leave disk size 50 GB.
