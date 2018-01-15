@@ -58,6 +58,8 @@ To disconnect from the session click on the little arrow that appears on the lef
 
 ![noVNC - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-menu.png)
 
+IMPORTANT!! Do not disconnect from the top right corner, as in a physical machine. If you do so the machine will need to be reboot
+
 There is a shortcut for Scipion on the desktop.
 
 The following software is installed on the machine:
