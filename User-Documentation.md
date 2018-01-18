@@ -23,7 +23,7 @@ Table of Contents:
 **Mix-and-match in Scipion**: <img src="https://github.com/I2PC/scipion/wiki/images/betagal.png" alt="00.ReconstructedVolume.png" height="96" align="right"> This tutorial presents a more complete workflow of Cryo-EM single particles inside Scipion. It is focused on demonstrate the combination of different EM-packages. This tutorial follows the processing pipeline described for Relion 1.3 tutorial with Beta-galactosidase data.
 <br>*Guide*: [scipion\_tutorial\_betagal.pdf](https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_betagal.pdf) 
 
-You may download a fully solved project of this tutorial from [here](scipion.cnb.csic.es/downloads/scipion/data/FEICourse.tgz)
+You may download a fully solved project of this tutorial from [here](http://scipion.cnb.csic.es/downloads/scipion/data/FEICourse.tgz).
 
 ***
 
