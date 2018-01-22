@@ -4,7 +4,7 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 
 == 2018
 * _January 15_: Course on Scipion processing in Madrid
-* _January 17-19_: Course on Scipion processing in the Cloud in Madrid
+* _January 17-19_: link:http://i2pc.es/instruct-course-on-image-processing-for-electron-microscopy-in-the-cloud-madrid-january-17-19-2018/[Course on Scipion processing in the Cloud] in Madrid
 
 == 2016
 * _November 3-4_ link:http://www.cens.de/calendar/workshops-events/spider-scipion-workshop-image-processing-of-electron-micrographs/[CeNS workshop "SPIDER & Scipion: Image-processing of electron micrographs"] +
