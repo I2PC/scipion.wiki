@@ -10,8 +10,6 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 * _November 3-4_ link:http://www.cens.de/calendar/workshops-events/spider-scipion-workshop-image-processing-of-electron-micrographs/[CeNS workshop "SPIDER & Scipion: Image-processing of electron micrographs"] +
 Munich (Germany)
 
-
-=== Past
 * _October 17-20_ link:http://i2pc.cnb.csic.es/hands-on-course-october-2016.html[I2PC-FEI “hands on” course on image processing] +
 Madrid (Spain)
 
