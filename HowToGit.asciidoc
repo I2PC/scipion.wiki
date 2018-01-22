@@ -315,10 +315,13 @@ Whenever you want to send changes, you must send them to your remote:
 
 === Sending changes back to I2PC
 Let's update your "mynewfeature" branch with possible devel changes.
-+ git checkout devel+
-+ git pull +
-+ git checkout -+
-+ git merge devel+
+
+----
+git checkout devel
+git pull 
+git checkout -
+git merge devel
+----
 
 Resolve conflicts if any. And push the branch again to your privatescipion with:
 +git push+
