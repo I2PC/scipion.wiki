@@ -27,6 +27,11 @@ You may download a fully solved project of this tutorial from [here](http://scip
 
 ***
 
+**Initial volume validation by SAXS** <img src="https://github.com/I2PC/scipion/wiki/images/12.VolumeChimera.png" alt="12.VolumeChimera.png" height="76" align="right">This tutorial provides a guide to the validation of the initial volume estimations using SAXS curves in Scipion.
+<br> *Guide*: [scipion\_tutorial\_SAXS.pdf](https://github.com/I2PC/scipion/wiki/tutorials/scipion_tutorial_SAXS.pdf)<br>
+
+***
+
 **Full processing video tutorial**: 4 video tutorials in a [list](https://www.youtube.com/watch?v=LAwe9DroypI&list=PLyJiuGnB9hAyxHotd--gKMzCRFpXrSo15) to go from movies to a 3D volume using betagalactosidase data.
 
 ***
