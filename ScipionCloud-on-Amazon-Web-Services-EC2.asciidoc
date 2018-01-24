@@ -30,34 +30,27 @@ Step-by-step guide:
 .. Configure instance: 
 ... Number of instances: 1
 ... Shutdown behavior: stop
-.. Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size. In the second case (new volume), use this parameters:
-... Volume type: EBS. Device: /dev/sdf. Delete on termination: No.
-.. Tag instance: type a descriptive name.
-.. Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to add 2 rules:
-... Custom TCP Rule. Protocol: TCP. Port range: 80. Source: custom. CIDR, IP: 0.0.0.0
-... Custom TCP Rule. Protocol: TCP. Port range: 443. Source: custom. CIDR, IP: 0.0.0.0
+.. Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size.
+.. Tag instance: Add tag 'Name' and give a descriptive name.
+.. Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to open ports 443 (HTTPS) and 22 (SSH):
 .. Click "Review and Launch", then "Launch"
 . In the "Select an existing key pair" panel, select "Create new key pair", type the key pair name and click "Download" key pair. Finally, click "Launch instances" and then "View instances"
 
 Select your instance within the list of instances, and copy its IP address (replace the example IP 12.34.56.78 with the IP of your instance). You will need this address to connect to the instance, whether via ssh or Remote Desktop.
 
-Wait until the instance is initialized. First, connect with SSH to your instance:
+Wait until the instance is initialized. 
+
+First, connect with SSH to your instance:
 
 chmod 600 path/to/key.pem
-ssh -i path/to/key.pem ubuntu@12.34.56.78
+ssh -i path/to/key.pem ubuntu@12.34.56.78 #(use your IP)
 
-Copy the guacamole password that appears.
-
-Now you can use your web browser to connect to the Remote Desktop:
-
-https://12.34.56.78/scipion
+Access with the URL and password provided.
 
 If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception".
 
-Log in as "scipion" user, with the password you copied.
-
-The machine has a XFCE desktop installed. You can open a terminal and type _scipion_ to launch the application. 
-Scipion v1.0.1 installation is located at _/usr/local/scipion_.
+The machine has a XFCE desktop installed. You can start Scipion clicking on the desktop icon or opening a terminal and writing _scipion_ to launch the application. 
+Scipion installation is located at _/usr/local/scipion_.
 
 Another interesting option provided by AWS is the possibility to change instance type of a Virtual Machine. This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps.
 In order to change the type the VM needs to be stopped first, then on the EC2 console, select the VM, click on "Options" and select "Instance settings / Change instance type".
@@ -66,13 +59,14 @@ In order to change the type the VM needs to be stopped first, then on the EC2 co
 
 == Using external EBS volumes
 
-Scipion image has a default disk of 16 Gb, which is cleary insufficient for storing real processing EM data.
-When creating a Virtual Machine through the EC2 console, it is possible to specify a bigger disk for the VM, but you have to take into account that this disk will disappear when the VM is terminated.
-To avoid this problem we suggest to create an external EBS volume and attach it to the VM, which can be used to store data and Scipion projects.
+Scipion image has a default disk of 30 Gb, which is clearly insufficient for storing real processing EM data.
+When creating a Virtual Machine through the EC2 console, it is possible to specify a bigger disk for the VM, but you have to take into account that this disk cannot be resized and will disappear when the VM is terminated.
+To avoid this problem it is a good practise to work with external EBS volumes attached to the VM, which can be used to store data and Scipion projects.
 
 === Single instance
 
-For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above.
+For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above. Please use /dev/sdf device.
+
 Then log in the machine and follow these instructions:
 
 * If the EBS volume has not been formatted run:
@@ -80,15 +74,11 @@ Then log in the machine and follow these instructions:
 sudo mkfs -t ext4 /dev/xvdf
 ----
 
-* Create the folder where you want to mount the disk and change the ownership to ubuntu account
-----
-sudo mkdir /data
-----
-
 * Mount the EBS disk
+
+You can use /data folder to mount the disk (or a different one)
 ----
 sudo mount /dev/xvdf /data
-sudo chown ubuntu.ubuntu /data
 ----
 
 You could also create the EBS volume once the VM is up and running and attach it.
