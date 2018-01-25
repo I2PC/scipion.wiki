@@ -1,59 +1,46 @@
+The following diagram shows a basic HPC cluster architecture on AWS:
+
+image::https://github.com/I2PC/scipion/wiki/images/cloud/Scipion%20cluster%20deployment%20AWS.png[HPC Cluster on AWS]
+
 There are two options to deploy elastic HPC clusters on AWS:
 
-## [StarCluster](http://star.mit.edu/cluster)
-StarCluster is a utility developed by MIT for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2).
-
+## http://star.mit.edu/cluster[StarCluster]
+StarCluster is a utility developed by MIT for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2). +
 Detailed information about StarCluster can be found on its web site but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
 
 * First you need to install StarCluster client on your  machine, which is used to create and manage the clusters.
-Follow instructions on the StarCluster [installation page](http://star.mit.edu/cluster/docs/latest/installation.html)
+Follow instructions on the StarCluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page]
 
 The fastest way is to use Python PIP:
-
-`sudo easy_install StarCluster`
-
+----
+sudo easy_install StarCluster
+----
 It is recommended to update it to the latest version from git:
-
-`git clone https://github.com/jtriley/StarCluster.git`
-
-`cd StarCluster`
-
-`sudo python setup.py install`
-
-You might need to install the following packages: _python-dev, libffi-dev, libssl-dev_.
-
+----
+git clone https://github.com/jtriley/StarCluster.git
+cd StarCluster
+sudo python setup.py install
+----
+You might need to install the following packages: _python-dev, libffi-dev, libssl-dev_. +
 Execute StarCluster help and choose second option to create the configuration file:
+----
+starcluster help
+StarCluster - (http://star.mit.edu/cluster)
+Software Tools for Academics and Researchers (STAR)
+Please submit bug reports to starcluster@mit.edu
+cli.py:87 - ERROR - config file /home/user/.starcluster/config does not exist`
+Options:
+--------
+[1] Show the StarCluster config template
+[2] Write config template to /home/user/.starcluster/config
+[q] Quit
+Please enter your selection:
+----
 
-`starcluster help`
-
-> StarCluster - (http://star.mit.edu/cluster)
-
-> Software Tools for Academics and Researchers (STAR)
-
-> Please submit bug reports to starcluster@mit.edu
-
-> cli.py:87 - ERROR - config file /home/user/.starcluster/config does not exist
-
-> Options:
-
-> --------
-
-> [1] Show the StarCluster config template
-
-> [2] Write config template to /home/user/.starcluster/config
-
-> [q] Quit
-
-> Please enter your selection:
-
-
-- Then you need to edit StarCluster configuration file and customize it for your needs. StarCluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
-
-The following example shows how to customize it for a ScipionCloud cluster with two t2.medium nodes (only some parameters are shown, the rest can be left with their default value).
-
-Add a scipioncluster template (or other name you like) that will be used as default template. +
+* Then you need to edit StarCluster configuration file and customize it for your needs. StarCluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at its site. +
+The following example shows how to customize it for a ScipionCloud cluster with two _t2.medium_ nodes (only some parameters are shown, the rest can be left with their default value). +
+Add a scipioncluster template (or other name you like) that will be used as default template.
 Also, enable experimental features (load balancer for elastic clusters, explained later).
-
 ----
 ####################################
 ## StarCluster Configuration File ##
@@ -65,7 +52,7 @@ ENABLE_EXPERIMENTAL=True
 ----
 
 * Replace AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and AWS_USER_ID with yours, managed on Security Credentials/Access keys and Account settings. +
-* Select AWS region (AMI currently exists only on AWS EU Ireland and AWS US East regions).
+* Select AWS region (ScipionCloud AMI currently exists only on AWS EU Ireland region).
 ----
 #############################################
 ## AWS Credentials and Connection Settings ##
@@ -106,8 +93,8 @@ CLUSTER_SIZE = 2
 # If you choose to enable this option, it's recommended that you enable it in
 # the DEFAULT_TEMPLATE so all nodes will automatically have the prefix
 DNS_PREFIX = True
-# image id correspoding to scipion-1.0.2 AMI
-NODE_IMAGE_ID = ami-70c3a303
+# image id correspoding to ScipionCloud-1.2-beta AMI
+NODE_IMAGE_ID = ami-811e79f8
 NODE_INSTANCE_TYPE = t2.medium 
 PERMISSIONS = http, https
 #VOLUMES = scipion_data
@@ -137,7 +124,7 @@ starcluster start my-scipion-cluster
 ----
 
 * Log in to the cluster using ubuntu account
-Your current guacamole password will be printed on the terminal.
+Your URL and VNC password will be printed on the terminal.
 
 ----
 starcluster sshmaster -u ubuntu my-scipion-cluster
@@ -145,7 +132,7 @@ starcluster sshmaster -u ubuntu my-scipion-cluster
 
 * As explained for a single Scipion instance, you can now go to your browser and access the virtual machine through a remote desktop:
 
-https:///master-ip/scipion
+https:///master-ip/vnc.html
 
 where master-ip can be seen either on the EC2 console or executing the following command:
 ----
@@ -211,3 +198,7 @@ The following image, extracted from Starcluster documentation, shows the workflo
 image::http://star.mit.edu/cluster/docs/latest/_images/balancer_decision_diagram.jpg[Starcluster Loadbalance]
 
 Another interesting parameter to tun up is the maximum time to wait until a node is added (-w option). The default value is 900 seconds (15  minutes) which might be too long.
+
+## AWS CfnCluster
+It is and open-source tool developed by AWS that allows to create and configure an elastic HPC cluster on AWS EC2. +
+Full How-to cn be found [here]https://aws.amazon.com/getting-started/projects/deploy-elastic-hpc-cluster/
