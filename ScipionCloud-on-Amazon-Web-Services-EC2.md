@@ -33,9 +33,10 @@ Wait until the instance is initialized.
 First, connect with SSH to your instance:
 
 `chmod 600 path/to/key.pem`
+
 `ssh -i path/to/key.pem ubuntu@12.34.56.78 #(use your IP)`
 
-Access with the URL and password provided.
+Access the remote desktop from a browser with the URL and password provided.
 
 If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception".
 
@@ -81,11 +82,11 @@ The following software is installed on the machine:
 * Go to EC2 services
 * Select Instances on the left side menu
 * Select the instance and either click on ‘Actions’ or Right-click on the instance and select Instance State and the action required.
-* * Stop: the instance is turned off, but everything related to it is kept (IP address change unless you use Elastic IPs). You can power it on again with the Start command. While an instance is off, you are only charged for disk use.
-* * Terminate: the instance is deleted, and all non-permanent storage dissappear. You should make sure all your data is safe before terminating an instance.
-* * Change instance type: This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps. In order to change the type the VM needs to be stopped first, then click on "Options" and select "Instance settings / Change instance type".
+  * Stop: the instance is turned off, but everything related to it is kept (IP address change unless you use Elastic IPs). You can power it on again with the Start command. While an instance is off, you are only charged for disk use.
+  * Terminate: the instance is deleted, and all non-permanent storage dissappear. You should make sure all your data is safe before terminating an instance.
+  * Change instance type: This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps. In order to change the type the VM needs to be stopped first, then click on "Options" and select "Instance settings / Change instance type".
 
-## https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS[HPC clusters]
+## [HPC clusters](https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS)
 
 ## Using external EBS volumes
 
