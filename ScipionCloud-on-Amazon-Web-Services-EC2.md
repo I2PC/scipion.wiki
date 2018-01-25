@@ -6,7 +6,7 @@ If you need assistance using ScipionCloud, or want to report a bug, do not hesit
 
 ## Creating an instance (virtual machine)
 
-Depending on your computing needs, you can start ScipionCloud on a single node ("instance", in Amazon terminology, or using an elastic cluster.
+Depending on your computing needs, you can start ScipionCloud on a single node ("instance", in Amazon terminology), or using an elastic HPC cluster.
 
 Amazon EC2 offers a wide range of instance types, that can be check on https://aws.amazon.com/ec2/instance-types/[AWS instance types].
 
