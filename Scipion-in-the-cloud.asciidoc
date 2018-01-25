@@ -33,5 +33,4 @@ The aim was to have a standalone Scipion AMI that could be used as a stand-alone
 == link:Scipion-Cloud-for-training[Scipion Cloud for training]
 
 == Presentations
-Presentation given in the http://i2pc.es/instruct-course-on-image-processing-for-electron-microscopy-in-the-cloud-madrid-january-17-19-2018/[Instruct course on Image Processing for Electron Microscopy in the cloud].
-
+https://github.com/I2PC/scipion/wiki/presentations/Scipion_in_the_Cloud.pdf[Presentation] given in the http://i2pc.es/instruct-course-on-image-processing-for-electron-microscopy-in-the-cloud-madrid-january-17-19-2018/[Instruct course on Image Processing for Electron Microscopy in the cloud].
