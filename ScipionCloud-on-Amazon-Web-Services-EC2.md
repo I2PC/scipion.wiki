@@ -10,7 +10,7 @@ Depending on your computing needs, you can start ScipionCloud on a single node (
 
 Amazon EC2 offers a wide range of instance types, that can be check on [AWS instance types](https://aws.amazon.com/ec2/instance-types/).
 
-* Connect to [Amazon Web Services (AWS) console](https://console.aws.amazon.com/console/home)
+* Connect to [AWS console](https://console.aws.amazon.com/console/home)
 * Open the EC2 dashboard
 * Launch a ScipionCloud instance. Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
   * Choose the ScipionCloud AMI: in *"Community AMIs"* section, search for "scipion" and find the latest release. The ScipionCloud AMI is currently available only in Ireland region but if you would like to use it in a different region contact us and we will make a copy there.
