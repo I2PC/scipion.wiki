@@ -31,3 +31,7 @@ Pilot EM cloud Computing was a project to deploy and test Scipion software on AW
 The aim was to have a standalone Scipion AMI that could be used as a stand-alone or as a elastic cluster.
 
 == link:Scipion-Cloud-for-training[Scipion Cloud for training]
+
+== Presentations
+Presentation given in the http://i2pc.es/instruct-course-on-image-processing-for-electron-microscopy-in-the-cloud-madrid-january-17-19-2018/[Instruct course on Image Processing for Electron Microscopy in the cloud].
+
