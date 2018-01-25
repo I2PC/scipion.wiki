@@ -24,23 +24,27 @@ You might need to install the following packages: _python-dev, libffi-dev, libss
 
 Execute StarCluster help and choose second option to create the configuration file:
 
-starcluster help
+`starcluster help`
 
-StarCluster - (http://star.mit.edu/cluster)
+> StarCluster - (http://star.mit.edu/cluster)
 
-Software Tools for Academics and Researchers (STAR)
+> Software Tools for Academics and Researchers (STAR)
 
-Please submit bug reports to starcluster@mit.edu
+> Please submit bug reports to starcluster@mit.edu
 
-cli.py:87 - ERROR - config file /home/user/.starcluster/config does not exist
+> cli.py:87 - ERROR - config file /home/user/.starcluster/config does not exist
 
-Options:
---------
+> Options:
+
+> --------
+
 > [1] Show the StarCluster config template
+
 > [2] Write config template to /home/user/.starcluster/config
+
 > [q] Quit
 
-Please enter your selection:
+> Please enter your selection:
 
 
 - Then you need to edit StarCluster configuration file and customize it for your needs. StarCluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
