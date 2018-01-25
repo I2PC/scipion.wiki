@@ -13,25 +13,27 @@ Amazon EC2 offers a wide range of instance types, that can be check on https://a
 * Connect to https://console.aws.amazon.com/console/home[Amazon Web Services (AWS) console]
 * Open the EC2 dashboard
 * Launch a ScipionCloud instance. Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
-* * Choose the ScipionCloud AMI: in *"Community AMIs"* section, search for "scipion" and find the latest release. The ScipionCloud AMI is currently available only in Ireland region but if you would like to use it in a different region contact us and we will make a copy there.
-* * Choose the instance type, according to how much resources (CPU, RAM, GPU, disk) you want to use. Regarding disk, you can use an integrated SSD disk, or attach an EBS Volumen. Press "Next: Configure instance details"
-* * Configure instance: 
-* * * Number of instances: 1
-* * * Shutdown behavior: stop
-* * Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size.
-* * Tag instance: Add tag 'Name' and give a descriptive name.
-* * Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to open ports 443 (HTTPS) and 22 (SSH):
-* * Click "Review and Launch", then "Launch"
+  * Choose the ScipionCloud AMI: in *"Community AMIs"* section, search for "scipion" and find the latest release. The ScipionCloud AMI is currently available only in Ireland region but if you would like to use it in a different region contact us and we will make a copy there.
+  * Choose the instance type, according to how much resources (CPU, RAM, GPU, disk) you want to use. Regarding disk, you can use an integrated SSD disk, or attach an EBS Volumen. Press "Next: Configure instance details"
+  * Configure instance: 
+    * Number of instances: 1
+    * Shutdown behavior: stop
+  * Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size.
+  * Tag instance: Add tag 'Name' and give a descriptive name.
+  * Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to open ports 443 (HTTPS) and 22 (SSH):
+  * Click "Review and Launch", then "Launch"
 * In the "Select an existing key pair" panel, select "Create new key pair", type the key pair name and click "Download" key pair. Finally, click "Launch instances" and then "View instances"
 
 Select your instance within the list of instances, and copy its IP address (replace the example IP 12.34.56.78 with the IP of your instance). You will need this address to connect to the instance, whether via ssh or Remote Desktop.
 
 Wait until the instance is initialized. 
 
+## Accessing an instance
+
 First, connect with SSH to your instance:
 
-chmod 600 path/to/key.pem
-ssh -i path/to/key.pem ubuntu@12.34.56.78 #(use your IP)
+`chmod 600 path/to/key.pem`
+`ssh -i path/to/key.pem ubuntu@12.34.56.78 #(use your IP)`
 
 Access with the URL and password provided.
 
@@ -83,35 +85,31 @@ The following software is installed on the machine:
 * * Terminate: the instance is deleted, and all non-permanent storage dissappear. You should make sure all your data is safe before terminating an instance.
 * * Change instance type: This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps. In order to change the type the VM needs to be stopped first, then click on "Options" and select "Instance settings / Change instance type".
 
-== https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS[HPC cluster]
+## https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS[HPC clusters]
 
-== Using external EBS volumes
+## Using external EBS volumes
 
-Scipion image has a default disk of 30 Gb, which is clearly insufficient for storing real processing EM data.
+ScipionCloud image has a default disk of 30 Gb, which is clearly insufficient for storing real processing EM data.
 When creating a Virtual Machine through the EC2 console, it is possible to specify a bigger disk for the VM, but you have to take into account that this disk cannot be resized and will disappear when the VM is terminated.
-To avoid this problem it is a good practise to work with external EBS volumes attached to the VM, which can be used to store data and Scipion projects.
+To avoid this problem it is a good practise to work with external EBS volumes attached to the VM, which can be used to store data and/or Scipion projects.
 
 For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above.
 
 Then log in the machine and follow these instructions:
 
 * If the EBS volume has not been formatted run (assuming your EBS volume is attached on /dev/sdf device):
-----
-sudo mkfs -t ext4 /dev/xvdf
-----
+
+`sudo mkfs -t ext4 /dev/xvdf`
 
 * Mount the EBS disk
 
 There is a /data folder where you could mount the disk but it is up to you to decide the mounting point.
-----
-sudo mount /dev/xvdf /data
-----
+
+`sudo mount /dev/xvdf /data`
 
 You could also create the EBS volume once the VM is up and running and attach it.
 Go to the EC2 console and click on Elastic Block Store / Volumes, select Create Volume and choose size and the same Availability region where the VM is running.
 Once the volume is created select it and choose Attach Volume action. Select the VM to which the volume will be attached and device (for instance /dev/sdf).
 
 Then we can proceed with the same instructions as explained above.
-
-
 
