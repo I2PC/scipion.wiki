@@ -173,7 +173,29 @@ starcluster start -x my-scipion-cluster
 starcluster terminate my-scipion-cluster
 ----
 
-== Elastic cluster
+### Using external EBS volumes on the cluster
+For the cluster approach the use of an external EBS volume has to be defined on the starcluster configuration file since the attached volume should be shared by all nodes on the cluster.
+
+The volume has to exist and be formatted before it can be attached to the cluster. This can be done through EC2 dashboard or using starcluster client as explained http://star.mit.edu/cluster/docs/latest/manual/volumes.html#create-and-format-a-new-ebs-volume[here].
+
+Then it has to be added to the cluster template (if more than one volume is added separate it by commas):
+----
+VOLUMES = scipion_data
+----
+and also defined:
+----
+#############################
+## Configuring EBS Volumes ##
+#############################
+[volume scipion_data]
+VOLUME_ID = vol-3be6f5c9
+MOUNT_PATH = /data
+----
+
+Then any cluster created will mount that volume on the path selected.
+When the cluster is terminated the EBS volume will persist and could be attached to another cluster.
+
+### Elastic cluster
 StarCluster provides a experimental feature, called Elastic Load Balancer, that can be used to balance clusters dynamically depending on the batch system workload (Sun Grid Engine).
 To use it you need a cluster running as explained above.
 Detailed documentation can be found http://star.mit.edu/cluster/docs/latest/manual/load_balancer.html[here] but the basic usage is as follows:
