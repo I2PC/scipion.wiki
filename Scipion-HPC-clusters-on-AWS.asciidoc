@@ -2,6 +2,7 @@ The following diagram shows a basic HPC cluster architecture on AWS:
 
 image::https://github.com/I2PC/scipion/wiki/images/cloud/Scipion%20cluster%20deployment%20AWS.png[HPC Cluster on AWS]
 
+
 There are two options to deploy elastic HPC clusters on AWS:
 
 ## http://star.mit.edu/cluster[StarCluster]
@@ -201,4 +202,4 @@ Another interesting parameter to tun up is the maximum time to wait until a node
 
 ## AWS CfnCluster
 It is and open-source tool developed by AWS that allows to create and configure an elastic HPC cluster on AWS EC2. +
-Full How-to cn be found [here]https://aws.amazon.com/getting-started/projects/deploy-elastic-hpc-cluster/
+We have not yet tested it with ScipionCloud but an easy How-to can be found https://aws.amazon.com/getting-started/projects/deploy-elastic-hpc-cluster/[here].
