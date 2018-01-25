@@ -24,7 +24,7 @@ Amazon EC2 offers a wide range of instance types, that can be check on [AWS inst
   * Click "Review and Launch", then "Launch"
 * In the "Select an existing key pair" panel, select "Create new key pair", type the key pair name and click "Download" key pair. Finally, click "Launch instances" and then "View instances"
 
-Select your instance within the list of instances, and copy its IP address (replace the example IP 12.34.56.78 with the IP of your instance). You will need this address to connect to the instance, whether via ssh or Remote Desktop.
+Select your instance within the list of instances, and copy its IP address. You will need this address to connect to the instance, whether via ssh or Remote Desktop.
 
 Wait until the instance is initialized. 
 
