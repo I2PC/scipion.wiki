@@ -49,8 +49,42 @@ Access with the URL and password provided.
 
 If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception".
 
-The machine has a XFCE desktop installed. You can start Scipion clicking on the desktop icon or opening a terminal and writing _scipion_ to launch the application. 
-Scipion installation is located at _/usr/local/scipion_.
+This is how the remote desktop will look like:
+
+![noVNC - desktop](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-desktop.png)
+
+To resize screen clicks on the Settings icon:
+
+![noVNC - resize](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-resize.png)
+
+To disconnect from the session click on the little arrow that appears on the left (see menu below) and click on the last option:
+
+![noVNC - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-menu.png)
+
+IMPORTANT!! Do not disconnect from the top right corner, as in a physical machine. If you do so the machine will need to be reboot
+
+There is a shortcut for Scipion on the desktop.
+
+The following software is installed on the machine:
+
+* Ubuntu 16
+* Scipion on /usr/local/scipion (alias scipion): git installation branch release-1.1.facilities-devel with the following EM Packages:
+  * Ctffind4 4.1.8
+  * Gctf 1.06
+  * Gautomatch 0.53
+  * Eman 2.12
+  * Frealing 9.07
+  * Motioncor2 1.0.2
+  * Motioncorr 2.1
+  * Relion 2.0
+  * resmap   1.1.5s2
+  * Spider 21.13
+  * chimera 1.10.1
+* Nvidia driver version 384
+* CUDA 7.5, 8.0 and 9.0 (default cuda links to 7.5).
+* TurboVNC 2.1.1 on 
+* VirtualGL 2.5.2
+* noVNC
 
 Another interesting option provided by AWS is the possibility to change instance type of a Virtual Machine. This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps.
 In order to change the type the VM needs to be stopped first, then on the EC2 console, select the VM, click on "Options" and select "Instance settings / Change instance type".
@@ -63,59 +97,27 @@ Scipion image has a default disk of 30 Gb, which is clearly insufficient for sto
 When creating a Virtual Machine through the EC2 console, it is possible to specify a bigger disk for the VM, but you have to take into account that this disk cannot be resized and will disappear when the VM is terminated.
 To avoid this problem it is a good practise to work with external EBS volumes attached to the VM, which can be used to store data and Scipion projects.
 
-=== Single instance
-
-For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above. Please use /dev/sdf device.
+For a single instance of Scipion you can attach an EBS volume when creating the Virtual Machine from the EC2 console as explained on the section above.
 
 Then log in the machine and follow these instructions:
 
-* If the EBS volume has not been formatted run:
+* If the EBS volume has not been formatted run (assuming your EBS volume is attached on /dev/sdf device):
 ----
 sudo mkfs -t ext4 /dev/xvdf
 ----
 
 * Mount the EBS disk
 
-You can use /data folder to mount the disk (or a different one)
+There is a /data folder where you could mount the disk but it is up to you to decide the mounting point.
 ----
 sudo mount /dev/xvdf /data
 ----
 
 You could also create the EBS volume once the VM is up and running and attach it.
 Go to the EC2 console and click on Elastic Block Store / Volumes, select Create Volume and choose size and the same Availability region where the VM is running.
-Once the volume is created select it and choose Attach Volume action. Select the VM to which the volume will be attached and device /dev/sdf (this is important if we want the automount on the ScipionCloud image to properly work).
+Once the volume is created select it and choose Attach Volume action. Select the VM to which the volume will be attached and device (for instance /dev/sdf).
 
 Then we can proceed with the same instructions as explained above.
-
-=== Scipion cluster
-
-For the cluster approach the use of an external EBS volume has to be defined on the starcluster configuration file since the attached volume should be shared by all nodes on the cluster.
-
-The volume has to exist and be formatted before it can be attached to the cluster. This can be done through EC2 dashboard or using starcluster client as explained http://star.mit.edu/cluster/docs/latest/manual/volumes.html#create-and-format-a-new-ebs-volume[here].
-
-First it has to be added to the cluster template (if more than one volume is added separate it by commas):
-----
-VOLUMES = scipion_data
-----
-and also defined:
-----
-#############################
-## Configuring EBS Volumes ##
-#############################
-[volume scipion_data]
-VOLUME_ID = vol-3be6f5c9
-MOUNT_PATH = /data
-----
-
-Then any cluster created will mount that volume on the path selected.
-When the cluster is terminated the EBS volume will persist and could be attached to another cluster.
-
-By default Scipion projects and tests data are stored on /home/data/. If you want to use the external EBS disk instead you have to move those folders (if they do not exist on the external disk yet) and create symbolic links:
-----
-mv /home/data/* /data/
-ln -s /data/ScipionUserData /home/data/
-ln -s /data/scipion /home/data/
-----
 
 
 
