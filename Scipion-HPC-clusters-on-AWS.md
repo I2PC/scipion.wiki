@@ -1,22 +1,23 @@
-ScipionCloud can be deployed using StarCluster, a utility for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2).
+There are two options to deploy elastic HPC clusters on AWS:
 
-AMI to use this functionality is still under testing and not yet public, if you want to use it contact us.
+## [StarCluster](http://star.mit.edu/cluster)
+StarCluster is a utility developed by MIT for creating and managing distributed computing clusters hosted on Amazon's Elastic Compute Cloud (EC2).
 
-Detailed information about StarCluster can be found http://star.mit.edu/cluster[here] but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
+Detailed information about StarCluster can be found on its web site but the following step-by-step guide shows how to deploy ScipionCloud on Amazon's EC2.
 
-- First you need to install StarCluster client on your  machine, which is used to create and manage the clusters.
-Follow instructions on the StarCluster http://star.mit.edu/cluster/docs/latest/installation.html[installation page] 
+* First you need to install StarCluster client on your  machine, which is used to create and manage the clusters.
+Follow instructions on the StarCluster [installation page](http://star.mit.edu/cluster/docs/latest/installation.html)
+
 The fastest way is to use Python PIP:
-----
-sudo easy_install StarCluster
-----
+
+`sudo easy_install StarCluster`
 
 It is recommended to update it to the latest version from git:
-----
-git clone https://github.com/jtriley/StarCluster.git
-cd StarCluster
-sudo python setup.py install
-----
+
+> git clone https://github.com/jtriley/StarCluster.git
+> cd StarCluster
+> sudo python setup.py install
+
 You might need to install the following packages: python-dev, libffi-dev, libssl-dev.
 
 Execute StarCluster help and choose second option to create the configuration file:
