@@ -14,29 +14,34 @@ The fastest way is to use Python PIP:
 
 It is recommended to update it to the latest version from git:
 
-> git clone https://github.com/jtriley/StarCluster.git
-> cd StarCluster
-> sudo python setup.py install
+`git clone https://github.com/jtriley/StarCluster.git`
 
-You might need to install the following packages: python-dev, libffi-dev, libssl-dev.
+`cd StarCluster`
+
+`sudo python setup.py install`
+
+You might need to install the following packages: _python-dev, libffi-dev, libssl-dev_.
 
 Execute StarCluster help and choose second option to create the configuration file:
-----
+
 starcluster help
+
 StarCluster - (http://star.mit.edu/cluster)
+
 Software Tools for Academics and Researchers (STAR)
+
 Please submit bug reports to starcluster@mit.edu
 
 cli.py:87 - ERROR - config file /home/user/.starcluster/config does not exist
 
 Options:
 --------
-[1] Show the StarCluster config template
-[2] Write config template to /home/user/.starcluster/config
-[q] Quit
+> [1] Show the StarCluster config template
+> [2] Write config template to /home/user/.starcluster/config
+> [q] Quit
 
 Please enter your selection:
-----
+
 
 - Then you need to edit StarCluster configuration file and customize it for your needs. StarCluster provides a http://star.mit.edu/cluster/docs/latest/quickstart.html[quick installation guide] that is good enough to start, although extensive documentation can be found at his site.
 
