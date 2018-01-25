@@ -10,7 +10,7 @@ Depending on your computing needs, you can start ScipionCloud on a single node (
 
 Amazon EC2 offers a wide range of instance types, that can be check on [AWS instance types](https://aws.amazon.com/ec2/instance-types/).
 
-* Connect to [AWS console](https://console.aws.amazon.com/console/home)
+* Connect to [AWS console](https://aws.amazon.com/)
 * Open the EC2 dashboard
 * Launch a ScipionCloud instance: Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
   * Choose the ScipionCloud AMI: in *"Community AMIs"* section, search for "scipion" and find the latest release. The ScipionCloud AMI is currently available only in Ireland region but if you would like to use it in a different region contact us and we will make a copy there.
@@ -44,7 +44,7 @@ This is how the remote desktop will look like:
 
 ![noVNC - desktop](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-desktop.png)
 
-To resize screen clicks on the Settings icon:
+To resize screen clicks on the Settings icon and choose _Remote resizing_ as _Scaling mode_:
 
 ![noVNC - resize](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-resize.png)
 
