@@ -1,40 +1,28 @@
-== Helpdesk and tech support ==
+### Helpdesk and tech support
 
-__If you need assistance using ScipionCloud, or want to report a bug, do not hesitate to contact the Cloud Support team__:
+If you need assistance using ScipionCloud, or want to report a bug, do not hesitate to contact the Cloud Support team:
 
-* Laura del Caño (ldelcano@cnb.csic.es)
+**Laura del Caño (ldelcano@cnb.csic.es)**
 
-= Initial setup =
+## Creating an instance (virtual machine)
 
-Depending on your computing needs, you can run ScipionCloud on a single node ("instance", in Amazon terminology, or using an elastic cluster.
+Depending on your computing needs, you can start ScipionCloud on a single node ("instance", in Amazon terminology, or using an elastic cluster.
 
 Amazon EC2 offers a wide range of instance types, that can be check on https://aws.amazon.com/ec2/instance-types/[AWS instance types].
 
-== Single instance
-
-One of the advantages of cloud is that you can easily create and destroy instances. To create a new instance, you use the "launch" command (see below). When destroying an instance, you have two options:
-
-* to terminate it: the instance is turned off, and all non-permanent storage is deleted. You should make sure all your data is safe before terminating an instance
-
-* to stop it: the instance is turned off, but everything related to it is kept (IP address change unless you pay for a fix IP). You can power it on again with the start command. While an instance is off, you are only charged for disk use.
-
-Step-by-step guide:
-
-. Connect to https://console.aws.amazon.com/console/home[Amazon Web Services (AWS) console]
-
-. Open the EC2 dashboard
-
-. Launch a ScipionCloud instance. Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
-.. Choose the ScipionCloud AMI: in *"Community AMIs"* section, search for "scipion" and find the latest release. The ScipionCloud AMI is currently available only in Ireland region but if you would like to use it in a different region contact us and we will make a copy there.
-.. Choose the instance type, according to how much resources (CPU, RAM, GPU, disk) you want to use. Regarding disk, you can use an integrated SSD disk, or attach an EBS Volumen. Press "Next: Configure instance details"
-.. Configure instance: 
-... Number of instances: 1
-... Shutdown behavior: stop
-.. Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size.
-.. Tag instance: Add tag 'Name' and give a descriptive name.
-.. Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to open ports 443 (HTTPS) and 22 (SSH):
-.. Click "Review and Launch", then "Launch"
-. In the "Select an existing key pair" panel, select "Create new key pair", type the key pair name and click "Download" key pair. Finally, click "Launch instances" and then "View instances"
+* Connect to https://console.aws.amazon.com/console/home[Amazon Web Services (AWS) console]
+* Open the EC2 dashboard
+* Launch a ScipionCloud instance. Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
+* * Choose the ScipionCloud AMI: in *"Community AMIs"* section, search for "scipion" and find the latest release. The ScipionCloud AMI is currently available only in Ireland region but if you would like to use it in a different region contact us and we will make a copy there.
+* * Choose the instance type, according to how much resources (CPU, RAM, GPU, disk) you want to use. Regarding disk, you can use an integrated SSD disk, or attach an EBS Volumen. Press "Next: Configure instance details"
+* * Configure instance: 
+* * * Number of instances: 1
+* * * Shutdown behavior: stop
+* * Add storage: specify the disk size of the system disk (that you can use also for data). Here you can also create a new volume of arbitrary size.
+* * Tag instance: Add tag 'Name' and give a descriptive name.
+* * Configure security group: by default, SSH is enabled. To use the remote desktop (web based), you need to open ports 443 (HTTPS) and 22 (SSH):
+* * Click "Review and Launch", then "Launch"
+* In the "Select an existing key pair" panel, select "Create new key pair", type the key pair name and click "Download" key pair. Finally, click "Launch instances" and then "View instances"
 
 Select your instance within the list of instances, and copy its IP address (replace the example IP 12.34.56.78 with the IP of your instance). You will need this address to connect to the instance, whether via ssh or Remote Desktop.
 
@@ -86,8 +74,14 @@ The following software is installed on the machine:
 * VirtualGL 2.5.2
 * noVNC
 
-Another interesting option provided by AWS is the possibility to change instance type of a Virtual Machine. This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps.
-In order to change the type the VM needs to be stopped first, then on the EC2 console, select the VM, click on "Options" and select "Instance settings / Change instance type".
+## Managing instances
+* Login to [AWS console](https://aws.amazon.com/) 
+* Go to EC2 services
+* Select Instances on the left side menu
+* Select the instance and either click on ‘Actions’ or Right-click on the instance and select Instance State and the action required.
+* * Stop: the instance is turned off, but everything related to it is kept (IP address change unless you use Elastic IPs). You can power it on again with the Start command. While an instance is off, you are only charged for disk use.
+* * Terminate: the instance is deleted, and all non-permanent storage dissappear. You should make sure all your data is safe before terminating an instance.
+* * Change instance type: This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps. In order to change the type the VM needs to be stopped first, then click on "Options" and select "Instance settings / Change instance type".
 
 == https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS[HPC cluster]
 
