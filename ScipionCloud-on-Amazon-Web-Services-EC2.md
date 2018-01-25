@@ -12,8 +12,7 @@ Amazon EC2 offers a wide range of instance types, that can be check on [AWS inst
 
 * Connect to [AWS console](https://console.aws.amazon.com/console/home)
 * Open the EC2 dashboard
-* Launch a ScipionCloud instance:
-  * Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
+* Launch a ScipionCloud instance: Enter "Instances" panel, then click "Launch instance". Follow the wizard filling in the required information:
   * Choose the ScipionCloud AMI: in *"Community AMIs"* section, search for "scipion" and find the latest release. The ScipionCloud AMI is currently available only in Ireland region but if you would like to use it in a different region contact us and we will make a copy there.
   * Choose the instance type, according to how much resources (CPU, RAM, GPU, disk) you want to use. Regarding disk, you can use an integrated SSD disk, or attach an EBS Volumen. Press "Next: Configure instance details"
   * Configure instance: 
