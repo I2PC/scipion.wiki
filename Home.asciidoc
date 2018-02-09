@@ -24,4 +24,4 @@ later on.
 * Extra documentation is divided into two main categories: link:User-Documentation[Users] and link:Developers-Page[Developers].
 
 ==== Scipion on the Cloud
-* ScipionCloud images are available on commercial and academic link:https://github.com/I2PC/scipion/wiki/ScipionCloud[clouds]
+* ScipionCloud images are available on commercial and academic link:https://github.com/I2PC/scipion/wiki/Scipion-in-the-Cloud[clouds]
