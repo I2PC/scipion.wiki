@@ -124,7 +124,7 @@ We could also use the FedCloud for training with the following considerations:
 Currently there is not a proper image for Scipion training in the FedCloud, however there is one instance running that could be cloned if needed.
 This machine can be accessed at:
 
-https://scipiongpu-training.westlife.fedcloud.eu/vnc.html
+https://scipiongpu-training.westlife.fedcloud.eu:8443/vnc.html
 
 This instance is a GPU machine of gpu1cpu6 type on IISAS GPU-Cloud site (https://accelerated.ui.sav.sk/?page_id=355) with 1 GPU Nvidia Tesla K20 (4 GB RAM), 6 CPUs, 24 GB RAM and 80 GB disk.
 
