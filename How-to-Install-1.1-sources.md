@@ -29,6 +29,12 @@ Clone Scipion repository (install **git** if not present in your system):
 Git will create a `scipion` directory under your current path;
 you do not need to create it manually.
 
+Those who want to use new features (not fully tested) should install scipion from github and switch to devel branch before configuring and installing scipion.
+
+    git clone https://github.com/I2PC/scipion.git
+    cd scipion 
+    git checkout devel
+
 ### Step2: Dependencies
 
 To install Scipion from source, some development libraries are required.
