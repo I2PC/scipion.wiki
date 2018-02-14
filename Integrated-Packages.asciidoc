@@ -9,6 +9,10 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Webpage: http://lsbr.niams.nih.gov/bsoft/
 * Supported versions: *1.8.8* (Feb 2014), *1.9.0* (Feb 2015)
 
+==== cryoEF *
+* Webpage: https://www.mrc-lmb.cam.ac.uk/crusso/cryoEF/
+* Supported versions: *1.1.0* (Oct 2017)
+
 ==== CTFFIND
 * Webpage: http://grigoriefflab.janelia.org/ctf
 * Supported versions: *3.6* (Jun 2014), *4.0.15* (Jun 2015), *4.1.5* (Sep 2016), *4.1.8* (Apr 2017)
@@ -56,6 +60,10 @@ at the link:Integrated-Protocols[integrated protocols] page.
 ==== Motioncor2
 * Webpage: http://msg.ucsf.edu/em/software/motioncor2.html
 * Supported versions: *03-16-2016* (Mar 2016), *10-19-2016* (Nov 2016), *01-30-2017* (Jan 2017), *1.0.0* (Jul 2017), *1.0.2* (Nov 2017), *1.0.4* (Dec 2017)
+
+==== NYSBC 3DFSC *
+* Webpage: https://github.com/nysbc/Anisotropy
+* Supported versions: *2.5* (Sep 2017)
 
 ==== Relion
 * Webpage: http://www2.mrc-lmb.cam.ac.uk/relion/index.php/Main_Page
