@@ -2,14 +2,15 @@
 ***
 This page compiles a list of common errors that can appear when using Scipion.
 
-* [Launching Eman Boxer](#Launching-Eman-boxer-protocol)
-* [Compiling Scipion with OpenCV](#Compiling-Scipion-with-OpenCV)
+* [Launching Eman Boxer](#launching-eman-boxer-protocol)
+* [Compiling Scipion with OpenCV](#compiling-scipion-with-opencv)
 * [Scipion freezes after click on open bibtex](#scipion-freezes-after-click-on-open-bibtex)
-* [Compiling Scipion in Opensuse](#Compiling-Scipion-in-Opensuse)
-* [Endless list of CUDA related errors](#Endless-list-of-CUDA-related-errors)
+* [Compiling Scipion in Opensuse](#compiling-scipion-in-opensuse)
+* [Endless list of CUDA related errors](#endless-list-of-cuda-related-errors)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
+
 ***
 
 ### Compiling Scipion with OpenCV
@@ -48,6 +49,8 @@ This likely happens because your machine doesn't have a default program to open 
 xdg-mime default gedit.desktop text/x-bibtex
 ```
 
+***
+
 ### Compiling Scipion in Opensuse
 Scipion instalationin Opensuse sometimes involves a few drawbacks.
 Once in the terminal the compilation has been launched, `./scipion install`, stop the installation (`Crtl+C`). It is neccesary to change the python version (download python 2.7.13). Copy the download file to `scipion\software\tmp\` and edit next file `scipion\software\install\script.py`
@@ -58,12 +61,12 @@ The line in which the python version is specified must be modified by the downlo
 
 ### Endless list of CUDA related errors
 **Conditions**
-* CUDA set to True (in _scipion.conf_)
+* CUDA set to True (in `config\scipion.conf`)
 * Multiple CUDA versions are installed
 
 **Example**
 ```
- /usr/local/cuda/include/crt/common_functions.h:64:0: warning: "\_\_CUDACC_VER__" redefined #define \_\_CUDACC_VER__ "\_\_CUDACC_VER__ is no longer supported. Use \_\_CUDACC_VER_MAJOR__, \_\_CUDACC_VER_MINOR__, and \_\_CUDACC_VER_BUILD__ instead." ^ <command-line>:0:0: note: this is the location of the previous definition
+ /usr/local/cuda/include/crt/common_functions.h:64:0: warning: "__CUDACC_VER__" redefined #define __CUDACC_VER__ "__CUDACC_VER__ is no longer supported. Use __CUDACC_VER_MAJOR__, __CUDACC_VER_MINOR__, and __CUDACC_VER_BUILD__ instead." ^ <command-line>:0:0: note: this is the location of the previous definition
 ```
 ```
  /usr/local/cuda/include/device_atomic_functions.h(107): warning: missing return statement at end of non-void function "atomicAdd"
@@ -74,4 +77,4 @@ Version conflict while linking
 
 **Fix**
 
-make sure that all paths to \*CUDA\* and \*NVCC\* in _scipion.conf_ are absolute
+make sure that all paths to \*CUDA\* and \*NVCC\* in `config\scipion.conf` are absolute
