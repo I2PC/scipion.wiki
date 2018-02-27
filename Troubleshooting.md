@@ -7,6 +7,7 @@ This page compiles a list of common errors that can appear when using Scipion.
 * [Scipion freezes after click on open bibtex](#scipion-freezes-after-click-on-open-bibtex)
 * [Compiling Scipion in Opensuse](#compiling-scipion-in-opensuse)
 * [Endless list of CUDA related errors](#endless-list-of-cuda-related-errors)
+* [Requirement already satisfied](#requirement-already-satisfied)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
@@ -78,3 +79,34 @@ Version conflict while linking
 **Fix**
 
 make sure that all paths to \*CUDA\* and \*NVCC\* in `config\scipion.conf` are absolute
+
+***
+
+### Requirement already satisfied
+**Conditions**
+1. you had Scipion already installed (from source) 
+2. later on you installed numpy again (e.g. with pandas)
+3. you want to reinstall Scipion (from source)
+
+**Example**
+```
+Building numpy ...
+python /home/user/Scipion/software/lib/python2.7/site-packages/pip install numpy==1.14.1
+Requirement already satisfied: numpy==1.14.1 in /home/user/.local/lib/python2.7/site-packages
+Error: target '/home/user/Scipion/software/lib/python2.7/site-packages/numpy' not built (after running 'python /home/user/Scipion/software/lib/python2.7/site-packages/pip install numpy==1.14.1')
+```
+**Cause**
+
+Numpy version conflict?
+
+**Fix**
+
+uninstall Scipion's version of numpy
+```
+scipion run pip uninstall numpy
+rm -rf software/lib/python2.7/site-packages/numpy
+```
+run install again
+```
+scipion install -j 8
+```
