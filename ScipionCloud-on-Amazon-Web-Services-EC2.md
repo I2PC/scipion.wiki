@@ -36,6 +36,8 @@ First, connect with SSH to your instance:
 
 `ssh -i path/to/key.pem ubuntu@12.34.56.78 #(use your IP)`
 
+There is a performance problem the first time an instance is used (explanation [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-initialize.html)). If you want to avoid it you could follow instructions there.
+
 Access the remote desktop from a browser with the URL and password provided.
 
 If you see a "Your connection is not secure" warning, click on "Advanced", "Add exception" and "Confirm Security Exception".
