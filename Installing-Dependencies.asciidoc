@@ -22,11 +22,12 @@ MPI_INCLUDE = /usr/include/openmpi-x86_64
 
 === Suse
 ....
-zypper install gcc gcc-c++ gcc-fortran cmake java-1_8_0-openjdk-devel libXft-devel libXext-devel libxml2-devel libreadline6 libquadmath0 libxslt-devel libXss-devel libX11-devel freetype-devel gsl-devel openmpi-devel
+zypper install gcc gcc-c++ gcc-fortran cmake java-1_8_0-openjdk-devel libXft-devel libXext-devel libxml2-devel libreadline6 libquadmath0 libxslt-devel libXss-devel libX11-devel freetype-devel gsl-devel openmpi-devel openssl openssl-devel
 ....
 
 ==== HTTP error
 if you hit this error
+....
   File "scripts/get-pip.py", line 19177, in <module>
     main()
   File "scripts/get-pip.py", line 194, in main
@@ -40,11 +41,13 @@ if you hit this error
   File "/tmp/tmpzqGEfV/pip.zip/pip/wheel.py", line 39, in <module>
   File "/tmp/tmpzqGEfV/pip.zip/pip/_vendor/distlib/scripts.py", line 14, in <module>
   File "/tmp/tmpzqGEfV/pip.zip/pip/_vendor/distlib/compat.py", line 31, in <module>
+....
 
 You might need to install openssl libraries:
 sudo zypper install openssl openssl-devel
 
 remove python and install again
-
+....
 rm -rf software/bin/python*
 rm -rf software/lib/python2.7/
+....
