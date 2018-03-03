@@ -15,9 +15,16 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 == 2017
 * _February 2-3_: Course on Scipion in Univ. of Melbourne
 * _March 13-17_: Course on Scipion at NECEN, Leiden
+* _July 28-30_: Cryo-EM facilities meeting (including Diamond, NeCEN, CEITEC, ESRF, Denmark and SciLifeLab). Discussion about Scipion as on-the-fly processing framework.
+* _August 3_: Presentation of Scipion at the EMBL in Heidelberg and collaboration with Carsten Sasche.
+* _August 30_: Practical on Scipion at Cryo-EM course organized by Sara Butcher. Helsinki.
 * _September 5-7_: Course on Scipion at Univ. of Delft
-* _September 8_: Course on Scipion at EMBO (Birbeck College), London
+* _September 8-9_: Practical session on Scipion at EMBO (Birbeck College), London
+* _October 23-24_: Scipion developers meeting at the CNB, Madrid.
 * _November 12_: Course on Scipion at Protein Structure Determination at Industry, Cambridge
+* _November 20-21_: Scipion Practical at Cryo-EM course in Copenhagen organized by Guillermo Montoya
+* _December 4-7_: Cryo-EM course at SciLifeLab, Stockholm
+
 
 == 2016
 * _November 3-4_ link:http://www.cens.de/calendar/workshops-events/spider-scipion-workshop-image-processing-of-electron-micrographs/[CeNS workshop "SPIDER & Scipion: Image-processing of electron micrographs"] +
