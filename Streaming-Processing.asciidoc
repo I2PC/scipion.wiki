@@ -51,3 +51,23 @@ To see the HTML summary report from Scipion you must first select (click) on the
 image::https://user-images.githubusercontent.com/785633/33026513-e0c59966-ce10-11e7-9850-2a4bda805247.png[Summary monitor results window]
 
 Then click on the "Open HTML report" button. A browser will show you something like (link:http://scipion.cnb.csic.es/scipionbox/lastHTMLReport/[this])
+
+
+=== Kicking off scipion in your pipeline
+
+There are a couple of useful scripts that might be useful to start scipion right after the acquisition has started. In summary, you may want to somehow follow this steps:
+
+. Ask for some basic input: In our experience, so far, there is still the need of asking the user/microscopist for some basic data before Kicking off scipion. This is the case for sampling rate, or dose or even based on the flexibiliy you want to offer in your pipeline many other options like "use Gctf" or "use CTFfind4" or both....this is really up to you and Scipion does not implement any of this.
+ The mechanism to ask for is not part of scipion, although there are some sample scripts that could be useful as an staring point, but we doubt that will be perfect as they are for your case. You will need to adapt them to your needs. The demo script (scripts/scipionbox_wizard_demo.py) might be the simplest one and does not require any config file, but it is very tied to demo purposes. Other scripts are similar to real scripts used in facilities, like (scripts/cipionbox_wizard_scilifelab.py) and are based on TK GUI. In some other facilities, the have a webserver eith an HTML form to request for this data. It is really up to your pipeline design.
+. Create the project using the input: the second step would be to use those values captured and create a scipion project accordingly. In this case you have 2 options:
+
+*A*.- Use SCIPION as an API to create the project following your pipeline design. This is the case for scripts/cipionbox_wizard_scilifelab.py.
+*B*.- Generate a "json" file, usually based on a template, that will be completed with the data requested in the previous step. This is the case of the demo script(scripts/scipionbox_wizard_demo.py). Is in this case that, once you have your "workflow.json" you can run a script to create the project based on that workflow like:
++scipion python scripts/create_project.py name="session1234" workflow="path/to/your/workflow.json"+
+
+. The final step would be to "Start" all protocols to kick off the processing: For the *B* case, there is another script that will do that:
++scipion python scripts/schedule_project.py name="session1234"+ 
+If using scipion as an API, you may want to Start the protocols ate the same step (*A* case)
+
+After this, you will have Scipion up and running actively looking for new acquisitions and following the steps in your customized workflow.
+
