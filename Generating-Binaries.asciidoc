@@ -41,7 +41,7 @@ git clone --depth 1 https://github.com/I2PC/scipion.git
 
 * Moving to a certain branch (not for normal bundles)
 
-If you want to do a bundle from a certain branch (e.g. to make a beta), you need to move to that branch
+If you want to make a bundle from a certain branch (e.g. to make a beta), you need to move to that branch
 ----
 cd scipion
 git checkout <branch name>
