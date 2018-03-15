@@ -29,39 +29,6 @@ Make a git tag to the last commit in that branch
 ----
 replace `v1.2` for the right version number.
 
-==== Accessing to a Virtual machine 
-
-We have set up a Centos 6.5 virtual machine to generate the Scipion bundles.
-This VM is on heisenberg (user scipion) and the following commands are useful to manage it:
-
-* List existing VMs
-----
-VBoxManage list vms
-----
-(machine is called "CentOS_64")
-
-* List running vms
-----
-VBoxManage list runningvms
-----
-
-* Start the VM
-----
-VBoxHeadless -startvm "CentOS_64" &
-----
-
-* Access the VM from heisenberg (wait a bit till it starts)
-----
-ssh -p 2222 xmipp@127.0.0.1
-----
-(pass: 'V1rtu4l.')
-
-* Stop VM
-----
-VBoxManage controlvm CentOS_64 poweroff
-----
-It is recommended to stop the VM once bundles are done and copied out of the machine.
-
 
 ==== Bundle creation
 
@@ -126,4 +93,40 @@ python scipion/scripts/tar.py linux64-em-packages
 
 
 Now, two file are in the home directory `scipion_<version>_<date>_source.tgz` and `scipion_<version>_<date>_linux-64.tgz`. The first is the source package of the software, whereas the second is the precompilated binaries package.
+
+
+
+
+==== Accessing to Virtual machine 
+
+We have set up a Centos 6.5 virtual machine to generate the Scipion bundles.
+This VM is on heisenberg (user scipion) and the following commands are useful to manage it:
+
+* List existing VMs
+----
+VBoxManage list vms
+----
+(machine is called "CentOS_64")
+
+* List running vms
+----
+VBoxManage list runningvms
+----
+
+* Start the VM
+----
+VBoxHeadless -startvm "CentOS_64" &
+----
+
+* Access the VM from heisenberg (wait a bit till it starts)
+----
+ssh -p 2222 xmipp@127.0.0.1
+----
+(pass: 'V1rtu4l.')
+
+* Stop VM
+----
+VBoxManage controlvm CentOS_64 poweroff
+----
+It is recommended to stop the VM once bundles are done and copied out of the machine.
 
