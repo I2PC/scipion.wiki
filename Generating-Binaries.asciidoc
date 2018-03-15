@@ -27,7 +27,7 @@ Make a git tag to the last commit in that branch
 ----
  git tag -a v1.x
 ----
-
+where `v1.x` is the version name.
 
 ==== Accessing to a Virtual machine 
 
