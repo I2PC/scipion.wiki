@@ -10,6 +10,21 @@ option is a Centos-6.5 virtual machine (see below for details).
 
 The following steps summarize how to generate the binaries in a Centos_64 virtual machine.
 
+==== Getting the branch ready
+
+In your local system, move to the branch from where the bundle will be done (usually it is the master branch).
+----
+cd scipion
+git checkout <branch name>
+----
+
+Ensure that the Version, NickName and DateRelease variables are updated in the scipion script in the branch from where the binaries will be done.
+
+Make a git tag to the last commit in that branch
+----
+ git tag -a v1.x
+----
+
 ==== Download Scipion from GitHub
 
 ----
@@ -18,6 +33,14 @@ git clone --depth 1 https://github.com/I2PC/scipion.git
 
 For generating the binaries we do not need the whole repository history (option `--depth 1`).
 
+==== Moving to a certain branch (not for normal bundles)
+
+If you want to do a bundle from a certain branch (e.g. to make a beta), you need to move to that branch
+----
+cd scipion
+git checkout <branch name>
+cd ..
+----
 
 ==== Generate the Source zipped tar
 ----
