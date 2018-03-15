@@ -18,7 +18,7 @@ cd scipion
 git checkout <branch name>
 ----
 
-Ensure that the Version, NickName and DateRelease variables are updated in the scipion script
+Ensure that the https://github.com/I2PC/scipion/blob/bd81c8c3b3fb9ce30546b1e8835c3b543f130553/scipion#L43[Version, NickName and DateRelase] variables are updated in the scipion script
 ----
 more scipion
 ----
