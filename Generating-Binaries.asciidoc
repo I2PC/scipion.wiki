@@ -25,7 +25,7 @@ more scipion
 
 Make a git tag to the last commit in that branch
 ----
- git tag -a v1.2
+git tag v1.2
 ----
 replace `v1.2` for the right version number.
 
