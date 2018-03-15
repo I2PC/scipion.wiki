@@ -63,14 +63,14 @@ VBoxManage controlvm CentOS_64 poweroff
 It is recommended to stop the VM once bundles are done and copied out of the machine.
 
 
-==== Download Scipion from GitHub
+==== Bundle creation
 
 Once in the machine where we will do the bundle (CentOS_64), we must get the repository. For generating the binaries we do not need the whole repository history (option `--depth 1`).
 ----
 git clone --depth 1 https://github.com/I2PC/scipion.git
 ----
 
-==== Moving to a certain branch (not for normal bundles)
+* Moving to a certain branch (not for normal bundles)
 
 If you want to do a bundle from a certain branch (e.g. to make a beta), you need to move to that branch
 ----
@@ -79,7 +79,7 @@ git checkout <branch name>
 cd ..
 ----
 
-==== Generate the Source zipped tar
+* Generate the Source zipped tar
 ----
 python scipion/scripts/tar.py source
 ----
@@ -94,7 +94,7 @@ The script should print the tar command used:
 --exclude='software/tmp/*' --exclude='*.scons*' --exclude='config/*.conf' scipion
 ----
 
-==== Create a Basic Installation 
+* Create a Basic Installation 
 ----
 cd scipion
 ./scipion config
@@ -113,7 +113,7 @@ MPI_INCLUDE = /usr/include/openmpi-x86_64
 ----
 
 
-==== Install other EM packages (not for normal bundles)
+* Install other EM packages (not for normal bundles)
 
 ----
 cd scipion
@@ -123,4 +123,7 @@ cd ..
 python scipion/scripts/tar.py linux64-em-packages
 ----
 
+
+
+Now, two file are in the home directory `scipion_<version>_<date>_source.tgz` and `scipion_<version>_<date>_linux-64.tgz`. The first is the source package of the software, whereas the second is the precompilated binaries package.
 
