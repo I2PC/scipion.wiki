@@ -32,7 +32,7 @@ replace `v1.2` for the right version number.
 
 ==== Bundle creation
 
-Once in the machine where we will do the bundle (CentOS_64), we must get the repository. For generating the binaries we do not need the whole repository history (option `--depth 1`).
+Once in the machine where we will do the bundle (si below to log in CentOS_64), we must get the repository. For generating the binaries we do not need the whole repository history (option `--depth 1`).
 ----
 git clone --depth 1 https://github.com/I2PC/scipion.git
 ----
