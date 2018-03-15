@@ -18,20 +18,60 @@ cd scipion
 git checkout <branch name>
 ----
 
-Ensure that the Version, NickName and DateRelease variables are updated in the scipion script in the branch from where the binaries will be done.
+Ensure that the Version, NickName and DateRelease variables are updated in the scipion script
+----
+more scipion
+----
 
 Make a git tag to the last commit in that branch
 ----
  git tag -a v1.x
 ----
 
+
+====
+Virtual machine accessing
+====
+
+We have set up a Centos 6.5 virtual machine to generate the Scipion bundles.
+This VM is on heisenberg (user scipion) and the following commands are useful to manage it:
+
+*List existing VMs*
+----
+VBoxManage list vms
+----
+(machine is called "CentOS_64")
+
+*List running vms*
+----
+VBoxManage list runningvms
+----
+
+*Start the VM*
+----
+VBoxHeadless -startvm "CentOS_64" &
+----
+
+*Access the VM from heisenberg (wait a bit till it starts)*
+----
+ssh -p 2222 xmipp@127.0.0.1
+----
+(pass: 'V1rtu4l.')
+
+*Stop VM*
+----
+VBoxManage controlvm CentOS_64 poweroff
+----
+
+It is recommended to stop the VM once bundles are done and copied out of the machine.
+
+
 ==== Download Scipion from GitHub
 
+Once in the machine where we will do the bundle (usually CentOS_64), we must get the repository. For generating the binaries we do not need the whole repository history (option `--depth 1`).
 ----
 git clone --depth 1 https://github.com/I2PC/scipion.git
 ----
-
-For generating the binaries we do not need the whole repository history (option `--depth 1`).
 
 ==== Moving to a certain branch (not for normal bundles)
 
@@ -86,36 +126,4 @@ cd ..
 python scipion/scripts/tar.py linux64-em-packages
 ----
 
-
-We have set up a Centos 6.5 virtual machine to generate the Scipion bundles.
-This VM is on heisenberg (user scipion) and the following commands are useful to manage it:
-
-*List existing VMs*
-----
-VBoxManage list vms
-----
-(machine is called "CentOS_64")
-
-*List running vms*
-----
-VBoxManage list runningvms
-----
-
-*Start the VM*
-----
-VBoxHeadless -startvm "CentOS_64" &
-----
-
-*Access the VM from heisenberg (wait a bit till it starts)*
-----
-ssh -p 2222 xmipp@127.0.0.1
-----
-(pass: 'V1rtu4l.')
-
-*Stop VM*
-----
-VBoxManage controlvm CentOS_64 poweroff
-----
-
-It is recommended to stop the VM once bundles are done and copied out of the machine.
 
