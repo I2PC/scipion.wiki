@@ -12,7 +12,7 @@ The following steps summarize how to generate the binaries in a Centos_64 virtua
 
 ==== Getting ready the branch
 
-In your local system, move to the branch from where the bundle will be done (usually it is the master branch)
+In your local system, move to the branch from where the bundle will be done (usually the master branch)
 ----
 cd scipion
 git checkout <branch name>
