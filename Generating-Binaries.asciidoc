@@ -25,9 +25,9 @@ more scipion
 
 Make a git tag to the last commit in that branch
 ----
- git tag -a v1.x
+ git tag -a v1.2
 ----
-where `v1.x` is the version name.
+replace `v1.2` for the right version number.
 
 ==== Accessing to a Virtual machine 
 
