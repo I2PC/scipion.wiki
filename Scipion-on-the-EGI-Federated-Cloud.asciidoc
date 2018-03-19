@@ -1,7 +1,7 @@
 EGI Federated Cloud is a seamless grid of academic private clouds and virtualised resources, built around open standards and focusing on the requirements of the scientific community.
-It can be found under 'Cloud Compute on the link:EGI https://www.egi.eu/services/[services catalog].
+It can be found under 'Cloud Compute on the link:https://www.egi.eu/services/[services catalog].
 
-More information can be found on link:https://www.egi.eu/federation/egi-federated-cloud/[EGI Federated Cloud] web site
+More information can be found on link:https://www.egi.eu/federation/egi-federated-cloud/[EGI Federated Cloud] web site and link:https://wiki.egi.eu/wiki/Federated_Cloud_user_support[User support] site.
 
 == How to access the EGI Federated Cloud
 
@@ -16,8 +16,9 @@ In Spain the CA in charge of issuing these types of certificates is TCS and the 
        . Fill up the form, select Grid Premium as the certificate type, expiration date and e-mail
        . Click on "Request  Certificate" and the certificate will be automatically generated and installed on the browser
 * Be part of a supported Virtual Organization (VO):
-In our case, due to our participation in MoBrain and Westlife projects we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
-There is a 'test' VO that can be used to try the cloud, it is called fedcloud.egi.eu and access can be requested here.
+** List of existing VOs can be found link:http://operations-portal.egi.eu/vo/search[here].
+In our case, due to our participation in MoBrain and Westlife projects we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access].
+** There is a 'test' VO that can be used to try the EGI cloud for 6 months, it is called fedcloud.egi.eu and access can be requested link:https://perun.metacentrum.cz/cert/registrar/?vo=fedcloud.egi.eu[here].
 
 * Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
 * Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we normally access the following:
