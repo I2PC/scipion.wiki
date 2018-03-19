@@ -1,6 +1,7 @@
 EGI Federated Cloud is a seamless grid of academic private clouds and virtualised resources, built around open standards and focusing on the requirements of the scientific community.
+It can be found under 'Cloud Compute on the link:EGI https://www.egi.eu/services/[services catalog].
 
-More information can be found on link:http://www.egi.eu/infrastructure/cloud/[EGI Federated Cloud] web site
+More information can be found on link:https://www.egi.eu/federation/egi-federated-cloud/[EGI Federated Cloud] web site
 
 == How to access the EGI Federated Cloud
 
