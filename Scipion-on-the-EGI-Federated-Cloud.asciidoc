@@ -14,7 +14,10 @@ In Spain the CA in charge of issuing these types of certificates is TCS and the 
        . Provide your CSIC intranet credentials
        . Fill up the form, select Grid Premium as the certificate type, expiration date and e-mail
        . Click on "Request  Certificate" and the certificate will be automatically generated and installed on the browser
-* Be part of a supported Virtual Organization (VO). In our case, we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
+* Be part of a supported Virtual Organization (VO):
+In our case, due to our participation in MoBrain and Westlife projects we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access]
+There is a 'test' VO that can be used to try the cloud, it is called fedcloud.egi.eu and access can be requested here.
+
 * Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
 * Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we normally access the following:
 ** CESNET: Access Endpoint-> https://carach5.ics.muni.cz:11443/
