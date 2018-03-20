@@ -6,6 +6,7 @@ More information can be found on link:https://www.egi.eu/federation/egi-federate
 == How to access the EGI Federated Cloud
 For extended documentation have a look at the link:https://wiki.egi.eu/wiki/Federated_Cloud_user_support[User support] site but in summary the steps are:
 
+=== User registration
 * Request a X509 certificate. 
 Yo can obtain a certificate from your national link:https://www.eugridpma.org/members/worldmap/[IGTF Certificate Authority (CA)].
 In Spain the CA in charge of issuing these types of certificates is TCS and the steps for CSIC are:
@@ -21,25 +22,43 @@ In our case, due to our participation in MoBrain and Westlife projects we belong
 ** It is also possible to create a new VO. Follow their link:https://wiki.egi.eu/wiki/PROC14_VO_Registration[VO Registration procedure] and they can invite sites from the infrastructure to support the VO. 
 * Most of the EGI services are accessible using the link:https://www.egi.eu/services/check-in/[EGI CheckIn service]. This authentication service accepts different 'Identity Providers':
 
+image::https://github.com/I2PC/scipion/wiki/images/cloud/EGI-CheckIn-providers.png[EGI CheckIn Identity providers]
 
+It is possible to login with your X509 certificate (once you upload it to the web browser), using Social network accounts such as Google, or with your EduGAIN credentials, among others.
+
+=== Accessing the EGI cloud resources
 The user can interact with IaaS cloud resources via programming APIs, command line interfaces or Web dashboards. 
 
 * Using the VMOps dashboard
-** Login to the link:https://dashboard.appdb.egi.eu/vmops[dashboard] using your EGI CheckIn credentials
+.  Login to the link:https://dashboard.appdb.egi.eu/vmops[dashboard] using your EGI CheckIn credentials
+. Click on "Create a new VM Topology" to start the topology builder wizard, this will guide you through a set of steps:
+. select the Virtual Appliance (VA) you want to start, these are the same shown in the Application Database Cloud Marketplace, you can use the search field to find your VA (only the VAs endorsed by your VO(s) will be shown)
+. select the VO to use when instantiating the VA;
+. select the site where to instantiate the VA; and finally
+. select the template (flavour) of the instance that will determine the number of cores, memory, disk space and GPUs used in your VM. 
+. Now you will be presented with a summary page where you can further customise your VM by:
+    *** Adding more VMs to the topology
+    *** Adding block storage devices to the VMs
+    *** Define contextualisation parameters (e.g. add new users, execute some script) 
+. Click on "Launch" and your deployment will be submitted to the infrastructure
 
+The topology you just created will appear on your "Topologies" with all the details about it, clicking on a VM of a topology will give you details about its status and IP. You can login into the VM with any user you created in the contextualisation parameters, even if you didn't specify any users, the AppDB creates one for you and provides the credentials for login via ssh to the new VM.
+If the VM has a default password, remember to replace it with a strong secret password immediately. 
 
 * Using the OCCI client
-** Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
-** Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we normally access the following:
-*** CESNET: Access Endpoint-> https://carach5.ics.muni.cz:11443/
-*** link:https://accelerated.ui.sav.sk/?page_id=52[IISAS]: Access Endpoint-> https://nova3.ui.savba.sk:8787/occi1.1/
+. Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
+. Browse the link:https://appdb.egi.eu/browse/cloud[Application Database Cloud Marketplace] the available Virtual Appliances
+. Search for ScipionCloud appliance
+on the 'Availability and Usage' section below you should see a list of VO's that endorse this appliance, and for each VO, the list of cloud sites where it can be instantiated.
+. Get the IDs for starting the appliance at one of the sites.
+. link:https://wiki.egi.eu/wiki/HOWTO11#Proxy_Generation[Create a VOMS proxy] for getting access to the infrastructure
+. In order to use VAs you will need to perform some contextualisation, which is the process of customising the appliance when it is instantiated on the resources, e.g. entering some credentials to log into the VM.
+Since passwords are not allowed by default in EGI Federated Cloud for accessing VMs, you would likely need a ssh key to proceed. Check this link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_inject_my_public_SSH_key_into_the_machine.3F[FAQ] on how to create a key and a contextualization script to inject it on the VM.
+-now you cab use the client to link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_start_a_VM.3F[start] the VM using the IDs obtained from AppDB and passing the contextualization script.
+. Depending on the cloud provider you may need to allocate a public IP for the VM, check this link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_assign_a_public_IP_to_a_VM.3F[FAQ] to assign a public IP to a VM in the Federated Cloud.
+.  You can connect to the VM and start using it by login using ssh: ssh -i <your private key> ubuntu@<your vm ip> (ubuntu is the default username for the Ubuntu images in AppDB).
 
-We normally use CESNET for CPU VMs and IISAS for GPU VMs.
-
-In our group we have a dedicated machine where we have installed and configured all of this using a personal X509 TCS certificate and the enmr.eu VO.  
-From this machine, you can create a proxy certificate (which gives you access to FedCloud resources) using the `voms-enmr` alias (`voms-proxy-init --cert CERT.p12 -voms enmr.eu --rfc --out myproxy-enmr.pem`).
-
-## occi Command reference
+=== occi Command reference
 
 For troubleshooting, you can add "--debug" to any of the commands. More info in link:https://wiki.egi.eu/wiki/HOWTO11_How_to_use_the_rOCCI_Client[FedCloud OCCI tutorial]
 
