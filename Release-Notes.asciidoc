@@ -3,7 +3,7 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 = v1.2.beta (2017-12-27) Caligula (work in progress)
  
 == Release note
-We are very pleased to announce the release of a new minor version of link:http://scipion.cnb.csic.es/m/home/[Scipion]. We have put our efforts in improving the Streaming functionality to work better in facilities. We have also updated some EM packages versions and done some bug-fixing and enhancements.
+We are very pleased to announce the release of a new version of link:http://scipion.cnb.csic.es/m/home/[Scipion]. We have put our efforts in improving the Streaming functionality to work better in facilities. We have also updated some EM packages versions and done some bug-fixing and enhancements.
  
 == New features
 === Picking and particle extraction in streaming
