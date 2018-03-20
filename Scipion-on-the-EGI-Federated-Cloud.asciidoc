@@ -54,23 +54,18 @@ on the 'Availability and Usage' section below you should see a list of VO's that
 . link:https://wiki.egi.eu/wiki/HOWTO11#Proxy_Generation[Create a VOMS proxy] for getting access to the infrastructure
 . In order to use VAs you will need to perform some contextualisation, which is the process of customising the appliance when it is instantiated on the resources, e.g. entering some credentials to log into the VM.
 Since passwords are not allowed by default in EGI Federated Cloud for accessing VMs, you would likely need a ssh key to proceed. Check this link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_inject_my_public_SSH_key_into_the_machine.3F[FAQ] on how to create a key and a contextualization script to inject it on the VM.
--now you cab use the client to link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_start_a_VM.3F[start] the VM using the IDs obtained from AppDB and passing the contextualization script.
+. now you can use the client to link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_start_a_VM.3F[start] the VM using the IDs obtained from AppDB and passing the contextualization script.
 . Depending on the cloud provider you may need to allocate a public IP for the VM, check this link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_assign_a_public_IP_to_a_VM.3F[FAQ] to assign a public IP to a VM in the Federated Cloud.
 .  You can connect to the VM and start using it by login using ssh: ssh -i <your private key> ubuntu@<your vm ip> (ubuntu is the default username for the Ubuntu images in AppDB).
 
-=== occi Command reference
+The following shows examples of the most useful occi commands. Extended info can be found at the link:https://wiki.egi.eu/wiki/HOWTO11_How_to_use_the_rOCCI_Client[FedCloud OCCI tutorial]. For troubleshooting, you can add "--debug" to any of the commands.
 
-For troubleshooting, you can add "--debug" to any of the commands. More info in link:https://wiki.egi.eu/wiki/HOWTO11_How_to_use_the_rOCCI_Client[FedCloud OCCI tutorial]
-
-List commands
-
+=== List commands
 ----
 # Show own compute resources (Virtual Machines)  
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource compute
 
 # Show own storage resources (Block Storage)  
-# Note: this command shows both the owned Block Storage (data),
-# and disks associated with the VM images that are endorsed by the VO on this particular site.
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource storage
 
 # Show OS templates (VM images) available 
@@ -84,28 +79,15 @@ occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred mypro
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action describe --resource RESOURCE_URL
 ----
 
-Instantiation command
-
+=== Instantiation command
 ----
 # Instantiate a VM
 # You have to specify OS template and hardware flavor as mixin parameters (see list commands above)
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource compute --attribute occi.core.title="ScipionVM" --mixin OS_TEMPLATE --mixin FLAVOUR  --context user_data="file://$PWD/tmpfedcloud.login"
 ----
 The `user_data` file is a contextualization script that follows _cloud-init_ syntax.
-You can use it...
 
-* to set up user accounts on the VMs
-* specify public keys or passwords
-* launch postinstallation scripts
-* ... and many other tasks.
-
-In our case, we use two contextualization scripts:
-
-* `tmpfedcloud.login`: creates a cloudadm account and injects a public key to access it
-* `ctx-fedcloud.login`: adds _scipion_ account with a predefined password and launches a postinstallation script.
-
-Storage commands (see link:https://wiki.egi.eu/wiki/HOWTO09_How_to_use_Federated_Cloud_Storage[FedCloud Storage Howto])
-
+=== Storage commands 
 ----
 # Create a Block Storage (BS). occi.storage.size is measured in GB  
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action create --resource storage -t occi.storage.size='num(30)',occi.core.title='ScipionBS'
@@ -119,8 +101,7 @@ occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred mypro
 occi --endpoint https://carach5.ics.muni.cz:11443 --auth x509 --user-cred myproxy-enmr.pem --voms --action delete --resource STORAGE_LINK
 ----
 
-Network commands
-
+== Network commands
 ----
 # Show available networks  
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action list --resource network
@@ -135,13 +116,7 @@ occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred mypro
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action unlink --resource NETWORK_LINK
 ----
 
-Connect to VM  
-----
-ssh -i tmpfedcloud cloudadm@VM_IP
-----
-Note: the VM images we use are configured to not to allow password access. This can modified in SSH config files.
-
-Life cycle (trigger action)
+=== Life cycle (trigger action)
 ----
 # Start/stop/reboot VM 
 # Note: actions to be triggered can be found in the VM description
