@@ -1,5 +1,5 @@
 EGI Federated Cloud is a seamless grid of academic private clouds and virtualised resources, built around open standards and focusing on the requirements of the scientific community.
-It can be found under 'Cloud Compute on the link:https://www.egi.eu/services/[services catalog].
+It can be found under 'Cloud Compute on the link:https://www.egi.eu/services/[EGI services catalog].
 
 More information can be found on link:https://www.egi.eu/federation/egi-federated-cloud/[EGI Federated Cloud] web site.
 
@@ -19,16 +19,20 @@ In Spain the CA in charge of issuing these types of certificates is TCS and the 
 In our case, due to our participation in MoBrain and Westlife projects we belong to `enmr.eu`. link:https://voms2.cnaf.infn.it:8443/voms/enmr.eu/[Request access].
 ** There is a 'test' VO that can be used to try the EGI cloud for 6 months, it is called fedcloud.egi.eu and access can be requested link:https://perun.metacentrum.cz/cert/registrar/?vo=fedcloud.egi.eu[here].
 ** It is also possible to create a new VO. Follow their link:https://wiki.egi.eu/wiki/PROC14_VO_Registration[VO Registration procedure] and they can invite sites from the infrastructure to support the VO. 
+* Most of the EGI services are accessible using the link:https://www.egi.eu/services/check-in/[EGI CheckIn service]. This authentication service accepts different 'Identity Providers':
+
 
 The user can interact with IaaS cloud resources via programming APIs, command line interfaces or Web dashboards. 
 
 * Using the VMOps dashboard
+** Login to the link:https://dashboard.appdb.egi.eu/vmops[dashboard] using your EGI CheckIn credentials
 
 
-* Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
-* Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we normally access the following:
-** CESNET: Access Endpoint-> https://carach5.ics.muni.cz:11443/
-** link:https://accelerated.ui.sav.sk/?page_id=52[IISAS]: Access Endpoint-> https://nova3.ui.savba.sk:8787/occi1.1/
+* Using the OCCI client
+** Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
+** Choose an access endpoint.There are many _cloud providers_ on the Federated Cloud that give access to different VOs. In our case we normally access the following:
+*** CESNET: Access Endpoint-> https://carach5.ics.muni.cz:11443/
+*** link:https://accelerated.ui.sav.sk/?page_id=52[IISAS]: Access Endpoint-> https://nova3.ui.savba.sk:8787/occi1.1/
 
 We normally use CESNET for CPU VMs and IISAS for GPU VMs.
 
