@@ -31,6 +31,7 @@ We have added phase shift, max. resolution and CTF fit quality as global paramet
 * New scripts:
 ** *create_project.py* script to create a project from a Scipion workflow file (json),
 ** *schedule_project.py* to schedule all protocols given a project name (already existing project)
+** *edit_workflow.py* allows to edit a json workflow using the same project GUI
 * File browser now has shortcuts as well as Search function and keyboard navigation
 * Shorting protocol names: now when you copy a protocol, the new name will be *oldName (copy N)*, where N is a number
 
