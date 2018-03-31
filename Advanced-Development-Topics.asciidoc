@@ -37,6 +37,7 @@ link:ScipionCloud[ScipionCloud] main "cloud platforms" are Amazon Web Services (
 
 === GPU
 * link:GPU[GPU purchase guide. Enabling GPU in Scipion]
+* link:GPU-protocol-standardization[GPU params standardization in Scipion protocols]
 
 === Scipion ubiquity
 
