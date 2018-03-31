@@ -16,6 +16,8 @@ The use of those parameter is not forced right now for GPU protocols.This will a
 
 When the GPU_LIST param is used, then it will be displayed on the top of the protocol form together with other common execution parameters (see image below).
 
+![Scipion GPU Form](https://github.com/I2PC/scipion/wiki/images/scipion-gpu-form.png)
+
 The value of these parameters can be used as usual to form the command line of a given program. But if you want to enable execution in multiple GPUs/threads (handled by the Scipion execution engine), the special %(GPU)s should be used. Keep reading next section to know more details.  
 
 ### Execution on multiple GPUs/threads
