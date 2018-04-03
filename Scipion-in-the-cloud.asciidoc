@@ -37,3 +37,9 @@ https://github.com/I2PC/scipion/wiki/presentations/Scipion_in_the_Cloud.pdf[Pres
 
 == Publications
 https://doi.org/10.1016/j.jsb.2017.06.004[ScipionCloud: An integrative and interactive gateway for large scale cryo electron microscopy image processing on commercial and academic clouds.]
+
+== Helpdesk and tech support
+
+If you need assistance using ScipionCloud, or want to report a bug, do not hesitate to contact the Cloud Support team:
+
+Laura del Caño (ldelcano@cnb.csic.es)
