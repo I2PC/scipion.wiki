@@ -114,7 +114,7 @@ Then we can proceed with the same instructions as explained above.
 _The following prices are valid on April 2018 on the AWS Ireland region and are tax free._
 
 Using ScipionCloud on AWS will have the following costs:
-* Computing (instances)
+### Computing (instances)
 Current processing is normally done using GPUs so we present here prices for GPU instance types on AWS.
 
 AWS have different families of GPU instance types (P2, P3 and G3) which features and prices are shown below:
@@ -127,7 +127,7 @@ ScipionCloud has been extensively tested on P2 instances. G3 instances are optim
 
 AWS EC2 allows to change type of an existing instance (it should be stopped first). This allows to choose the best type for each step of the processing workflow although it should be carefully evaluated if the time waisted doing this compensate the performance gained on the step. For instance, if a GPU type is needed for _movie alignment_ and then for _classification_, _CTF estimation_ and _automatic picking_ could be done on a non GPU machine to save some money, but it might not be worth the trouble to do it. However, _manual picking_ which could be a tedious and long task could be done on a less powerful (and cheaper) machine, or even locally.
 
-* Storage
+### Storage
 As described above on the _Using external EBS volumes_ section, it is recommended to attach an EBS volume big enough to store raw data and project.
 
 EBS storage costs 0.11$ per GB which makes around 113$ per TB per month.
@@ -136,3 +136,9 @@ If the amount of movies to be processed require many TBs there are some strategi
 - Process movies locally and transfer only micrographs to the cloud
 - Transfer movies to a big EBS but as soon as they are aligned use a smaller EBS disk to continue processing (you could even have two disks, one for raw data and one for project and discard the first one when movies are aligned). You then should be certain that movies will not be required afterwards or you will have to transfer them again (it could compensate anyway if they are needed only at the end of processing). Another possibility will be to move movies from EBS to S3 or Glacier (another cheaper storage on AWS) while you do not need them and retrieve them if needed again.
 - Process on streaming: use Scipion streaming mode to process movies as they are transferred. You should take care of removing movies from disk as they are processed since Scipion will not do it.
+
+### Transfer data
+AWS does not charge for uploading data into the cloud but it does for downloading data from it.
+First GB per month is free but then it costs 0.09$ per GB (up to 10 TB, then price slowly decrease).
+
+For a more detailed evaluation of costs and performance you could have a look at paper [ScipionCloud: An integrative and interactive gateway for large scale cryo electron microscopy image processing on commercial and academic clouds.](https://doi.org/10.1016/j.jsb.2017.06.004)
