@@ -1,9 +1,3 @@
-### Helpdesk and tech support
-
-If you need assistance using ScipionCloud, or want to report a bug, do not hesitate to contact the Cloud Support team:
-
-**Laura del Caño (ldelcano@cnb.csic.es)**
-
 ## Creating an instance (virtual machine)
 
 Depending on your computing needs, you can start ScipionCloud on a single node ("instance", in Amazon terminology), or using an elastic HPC cluster.
