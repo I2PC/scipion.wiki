@@ -1,7 +1,7 @@
 ![http://scipion.cnb.csic.es](https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif)
 
 
-## Installing Scipion 1.1 from sources in 3 Steps
+## Installing Scipion 1.1 or 1.2 from sources in 3 Steps
 
 ### Step1: Download  
 You can install Scipion anywhere, as long as you have write permissions.
