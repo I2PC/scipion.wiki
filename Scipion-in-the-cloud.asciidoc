@@ -34,3 +34,6 @@ The aim was to have a standalone Scipion AMI that could be used as a stand-alone
 
 == Presentations
 https://github.com/I2PC/scipion/wiki/presentations/Scipion_in_the_Cloud.pdf[Presentation] given in the http://i2pc.es/instruct-course-on-image-processing-for-electron-microscopy-in-the-cloud-madrid-january-17-19-2018/[Instruct course on Image Processing for Electron Microscopy in the cloud].
+
+== Publications
+https://doi.org/10.1016/j.jsb.2017.06.004[ScipionCloud: An integrative and interactive gateway for large scale cryo electron microscopy image processing on commercial and academic clouds.]
