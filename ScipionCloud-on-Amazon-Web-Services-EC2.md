@@ -110,3 +110,17 @@ Once the volume is created select it and choose Attach Volume action. Select the
 
 Then we can proceed with the same instructions as explained above.
 
+## Costs on AWS
+_The following prices are valid on April 2018 on the AWS Ireland region and are tax free._
+
+Using ScipionCloud on AWS will have the following costs:
+* Computing (instances)
+Current processing is normally done using GPUs so we present here prices for GPU instance types on AWS.
+AWS have different families of GPU instance types (P2, P3 and G3) shown below:
+
+![AWS - P2 types](https://github.com/I2PC/scipion/wiki/images/cloud/AWS-P2-prices.jpg)
+
+![AWS - G3 types](https://github.com/I2PC/scipion/wiki/images/cloud/AWS-G3-prices.jpg)
+
+
+* Storage
