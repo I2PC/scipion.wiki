@@ -1,6 +1,6 @@
 image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
-= v1.2 (2017-04-02) Caligula
+= v1.2 (2018-04-03) Caligula
  
 == Release note
 We are very pleased to announce the release of a new version of link:http://scipion.cnb.csic.es/m/home/[Scipion]. We have put our efforts in improving the Streaming functionality to work better in facilities. We have also updated some EM packages versions and done some bug-fixing and enhancements.
