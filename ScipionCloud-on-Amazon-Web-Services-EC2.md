@@ -123,9 +123,9 @@ AWS have different families of GPU instance types (P2, P3 and G3) which features
 
 ![AWS - G3 types](https://github.com/I2PC/scipion/wiki/images/cloud/AWS-G3-prices.jpg)
 
-ScipionCloud has been extensively tested on P2 instances. G3 instances are optimized for graphics but its features and compute capability should in principle allow them to be used to process with Scipion.
+ScipionCloud has been extensively tested on P2 instances. G3 instances are optimized for graphics but its features and compute capability allow them also to be used to process with Scipion.
 
-AWS EC2 allows to change type of an existing instance (it should be stopped first). This allows to choose the best type for each step of the processing workflow although it should be carefully evaluated if the time waisted doing this compensate the performance gained on the step. For instance, if a GPU type is needed for _movie alignment_ and then for _classification_, _CTF estimation_ and _automatic picking_ could be done on a non GPU machine to save some money, but it might not be worth the trouble to do it. However, _manual picking_ which could be a tedious and long task could be done on a less powerful (and cheaper) machine, or even locally.
+AWS EC2 allows to change type of an existing instance (it should be stopped first). This can be used to choose the best type for each step of the processing workflow although it should be carefully evaluated if the time waisted doing this compensate the performance gained on the step. For instance, if a GPU type is needed for _movie alignment_ and then for _classification_, _CTF estimation_ and _automatic picking_ could be done on a non GPU machine to save some money, but it might not be worth the trouble to do it. However, _manual picking_ which could be a tedious and long task could be done on a less powerful (and cheaper) machine, or even locally.
 
 ### Storage
 As described above on the _Using external EBS volumes_ section, it is recommended to attach an EBS volume big enough to store raw data and project.
