@@ -55,7 +55,7 @@ There is a shortcut for Scipion on the desktop.
 The following software is installed on the machine:
 
 * Ubuntu 16
-* Scipion on /usr/local/scipion (alias scipion): git installation branch release-1.1.facilities-devel with the following EM Packages:
+* Scipion on /usr/local/scipion (alias scipion): git installation branch release-1.2 with the following EM Packages:
   * Ctffind4 4.1.8
   * Gctf 1.06
   * Gautomatch 0.53
