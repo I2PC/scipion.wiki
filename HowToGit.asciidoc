@@ -176,6 +176,13 @@ You can submit to a shared server in the same way as a branch:
 git push origin TAG_NAME 
 -------------------------
 
+To delete a tag:
+
+-------------------------
+git tag -d TAG_NAME
+git push origin :TAG_NAME
+-------------------------
+
 = Stashing
 
 Often, when you’ve been working on a part of your project, things end in
