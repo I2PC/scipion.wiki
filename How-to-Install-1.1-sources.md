@@ -16,7 +16,7 @@ using one of the following ways:
 
 Go to [Scipion Download Page](http://scipion.i2pc.es/download_form/), select source code and fill the download form (this information is only used to generate download statistics). When the download is completed, you should have a compressed file like `scipion_v1.1_2018-04-03_source.tgz`. Move that file to the installation directory and decompress using **tar**:
 
-    tar xvzf scipion_v1.1_2018-04-03_source.tgz
+    tar xvzf scipion_v1.2_2018-04-02_source.tgz
 
 
 #### From GitHub
