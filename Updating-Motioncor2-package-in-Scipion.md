@@ -21,6 +21,13 @@ drwxr-xr-x 3 josem ipausers    4096 May  8 10:46 ../
 -rw-r--r-- 1 josem ipausers   97865 May  3 12:29 MotionCor2-UserManual-05-03-2018.pdf
 ```
 
+Then we can remove the zip and the pdf manual (probably you will have it in another place) and given execution permission to the binaries.
+```
+rm MotionCor2-1.1.0.zip 
+rm MotionCor2-UserManual-05-03-2018.pdf
+chmod u+x MotionCor2_1.1.0-Cuda*
+```
+
 ### Updating the user config file
 Now the next step is to edit your config file to point to the new Motioncor2 binaries
 
@@ -38,3 +45,20 @@ After the previous steps, the new Motioncor2 should be in use, so we can proceed
 ./scipion test tests.em.protocols.test_protocols_motioncor2.TestMotioncor2AlignMovies
 
 ```
+
+### Updating the protocol
+This has been the easiest protocol to update ever: just adding the new options in to the Advanced parameters:
+```
++    Since version *1.1.0*:
++        -GpuMemUsage 0.5      Specify how much GPU memory is used to buffer movie frames.
++                              It is recommended when running side by side processes in
++                              the same card. By default is 50% (i. e 0.5)
++        -InFmMotion 1         Takes into account of motion-induced blurring of
++                              each frame. It has shown resolution improvement
++                              in some test cases. By default this option is off.
++        -Bft 500 150          Since version 1.1.0 this option can take two arguments.
++                              First one is used in global-motion measurement and the
++                              second one is for local-motion. (default 500 150).
+```
+Well, still some testing will need to be done...but first things first.
+
