@@ -3,7 +3,7 @@ It can be found under 'Cloud Compute on the link:https://www.egi.eu/services/[EG
 
 More information can be found on link:https://www.egi.eu/federation/egi-federated-cloud/[EGI Federated Cloud] web site.
 
-== How to use Scipion on the EGI Federated Cloud
+== How to use Scipion in the EGI Federated Cloud
 For extended documentation have a look at the link:https://wiki.egi.eu/wiki/Federated_Cloud_user_support[User support] site but in summary the steps are:
 
 === User registration
