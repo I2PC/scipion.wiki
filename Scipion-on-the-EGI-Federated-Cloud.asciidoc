@@ -29,26 +29,10 @@ It is possible to login with your X509 certificate (once you upload it to the we
 === Accessing the EGI cloud resources
 The user can interact with IaaS cloud resources via programming APIs, command line interfaces or Web dashboards. 
 
-* Using the VMOps dashboard
-.  Login to the link:https://dashboard.appdb.egi.eu/vmops[dashboard] using your EGI CheckIn credentials
-. Click on "Create a new VM Topology" to start the topology builder wizard, this will guide you through a set of steps:
-. select the Virtual Appliance (VA) you want to start, these are the same shown in the Application Database Cloud Marketplace, you can use the search field to find your VA (only the VAs endorsed by your VO(s) will be shown)
-. select the VO to use when instantiating the VA;
-. select the site where to instantiate the VA; and finally
-. select the template (flavour) of the instance that will determine the number of cores, memory, disk space and GPUs used in your VM. 
-. Now you will be presented with a summary page where you can further customise your VM by:
-    *** Adding more VMs to the topology
-    *** Adding block storage devices to the VMs
-    *** Define contextualisation parameters (e.g. add new users, execute some script) 
-. Click on "Launch" and your deployment will be submitted to the infrastructure
-
-The topology you just created will appear on your "Topologies" with all the details about it, clicking on a VM of a topology will give you details about its status and IP. You can login into the VM with any user you created in the contextualisation parameters, even if you didn't specify any users, the AppDB creates one for you and provides the credentials for login via ssh to the new VM.
-If the VM has a default password, remember to replace it with a strong secret password immediately. 
-
 * Using the OCCI client
 . Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
 . Browse the link:https://appdb.egi.eu/browse/cloud[Application Database Cloud Marketplace] the available Virtual Appliances
-. There are two ScipionCloud appliances: one GPU enabled and one for non GPU machines (first one can also be used on a non GPU machine but it has some extra software which is useless and occupy disk space).
+. There are two ScipionCloud appliances: one GPU enabled and one for non GPU machines (this one can also be used on a non GPU machine but it has some extra software which is useless and occupy disk space).
 On the 'Availability and Usage' section below you should see a list of VO's that endorse this appliance, and for each VO, the list of cloud sites where it can be instantiated.
 . Get the IDs for starting the appliance at one of the sites.
 . link:https://wiki.egi.eu/wiki/HOWTO11#Proxy_Generation[Create a VOMS proxy] for getting access to the infrastructure
@@ -127,3 +111,18 @@ occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred mypro
 # Such BS can be either deleted, or attached to other VM.
 occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred myproxy-enmr.pem --voms --action delete --resource VM_URL
 ----
+* Using the VMOps dashboard
+.  Login to the link:https://dashboard.appdb.egi.eu/vmops[dashboard] using your EGI CheckIn credentials
+. Click on "Create a new VM Topology" to start the topology builder wizard, this will guide you through a set of steps:
+. select the Virtual Appliance (VA) you want to start, these are the same shown in the Application Database Cloud Marketplace, you can use the search field to find your VA (only the VAs endorsed by your VO(s) will be shown)
+. select the VO to use when instantiating the VA;
+. select the site where to instantiate the VA; and finally
+. select the template (flavour) of the instance that will determine the number of cores, memory, disk space and GPUs used in your VM. 
+. Now you will be presented with a summary page where you can further customise your VM by:
+    *** Adding more VMs to the topology
+    *** Adding block storage devices to the VMs
+    *** Define contextualisation parameters (e.g. add new users, execute some script) 
+. Click on "Launch" and your deployment will be submitted to the infrastructure
+
+The topology you just created will appear on your "Topologies" with all the details about it, clicking on a VM of a topology will give you details about its status and IP. You can login into the VM with any user you created in the contextualisation parameters, even if you didn't specify any users, the AppDB creates one for you and provides the credentials for login via ssh to the new VM.
+If the VM has a default password, remember to replace it with a strong secret password immediately. 
