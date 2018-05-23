@@ -2,7 +2,7 @@
 
 === link:ScipionCloud-on-Amazon-Web-Services-EC2[ScipionCloud in Amazon Web Services EC2]
 
-=== link:Scipion-on-the-EGI-Federated-Cloud[ScipionCloud in the EGI Federated Cloud]
+=== link:Scipion-in-the-EGI-Federated-Cloud[ScipionCloud in the EGI Federated Cloud]
 
 == Cloud-related projects
 
