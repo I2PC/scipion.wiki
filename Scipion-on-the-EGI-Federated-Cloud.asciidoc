@@ -48,15 +48,15 @@ If the VM has a default password, remember to replace it with a strong secret pa
 * Using the OCCI client
 . Install and configure link:https://wiki.egi.eu/wiki/HOWTO11[OCCI client]
 . Browse the link:https://appdb.egi.eu/browse/cloud[Application Database Cloud Marketplace] the available Virtual Appliances
-. Search for ScipionCloud appliance
-on the 'Availability and Usage' section below you should see a list of VO's that endorse this appliance, and for each VO, the list of cloud sites where it can be instantiated.
+. There are two ScipionCloud appliances: one GPU enabled and one for non GPU machines (first one can also be used on a non GPU machine but it has some extra software which is useless and occupy disk space).
+On the 'Availability and Usage' section below you should see a list of VO's that endorse this appliance, and for each VO, the list of cloud sites where it can be instantiated.
 . Get the IDs for starting the appliance at one of the sites.
 . link:https://wiki.egi.eu/wiki/HOWTO11#Proxy_Generation[Create a VOMS proxy] for getting access to the infrastructure
 . In order to use VAs you will need to perform some contextualisation, which is the process of customising the appliance when it is instantiated on the resources, e.g. entering some credentials to log into the VM.
-Since passwords are not allowed by default in EGI Federated Cloud for accessing VMs, you would likely need a ssh key to proceed. Check this link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_inject_my_public_SSH_key_into_the_machine.3F[FAQ] on how to create a key and a contextualization script to inject it on the VM.
-. now you can use the client to link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_start_a_VM.3F[start] the VM using the IDs obtained from AppDB and passing the contextualization script.
+You have the contextualization script to use on the AppDB entry for the appliance, just modify your public key and vncpassword.
+. Now you can use the client to link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_start_a_VM.3F[start] the VM using the IDs obtained from AppDB and passing the contextualization script.
 . Depending on the cloud provider you may need to allocate a public IP for the VM, check this link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_assign_a_public_IP_to_a_VM.3F[FAQ] to assign a public IP to a VM in the Federated Cloud.
-.  You can connect to the VM and start using it by login using ssh: ssh -i <your private key> ubuntu@<your vm ip> (ubuntu is the default username for the Ubuntu images in AppDB).
+.  You can connect to the VM and start using it by login using ssh: ssh -i <YOURPRIVATEKEY> ubuntu@<VMIP> (ubuntu is the default username for the Ubuntu images in AppDB) or pointing your web browser to http://VMIP:8000/vnc.html and entering the password you set up on the contextualization script.
 
 The following shows examples of the most useful occi commands. Extended info can be found at the link:https://wiki.egi.eu/wiki/HOWTO11_How_to_use_the_rOCCI_Client[FedCloud OCCI tutorial]. For troubleshooting, you can add "--debug" to any of the commands.
 
