@@ -40,7 +40,7 @@ On the 'Availability and Usage' section below you should see a list of VO's that
 You have the contextualization script to use on the AppDB entry for the appliance, just modify your public key and vncpassword.
 . Now you can use the client to link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_start_a_VM.3F[start] the VM using the IDs obtained from AppDB and passing the contextualization script.
 . Depending on the cloud provider you may need to allocate a public IP for the VM, check this link:https://wiki.egi.eu/wiki/FAQ10#How_can_I_assign_a_public_IP_to_a_VM.3F[FAQ] to assign a public IP to a VM in the Federated Cloud.
-.  You can connect to the VM and start using it by login using ssh: ssh -i <YOURPRIVATEKEY> ubuntu@<VMIP> (ubuntu is the default username for the Ubuntu images in AppDB) or pointing your web browser to http://VMIP:8000/vnc.html and entering the password you set up on the contextualization script.
+.  You can connect to the VM and start using it by login using ssh: ssh -i YOURPRIVATEKEY ubuntu@VMIP (ubuntu is the default username for the Ubuntu images in AppDB) or pointing your web browser to http://VMIP:8000/vnc.html and entering the password you set up on the contextualization script.
 
 The following shows examples of the most useful occi commands. Extended info can be found at the link:https://wiki.egi.eu/wiki/HOWTO11_How_to_use_the_rOCCI_Client[FedCloud OCCI tutorial]. For troubleshooting, you can add "--debug" to any of the commands.
 
