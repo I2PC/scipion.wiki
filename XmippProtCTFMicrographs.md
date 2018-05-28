@@ -1,0 +1,1 @@
+Protocol to estimate CTF on a set of micrographs using Xmipp.
