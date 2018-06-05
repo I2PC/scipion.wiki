@@ -292,7 +292,6 @@ http://nvie.com/posts/a-successful-git-branching-model/[here].
 image:http://nvie.com/img/git-model@2x.png[Git-Flow, width=500, link=http://nvie.com/posts/a-successful-git-branching-model/]
 
 = Gitting in Scipion
-This is a tentative approach about how to set up you git using scipion. Currently, there is one repo and all developers are mainly creating branches over 70 now making it, at least confusing.
 
 === Fork I2PC/scipion
 
@@ -311,9 +310,23 @@ You can keep them, but to avoid confusions, you might want to start with a branc
 +git remote add I2PC https://github.com/I2PC/scipion.git+
 This adds a second remote name I2PC. Again feel free to name it your way.
 
+=== Checkout I2PC/devel branch.
+Once you have 2 remotes you have to be more specific when checking out branches from a remote
+To checkout devel, from I2PC type:
+----
+git checkout -b devel I2PC/devel
+----
+
+TIP: To check the upstreams (where your local branch will push to) of your branches type: 
+----
+git branch -vv
+----
+
 === Start your branch from I2PC/devel.
 Now, when you need a branch to work on something new, that branch should go to your "privatescipion" but start from, usually, I2PC/devel.
-+git checkout -b mynewfeature devel+
+----
+git checkout -b mynewfeature devel
+----
 now you can work locally as usual with your commits, etc.
 
 === Pushing your branch to your own repo
