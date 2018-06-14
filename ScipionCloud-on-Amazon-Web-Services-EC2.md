@@ -82,7 +82,7 @@ The following software is installed on the machine:
   * Terminate: the instance is deleted, and all non-permanent storage dissappear. You should make sure all your data is safe before terminating an instance.
   * Change instance type: This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps. In order to change the type the VM needs to be stopped first, then click on "Options" and select "Instance settings / Change instance type".
 
-## [HPC clusters](https://github.com/I2PC/scipion/wiki/Scipion-HPC-cluster-on-AWS)
+## [HPC clusters](https://github.com/I2PC/scipion/wiki/Scipion-HPC-clusters-on-AWS)
 
 ## Using external EBS volumes
 
