@@ -82,8 +82,6 @@ The following software is installed on the machine:
   * Terminate: the instance is deleted, and all non-permanent storage dissappear. You should make sure all your data is safe before terminating an instance.
   * Change instance type: This can be useful when running EM workflows since one could start with a small machine for the preprocessing steps, or even with a GPU machine if needed, and then switch to a more powerful machine with higher memory for the classification and refinement steps. In order to change the type the VM needs to be stopped first, then click on "Options" and select "Instance settings / Change instance type".
 
-## [HPC clusters](https://github.com/I2PC/scipion/wiki/Scipion-HPC-clusters-on-AWS)
-
 ## Using external EBS volumes
 
 ScipionCloud image has a default disk of 30 Gb, which is clearly insufficient for storing real processing EM data.
@@ -142,3 +140,5 @@ AWS does not charge for uploading data into the cloud but it does for downloadin
 First GB per month is free but then it costs 0.09$ per GB (up to 10 TB, then price slowly decrease).
 
 For a more detailed evaluation of costs and performance you could have a look at paper [ScipionCloud: An integrative and interactive gateway for large scale cryo electron microscopy image processing on commercial and academic clouds.](https://doi.org/10.1016/j.jsb.2017.06.004)
+
+## [HPC clusters](https://github.com/I2PC/scipion/wiki/Scipion-HPC-clusters-on-AWS)
