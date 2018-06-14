@@ -1,3 +1,5 @@
+Important!!!: Current ScipionCloud AMI in Amazon do not support this.
+
 The following diagram shows a basic HPC cluster architecture on AWS:
 
 image::https://github.com/I2PC/scipion/wiki/images/cloud/Scipion%20cluster%20deployment%20AWS.png[HPC Cluster on AWS]
