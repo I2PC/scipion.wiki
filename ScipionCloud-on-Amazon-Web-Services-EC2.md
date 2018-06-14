@@ -68,7 +68,7 @@ The following software is installed on the machine:
   * Spider 21.13
   * chimera 1.10.1
 * Nvidia driver version 384
-* CUDA 7.5, 8.0 and 9.0 (default cuda links to 7.5).
+* CUDA 7.5, 8.0 and 9.1 (default cuda links to 7.5).
 * TurboVNC 2.1.1 on 
 * VirtualGL 2.5.2
 * noVNC
