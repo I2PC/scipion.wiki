@@ -9,6 +9,6 @@
 * link:Streaming-Processing[Facilities]
 * link:Developers-Page[Developers]
 * link:http://scipion.cnb.csic.es/m/services/[Web Tools]
-* link:https://github.com/I2PC/scipion/wiki/Scipion-in-the-Cloud[Scipion in the Cloud]
+* link:https://github.com/I2PC/scipion/wiki/Scipion-on-the-Cloud[Scipion in the Cloud]
 * link:News-and-events[News and events]
 * link:Contact-Us[Contact us]
