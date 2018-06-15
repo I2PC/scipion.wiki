@@ -124,7 +124,7 @@ We are going now to add some test to test our progress.
 3. Add test_monitor.py to the tests folder
 4. Add the code below
 
-```
+```python
 from pyworkflow.tests import *
 from pyworkflow.em.packages.myfacility import SpaceMonitor
 
@@ -138,4 +138,17 @@ class TestMonitor(BaseTest):
 
         spaceMonitor.step()
 ```
+5. Run the test: `scipion test em.packages.myfacility.tests.test_monitor.TestMonitor`
 
+Output should look like this:
+```shell
+Scipion  (2018-06-12)  ((HEAD detached at june_2018_course) b9d0e37)
+
+>>>>> python  scripts/run_tests.py em.packages.myfacility.tests.test_monitor.TestMonitor
+Running tests....
+usage(total=245527773184, used=127268225024, free=105763827712)
+[ RUN   OK ] TestMonitor.test_monitor (0.001 secs)
+
+[==========] run 1 tests (0.001 secs)
+[  PASSED  ] 1 tests
+```
