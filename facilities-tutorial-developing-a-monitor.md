@@ -152,3 +152,8 @@ usage(total=245527773184, used=127268225024, free=105763827712)
 [==========] run 1 tests (0.001 secs)
 [  PASSED  ] 1 tests
 ```
+The disk stats are printed on the screen. This is not a proper test, since it will never fail and there are no checks(assertions) but soon we will add them.
+
+## 2nd iteration: keep a list of values per loop
+
+
