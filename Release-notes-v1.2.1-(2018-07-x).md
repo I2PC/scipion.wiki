@@ -1,3 +1,10 @@
+# PR?
+* Monores fully automated and performance improvements
+
+# (PR June 4th)
+* Allow waiting for other protocols (schedule)
+* 
+
 # (PR May 11)
 * Update and test Motioncor2-1.1.0 (mainly update help for new options)
 * Cryomethods package added (from McGill)
