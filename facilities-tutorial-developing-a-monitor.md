@@ -63,11 +63,58 @@ The **step()** method will be called from the **loop()** in a regular manner unt
 
 Optionally, you can code and **initLoop()** method that will be called before the loops start, suitable for some initializations.
 
-Additionally, monitors follow and [observer pattern](https://en.wikipedia.org/wiki/Observer_pattern) where, any interested "listener/observer" could register and receive notifications form the monitor.
+Additionally, monitors follow and [observer pattern](https://en.wikipedia.org/wiki/Observer_pattern) where any interested "listener/observer" could register and receive notifications from the monitor.
 
-# Developing a monitor
+# Developing a monitor to observe free space left in the HD where the project is placed.
 
 Let's start coding something. Let's create a python file in our tutorial package to have and create there our new monitor class.
 
-1. Add a python file to pyworkflow/em/packages/myfacility/
+1. Add a mymonitor.py file to pyworkflow/em/packages/myfacility/
+2. Import monitor base class, and define your new class based on base monitor
+
+```python
+from  pyworkflow.em.protocol.monitors import Monitor
+
+
+class SpaceMonitor(Monitor):
+    """
+    Monitor to monitor free space on the HD where scipion project is placed
+    """
+```
+3. Implement the step method. This method should find the HD where the project is placed.
+
+Import some modules at the top of the file (import section)
+
+```
+import os
+import collections
+```
+Add the following to the step method:
+
+```python
+    def step(self):
+        """ Using the workingdir attribute has to find the HD and then get the
+        available free space."""
+
+        usage = disk_usage(self.workingDir)
+
+        print(usage)
+
+
+
+# Taken from http://code.activestate.com/recipes/577972-disk-usage/
+def disk_usage(path):
+    _ntuple_diskusage = collections.namedtuple('usage', 'total used free')
+
+    st = os.statvfs(path)
+    free = st.f_bavail * st.f_frsize
+    total = st.f_blocks * st.f_frsize
+    used = (st.f_blocks - st.f_bfree) * st.f_frsize
+    return _ntuple_diskusage(total, used, free)
+```
+
+This is adding a new method disk_usage which receives a path and uses it in the step method, printing it (temporarily).
+
+
+
 
