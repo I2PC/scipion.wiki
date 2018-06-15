@@ -3,7 +3,8 @@ We aim to introduce a few concepts that we think will give any IT/developer a go
 
 * Developing a Protocol
    Things to do here common to the rest: 
-   create a package: em/packages/myfacility
+   
+  * create a package: em/packages/myfacility
 * Streamifying a protocol
 * [Developing a monitor](facilities%20tutorial%20developing%20a%20monitor)
 * The Summary monitor and customization options.
