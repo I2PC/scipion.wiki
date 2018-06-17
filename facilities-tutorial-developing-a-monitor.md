@@ -154,6 +154,84 @@ usage(total=245527773184, used=127268225024, free=105763827712)
 ```
 The disk stats are printed on the screen. This is not a proper test, since it will never fail and there are no checks(assertions) but soon we will add them.
 
-## 2nd iteration: keep a list of values per loop
+## 2nd iteration: persist the values in a txt file
+We need to persist/store the values, and the easiest approach here is to write the values in a text file.
 
+### Test first
+Following a TDD approach we will first modify the test to expect the new behaviour.
+Since we are going to generate files, let's tell the monitor to use a temporary folder instead of the  `os.getcwd()`. For this we need to first import at the top mkdtemp function from tempfile `from tempfile import mkdtemp` and then use it when creating the monitor:
+
+````python
+    def test_monitor(self):
+
+        # Instantiate the monitor
+        spaceMonitor = SpaceMonitor(workingDir=mkdtemp())
+
+        spaceMonitor.step()
+
+        # Check storage file exists
+        fnStorageFile = spaceMonitor.getStorageFilePath()
+
+        # Check that the file exists
+        self.assertTrue(os.path.exists(fnStorageFile),
+                        "Storage file %s not created." % fnStorageFile)
+
+        # Check there are 2 lines (headers and first data line)
+        num_lines = sum(1 for line in open(fnStorageFile,'r'))
+
+        # Assert lines are 2
+        self.assertEqual(2, num_lines,
+                         "First step of the monitor does not "
+                         "have the expected lines: %s" % 2)
+````
+Additionally we have added some lines to get the name of the storage file and assert that it exists and to test that is has 2 lines. Since we havent modified our Monitor yet this test should fail.
+
+````shell
+[   FAILED ] TestMonitor.test_monitor
+
+Traceback (most recent call last):
+  File "/home/pablo/desarrollo/scipion/software/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/pablo/desarrollo/scipion/pyworkflow/em/packages/myfacility/tests/test_monitor.py", line 16, in test_monitor
+    fnStorageFile = spaceMonitor.getStorageFilePath()
+AttributeError: SpaceMonitor instance has no attribute 'getStorageFilePath'
+
+[==========] run 1 tests (0.003 secs)
+[  FAILED  ] 1 tests
+[  PASSED  ] 0 tests
+````
+Our monitor does not have the getStorageFilePath() function.
+
+### Monitor second
+Let's implement what the test is expecting:
+````python
+    def step(self):
+        """ Using the workingdir attribute has to find the HD and then get the
+        available free space."""
+
+        usage = disk_usage(self.workingDir)
+
+        self.storeUsageData(usage)
+
+    def getStorageFilePath(self):
+        return os.path.join(self.workingDir, 'space_usage.txt')
+
+    def storeUsageData(self, usageData):
+
+        fnStorageFile = self.getStorageFilePath()
+
+        if not os.path.exists(fnStorageFile):
+            fhStorage = open(fnStorageFile, "w")
+            fhStorage.write("total\tused\tfree\n")
+        else:
+            fhStorage = open(fnStorageFile, "a")
+
+        fhStorage.write("%s\t%s\t%s\n" % (usageData.total, usageData.used, usageData.free))
+
+        fhStorage.close()
+````
+Note that we have:
+1. Implemented the `getStorageFilePath()` method.
+2. Implemented a `storeUsageData()` to store our usage data
+3. In the `step()` function we have called the storage function: `self.storeUsageData(usage)`
 
