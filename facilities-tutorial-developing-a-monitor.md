@@ -163,13 +163,13 @@ usage(total=245527773184, used=127268225024, free=105763827712)
 [==========] run 1 tests (0.001 secs)
 [  PASSED  ] 1 tests
 ```
-The disk stats are printed on the screen. This is not a proper test, since it will never fail and there are no checks(assertions) but soon we will add them.
+The disk stats are printed on the screen. This is not a proper test since it will never fail and there are no checks(assertions) but soon we will add them.
 
 ## 2nd iteration: persist the values in a txt file
 We need to persist/store the values, and the easiest approach here is to write the values in a text file.
 
 ### Test first
-Following a TDD approach we will first modify the test to expect the new behaviour.
+Following a [TDD](https://en.wikipedia.org/wiki/Test-driven_development) approach, we will first modify the test to expect the new behaviour.
 Since we are going to generate files, let's tell the monitor to use a temporary folder instead of the  `os.getcwd()`. For this we need to first import at the top mkdtemp function from tempfile `from tempfile import mkdtemp` and then use it when creating the monitor:
 
 ````python
