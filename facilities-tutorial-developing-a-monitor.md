@@ -298,3 +298,58 @@ class ProtMonitorSpace(ProtMonitor):
 Now Scipion should be able to discover it and you should be able to run it:
 ![Scipion is able to discover the new protocol](https://github.com/I2PC/scipion/wiki/images/monitor_tutorial/spaceprotdiscovered.png)
 
+So far this is OK, but:
+* The output is hardly readable....we should convert bytes into GB (at least) to be human-friendly
+* More important, there is only a Print notifier, so someone has to activelly look at the logs.
+* A plot might be useful to plot the HD stats.
+
+### 2nd iteration: Space monitor protocol tweaks
+#### Human-friendly output
+1. Import `from pyworkflow.utils import prettySize`
+2. In the SpaceMonitor, just before calling the notify convert the values and modify the notify call:
+```python
+        self.storeUsageData(usage)
+
+        # Stats line readable:
+        free = prettySize(usage.free)
+        total = prettySize(usage.total)
+        used = prettySize(usage.used)
+
+        self.notify("HD stats (%s)" % self.workingDir,
+                    "Free: %s, Total: %s, Used: %s" % (free, total, used))```
+
+
+#### Add an Email notifier... and remove the inputProtocols
+Let's tweaks the parameters of the protocol:
+```python
+    _label = 'monitor of HD space'
+    _lastUpdateVersion = VERSION_1_2
+
+    def _defineParams(self, form):
+        """ Overwrite the standard define params """
+
+        # This should define the inputProtocols and the sampling interval
+        ProtMonitor._defineParams(self, form)
+
+        # Remove the inputProtocols
+        section = form.getSection('Input')
+        section._paramList.remove('inputProtocols')
+
+        # Add a threshold for the email notifier
+        form.addParam('minimumFreeSpace', params.IntParam, default=500,
+                      label="Minimum free space (GB)",
+                      help="Notify by email or console when HD free space"
+                           " drops bellow the minimum")
+
+        self._sendMailParams(form)
+```
+We have added the `_defineParams(self, form)` method. Ther we have called the `ProtMonitor._defineParams(self, form)` to have the default parent params. Next thing is to delete the 'inputProtocols'. This wasn't expected in our API, but python is flexible enough to make this happen:
+```python
+        # Remove the inputProtocols
+        section = form.getSection('Input')
+        section._paramList.remove('inputProtocols')
+
+```
+
+Next thing is to add a `minimumFreeSpace` parameter to serve as a threshold to send email in case free space goes below that threshold. Finally we add the email notifications parameters with `self._sendMailParams(form)`
+
