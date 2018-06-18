@@ -342,9 +342,30 @@ Import params from em, like so: `from pyworkflow.em import ProtMonitor, PrintNot
         form.addParam('minimumFreeSpace', params.IntParam, default=500,
                       label="Minimum free space (GB)",
                       help="Notify by email or console when HD free space"
-                           " drops bellow the minimum")
+                           " drops below the minimum")
 
         self._sendMailParams(form)
+
+    # Overwrite the monitor step function
+    def monitorStep(self):
+
+        # Instantiate a Space Monitor
+        monitor = SpaceMonitor(self.minimumFreeSpace,
+                               workingDir=self._getPath(),
+                               samplingInterval=self.samplingInterval.get(),
+                               monitorTime=100)
+
+        monitor.addNotifier(PrintNotifier())
+
+        # Create the email notifier
+        email = self.createEmailNotifier()
+
+        # If email option active
+        if email is not None:
+            monitor.addNotifier(email)
+
+        monitor.loop()
+
 ```
 We have added the `_defineParams(self, form)` method. Ther we have called the `ProtMonitor._defineParams(self, form)` to have the default parent params. Next thing is to delete the 'inputProtocols'. This wasn't expected in our API, but python is flexible enough to make this happen:
 ```python
@@ -354,9 +375,18 @@ We have added the `_defineParams(self, form)` method. Ther we have called the `P
 
 ```
 
-Next thing is to add a `minimumFreeSpace` parameter to serve as a threshold to send email in case free space goes below that threshold. Finally we add the email notifications parameters with `self._sendMailParams(form)`
+Next thing is to add a `minimumFreeSpace` parameter to serve as a threshold to send email in case free space goes below that threshold and we add the email notifications parameters with `self._sendMailParams(form)`.
 
-Our protocol looks ok, but our monitor is not yet aware of the new parameter `'minimumFreeSpace'` and is noifying in any loop.
+Secondly, we have also made some changes in the `step()` method. We are passing the *minimumFreeSpace* value to the SpaceMonitor: 
+```python
+        # Instantiate a Space Monitor
+        monitor = SpaceMonitor(self.minimumFreeSpace,
+                               workingDir=self._getPath(),
+                               samplingInterval=self.samplingInterval.get(),
+                               monitorTime=100)
+```
+ and finaly, at the end we have requested for an EmailNotifier and added it to the Monitor if condition apply.
+Our protocol looks ok, but our monitor is not yet aware of the new parameter `'minimumFreeSpace'` and is notifying in any loop.
 
 * Make space monitor to understand and react to 'minimumFreeSpace'
 ```python
@@ -365,7 +395,7 @@ Our protocol looks ok, but our monitor is not yet aware of the new parameter `'m
         self.minimumFreeSpace = minimumFreeSpace
 ```
 
-* And modify the `step()` method to take the threashold into account
+* And modify the `step()` method to take the threshold into account
 ```python
     def step(self):
         """ Using the workingdir attribute has to find the HD and then get the
