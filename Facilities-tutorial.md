@@ -9,4 +9,4 @@ We aim to introduce a few concepts that we think will give any IT/developer a go
   * create a package: em/packages/myfacility
 * [Streamifying a protocol]
 * [Developing a monitor](facilities%20tutorial%20developing%20a%20monitor)
-* The Summary monitor and customization options.
+* [The Summary monitor and report customization](the%20summary%20monitor%20and%20report%20customization)
