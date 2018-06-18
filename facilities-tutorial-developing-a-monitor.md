@@ -246,3 +246,49 @@ Note that we have:
 2. Implemented a `storeUsageData()` to store our usage data
 3. In the `step()` function we have called the storage function: `self.storeUsageData(usage)`
 
+# Using the Monitor
+What we have done is just a piece of "behaviour" it will calculate the statistics of the HD where a certain folder (workingFolder) belongs. But how can we start it from a scipion project?
+
+## Protocol monitor
+There is a special protocol (ProtMonitor) that is designed to have monitors running. It can be found at `pyworkflow/em/protocol/monitors/protocol_monitor.py`. It inherits from EMProtcol and defines several parameters:
+* inputProtocols: Protocols to be monitored
+* samplingInterval: Time interval between sampling
+* Mail params (Optional): All email params needed to send emails
+
+Note that our case, monitoring the HD, does not require any specific inputProtocol to monitor.
+
+Additionally, this special protocol will create a "monitorStep" that any "implementer" has to implement:
+```python
+    # -------------------------- INSERT steps functions -----------------------
+    def _insertAllSteps(self):
+        self._insertFunctionStep('monitorStep')
+
+    # -------------------------- STEPS functions ------------------------------
+    def monitorStep(self):
+        pass
+```
+
+### First iteration: Space monitor protocol
+Let's define a new Class for our Space Monitor Protocol at mymonitor.py.
+1. Import ProtMonitor and PrintNotifier at the top: `from pyworkflow.em import ProtMonitor, PrintNotifier`
+2. Import last version: `from pyworkflow import VERSION_1_2`
+3. Add our ProtMonitorSpace:
+```python
+class ProtMonitorSpace(ProtMonitor):
+
+    _label = 'monitor of HD space'
+    _lastUpdateVersion = VERSION_1_2
+
+    # Overwrite the monitor step function
+    def monitorStep(self):
+
+        # Instantiate a Space Monitor
+        monitor = SpaceMonitor(workingDir=self._getPath(),
+                               samplingInterval=self.samplingInterval.get(),
+                               monitorTime=100)
+
+        monitor.addNotifier(PrintNotifier())
+        monitor.loop()
+```
+
+4. Make our monitor to notify something, at the end of out SpaceMonitor.step() add `self.notify("HD stats", str(usage))`
