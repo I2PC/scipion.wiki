@@ -1,3 +1,14 @@
+- [What is a monitor](#what-is-a-monitor)
+- [Monitors anatomy](#monitors-anatomy)
+- [Developing a monitor to observe free space left in the HD where the project is placed.](#developing-a-monitor-to-observe-free-space-left-in-the-hd-where-the-project-is-placed)
+  * [First iteration](#first-iteration)
+    + [Testing first iteration](#testing-first-iteration)
+  * [2nd iteration: persist the values in a txt file](#2nd-iteration--persist-the-values-in-a-txt-file)
+    + [Test first](#test-first)
+    + [Monitor second](#monitor-second)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # What is a monitor
 A monitor is a non-GUI class which main action would be to do something, periodically and notify any possible "listeners".
 
@@ -117,7 +128,7 @@ def disk_usage(path):
 This is adding a new method disk_usage which receives a path and uses it in the step method, printing it (temporarily).
 
 
-## Testing first iteration
+### Testing first iteration
 We are going now to add some test to test our progress.
 1. Add a tests folder to the test folder of the package (myfacility/tests)
 2. Add an empty `__init__.py` to make it a module
