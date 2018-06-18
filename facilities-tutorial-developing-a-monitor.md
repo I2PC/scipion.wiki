@@ -6,6 +6,11 @@
   * [2nd iteration: persist the values in a txt file](#2nd-iteration--persist-the-values-in-a-txt-file)
     + [Test first](#test-first)
     + [Monitor second](#monitor-second)
+- [Using the Monitor](#using-the-monitor)
+  * [Protocol monitor](#protocol-monitor)
+    + [First iteration: Space monitor protocol](#first-iteration--space-monitor-protocol)
+    + [2nd iteration: Space monitor protocol tweaks](#2nd-iteration--space-monitor-protocol-tweaks)
+      - [Human-friendly output](#human-friendly-output)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
