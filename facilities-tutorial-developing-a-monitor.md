@@ -292,3 +292,9 @@ class ProtMonitorSpace(ProtMonitor):
 ```
 
 4. Make our monitor to notify something, at the end of out SpaceMonitor.step() add `self.notify("HD stats", str(usage))`
+
+5. Expose the new protocol to scipion. In the package `__init__.py` add: `from mymonitor import SpaceMonitor, ProtMonitorSpace`
+
+Now Scipion should be able to discover it and you should be able to run it:
+![Scipion is able to discover the new protocol](https://github.com/I2PC/scipion/wiki/images/monitor_tutorial/spaceprotdiscovered.png)
+
