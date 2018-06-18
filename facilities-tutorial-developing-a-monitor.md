@@ -320,7 +320,10 @@ So far this is OK, but:
 
 
 #### Add an Email notifier... and remove the inputProtocols
-Let's tweaks the parameters of the protocol:
+Let's tweak the parameters of the protocol:
+
+Import params from em, like so: `from pyworkflow.em import ProtMonitor, PrintNotifier, params`
+
 ```python
     _label = 'monitor of HD space'
     _lastUpdateVersion = VERSION_1_2
@@ -352,4 +355,40 @@ We have added the `_defineParams(self, form)` method. Ther we have called the `P
 ```
 
 Next thing is to add a `minimumFreeSpace` parameter to serve as a threshold to send email in case free space goes below that threshold. Finally we add the email notifications parameters with `self._sendMailParams(form)`
+
+Our protocol looks ok, but our monitor is not yet aware of the new parameter `'minimumFreeSpace'` and is noifying in any loop.
+
+* Make space monitor to understand and react to 'minimumFreeSpace'
+```python
+    def __init__(self, minimumFreeSpace, **kwards):
+        Monitor.__init__(**kwards)
+        self.minimumFreeSpace = minimumFreeSpace
+```
+
+* And modify the `step()` method to take the threashold into account
+```python
+    def step(self):
+        """ Using the workingdir attribute has to find the HD and then get the
+        available free space."""
+
+        usage = disk_usage(self.workingDir)
+
+        self.storeUsageData(usage)
+
+        # Stats line readable:
+        free = prettySize(usage.free)
+        total = prettySize(usage.total)
+        used = prettySize(usage.used)
+
+        # Free space in GB
+        freeGB = usage.free/(1024.0**3.0)
+
+        # Notify only if free space is bellow the threshold in GB
+        if freeGB < self.minimumFreeSpace:
+            self.notify("WARNING: There is only %s left for %s" %
+                        (free, self.workingDir),
+                        "Free: %s, Total: %s, Used: %s, Threshold: %s" %
+                        (free, total, used, self.minimumFreeSpace))
+```
+
 
