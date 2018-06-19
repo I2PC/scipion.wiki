@@ -307,7 +307,9 @@ This should bring your repo to your machine with the remote name "privatescipion
 You can keep them, but to avoid confusions, you might want to start with a branchless repo. Well, I guess you need to keep one: Keep master.
 
 === Add a I2PC/scipion remote
-+git remote add I2PC https://github.com/I2PC/scipion.git+
+----
+git remote add I2PC https://github.com/I2PC/scipion.git
+----
 This adds a second remote name I2PC. Again feel free to name it your way.
 
 === Checkout I2PC/devel branch.
