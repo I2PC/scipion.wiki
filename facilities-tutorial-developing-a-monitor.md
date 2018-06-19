@@ -425,5 +425,82 @@ Our protocol looks ok, but our monitor is not yet aware of the new parameter `'m
                         "Free: %s, Total: %s, Used: %s, Threshold: %s" %
                         (free, total, used, self.minimumFreeSpace))
 ```
+#### We have forgoten the test!!
+We haven't touched the monitor test and more important, we are not testing the protocol.
+
+Our test should be failing because we are not passing the *minimumFreeSpace*. Let's do that:
+
+Replace (for simplicity) all content in test_monitor.py with:
+```python
+import math
+from pyworkflow.em.packages.myfacility.mymonitor import disk_usage
+from pyworkflow.tests import *
+from pyworkflow.em.packages.myfacility import SpaceMonitor
+from tempfile import mkdtemp
+
+# Test monitor functionality
+class TestMonitor(BaseTest):
+
+    def test_monitor(self):
+
+        # Get a tmp folder
+        tmpFolder = mkdtemp()
+
+        # Get freespace
+        diskUsage = disk_usage(tmpFolder)
+        freeSpaceInGB = diskUsage.free/(1024.0**3)
+
+        # Round it to the "foor"
+        freeSpaceInGB = math.floor(freeSpaceInGB)
+
+        # Instantiate the monitor
+        spaceMonitor = SpaceMonitor(freeSpaceInGB, workingDir=tmpFolder, stdout=True)
+        testNotifier = TestNotifier()
+        spaceMonitor.addNotifier(testNotifier)
+
+        spaceMonitor.step()
+
+        # Check storage file exists
+        fnStorageFile = spaceMonitor.getStorageFilePath()
+
+        # Check that the file exists
+        self.assertTrue(os.path.exists(fnStorageFile),
+                        "Storage file %s not created." % fnStorageFile)
+
+        # Check there are 2 lines (headers and first data line)
+        num_lines = sum(1 for line in open(fnStorageFile,'r'))
+
+        # Assert lines are 2
+        self.assertEqual(2, num_lines,
+                         "First step of the monitor does not "
+                         "have the expected lines: %s" % 2)
+
+        # Check notifications are empty
+        self.assertEqual(0, len(testNotifier.getNotifications()), "Notifiactions are not empty!")
+
+        # Move the threshold to trigger notifications
+        spaceMonitor.minimumFreeSpace = freeSpaceInGB + 1
+
+        spaceMonitor.step()
+
+        # Check there is a notification
+        self.assertEqual(1, len(testNotifier.getNotifications()), "There isn't a notifiaction")
+
+class TestNotifier():
+    def __init__(self):
+        self._notifications=[]
+
+    def getNotifications(self):
+        return self._notifications
+
+    def notify(self, title, message):
+        # Just store the message
+        self._notifications.append(message)
+```
+
+We have used the `diskUsage()` method to get the free space of the HD of the /tmp folder. We round it "down" and use that as the threshold for the SpaceMonitor. Afte the first step there should not be any notification. After the first assertions, we add another to check there are no notifications. Secondly, we increase the threshold by one and call for a second time `step()`. This time, there should be a notification.
+
+Note that we have to make out own TestNotifier in order to check the notifications. Something we should provide, but wasn't available in scipion today.
+
 
 
