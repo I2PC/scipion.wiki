@@ -538,11 +538,17 @@ Now add the code below right after `self.assertEqual(1, len(testNotifier.getNoti
         self.assertTrue(os.path.exists(txtPath), "Space monitor txt file not "
                                                  "found at %s" % txtPath)
 
+        # Stop the protocol. Do not wait for its timeout
+        self.proj.stopProtocol(prot)
 
 ```
+With the `setUpClass()` we are creating an empty Scipion project
+
+
 
 Run the test: 
-`scipion test em.packages.myfacility.tests.test_monitor.TestMonitor`
+`scipion test em.packages.myfacility.tests.test_monitor.TestMonitor`. In the `test_spacemonitor_protocol` we are creating one `ProtMonitorSpace` and launching it. 
+Since we want to test the existence of txt file, we make use of a temporary SpaceMonitor to get the exact txt file at the extra folder of our protocol. We must give some time to the monitor (15 secs) before checking the file existence, thus `wait(lambda: not os.path.exists(txtPath), timeout=15)`. THen, we make the assertion and stop the protocol...since the only stop mechanism it has is the default timeout (100 minutes).
 
 You should get something like:
 ````bash
