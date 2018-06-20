@@ -296,11 +296,12 @@ image:http://nvie.com/img/git-model@2x.png[Git-Flow, width=500, link=http://nvie
 === Fork I2PC/scipion
 
 Look for the fork icon (top-right) and make a Fork on your account o institutional account.
-image::https://help.github.com/assets/images/help/repository/fork_button.jpg[Fork icon]
+image::https://help.github.com/assets/images/help/repository/fork_button.jpg[ForkIcon]
 
 === Clone your fork
-
-+git clone git@github.com:YourUserNameHere/scipion.git --origin privatescipion+
+----
+git clone git@github.com:YourUserNameHere/scipion.git --origin privatescipion
+----
 This should bring your repo to your machine with the remote name "privatescipion". Feel free to use a different name. It's yours!
 
 === Delete all branches, except master.
@@ -310,8 +311,11 @@ You can keep them, but to avoid confusions, you might want to start with a branc
 ----
 git remote add I2PC https://github.com/I2PC/scipion.git
 ----
-This adds a second remote name I2PC. Again feel free to name it your way.
-
+This adds a second remote name I2PC. Again, feel free to name it your way.
+In order to catch the branches list from the new repo,
+----
+git pull --all
+----
 === Checkout I2PC/devel branch.
 Once you have 2 remotes you have to be more specific when checking out branches from a remote
 To checkout devel, from I2PC type:
