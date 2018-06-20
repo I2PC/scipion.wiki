@@ -18,8 +18,15 @@ En esta AMI está instalado:
 * TurboVNC, VirtualGL y noVNC en /opt (sirven para el remote desktop y para hacer funcionar chimera)
 
 El acceso a la maquina se podrá hacer por ssh al usuario ubuntu desde las maquinas cuyas claves publicas habeis dado (Pablo, Yaiza, David y Marabini) o por navegador a traves de https://IP-maquina/vnc.html y pwd Scipion4u
+To resize screen clicks on the Settings icon and set _Scaling Mode_ to _Remote Resizing_:
 
-Para ajustar tamaño de pantalla en el desktop remoto mirar en 
+![noVNC - resize](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-resize.png)
+
+To disconnect from the session click on the little arrow that appears on the left (see menu below) and click on the last option:
+
+![noVNC - disconnect](https://github.com/I2PC/scipion/wiki/images/cloud/noVNC-menu.png)
+
+IMPORTANT!! Do not disconnect from the top right corner, as in a physical machine. If you do so the machine will need to be reboot.
 
 Para lanzar Scipion usar el icono de escritorio o el alias scipion (asi se lanza con vglrun lo que garantiza que chimera funcione).
 
