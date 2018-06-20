@@ -288,7 +288,7 @@ class ProtMonitorSpace(ProtMonitor):
     def monitorStep(self):
 
         # Instantiate a Space Monitor
-        monitor = SpaceMonitor(workingDir=self._getPath(),
+        monitor = SpaceMonitor(workingDir=self._getExtraPath(),
                                samplingInterval=self.samplingInterval.get(),
                                monitorTime=100)
 
@@ -356,7 +356,7 @@ Import params from em, like so: `from pyworkflow.em import ProtMonitor, PrintNot
 
         # Instantiate a Space Monitor
         monitor = SpaceMonitor(self.minimumFreeSpace,
-                               workingDir=self._getPath(),
+                               workingDir=self._getExtraPath(),
                                samplingInterval=self.samplingInterval.get(),
                                monitorTime=100)
 
@@ -386,7 +386,7 @@ Secondly, we have also made some changes in the `step()` method. We are passing 
 ```python
         # Instantiate a Space Monitor
         monitor = SpaceMonitor(self.minimumFreeSpace,
-                               workingDir=self._getPath(),
+                               workingDir=self._getExtraPath(),
                                samplingInterval=self.samplingInterval.get(),
                                monitorTime=100)
 ```
@@ -429,6 +429,7 @@ Our protocol looks ok, but our monitor is not yet aware of the new parameter `'m
 We haven't touched the monitor test and more important, we are not testing the protocol.
 
 Our test should be failing because we are not passing the *minimumFreeSpace*. Let's do that:
+##### Update Monitor test
 
 Replace (for simplicity) all content in test_monitor.py with:
 ```python
@@ -502,5 +503,65 @@ We have used the `diskUsage()` method to get the free space of the HD of the /tm
 
 Note that we have to make out own TestNotifier in order to check the notifications. Something we should provide, but wasn't available in scipion today.
 
+##### Add a test for the protocol monitor.
+We also have to test the protocol. You will need to import ProtMonitorSpace and a wait() function:
+```python
+import math
+from pyworkflow.em.packages.myfacility.mymonitor import disk_usage, \
+    ProtMonitorSpace
+from pyworkflow.tests import *
+from pyworkflow.em.packages.myfacility import SpaceMonitor
+from tempfile import mkdtemp
+```
+Now add the code below right after `self.assertEqual(1, len(testNotifier.getNotifications()), "There isn't a notifiaction")` and rigth above our custom `class TestNotifier`
+
+```python
+    @classmethod
+    def setUpClass(cls):
+        setupTestProject(cls)
+
+
+    def test_spacemonitor_protocol(self):
+        prot = self.newProtocol(ProtMonitorSpace,
+                                objLabel='HD free Space monitor',
+                                samplingInterval=10)
+
+        self.proj.launchProtocol(prot, wait=False)
+
+        # Test that the spaceMonitor txt file is where expected
+        spaceMon = SpaceMonitor(10, workingDir=prot._getExtraPath())
+        txtPath = spaceMon.getStorageFilePath()
+
+        # Wait for a minute maximun or if file exists
+        wait(lambda: not os.path.exists(txtPath), timeout=15)
+
+        self.assertTrue(os.path.exists(txtPath), "Space monitor txt file not "
+                                                 "found at %s" % txtPath)
+
+
+```
+
+Run the test: 
+`scipion test em.packages.myfacility.tests.test_monitor.TestMonitor`
+
+You should get something like:
+````bash
+Scipion  (2018-06-12)  ((HEAD detached at june_2018_course) b9d0e37)
+
+>>>>> python  scripts/run_tests.py em.packages.myfacility.tests.test_monitor.TestMonitor
+Running tests....
+('Creating project at: ', '/home/pablo/ScipionUserData/projects/TestMonitor/project.sqlite')
+WARNING: There is only 9.40 GB left for /tmp/tmpRRlsHF Free: 9.40 GB, Total: 36.54 GB, Used: 25.26 GB, Threshold: 10.0
+[ RUN   OK ] TestMonitor.test_monitor (0.004 secs)
+** Running command: 'python /home/pablo/desarrollo/scipion/scipion runprotocol pw_protocol_run.py "/home/pablo/ScipionUserData/projects/TestMonitor" "Runs/000002_ProtMonitorSpace/logs/run.db" 2'
+
+Scipion  (2018-06-12)  ((HEAD detached at june_2018_course) b9d0e37)
+
+>>>>> python  /home/pablo/desarrollo/scipion/pyworkflow/apps/pw_protocol_run.py "/home/pablo/ScipionUserData/projects/TestMonitor" "Runs/000002_ProtMonitorSpace/logs/run.db" "2"
+[ RUN   OK ] TestMonitor.test_spacemonitor_protocol (1.093 secs)
+
+[==========] run 2 tests (1.605 secs)
+[  PASSED  ] 2 tests
+```
 
 
