@@ -79,11 +79,11 @@ The **step()** method will be called from the **loop()** in a regular manner unt
 
 Optionally, you can code and **initLoop()** method that will be called before the loops start, suitable for some initializations.
 
-Additionally, monitors follow and [observer pattern](https://en.wikipedia.org/wiki/Observer_pattern) where any interested "listener/observer" could register and receive notifications from the monitor.
+Additionally, monitors follow an [observer pattern](https://en.wikipedia.org/wiki/Observer_pattern) where any interested "listener/observer" could register and receive notifications from the monitor.
 
 # Developing a monitor to observe free space left in the HD where the project is placed.
 
-Let's start coding something. Let's create a python file in our tutorial package to have and create there our new monitor class.
+Let's start coding something. Let's create a python file in our tutorial package and create there our new monitor class.
 
 ## First iteration
 1. Add a `mymonitor.py` file to `pyworkflow/em/packages/myfacility/`
@@ -130,14 +130,14 @@ def disk_usage(path):
     return _ntuple_diskusage(total, used, free)
 ```
 
-This is adding a new method disk_usage which receives a path and uses it in the step method, printing it (temporarily).
+This is adding a new method `disk_usage` which receives a path and uses it in the step method, printing it (temporarily).
 
 
 ### Testing first iteration
-We are going now to add some test to test our progress.
+We are going now to add some tests to check our progress.
 1. Add a tests folder to the package (`pyworkflow/em/packages/myfacility/myfacility/tests`)
 2. Add an empty `__init__.py` to make it a module
-3. Add test_monitor.py to the tests folder
+3. Add `test_monitor.py` to the tests folder
 4. Add the code below
 
 ```python
@@ -200,7 +200,7 @@ Since we are going to generate files, let's tell the monitor to use a temporary 
                          "First step of the monitor does not "
                          "have the expected lines: %s" % 2)
 ````
-Additionally we have added some lines to get the name of the storage file and assert that it exists and to test that is has 2 lines. Since we havent modified our Monitor yet this test should fail.
+Additionally, we have added some lines to: get the name of the storage file; assert that it exists; and test that it has 2 lines. Since we haven't modified our Monitor yet this test should fail.
 
 ````shell
 [   FAILED ] TestMonitor.test_monitor
