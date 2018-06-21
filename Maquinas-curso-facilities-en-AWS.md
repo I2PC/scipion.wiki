@@ -3,7 +3,7 @@ En esta AMI está instalado:
 * Scipion en /usr/local/scipion:
   * Scipion tag june_2018_course (sacada de devel) 
   * EM packages:
-    * Xmipp compilado con CUDA support (8.0)
+    * Xmipp compilado sin CUDA
     * chimera
     * ctffind4 4.1.10
     * eman 2.12
