@@ -86,8 +86,8 @@ Additionally, monitors follow and [observer pattern](https://en.wikipedia.org/wi
 Let's start coding something. Let's create a python file in our tutorial package to have and create there our new monitor class.
 
 ## First iteration
-1. Add a mymonitor.py file to pyworkflow/em/packages/myfacility/
-2. Import monitor base class, and define your new class based on base monitor
+1. Add a `mymonitor.py` file to `pyworkflow/em/packages/myfacility/`
+2. Import `Monitor` base class, and define your new class based on `Monitor`
 
 ```python
 from  pyworkflow.em.protocol.monitors import Monitor
@@ -135,7 +135,7 @@ This is adding a new method disk_usage which receives a path and uses it in the 
 
 ### Testing first iteration
 We are going now to add some test to test our progress.
-1. Add a tests folder to the test folder of the package (myfacility/tests)
+1. Add a tests folder to the package (`pyworkflow/em/packages/myfacility/myfacility/tests`)
 2. Add an empty `__init__.py` to make it a module
 3. Add test_monitor.py to the tests folder
 4. Add the code below
