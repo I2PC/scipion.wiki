@@ -16,6 +16,7 @@ En esta AMI está instalado:
     * spider 21.13
 * Cuda 7.5, 8.0 y 9.1 en /usr/local/ (default a la 8.0)
 * TurboVNC, VirtualGL y noVNC en /opt (sirven para el remote desktop y para hacer funcionar chimera)
+* Pycharm en el home de scipion (creo). En el .bashrc se carga el LD_LIBRARY_PATH para usar el debug pero si se lanza pycharm desde el icono no se si lo carga.
 
 El acceso a la maquina se podrá hacer por ssh al usuario ubuntu desde las maquinas cuyas claves publicas habeis dado (Pablo, Yaiza, David y Marabini) o por navegador a traves de https://IP-maquina/vnc.html y pwd Scipion4u
 To resize screen clicks on the Settings icon and set _Scaling Mode_ to _Remote Resizing_:
