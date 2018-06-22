@@ -135,7 +135,7 @@ This is adding a new method `disk_usage` which receives a path and uses it in th
 
 ### Testing first iteration
 We are going now to add some tests to check our progress.
-1. Add a tests folder to the package (`pyworkflow/em/packages/myfacility/myfacility/tests`)
+1. Add a tests folder to the package (`pyworkflow/em/packages/myfacility/tests`)
 2. Add an empty `__init__.py` to make it a module
 3. Add `test_monitor.py` to the tests folder
 4. Add the code below
