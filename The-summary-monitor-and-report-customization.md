@@ -5,8 +5,7 @@ We can use the summary monitor to track a number of things while our input proto
 We'll get started with a couple environment variables so that you can directly copy and paste
 all commands in this guide. Replace the values with the right path for your Scipion installation.
 ```bash
-    $ export SCIPION_DIR=/home/yaiza/git/scipion  
-    $ alias scipion=/home/yaiza/git/scipion/scipion
+    $ export SCIPION_DIR=/usr/local/scipion 
 ```
 You'd also need a project with a Monitor Summary executed. We'll use the result of running scipion demo. If you don't
 have it yet, run scipion demo in your terminal:
