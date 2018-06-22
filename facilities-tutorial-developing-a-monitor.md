@@ -86,8 +86,9 @@ Additionally, monitors follow an [observer pattern](https://en.wikipedia.org/wik
 Let's start coding something. Let's create a python file in our tutorial package and create there our new monitor class.
 
 ## First iteration
-1. Add a `mymonitor.py` file to `pyworkflow/em/packages/myfacility/`
-2. Import `Monitor` base class, and define your new class based on `Monitor`
+1. Create a new package called *myfacility*: Create myfacility folder under `pyworkflow/em/packages`
+2. Add a `mymonitor.py` file to `pyworkflow/em/packages/myfacility/`
+3. Import `Monitor` base class, and define your new class based on `Monitor`
 
 ```python
 from  pyworkflow.em.protocol.monitors import Monitor
@@ -98,7 +99,7 @@ class SpaceMonitor(Monitor):
     Monitor to monitor free space on the HD where scipion project is placed
     """
 ```
-3. Implement the step method. This method should find the HD where the project is placed.
+4. Implement the step method. This method should find the HD where the project is placed.
 
 Import some modules at the top of the file (import section)
 
@@ -132,6 +133,7 @@ def disk_usage(path):
 
 This is adding a new method `disk_usage` which receives a path and uses it in the step method, printing it (temporarily).
 
+5. Expose new monitor to the package: add `from mymonitor import SpaceMonitor` to the package `__init__.py`
 
 ### Testing first iteration
 We are going now to add some tests to check our progress.
