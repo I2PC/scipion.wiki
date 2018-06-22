@@ -2,16 +2,16 @@
 We can use the summary monitor to track a number of things while our input protocols run: it encapsulates the CTF Monitor, the system monitor and the movie gain monitor. All these monitors have some graphs that we can check in the HTML Report. Here we will focus on the technical details of the HTML report and the options we have to customize it using some examples.
 
 # 0. Before we start
-We'll get started with a couple environment variables so that you can directly copy and paste
+* We'll get started with a couple environment variables so that you can directly copy and paste
 all commands in this guide. Replace the values with the right path for your Scipion installation.
-```bash
-    $ export SCIPION_DIR=/usr/local/scipion 
-```
-You'd also need a project with a Monitor Summary executed. We'll use the result of running scipion demo. If you don't
+    ```bash
+        $ export SCIPION_DIR=/usr/local/scipion 
+    ```
+* You'd also need a project with a Monitor Summary executed. We'll use the result of running scipion demo. If you don't
 have it yet, run scipion demo in your terminal:
-```bash
-    $ scipion demo
-```
+    ```bash
+        $ scipion demo
+    ```
 
 # 1. Changing the logo
 The html code used by the summary monitor is in
