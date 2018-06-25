@@ -177,7 +177,7 @@ We need to persist/store the values, and the easiest approach here is to write t
 
 ### Test first
 Following a [TDD](https://en.wikipedia.org/wiki/Test-driven_development) approach, we will first modify the test to expect the new behaviour.
-Since we are going to generate files, let's tell the monitor to use a temporary folder instead of the  `os.getcwd()`. For this we need to first import at the top mkdtemp function from tempfile `from tempfile import mkdtemp` and then use it when creating the monitor:
+Since we are going to generate files, let's tell the monitor to use a temporary folder instead of the  `os.getcwd()`. For this we need to first import at the top mkdtemp function from tempfile `from tempfile import mkdtemp` and then use it when creating the monitor in myfacility/test/test_monitor.py file:
 
 ````python
     def test_monitor(self):
