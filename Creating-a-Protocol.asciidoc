@@ -228,14 +228,15 @@ image::https://github.com/I2PC/scipion/wiki/images/guis/ml2d_form.png[]
 
 === Defining Steps
 
-Another important function is **`_insertAllSteps`**, in which the steps
+Another important function is *`_insertAllSteps`*, in which the steps
 that will be executed are defined. This function is only invoked before
-a protocol starts to run and the following actions take place: * The
-method *`protocol.run()`* is called * The *`protocol._insertAllSteps()`*
-is called and a list of steps is populated (depending on the current
-parameters selection) * The steps list is compared with previous steps
-lists in the database (if exists a previous execution) and, * If in
-RESUME mode, it will try to continue from the last step that was completed
+a protocol starts to run and the following actions take place: 
+
+* The method *`protocol.run()`* is called
+* The *`protocol._insertAllSteps()`* is called and a list of steps is populated (depending on the current
+parameters selection) 
+* The steps list is compared with previous steps lists in the database (if exists a previous execution) and, 
+* If in RESUME mode, it will try to continue from the last step that was completed
 successfully. (In RESTART mode it will start from the first step and
 output directory is cleaned)
 
