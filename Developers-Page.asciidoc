@@ -16,6 +16,7 @@ On this page, you will find documentation about the Scipion architecture and how
 ==== Extending Scipion
 * link:Adding-packages[Adding a Package]
 * link:Creating-a-Protocol[Creating a Protocol] Find out how to add a new Protocol to Scipion.
+* link:facilities-tutorial-developing-a-monitor[Creating a monitor]
 * Developing output Viewers
 * Integrating parameter Wizards
 * Writing Tests, Tests, and more Tests
