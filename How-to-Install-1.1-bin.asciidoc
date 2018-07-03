@@ -26,7 +26,7 @@ If you have download the Scipion binary version, you only need to install some d
 
 *Configure*
 
-After installing the link:How-to-Install#Dependencies[dependencies], you can proceed to generate configuration files.
+After installing the link:How-to-Install-1.1-sources#step2-dependencies[dependencies], you can proceed to generate configuration files.
 
 ----------------
 cd scipion
