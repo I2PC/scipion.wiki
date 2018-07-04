@@ -121,13 +121,5 @@ We could also use the FedCloud for training with the following considerations:
 
 ## FedCloud Scipion instance for training
 
-Currently there is not a proper image for Scipion training in the FedCloud, however there is one instance running that could be cloned if needed.
-This machine can be accessed at:
+Currently there is not a proper image for Scipion training in the FedCloud, hoewever an instance could be launched using the ScipionCloud images on the AppDB and customized for the training.
 
-https://scipiongpu-training.westlife.fedcloud.eu:8443/vnc.html
-
-This instance is a GPU machine of gpu1cpu6 type on IISAS GPU-Cloud site (https://accelerated.ui.sav.sk/?page_id=355) with 1 GPU Nvidia Tesla K20 (4 GB RAM), 6 CPUs, 24 GB RAM and 80 GB disk.
-
-Scipion release1.1-facilities-devel branch is installed at /usr/local/scipion. Both cuda 8.0 and cuda 7.5 are installed. Chimera is also installed and can be used through hardware acceleration using TurboVNC + VirtualGL.
-
-ExtendedBetagal workflow runs ok except Optical Flow that is not compiled with GPU support. There is also a StreamingDemo project.
