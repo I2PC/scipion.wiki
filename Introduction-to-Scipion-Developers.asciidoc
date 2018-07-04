@@ -30,8 +30,8 @@ messages, etc.
 8.  See the introduction to the https://github.com/I2PC/scipion/wiki/Introduction-to-Scipion-web[Introduction to Scipion web].
 9.  Find complementary materials about Structural Biology and Electron
 Microscopy in https://github.com/I2PC/scipion/wiki/WelcomePackage[Additional information].
-10. Join our mailing lists: 
-* Scipion-developers: Join our slack space, request an invite at scipion@cnb.csic.es
+10. Join our mailing lists: s
+* Scipion-developers: Join our slack space, request us to invite you scipion@cnb.csic.es
 * Scipion-users: https://sourceforge.net/projects/scipion/lists/scipion-users
 
 http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/DevelopersStuff[Xmipp
