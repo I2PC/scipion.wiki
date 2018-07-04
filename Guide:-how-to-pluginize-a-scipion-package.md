@@ -44,7 +44,7 @@ Table of Contents
         ```bash
         export SCIPION_HOME="your/path/to/scipion/dir"
         ```
-    * Use the pluginization script to move the package outside of scipion. You'll have to choose a non existing or
+    * Use the pluginization script to move the package outside of scipion. Note that this procedure will loose the git history....you may want to mannually preserve the git history and contributors. Have a look to this [page](https://gbayer.com/development/moving-files-from-one-git-repository-to-another-preserving-history/). You'll have to choose a non existing or
     empty directory where we will move the package. This will become the plugin repository:
         ```bash
         $SCIPION_HOME/scipion python scripts/pluginize_package.py grigoriefflab ~/scipion_grigoriefflab
