@@ -25,13 +25,13 @@ it.
 6.  Read the style guide to start coding https://github.com/I2PC/scipion/wiki/Python-Style-Guide[Python].
 The style is very important in order to write clear and readable code as
 a team.
-7.  Check the https://github.com/I2PC/scipion/wiki/General-Style[Design Style] guide for images, colors,
+7.  Check the https://github.com/I2PC/scipion/wiki/General-Style[Design Style] guide for images, colours,
 messages, etc.
 8.  See the introduction to the https://github.com/I2PC/scipion/wiki/Introduction-to-Scipion-web[Introduction to Scipion web].
 9.  Find complementary materials about Structural Biology and Electron
 Microscopy in https://github.com/I2PC/scipion/wiki/WelcomePackage[Additional information].
 10. Join our mailing lists: 
-* Scipion-developers: https://sourceforge.net/projects/scipion/lists/scipion-developers
+* Scipion-developers: Join our slack space, request an invite at scipion@cnb.csic.es
 * Scipion-users: https://sourceforge.net/projects/scipion/lists/scipion-users
 
 http://xmipp.cnb.csic.es/twiki/bin/view/Xmipp/DevelopersStuff[Xmipp
