@@ -14,6 +14,7 @@ On this page, you will find documentation about the Scipion architecture and how
 * link:Scipion-roadmap-2018[Road map 2018] What we want to do for the next release.
 
 ==== Extending Scipion
+* link:Guide%3A-developing-scipion-plugins[Guide: developing scipion plugins]
 * link:Adding-packages[Adding a Package]
 * link:Creating-a-Protocol[Creating a Protocol] Find out how to add a new Protocol to Scipion.
 * link:facilities-tutorial-developing-a-monitor[Creating a monitor]
