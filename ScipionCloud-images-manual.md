@@ -20,12 +20,11 @@ These images are based on Ubuntu 16.04 server and they have been built using pac
 
 The following software is installed on the latest version of ScipionCloud images (1.2):
 ### Scipion
-Scipion 1.2 (from github) is installed at:
-/opt/scipion
+Scipion 1.2 (from github) is installed at /opt/scipion.
 
 There is an icon on desktop that starts scipion.
 
-Note: In the GPU appliance the desktop shortcut start Scipion through VirtualGL, this is to make chimera work on GPU powered machines.
+Note: In the GPU appliance the desktop shortcut start Scipion through VirtualGL, this is to make chimera work on GPU powered machines. If you want to start it from the console run `vglrun /opt/scipion/scipion`.
 
 ### EM packages
   * Ctffind4 4.1.10
