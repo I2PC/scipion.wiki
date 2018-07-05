@@ -127,4 +127,4 @@ occi --endpoint https://carach5.ics.muni.cz:11443  --auth x509 --user-cred mypro
 The topology you just created will appear on your "Topologies" with all the details about it, clicking on a VM of a topology will give you details about its status and IP. You can login into the VM with any user you created in the contextualisation parameters, even if you didn't specify any users, the AppDB creates one for you and provides the credentials for login via ssh to the new VM.
 If the VM has a default password, remember to replace it with a strong secret password immediately. 
 
-== ScipionCloud images
+== [ScipionCloud images](https://github.com/I2PC/scipion/wiki/Scipioncloud-images)
