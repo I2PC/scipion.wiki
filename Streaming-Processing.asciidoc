@@ -11,7 +11,7 @@ On top of that, we have added the concept of monitors, the special protocols tha
 *NOTE: This information is only available since v1.2-Caligula version.*
 
 === Requirements
-To run the demo as it is you need to have installed:
+To run the demo as it is, you need to have installed:
 
 * motioncor2
 
@@ -19,16 +19,19 @@ To run the demo as it is you need to have installed:
 
 * eman
 
-* jmbFalconMovies dataset (for v1.2-Caligula version) or
-
-* relion13_tutorial dataset (for later versions and devel branch)
-
 ----
 scipion install motioncor2 ctffind4 eman
+----
+
+_Notice that motioncor2 needs GPU acceleration._
+
+In addition, the demo use either the jmbFalconMovies dataset for v1.2-Caligula version or the relion13_tutorial dataset for later versions (also for devel branch). Thus, you can download the dataset that you need by
+
+----
 scipion testdata --download jmbFalconMovies relion13_tutorial
 ----
 
-Notice that motioncor2 needs GPU acceleration.
+
 
 === Usage
 After installing all the requirements you just have to run:
