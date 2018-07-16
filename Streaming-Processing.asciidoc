@@ -8,7 +8,7 @@ In the last months, we have been working on an extension of Scipion to process d
 On top of that, we have added the concept of monitors, the special protocols that constantly check how the execution of other protocols is going. We have developed several GUIs that are refreshed periodically and produce a graphical summary (e.g, CTF defocus values, system load etc). A summary is also generated in HTML format that can be easily copied to a public website to provide access for external users. (link:http://scipion.cnb.csic.es/scipionbox/lastHTMLReport/[See an example here]).
 
 == Launching the demo
-*NOTE: This information is only available since today at branch: release-1.1.facilities-devel.*
+*NOTE: This information is only available since v1.2-Caligula version.*
 
 === Requirements
 To run the demo as it is you need to have installed:
@@ -19,14 +19,14 @@ To run the demo as it is you need to have installed:
 
 * eman
 
-* jmbFalconMovies dataset
-
+* jmbFalconMovies dataset for v1.2-Caligula or relion13_tutorial dataset for posterior versions (also for devel branch)
 
 ----
 scipion install motioncor2 ctffind4 eman
-scipion testdata --download jmbFalconMovies
+scipion testdata --download jmbFalconMovies relion13_tutorial
 ----
 
+Notice that motioncor2 needs GPU acceleration.
 
 === Usage
 After installing all the requirements you just have to run:
@@ -77,4 +77,3 @@ scipion python scripts/schedule_project.py name="session1234"+
 If using scipion as an API, you may want to Start the protocols ate the same step (*A* case)
 
 After this, you will have Scipion up and running actively looking for new acquisitions and following the steps in your customized workflow.
-
