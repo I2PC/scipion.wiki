@@ -19,7 +19,9 @@ To run the demo as it is you need to have installed:
 
 * eman
 
-* jmbFalconMovies dataset for v1.2-Caligula or relion13_tutorial dataset for posterior versions (also for devel branch)
+* jmbFalconMovies dataset (for v1.2-Caligula version) or
+
+* relion13_tutorial dataset (for later versions and devel branch)
 
 ----
 scipion install motioncor2 ctffind4 eman
