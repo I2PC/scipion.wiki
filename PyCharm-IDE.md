@@ -12,11 +12,13 @@
 ## Debugging
 There is a couple of commands that we need to run before starting PyCharm in order to be able to debug Scipion and use the "Attach to local process" option. A handy way is to generate PyCharm's command line launcher and modify it:
 
-1a. Generate Pycharm's command line launcher
+1a. Edit .bashrc file and include LD_LIBRARY_PATH= <our-scipion-home>/software/lib/ 
+
+1b. Generate Pycharm's command line launcher
 
 Click on `Tools > Create command line launcher...` and type the desired path to the script.
 
-1b. Find PyCharm's command line launcher if already have one
+1c. Find PyCharm's command line launcher if already have one
 ```
 $ which charm
 /usr/local/bin/charm
