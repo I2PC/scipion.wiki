@@ -4,12 +4,11 @@
 image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
-In Scipion, a _Package_ is a logical component that contains protocols, viewers, wizards, etc...allowing to use the functionality of a given EM package within Scipion. Since the Scipion framework is implemented in Python, a package is a Python module within the framework. Prior to version XXX, all packages were under the scipion/pyworkflow/em/packages folder and the code hosted in the same central repository. 
+A _Plugin_ for Scipion is a Python module that have some extra requirements. Each Plugin contains classes for  protocols, viewers, wizards, etc...allowing to use the functionality of a given EM package within the Scipion framework. Prior to version XXX, the plugins code was not completely isolated, it was under the scipion/pyworkflow/em/packages folder and hosted in the same central repository. 
 
-For the release XXX ("the pluginization"), we worked hard to make the entire system more de-centralized and more standard. For that we re-factored the packages code to create "plugins". The plugins contain package code and the standard structure of a Python module. In that way, each plugin can be hosted in its own repository and manage independent release cycles. 
+For the release XXX ("the pluginization"), we worked hard to make the entire system more de-centralized and more standard. For that we re-factored the plugins to make them standard Python modules and host their code in independent repositories and with the possibility different release cycles. 
 
-In this document, we will explain this two levels: the Package and the Plugin. In the first part we will explain in detail the structure of a package, its submodules and the expected functionality. In the second part we will cover the necessary files for creating a Python package (Scipion plugin) and how to release it to PyPI.
-
+This document is organized in two main parts: (1) Explanation of the structure of a plugin as a Python module and the required submodules and functionality for Scipion. (2) Necessary files structure and the process for distributing a Plugin in the Python de-facto repository PyPI. 
 
 toc::[]
 
@@ -25,6 +24,41 @@ This means that it will be a folder named **scipion-em-package** with the struct
 
 
 == Overview of a Package
+=== Files structure
+The files and folders structure follows the convention established for Python modules. For example, the Relion plugin has the following structure:
+
+....
+$ cd ~/work/development/scipion-em-plugins/scipion-em-relion
+$ tree
+.
+├── LICENSE
+└── relion
+    ├── __init__.py
+    ├── bibtex.py
+    ├── constants.py
+    ├── convert
+    │   ├── __init__.py
+    │   ├── convert.py
+    │   └── dataimport.py
+    ├── protocols
+    │   ├── __init__.py
+    │   ├── protocol_autopick.py
+    │   ├── protocol_autopick_v2.py
+    │   ├── protocol_base.py
+    │   ├── protocol_center_averages.py
+    │   ├── protocol_classify2d.py
+    │   ├── protocol_classify3d.py
+    │   ├── protocol_create_mask3d.py
+    │   ├── ...
+    ├── tests
+    │   ├── __init__.py
+    │   ├── test_convert_relion.py
+    │   ├── test_protocols_relion.py
+    │   └── test_workflow_relion.py
+    ├── viewers.py
+    └── wizards.py
+....
+
 === Sub-classing the Package class
 === Standard submodules
 Scipion packages are usually composed by the following submodules:
