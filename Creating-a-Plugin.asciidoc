@@ -23,7 +23,7 @@ Similar to style guides, conventions are about consistency. Consistency is cruci
 This means that it will be a folder named **scipion-em-package** with the structure of a standard Python package (explained below in the second part) and it will contains a folder **package** that is a Python module with functions and classes required by Scipion (explained below).
 
 
-== Overview of a Package
+== Plugin Overview
 === Files structure
 The files and folders structure follows the convention established for Python modules. For example, the Relion plugin has the following structure:
 
@@ -59,21 +59,16 @@ $ tree
     └── wizards.py
 ....
 
-=== Sub-classing the Package class
 === Standard submodules
-Scipion packages are usually composed by the following submodules:
+Scipion plugins are usually composed by the following submodules:
 
-* **protocols**: 
-* **viewers**: 
-* **wizards**: 
-* **tests**: 
-
-=== Citations and Logo
-
-* **bibtex.py**
+* **`+__init__.py+`**: This file is required in Python modules and it is executed when the module is imported. Additionally, a Plugin class should be defined (subclass from pyworkflow.em.Plugin) and it should be registered in the Domain to define this module as a Scipion plugin.
+* **protocols**: In this submodule all the protocols of the plugin should be implemented. Usually a plugin provides many protocols, so the most common case is to have a submodule folder with its own `+__init__.py+` and one .py file per each protocol class. 
+* **viewers**: A plugin can also define viewers for existing objects or new protocols. Since many built-in viewers are provided by Scipion, plugins do not define many viewers, so a viewers.py will serve as submodule. 
+* **wizards**: Wizards need to be defined for protocols/parameters, but many base classes are already provided. Here again the `+wizards.py+` submodule is usually enough. 
+* **tests**: We strongly recommend to follow Test-Driven-Development, so this is the place where all plugin tests should go. It is important to create different test cases from the beginning of the plugin development. 
+* **bibtex.py**: This submodule is not supposed to be imported directly, it should contain the bibtex string literal as the Python doc string. Scipion will take care of parse the bibtex reference and incorporate into the plugin module. 
 * **logo.png**
-
-== Plugin Overview
 
 == Creating a new Pluging/Package
 === Basic skeleton
