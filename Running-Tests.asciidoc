@@ -212,9 +212,9 @@ The following tests must be run on computers with enough processing power.
 | Extract Particles
 | `scipion tests tests.em.protocols.test_protocols_xmipp_mics.TestXmippExtractParticles`
 | Software
-| Brandeis
+| Grigoriefflab
 | ctf estimation
-| `scipion tests tests.em.protocols.test_protocols_brandeis.TestBrandeisCtffind`
+| `scipion tests tests.em.protocols.test_protocols_grigoriefflab.TestBrandeisCtffind`
 | Input
 | Dataset xmipp tutorial
 | Time
@@ -235,10 +235,6 @@ The following tests must be run on computers with enough processing power.
 | `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippFilterParticles`
 | Preprocess Particles
 | `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippPreprocessParticles`
-| Screen Classes
-| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippScreenClasses`
-| Projection Outliers
-| `scipion test tests.em.protocols.test_protocols_xmipp_2d.TestXmippProjectionOutliers`
 | Software
 | Relion
 | Preprocess Particles
