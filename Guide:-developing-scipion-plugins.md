@@ -8,9 +8,6 @@ You can see the finished plugin [here](https://github.com/yaizar/scipion_grigori
 
 Table of Contents
 =================
-* [0.Before you start](#0before-you-start)
-    * [Folder structure](#folder-structure)
-    * [Make a link to the plugin folder in pyworkflow/em/packages](#make-a-link-to-the-plugin-folder-in-pyworkflowempackages)
 * [1. Adding plugin.py file](#1-adding-pluginpy-file)
      * [1.1 Default Environment Variables](#11-default-environment-variables)
      * [1.2 Installation of plugin binaries](#12-installation-of-plugin-binaries)
@@ -26,113 +23,7 @@ Table of Contents
 * [3. Wrapping up](#3-wrapping-up)
 
 
-# 0.Before you start
 
-* #### Folder structure
-
-    Our structure starts as follows. We'll explain with detail the `plugin.py` file and the files required for pip packaging
-    (those on the same level as grigoriefflab folder). The plugin's code itself are the files inside `grigoriefflab` folder
-    
-    <pre>
-    scipion_grigoriefflab
-    ├── CHANGES.txt  # pip file
-    ├── grigoriefflab # plugin files inside here
-    │   ├── bibtex.py
-    │   ├── brandeis_logo.png
-    │   ├── constants.py
-    │   ├── convert.py
-    │   ├── dataimport.py
-    │   ├── grigoriefflab.py
-    │   ├── __init__.py
-    │   ├── <b>plugin.py</b>  # important pluginization file
-    │   ├── protocol_unblur.py
-    │   │
-    │   [ . . . ]
-    │   │ 
-    │   ├── tests  # scipion test folder
-    │   │   ├── __init__.py
-    │   │   ├── test_protocols_grigoriefflab_magdist.py
-    │   │   ├── test_protocols_grigoriefflab_movies.py
-    │   │   ├── test_protocols_grigoriefflab.py
-    │   ├── viewer.py
-    │   ├── wizard.py
-    ├── MANIFEST.in # pip file
-    ├── README.rst # pip file
-    └── setup.py # pip file
-    </pre>
-
-* #### Link plugin folder in pyworkflow/em/packages
-    While developing the plugin, it is convenient to have it linked inside Scipion so that you can 
-    test new features right away.
-
-    * To make following this guide easier, open a terminal and export 
-    the path to the directory of Scipion as scipion_home:
-        ```bash
-        export scipion_home="your/path/to/scipion/dir"
-        ```
-    * Export the directory of the package as plugin_home:
-        ```bash
-        export plugin_home="some/path/to/scipion_grigoriefflab"
-        ```
-    * Make a link to location of the plugin (we will remove this later):
-        ```bash
-        ln -s $PLUGIN_HOME/grigoriefflab $SCIPION_HOME/pyworkflow/em/packages/grigoriefflab
-        ```
-      Alternatively, if you're still at an early development phase, you can put your equivalent to the grigoriefflab
-      folder directly into pyworkflow/em/packages.
-    * We need the `requests` pip module, and it is only installed by default from the pluginization branch of Scipion,
-    so it is possible that you don't have it.
-        ```bash
-        $SCIPION_HOME/scipion install requests --no-xmipp
-        ```   
-    
-# 1. Adding plugin.py file
-
-The goal of this file is to handle three main aspects: environment variables, installation and data such as the logo
- and references (if they exist). 
-
-###  1.1 Default Environment Variables
-
-
-In  **`plugin.py`**, we'll create a class that inherits from Plugin. We store the default environmnent variables 
-in a dict and pass it as the `configVars` parameter in the `__init__` function. These values are the ones that Scipion
- will use by default - that is, if the
-variables with the same name are not defined by the user in `~/.config/scipion/scipion.conf`.
-Note how paths are built using `os.environ['EM_ROOT']`, which is where scipion installs binaries by default.
-We'll also pass the rest of the plugin parameters to the parent class:
-
-**`plugin.py`**:
-``` python
-from pyworkflow.plugin import Plugin
-from bibtex import _bibtex  # Load bibtex dict with references
-
-import os
-
-MAGDIST_HOME_VAR = 'MAGDIST_HOME'
-SUMMOVIE_HOME = 'SUMMOVIE_HOME'
-UNBLUR_HOME = 'UNBLUR_HOME'
-FREALIGN_HOME_VAR = 'FREALIGN_HOME'
-CTFFIND4_HOME = 'CTFFIND4_HOME'
-CTFFIND_HOME = 'CTFFIND_HOME'
-
-
-class GrigoriefflabPlugin(Plugin):
-
-    def __init__(self):
-        configVars = {MAGDIST_HOME_VAR: os.path.join(os.environ['EM_ROOT'], 'mag_distortion-1.0.1'),
-                      SUMMOVIE_HOME: os.path.join(os.environ['EM_ROOT'], 'summovie-1.0.2'),
-                      UNBLUR_HOME: os.path.join(os.environ['EM_ROOT'], 'unblur-1.0.2'),
-                      FREALIGN_HOME_VAR: os.path.join(os.environ['EM_ROOT'], 'frealign-9.07'),
-                      CTFFIND4_HOME: os.path.join(os.environ['EM_ROOT'], 'ctffind4-4.1.8'),
-                      CTFFIND_HOME: os.path.join(os.environ['EM_ROOT'], 'ctffind-3.6'),
-                      }
-        Plugin.__init__(self, 'grigoriefflab',
-                              version="1.0.0a",
-                              logo="brandeis_logo.png",  # this is the path relative to plugin.py
-                              configVars=configVars,
-                              bibtex=_bibtex)
-
-```
 
 ### 1.2 Installation of plugin binaries
 The next step is to add the code responsible of the installation of the binaries. 
