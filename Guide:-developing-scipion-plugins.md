@@ -344,18 +344,18 @@ Scipion has a script to handle plugin installation / uninstallation. We have a f
 
 * Installing plugin and default binaries:
     ```bash
-    $SCIPION_HOME/scipion install_plugin -p scipion_grigoriefflab
+    $SCIPION_HOME/scipion installp -p scipion_grigoriefflab
     ```
   This command does two things:
   1. Gets the package from pypi
   2. Installs the default binaries (those that had `default=True` in the `registerPluginBinaries` function).
   If no errors happen, we get an output similar to this one:
   ```
-    /home/yaiza/git/scipion/software/bin/python /home/yaiza/git/scipion/scipion install_plugin -p scipion_grigoriefflab
+    /home/yaiza/git/scipion/software/bin/python /home/yaiza/git/scipion/scipion installp -p scipion_grigoriefflab
     
     Scipion  pluginization_install_config (2018-04-11) 0ee533a
     
-    python  /home/yaiza/git/scipion/install/install-plugin.py /home/yaiza/git/scipion/scipion install_plugin -p scipion_grigoriefflab
+    python  /home/yaiza/git/scipion/install/install-plugin.py /home/yaiza/git/scipion/scipion installp -p scipion_grigoriefflab
     Building scipion_grigoriefflab ...
     python /home/yaiza/git/scipion/software/lib/python2.7/site-packages/pip install /home/yaiza/git/scipion_grigoriefflab
     Processing /home/yaiza/git/scipion_grigoriefflab
@@ -383,15 +383,15 @@ Scipion has a script to handle plugin installation / uninstallation. We have a f
 
 * Uninstalling plugin and all binaries installed
     ```bash
-    $SCIPION_HOME/scipion install_plugin -p scipion_grigoriefflab
+    $SCIPION_HOME/scipion installp -p scipion_grigoriefflab
     ```
 
 * We can use the flag --noBin to both install and uninstall without binaries:
     ```bash
-    $SCIPION_HOME/scipion install_plugin -p scipion_grigoriefflab --noBin
+    $SCIPION_HOME/scipion installp -p scipion_grigoriefflab --noBin
     ```
     
-* Install specific plugin binaries (only works if we have done `install_plugin` first).
+* Install specific plugin binaries (only works if we have done `installp` first).
     ```bash
     $SCIPION_HOME/scipion install_bins scipion_grigoriefflab ctffind4 unblur-1.0.15
     ```
@@ -482,12 +482,12 @@ To upload your distribution to pypi, you'll need to
 #### 2.4 Install from pip
 * Uninstall plugin:
     ```bash
-    $SCIPION_HOME/scipion uninstall_plugin -p grigoriefflab
+    $SCIPION_HOME/scipion uninstallp -p grigoriefflab
     ```
 * Remove `SCIPION_PLUGIN_JSON` from **`~/.config/scipion/scipion.conf`** (we exit development mode)
 * Install
     ```bash
-    $SCIPION_HOME/scipion install_plugin -p grigoriefflab
+    $SCIPION_HOME/scipion installp -p grigoriefflab
     ```    
 * Test again
     ```bash
