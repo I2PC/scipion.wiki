@@ -32,7 +32,7 @@ binaries grouped in one plugin (it is common to find one binary per plugin). How
 independently of the number of binaries contained by a single plugin.
 
 
-We add a function `registerPluginBinaries` in our `GrigoriefflabPlugin` class **`plugin.py`**. 
+We redefine `defineBinaries` in our `GrigoriefflabPlugin` class **`plugin.py`**. 
 Please note how we have added `default=True` to one of the ctffind4 options - this means that 
 this binary will be installed automatically when we get this plugin (unless specified otherwise).
 
@@ -40,7 +40,7 @@ this binary will be installed automatically when we get this plugin (unless spec
 ```python
 
 # this goes inside class GrigoriefflabPlugin(Plugin):
-    def registerPluginBinaries(self, env):
+    def defineBinaries(self, env):
         env.addPackage('ctffind', version='3.6',
                        tar='ctffind_V3.5.tgz')
 
@@ -76,33 +76,6 @@ this binary will be installed automatically when we get this plugin (unless spec
         env.addPackage('mag_distortion', version='1.0.1',
                        tar='mag_distortion-1.0.1.tgz')
 ```
-
-The next **VERY IMPORTANT!!!** step is to instantiate our class and import it in the plugin's `__init__.py`. 
-It is important to assign it to a variable called **`_plugin`** so that Scipion can find it.
-
-**`plugin.py`**:
-```python
-
-_plugin = GrigoriefflabPlugin()
-
-```
-
-Now we'll have to import `_plugin` in `__init__.py` (again, **VERY IMPORTANT**). By doing this import,
-we already initialize the default values of the environment variables that we stored in `configVars`.
-
-**`__init__.py`**:
-```python
-"""
-This sub-package contains data and protocol classes
-wrapping Grigorieff Lab programs at Brandeis
-"""
-from plugin import _plugin  # import at the very top VERY IMPORTANT TO IMPORT THIS
-from grigoriefflab import *
-
-```
-Here's the finished [plugin.py](https://github.com/yaizar/scipion_grigoriefflab/blob/master/grigoriefflab/plugin.py) file. 
-You can see the possible parameters of the Plugin class [here](https://github.com/yaizar/scipion/blob/pluginization_install_config/pyworkflow/plugin.py).
-
 # 2. Pip packaging
 
 ### 2.1 Adding files
