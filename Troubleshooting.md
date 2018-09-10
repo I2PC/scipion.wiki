@@ -8,6 +8,7 @@ This page compiles a list of common errors that can appear when using Scipion.
 * [Compiling Scipion in Opensuse](#compiling-scipion-in-opensuse)
 * [Endless list of CUDA related errors](#endless-list-of-cuda-related-errors)
 * [Requirement already satisfied](#requirement-already-satisfied)
+* [ImportError: cannot import name HTTPSHandler](#importerror-cannot-import-name-httpshandler)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
@@ -110,3 +111,43 @@ run install again
 ```
 scipion install -j 8
 ```
+
+***
+
+### ImportError: cannot import name HTTPSHandler
+
+**Example**
+
+```python
+Building pip ...
+python scripts/get-pip.py -I --no-setuptools
+Traceback (most recent call last):
+  File "scripts/get-pip.py", line 19177, in <module>
+    main()
+  File "scripts/get-pip.py", line 194, in main
+    bootstrap(tmpdir=tmpdir)
+  File "scripts/get-pip.py", line 82, in bootstrap
+    import pip
+  File "/tmp/tmpXJbtSy/pip.zip/pip/__init__.py", line 16, in <module>
+    # *
+  File "/tmp/tmpXJbtSy/pip.zip/pip/vcs/subversion.py", line 9, in <module>
+  File "/tmp/tmpXJbtSy/pip.zip/pip/index.py", line 30, in <module>
+  File "/tmp/tmpXJbtSy/pip.zip/pip/wheel.py", line 39, in <module>
+  File "/tmp/tmpXJbtSy/pip.zip/pip/_vendor/distlib/scripts.py", line 14, in <module>
+  File "/tmp/tmpXJbtSy/pip.zip/pip/_vendor/distlib/compat.py", line 31, in <module>
+ImportError: cannot import name HTTPSHandler
+Error: target 'scipion/software/lib/python2.7/site-packages/pip' not built (after running 'python scripts/get-pip.py -I --no-setuptools')
+```
+
+**Cause**
+
+Missing libssl-dev
+
+**Fix**
+
+```bash
+sudo apt-get install libssl-dev
+rm -rf software/bin/python* software/lib/python2.7/
+./scipion install
+```
+
