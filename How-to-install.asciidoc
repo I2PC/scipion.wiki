@@ -4,7 +4,7 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 == Installing Scipion v1.2
 We have prepared 2 different guides depending on the mode you want to install Scipion
 
-* link:How-to-Install-1.1-sources[Installing from Sources or github].
+* link:How-to-Install-Scipion-from-sources[Installing from Sources or github].
 * link:How-to-Install-1.1-bin[Installing using binaries].
 
 == Upgrading from Scipion v1.0 or v1.0.1
