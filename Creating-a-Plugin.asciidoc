@@ -32,6 +32,11 @@ $ cd ~/work/development/scipion-em-plugins/scipion-em-relion
 $ tree
 .
 ├── LICENSE
+├── .gitignore
+├── CHANGES.txt
+├── README.rst
+├── MANIFEST.in
+├── setup.py
 └── relion
     ├── __init__.py
     ├── bibtex.py
@@ -62,17 +67,52 @@ $ tree
 === Standard submodules
 Scipion plugins are usually composed by the following submodules:
 
-* **`+__init__.py+`**: This file is required in Python modules and it is executed when the module is imported. Additionally, a Plugin class should be defined (subclass from pyworkflow.em.Plugin) and it should be registered in the Domain to define this module as a Scipion plugin.
+* **+__init__.py+**: This file is required in Python modules and it is executed when the module is imported. Additionally, a Plugin class should be defined (subclass from pyworkflow.em.Plugin) and it should be registered in the Domain to define this module as a Scipion plugin.
+* **bibtex.py**: This submodule is not supposed to be imported directly, it should contain the bibtex string literal as the Python doc string. Scipion will take care of parse the bibtex reference and incorporate into the plugin module.
+* **constants.py**: This submodule should contain all the constants that can be later imported in protocols etc. If there are only few of them, there is no need for a separate constants.py file.
+* **convert**: This submodule might contain two files: `+convert.py+` with all functions used for conversion between base classes and programs inside the plugin; `+dataimport.py+` with import classes that are used in pyworkflow/em/protocol/protocol_import/. In cases when there are only few conversion functions, the submodule folder can be replaced by a single `+convert.py+` file.
 * **protocols**: In this submodule all the protocols of the plugin should be implemented. Usually a plugin provides many protocols, so the most common case is to have a submodule folder with its own `+__init__.py+` and one .py file per each protocol class. 
 * **viewers**: A plugin can also define viewers for existing objects or new protocols. Since many built-in viewers are provided by Scipion, plugins do not define many viewers, so a viewers.py will serve as submodule. 
 * **wizards**: Wizards need to be defined for protocols/parameters, but many base classes are already provided. Here again the `+wizards.py+` submodule is usually enough. 
 * **tests**: We strongly recommend to follow Test-Driven-Development, so this is the place where all plugin tests should go. It is important to create different test cases from the beginning of the plugin development. 
-* **bibtex.py**: This submodule is not supposed to be imported directly, it should contain the bibtex string literal as the Python doc string. Scipion will take care of parse the bibtex reference and incorporate into the plugin module. 
-* **logo.png**
 
-== Creating a new Pluging/Package
+* **logo.png**
+* **.gitignore**: this file is required for Git. Here is an example:
+```
+#### Eclipse and so on
+.project
+.cproject
+.pydevproject
+.classpath
+.idea
+
+#### Python
+build/
+dist/
+*.egg-info/
+*.egg
+*.py[cod]
+__pycache__/
+*.so
+*~
+```
+
+=== PyPI-related files
+These files are required for PyPI distribution. More information can be found https://packaging.python.org/tutorials/packaging-projects/#setup-cfg[here]
+
+* **LICENCE**: license file for plugin code
+* **CHANGES.txt**: version history
+* **README.rst**: long description of your plugin (for PyPI catalog)
+* **MANIFEST.in**: includes links to README and LICENSE files
+* **setup.py**: this is a build script for PyPI distribution, containing important information about your plugin. See below for an example of such file.
+
+== Creating a new Plugin/Package
 === Basic skeleton
 === Adding to the PYTHONPATH
+`export PYTHONPATH=/path/to/scipion-em-relion`
+
 === Testing the Package
+Run `scipion run python scripts/inspect_plugins.py relion` to check if all submodules are imported correctly. Afterwards, you can run relion tests as usual: `scipion test --show --grep relion`
 
 == Publishing the Plugin to PyPI
+https://github.com/I2PC/scipion/wiki/Guide:-developing-scipion-plugins#21-adding-files[See some examples here]
