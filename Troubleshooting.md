@@ -161,8 +161,12 @@ Protocol failed: Command 'mpirun -np 4 -bynode  `which xmipp_mpi_classify_CL2D` 
 Runs/002697_XmippProtCL2D/tmp/input_particles.xmd --odir Runs/002697_XmippProtCL2D/extra --oroot level --nref 8
 --iter 10  --distance correlation --classicalMultiref --nref0 2' returned non-zero exit status 127
 ```
+This means that the libmpi.so library installed on your computer cannot open.
+
  ** Cause **
+Error while loading shared library: 
 
  ** Fix **
+Create a symbolic link:
 
-
+  ln -s /usr/lib/libmpi.so /usr/lib/libmpi.so.1
