@@ -66,6 +66,7 @@ toc::[]
 * link:XmippProtPreprocessParticles[xmipp3 - preprocess particles]: Preprocesses a set of particles. Can remove dust, normalize, apply threshold, etc.
 * link:XmippProtScreenParticles[xmipp3 - screen particles]: Classifies particles according to their similarity to others in order to detect outliers
 * link:XmippProtParticlePickingPairs[xmipp3 - tilt pairs particle picking]: Picks particles in a set of untilted-tilted pairs of micrographs using Xmipp
+* link:ProtSphireCryolo[shpire - cryolo picking] (in development): Picks particles using a deep learning approach.
 
 === 2D
 
