@@ -105,6 +105,7 @@ toc::[]
 * link:ProtRelionPostprocess[relion - post-processing]: Relion post-processing protocol for automated masking, overfitting estimation, MTF-correction and B-factor sharpening
 * link:ProtRelionReconstruct[relion - reconstruct]: Reconstructs a volume from a given set of particles using Relion
 * link:ProtResMap[resmap - local resolution]: Computes the local resolution of 3D reconstructions
+* link:XmippProtMonoDir[xmipp3 - MonoDir directional resolution ]: Computes the local-directional resolution of 3D reconstructions, degree of anisotropy, and posible angular assignment errors.
 * link:XmippProtMonoRes[xmipp3 - MonoRes local resolution ]: Computes the local resolution of 3D reconstructions
 * link:ProtPrime[simple - prime]: Produces one or several initial volumes using the SIMPLE *prime* program
 * link:SpiderProtReconstruct[spider - reconstruct fourier]: A simple reconstruction protocol using Fourier back projection. Uses the Spider *http://spider.wadsworth.org/spider_doc/spider/docs/man/bp32f.html[BP 32F]* program
