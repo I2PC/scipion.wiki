@@ -164,9 +164,11 @@ Runs/002697_XmippProtCL2D/tmp/input_particles.xmd --odir Runs/002697_XmippProtCL
 This means that the libmpi.so library installed on your computer cannot open.
 
  ** Cause **
+
 Error while loading shared library: 
 
  ** Fix **
+
 Create a symbolic link:
 
   ln -s /usr/lib/libmpi.so /usr/lib/libmpi.so.1
