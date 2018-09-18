@@ -9,6 +9,7 @@ This page compiles a list of common errors that can appear when using Scipion.
 * [Endless list of CUDA related errors](#endless-list-of-cuda-related-errors)
 * [Requirement already satisfied](#requirement-already-satisfied)
 * [ImportError: cannot import name HTTPSHandler](#importerror-cannot-import-name-httpshandler)
+* [Launching XMIPP CL2D PROTOCOL](#launching-xmip-cl2d-protocol)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
@@ -150,4 +151,6 @@ sudo apt-get install libssl-dev
 rm -rf software/bin/python* software/lib/python2.7/
 ./scipion install
 ```
+
+###  Launching XMIPP CL2D protocol
 
