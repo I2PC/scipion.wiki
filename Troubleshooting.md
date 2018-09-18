@@ -154,10 +154,15 @@ rm -rf software/bin/python* software/lib/python2.7/
 ***
 
 ###  Launching XMIPP3 CL2D protocol
-If you have problems executing Xmipp3-cl2d protocol fails with an error:
+If executing Xmipp3-cl2d protocol fails with an error:
 
 ```
-Protocol failed: Command 'mpirun -np 4 -bynode  `which xmipp_mpi_classify_CL2D` -i Runs/002697_XmippProtCL2D/tmp/input_particles.xmd --odir Runs/002697_XmippProtCL2D/extra --oroot level --nref 8 --iter 10  --distance correlation --classicalMultiref --nref0 2' returned non-zero exit status 127
+Protocol failed: Command 'mpirun -np 4 -bynode  `which xmipp_mpi_classify_CL2D` -i
+Runs/002697_XmippProtCL2D/tmp/input_particles.xmd --odir Runs/002697_XmippProtCL2D/extra --oroot level --nref 8
+--iter 10  --distance correlation --classicalMultiref --nref0 2' returned non-zero exit status 127
 ```
+ ** Cause **
+
+ ** Fix **
 
 
