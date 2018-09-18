@@ -154,21 +154,24 @@ rm -rf software/bin/python* software/lib/python2.7/
 ***
 
 ###  Launching XMIPP3 CL2D protocol
+
 If executing Xmipp3-cl2d protocol fails with an error:
 
 ```
+.../Scipion/Projects/release-1.2.1/scipion/software/em/xmipp/bin/xmipp_mpi_classify_CL2D: error while loading shared libraries: libmpi.so.1: cannot open shared object file: No such file or directory
+...
+...
+...
 Protocol failed: Command 'mpirun -np 4 -bynode  `which xmipp_mpi_classify_CL2D` -i
 Runs/002697_XmippProtCL2D/tmp/input_particles.xmd --odir Runs/002697_XmippProtCL2D/extra --oroot level --nref 8
 --iter 10  --distance correlation --classicalMultiref --nref0 2' returned non-zero exit status 127
 ```
-This means that the libmpi.so library installed on your computer cannot open.
-
- ** Cause **
-
-Error while loading shared library: 
+This means that the libmpi.so.1 library installed on your computer cannot open.
 
  ** Fix **
 
-Create a symbolic link:
+Create a symbolic link to this library at the location of the libmpi.so library. 
+
+Example:
 
   ln -s /usr/lib/libmpi.so /usr/lib/libmpi.so.1
