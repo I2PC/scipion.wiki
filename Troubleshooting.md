@@ -9,7 +9,7 @@ This page compiles a list of common errors that can appear when using Scipion.
 * [Endless list of CUDA related errors](#endless-list-of-cuda-related-errors)
 * [Requirement already satisfied](#requirement-already-satisfied)
 * [ImportError: cannot import name HTTPSHandler](#importerror-cannot-import-name-httpshandler)
-* [Launching XMIPP CL2D PROTOCOL](#launching-xmip-cl2d-protocol)
+* [Launching XMIPP3 CL2D PROTOCOL](#launching-xmipp3-cl2d-protocol)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
@@ -153,14 +153,13 @@ rm -rf software/bin/python* software/lib/python2.7/
 ```
 ***
 
-###  Launching XMIPP CL2D protocol
-If you have problems compiling Scipion with OpenCV support (CUDA version >=6.5), e.g. opencv-2.4.9 compilation fails with an error:
+###  Launching XMIPP3 CL2D protocol
+If you have problems executing Xmipp3-cl2d protocol fails with an error:
 
 ```
 Error: target 'software/lib/libopencv_core.so' not built (after running 'make install > /home/user/soft/scipion/software/log/opencv_make_install.log 2>&1')
 ```
 
-And log file (_software/log/opencv_make.log_) shows something like:
 
 ```
 
