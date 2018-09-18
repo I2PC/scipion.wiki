@@ -199,6 +199,8 @@ toc::[]
 * link:XmippProtParticlePickingPairs[xmipp3 - tilt pairs particle picking]: Picks particles in a set of untilted-tilted pairs of micrographs using Xmipp
 * link:XmippProtValidateTilt[xmipp3 - validate tilt]: Validates initial volumes by using a set of projections/classes from a tilted-pair picking process and using a RCT algorithm
 * link:XmippProtValidateNonTilt[xmipp3 - validate_nontilt]: Ranks a set of volumes according to their alignment reliability obtained from a clusterability test
+* link:XmippProtLocSharp[xmipp3 - localdeblur sharpening]: Given a resolution map the protocol calculate the sharpened map.
+
 
 ===  scipion (20 protocols)
 
