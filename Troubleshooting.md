@@ -153,4 +153,13 @@ rm -rf software/bin/python* software/lib/python2.7/
 ```
 
 ###  Launching XMIPP CL2D protocol
+If you have problems compiling Scipion with OpenCV support (CUDA version >=6.5), e.g. opencv-2.4.9 compilation fails with an error:
+
+```
+Error: target 'software/lib/libopencv_core.so' not built (after running 'make install > /home/user/soft/scipion/software/log/opencv_make_install.log 2>&1')
+```
+
+And log file (_software/log/opencv_make.log_) shows something like:
+
+```
 
