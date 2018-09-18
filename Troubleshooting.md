@@ -151,6 +151,7 @@ sudo apt-get install libssl-dev
 rm -rf software/bin/python* software/lib/python2.7/
 ./scipion install
 ```
+***
 
 ###  Launching XMIPP CL2D protocol
 If you have problems compiling Scipion with OpenCV support (CUDA version >=6.5), e.g. opencv-2.4.9 compilation fails with an error:
