@@ -3,7 +3,7 @@ A new server has been set up called torvalds with the following specifications:
 32 CPUs, 256 GB RAM and 8 GPUs Nvidia GeForce GTX 1080 Ti  
 Ubuntu 18.04.1 LTS (Bionic Beaver)
 
-If you want to use it you have to request an account to Adrian.
+If you want to use it you have to send a mail to Adrian to request an account.
 
 * Disks and quotas  
 Your /home directory is stored in a SSD.  
