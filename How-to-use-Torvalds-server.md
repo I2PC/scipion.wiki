@@ -84,6 +84,7 @@ To select 2 GPUs: 0 1
 To select 3 GPUs: 0 1 2  
 and so forth.  
 For Relion protocols the parameters used are on the Additional tab and can be either be left empty (in which case Relion will be calculate the number of GPUs to used based on the MPI / Threads requested) or specify them using the same syntax as explained above.  
+It is not possible to select the specific GPU devices that you want to use, but it is the queue system who assign your job to an available(s) GPU(s), so if you specify something like 1 4 6 it will fail.
 
 Besides, when the Queue dialog appears, you should select the number of GPUs (which should be consistent with whatever was chosen in the protocol). Take into account that this is the number of GPUs that the queue system will reserve for your job so do not overtake.
 
