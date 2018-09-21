@@ -39,7 +39,7 @@ Gautomatch, Gctf, motioncor2, relion and xmipp work with cuda 8. Gempicker does 
 
 If you want to install your own Scipion you need some changes:
 
-Scipion must use queues. Otherwise, jobs will not work (errors like “no CUDA available” will appear).  
+Scipion must use queues. Otherwise, jobs will not work (errors like “no CUDA available” will appear).
 The main Scipion in Torvalds (/usr/local/scipion/) has already been configured to use the gpu wrapper. Copy /usr/local/scipion/config/hosts.conf to your own installation.
 
 Sqlite files must have 664 permissions (so user and user-gpu can both access those files).  
