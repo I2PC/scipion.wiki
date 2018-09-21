@@ -78,13 +78,14 @@ CXX = g++-5
 ```
 * Using GPUs from Scipion  
 As said before, the use of GPUs is restricted to the queue system, so to execute a protocol that requires GPU option 'Use queue' must be selected.  
-For Motioncor2, Gctf and Gautomatch Scipion gives the possibility to select the GPU devices to be used. User must select them as follows:  
+For Motioncor2, Gctf and Gautomatch Scipion gives the possibility to select the GPU devices to be used. You should select them as follows:  
 To select 1 GPU: 0  
 To select 2 GPUs: 0 1  
 To select 3 GPUs: 0 1 2  
 and so forth.  
 For Relion protocols the parameters used are on the Additional tab and can be either be left empty (in which case Relion will be calculate the number of GPUs to used based on the MPI / Threads requested) or specify them using the same syntax as explained above.  
 
-Besides, when the Queue dialog appears, user should select the number of GPUs (which should be consistent with whatever was chosen in the protocol). Take into account that this is the number of GPUs that the queue system will reserve for your job so do not overtake.
+Besides, when the Queue dialog appears, you should select the number of GPUs (which should be consistent with whatever was chosen in the protocol). Take into account that this is the number of GPUs that the queue system will reserve for your job so do not overtake.
 
+If you encounter any problem or need some library to be installed you can contact Laura.
 
