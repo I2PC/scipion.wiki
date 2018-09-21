@@ -10,7 +10,7 @@ option is a Centos-6.5 virtual machine (see below for details).
 
 The following steps summarize how to generate the binaries in a Centos_64 virtual machine.
 
-==== Getting ready: tagging release in git
+== Getting ready: tagging release in git
 
 *In your local system*, move to the branch from where the bundle will be done (usually the master branch)
 ----
@@ -30,7 +30,7 @@ git tag v1.2
 replace `v1.2` for the right version number.
 
 
-==== Accessing the Virtual machine 
+== Accessing the Virtual machine 
 
 We have set up a Centos 6.5 virtual machine to generate the Scipion bundles.
 This VM is on heisenberg (user scipion) and the following commands are useful to manage it:
@@ -68,7 +68,7 @@ VBoxManage controlvm CentOS_64 poweroff
 ----
 
 
-==== Bundle creation
+== Bundle creation
 
 Once in the machine where we will do the bundle (see below to log in CentOS_64).
 
