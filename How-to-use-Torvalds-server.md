@@ -15,7 +15,7 @@ _$ /usr/sbin/xfs_quota -x -c 'report -h' 2>/dev/null_
 
 * Use of GPUs
 
-Users don’t have direct access to the GPUs. Instead, you have a user-gpu user that does have access to the GPU though Slurm. Some tutorials:  
+Users don’t have direct access to the GPUs. Instead, you have a user-gpu user that does have access to the GPU though the queue system (Slurm). Some tutorials:  
 http://www.arc.ox.ac.uk/content/slurm-job-scheduler
 https://support.ceci-hpc.be/doc/_contents/QuickStart/SubmittingJobs/SlurmTutorial.html
 
