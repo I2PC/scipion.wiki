@@ -70,7 +70,7 @@ VBoxManage controlvm CentOS_64 poweroff
 
 == Bundle creation
 
-Once in the machine where we will do the bundle (see below to log in CentOS_64).
+Once in the machine where we will do the bundle (see above to log in CentOS_64).
 
 We must get the repository. For generating the binaries we do not need the whole repository history (option `--depth 1`).
 ----
