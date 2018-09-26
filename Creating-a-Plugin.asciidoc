@@ -115,7 +115,7 @@ These files are required for PyPI distribution. More information can be found ht
 Run `scipion run python scripts/inspect_plugins.py relion` to check if all submodules are imported correctly. Afterwards, you can run relion tests as usual: `scipion test --show --grep relion`
 
 == Publishing the Plugin to PyPI
-### defining the plugin binaries (Optional)
+=== defining the plugin binaries (Optional)
 The next step is to add the code responsible for the installation of the binaries. 
 The case of `relion` 
 
@@ -161,9 +161,9 @@ env.addPackage('relion', version='2.1',
               vars=relion_vars,
               default=True)
 ```
-# 2. Pip packaging
+== Pip packaging
 
-### 2.1 Adding files
+=== Adding files
 
 We'll explain below the steps followed to convert the package into a pip module that we can
  upload to pypi. Many of these steps are not scipion-specific, so it is recommended to check an external source (like 
@@ -235,9 +235,9 @@ We add four files to the folder that contains relion:
     
     ```
 
-### Installing via pip locally (development mode)
+=== Installing via pip locally (development mode)
 
-#### Remove the previous installation of the package from Scipion
+==== Remove the previous installation of the package from Scipion
 
 * Remove binaries - if it applies. If you didn't have a binary installation prior to pluginizing, 
 go to next step. 
@@ -246,7 +246,7 @@ go to next step.
     ```
         
 
-#### Download json with list of plugins
+==== Download json with list of plugins
 Scipion requests a json list of available plugins from `http://scipion.i2pc.es/getplugins` and uses metadata from pypi
  to filter which packages are available for the current Scipion version. Since we want to test our pip plugin before
  we upload it to pypi, we will read locally a file like the one provided in the website, with our plugin added.
@@ -281,7 +281,7 @@ configuration. Remember to replace the example provided with the right path:
     <b>SCIPION_PLUGIN_JSON=/home/desktop/yaiza/plugins.json</b>
     </pre>
     
-#### 2.2.3 Installing the plugin
+==== Installing the plugin
 
 Scipion has a script to handle plugin installation / uninstallation. We have a few choices:
 
@@ -336,7 +336,7 @@ Scipion has a script to handle plugin installation / uninstallation. We have a f
     $SCIPION_HOME/scipion uninstallb relion-2.0
     ```
 
-#### 2.2.4 Testing
+==== Testing
 
 * With your plugin and binaries installed, it is recommended to run some of your plugin's tests to check
 everything is in order:
@@ -352,7 +352,7 @@ everything is in order:
     protocol box to see if our logo and references are there. It's important to do this step because
     if we don't open the GUI we won't be able to detect logo related issues.
 
-#### Add your own DataSet
+==== Add your own DataSet
 If you need an additional dataset you can do this and host it where ever you want /can.
 Let's assume you need a new dataset...
 
@@ -378,7 +378,7 @@ DataSet(name='myplugin123_testdata',
 NOTE: url parameter should be a valid url where your dataset is being published.
 TIP: I haven't tried, but doing the upload yourself, to generate the MANIFEST and then adding your datasets + MANIFEST to github might also work if you later point to the gitraw url?? (disclaimer...I haven't tried it.)
 
-#### Create and upload distribution
+==== Create and upload distribution
 To upload your distribution to pypi, you'll need to 
 [create an account](https://packaging.python.org/tutorials/distributing-packages/#create-an-account).
 
@@ -406,7 +406,7 @@ To upload your distribution to pypi, you'll need to
     The scipion version must follow the pattern used above (scipion-X.Y(.Z))
     Now our plugin is on [pypi](https://pypi.org/project/scipion-em-relion/).
     
-#### 2.4 Install from pip
+==== Install from pip
 * Uninstall plugin:
     ```bash
     $SCIPION_HOME/scipion uninstallp -p scipion-em-relion
