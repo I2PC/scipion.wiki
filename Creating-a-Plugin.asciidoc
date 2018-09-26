@@ -161,6 +161,7 @@ env.addPackage('relion', version='2.1',
               vars=relion_vars,
               default=True)
 ```
+
 == Pip packaging
 
 === Adding files
@@ -208,9 +209,7 @@ We add four files to the folder that contains relion:
     
 * **`CHANGES.txt`**,  **`MANIFEST.in`** and `.gitignore` (All optional):
 
-    We have added a `changes.txt` where we will add a summary of changes each time we 
-    modify the plugin. The `MANIFEST.in` is needed so that our .txt file is included
-    when we do the distribution. We also put our .gitignore here.
+We have added a `changes.txt` where we will add a summary of changes each time we modify the plugin. The `MANIFEST.in` is needed so that our .txt file is included when we do the distribution. We also put our .gitignore here.
     
     **`changes.txt`**:
     ```text
@@ -255,7 +254,8 @@ Scipion requests a json list of available plugins from `http://scipion.i2pc.es/g
 Scipion's [plugins.json](http://scipion.i2pc.es/getplugins) and add your plugin's data.
 
      **`plugins.json`**:
-     ```json
+
+     ` json
      {
         "scipion-em-relion": {
             "name":"relion",
@@ -263,23 +263,24 @@ Scipion's [plugins.json](http://scipion.i2pc.es/getplugins) and add your plugin'
             "pluginSourceUrl":"/path/to/your/scipion-em-relion"
         }
     }
-    ```
-    Note that when you add the key `pluginSourceUrl`, Scipion will use pip to install the plugin from 
-    that directory. If this key is missing, Scipion will install from pypi.
+    `
+
+Note that when you add the key `pluginSourceUrl`, Scipion will use pip to install the plugin from that directory. If this key is missing, Scipion will install from pypi.
  
 * In the **`VARIABLES`** section of your **`~/.config/scipion/scipion.conf`**, add variable `SCIPION_PLUGIN_JSON`. If
 you don't add this variable, Scipion will read the json from `http://scipion.i2pc.es/getplugins` instead of reading 
 your local json copy. If you use pycharm to run Scipion, you can also add it as environment variable in your run
 configuration. Remember to replace the example provided with the right path:
-    <pre>
+
+```
     [. . .]
     [VARIABLES]
     SCIPION_NOTES_PROGRAM =
     SCIPION_NOTES_ARGS =
     SCIPION_NOTES_FILE = notes.txt
     SCIPION_NOTIFY = False
-    <b>SCIPION_PLUGIN_JSON=/home/desktop/yaiza/plugins.json</b>
-    </pre>
+    SCIPION_PLUGIN_JSON=/home/desktop/yaiza/plugins.json
+``` 
     
 ==== Installing the plugin
 
