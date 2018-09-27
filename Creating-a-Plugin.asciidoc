@@ -1,5 +1,6 @@
 :toc:
 :toc-placement!:
+:toclevels: 4
 
 image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
@@ -25,7 +26,7 @@ This means that it will be a folder named **scipion-em-package** with the struct
 
 == Plugin Overview
 === Files structure
-The files and folders structure follows the convention established for Python modules. For example, the Relion plugin has the following structure:
+The files and folders structure follows the convention established for Python modules. For example, the Appion plugin has the following structure:
 
 ....
 $ cd ~/work/development/scipion-em-plugins/scipion-em-relion
@@ -67,66 +68,25 @@ $ tree
 === Standard submodules
 Scipion plugins are usually composed by the following submodules:
 
-* **+__init__.py+**: This file is required in Python modules and it is executed when the module is imported. Additionally, a Plugin class should be defined (subclass from pyworkflow.em.Plugin) and it should be registered in the Domain to define this module as a Scipion plugin.
-* **bibtex.py**: This submodule is not supposed to be imported directly, it should contain the bibtex string literal as the Python doc string. Scipion will take care of parse the bibtex reference and incorporate into the plugin module.
-* **constants.py**: This submodule should contain all the constants that can be later imported in protocols etc. If there are only few of them, there is no need for a separate constants.py file.
-* **convert**: This submodule might contain two files: `+convert.py+` with all functions used for conversion between base classes and programs inside the plugin; `+dataimport.py+` with import classes that are used in pyworkflow/em/protocol/protocol_import/. In cases when there are only few conversion functions, the submodule folder can be replaced by a single `+convert.py+` file.
-* **protocols**: In this submodule all the protocols of the plugin should be implemented. Usually a plugin provides many protocols, so the most common case is to have a submodule folder with its own `+__init__.py+` and one .py file per each protocol class. 
-* **viewers**: A plugin can also define viewers for existing objects or new protocols. Since many built-in viewers are provided by Scipion, plugins do not define many viewers, so a viewers.py will serve as submodule. 
-* **wizards**: Wizards need to be defined for protocols/parameters, but many base classes are already provided. Here again the `+wizards.py+` submodule is usually enough. 
-* **tests**: We strongly recommend to follow Test-Driven-Development, so this is the place where all plugin tests should go. It is important to create different test cases from the beginning of the plugin development. 
+==== +__init__.py+
+This file is required in Python modules and it is executed when the module is imported. Additionally, a Plugin class should be defined (subclass from pyworkflow.em.Plugin) and it should be registered in the Domain to define this module as a Scipion plugin.
 
-* **logo.png**
-* **.gitignore**: this file is required for Git. Here is an example:
-```
-#### Eclipse and so on
-.project
-.cproject
-.pydevproject
-.classpath
-.idea
 
-#### Python
-build/
-dist/
-*.egg-info/
-*.egg
-*.py[cod]
-__pycache__/
-*.so
-*~
-```
+TODO: explain in DETAIL what needs to go in __init__.py This has been copied from the last docs and needs to be reviewed and extended
 
-=== PyPI-related files
-These files are required for PyPI distribution. More information can be found https://packaging.python.org/tutorials/packaging-projects/#setup-cfg[here]
+===== define the Plugin class
 
-* **LICENCE**: license file for plugin code
-* **CHANGES.txt**: version history
-* **README.rst**: long description of your plugin (for PyPI catalog)
-* **MANIFEST.in**: includes links to README and LICENSE files
-* **setup.py**: this is a build script for PyPI distribution, containing important information about your plugin. See below for an example of such file.
+====== Defining variables and paths?
 
-== Creating a new Plugin/Package
-=== Basic skeleton
-=== Adding to the PYTHONPATH
-`export PYTHONPATH=/path/to/scipion-em-relion`
+====== Implement validateInstallation() (Optional)
 
-=== Testing the Package
-Run `scipion run python scripts/inspect_plugins.py relion` to check if all submodules are imported correctly. Afterwards, you can run relion tests as usual: `scipion test --show --grep relion`
+====== Defining the plugin binaries (Optional)
 
-== Publishing the Plugin to PyPI
-=== defining the plugin binaries (Optional)
 The next step is to add the code responsible for the installation of the binaries. 
-The case of `relion` 
-
-
-We redefine `defineBinaries` in our `Relion Plugin` class **`plugin.py`**. 
+We redefine `defineBinaries` in our `RelionPlugin` class in the **`__init__.py`**. 
 Please note how we have added `default=True` to the latest relion binaries. - this means that 
 this binary will be installed automatically when we get this plugin (unless specified otherwise).
-
-**`plugin.py`**:
 ```python
-
 # this goes inside class RelionPlugin(Plugin):
     def defineBinaries(self, env):
 relion_commands = [('./INSTALL.sh -j %d' % env.getProcessors(),
@@ -162,24 +122,94 @@ env.addPackage('relion', version='2.1',
               default=True)
 ```
 
-== Pip packaging
+==== bibtex.py
+This submodule is not supposed to be imported directly, it should contain the bibtex string literal as the Python doc string. Scipion will take care of parse the bibtex reference and incorporate into the plugin module.
+TODO: ADD DETAILED EXAMPLE
 
-=== Adding files
+==== constants.py
+This submodule should contain all the constants that can be later imported in protocols etc. If there are only few of them, there is no need for a separate constants.py file.
+TODO: ADD DETAILED EXAMPLE
+
+==== convert
+This submodule might contain two files: `+convert.py+` with all functions used for conversion between base classes and programs inside the plugin; `+dataimport.py+` with import classes that are used in pyworkflow/em/protocol/protocol_import/. In cases when there are only few conversion functions, the submodule folder can be replaced by a single `+convert.py+` file.
+TODO: ADD DETAILED EXAMPLE
+
+==== protocols
+In this submodule all the protocols of the plugin should be implemented. Usually a plugin provides many protocols, so the most common case is to have a submodule folder with its own `+__init__.py+` and one .py file per each protocol class. 
+TODO: ADD DETAILED EXAMPLE, MAYBE LINK IN ANOTHER PAGE?
+
+==== viewers
+A plugin can also define viewers for existing objects or new protocols. Since many built-in viewers are provided by Scipion, plugins do not define many viewers, so a viewers.py will serve as submodule. 
+TODO: ADD DETAILED EXAMPLE, MAYBE LINK IN ANOTHER PAGE?
+
+==== wizards
+Wizards need to be defined for protocols/parameters, but many base classes are already provided. Here again the `+wizards.py+` submodule is usually enough. 
+TODO: ADD DETAILED EXAMPLE, MAYBE LINK IN ANOTHER PAGE?
+
+==== tests
+We strongly recommend to follow Test-Driven-Development, so this is the place where all plugin tests should go. It is important to create different test cases from the beginning of the plugin development. 
+TODO: ADD DETAILED EXAMPLE, MAYBE LINK IN ANOTHER PAGE?
+
+==== logo.png
+
+==== .gitignore
+this file is required for Git. Here is an example:
+```
+#### Eclipse and so on
+.project
+.cproject
+.pydevproject
+.classpath
+.idea
+
+#### Python
+build/
+dist/
+*.egg-info/
+*.egg
+*.py[cod]
+__pycache__/
+*.so
+*~
+```
+
+=== PyPI-related files
+These files are required for PyPI distribution. More information can be found https://packaging.python.org/tutorials/packaging-projects/#setup-cfg[here] and examples of the contents of these files can be found in <<Publishing the Plugin to PyPI>>
+
+* **LICENSE**: license file for plugin code
+* **CHANGES.txt**: version history
+* **README.rst**: long description of your plugin (for PyPI catalog)
+* **MANIFEST.in**: includes links to README and LICENSE files
+* **setup.py**: this is a build script for PyPI distribution, containing important information about your plugin. See below for an example of such file.
+
+== Testing 
+* In your terminal, add the plugin directory to PYTHONPATH. This will make our plugin available as a python module when we launch scipion. While we develop and change our code, every time we launch Scipion we will have our changes available.
+```bash
+export PYTHONPATH=/path/to/scipion-em-relion
+```
+* Check if all submodules are imported correctly
+```bash
+scipion run python scripts/inspect_plugins.py relion
+```
+* List your tests and copy the one you want to run: 
+```bash
+scipion test --show --grep relion
+```
+
+== Publishing the Plugin to PyPI
 
 We'll explain below the steps followed to convert the package into a pip module that we can
- upload to pypi. Many of these steps are not scipion-specific, so it is recommended to check an external source (like 
-[this one](https://python-packaging.readthedocs.io/en/latest/index.html) or 
-[this one](https://packaging.python.org/tutorials/distributing-packages/)) if you have doubts about pip packaging.
+ upload to pypi. Most of these steps are not scipion-specific, so it is recommended to check an external source (like 
+https://python-packaging.readthedocs.io/en/latest/index.html[this one] or 
+https://packaging.python.org/tutorials/distributing-packages[this one] ) if you have doubts about pip packaging.
 
-We add four files to the folder that contains relion: 
-`CHANGES.txt`, `setup.py`, `MANIFEST.in`, `README.rst`. 
+=== Adding PyPI files
 
+We add four files to the folder `scipion-em-relion`: `CHANGES.txt`, `setup.py`, `MANIFEST.in`, `README.rst`. 
 
-* **`setup.py`**
-    This is the most important one. It needs to call the setup function with, at least,
-    the required arguments. Here we present a synthesized version:
-    **`setup.py`**:
-    ```python
+==== **`setup.py`**
+This is the most important one. It needs to call the setup function with, at least, the required arguments. Here we present a synthesized version:
+```python
     from setuptools import setup, find_packages
     from codecs import open
     from os import path
@@ -205,86 +235,66 @@ We add four files to the folder that contains relion:
         }
     
     )
-    ```
+```
     
-* **`CHANGES.txt`**,  **`MANIFEST.in`** and `.gitignore` (All optional):
+==== **`CHANGES.txt`** (optional)
+This file records a short description of the modifications made with each release of the pip package.
+```text
+v1.0.0, 23/04/2018 -- First commit
+```
 
-We have added a `changes.txt` where we will add a summary of changes each time we modify the plugin. The `MANIFEST.in` is needed so that our .txt file is included when we do the distribution. We also put our .gitignore here.
-    
-    **`changes.txt`**:
-    ```text
-    v1.0.0, 23/04/2018 -- First commit
-    ```
-    **`MANIFEST.in`**:
-    ```text
-    include *.txt
-    ```
-    **`.gitignore`**:
-    ```text
-    ### Python binaries
-    *.pyc
-    *.pyo
-    
-    # Other
-    dist/
-    /*.egg-info
-    venv
-    
-    [. . . ]
-    
-    ```
+==== **`MANIFEST.in`** (optional)
+The `MANIFEST.in` is needed so that our .txt file is included when we do the distribution (or many other non .py extensions, please check the https://python-packaging.readthedocs.io/en/latest/non-code-files.html[official pip packaging guide] if you need to include such files)
+```text
+include *.txt
+```
 
-=== Installing via pip locally (development mode)
+=== Installing via pip locally
 
-==== Remove the previous installation of the package from Scipion
+==== Remove the previous installation from Scipion
 
-* Remove binaries - if it applies. If you didn't have a binary installation prior to pluginizing, 
-go to next step. 
-    ```bash
-    rm -rf $SCIPION_HOME/software/em/relion*
-    ```
-        
+Remove binaries - if it applies. If you didn't have a prior binary installation (i.e. you're building this plugin new from scratch), go to next step. 
+```bash
+rm -rf $SCIPION_HOME/software/em/relion*
+```
 
-==== Download json with list of plugins
-Scipion requests a json list of available plugins from `http://scipion.i2pc.es/getplugins` and uses metadata from pypi
- to filter which packages are available for the current Scipion version. Since we want to test our pip plugin before
- we upload it to pypi, we will read locally a file like the one provided in the website, with our plugin added.
+==== Get `plugins.json`
+Scipion requests a json list of available plugins from `http://scipion.i2pc.es/getplugins` and uses metadata from pypi to filter which packages are available for the current Scipion version. Since we want to test our pip plugin before we upload it to pypi, we will read locally a file like the one provided in the website, with our plugin added.
  
 * In a directory of your choice, add a `plugins.json` file with the appropriate info for your plugin - you can save
-Scipion's [plugins.json](http://scipion.i2pc.es/getplugins) and add your plugin's data.
-
-     **`plugins.json`**:
-
-     ` json
-     {
-        "scipion-em-relion": {
-            "name":"relion",
-            "pipName": "scipion-em-relion",
-            "pluginSourceUrl":"/path/to/your/scipion-em-relion"
-        }
+Scipion's http://scipion.i2pc.es/getplugins[plugins.json] and add your plugin's data.
++
+**`plugins.json`**:
++
+```json
+{
+    "scipion-em-relion": {
+        "name":"relion",
+        "pipName": "scipion-em-relion",
+        "pluginSourceUrl":"/path/to/your/scipion-em-relion"
     }
-    `
-
+}
+```
++
 Note that when you add the key `pluginSourceUrl`, Scipion will use pip to install the plugin from that directory. If this key is missing, Scipion will install from pypi.
- 
++
+
 * In the **`VARIABLES`** section of your **`~/.config/scipion/scipion.conf`**, add variable `SCIPION_PLUGIN_JSON`. If
 you don't add this variable, Scipion will read the json from `http://scipion.i2pc.es/getplugins` instead of reading 
 your local json copy. If you use pycharm to run Scipion, you can also add it as environment variable in your run
 configuration. Remember to replace the example provided with the right path:
-
+[subs="verbatim,quotes"]
 ```
-    [. . .]
-    [VARIABLES]
-    SCIPION_NOTES_PROGRAM =
-    SCIPION_NOTES_ARGS =
-    SCIPION_NOTES_FILE = notes.txt
-    SCIPION_NOTIFY = False
-    SCIPION_PLUGIN_JSON=/home/desktop/yaiza/plugins.json
-``` 
-    
-==== Installing the plugin
+[VARIABLES]
+SCIPION_NOTES_PROGRAM =
+SCIPION_NOTES_ARGS =
+SCIPION_NOTES_FILE = notes.txt
+SCIPION_NOTIFY = False
+SCIPION_PLUGIN_JSON=/home/desktop/yaiza/plugins.json
+```
 
-Scipion has a script to handle plugin installation / uninstallation. We have a few choices:
+==== Installation script
+Scipion has a script to handle plugin installation / uninstallation. Use this script in a new terminal or reset the PYTHONPATH variable that we defined at the beginning. We have a few choices (un)installation choices:
 
 * Installing plugin and default binaries:
     ```bash
@@ -362,26 +372,27 @@ Let's assume you need a new dataset...
  * Generate a MANIFEST file
  * rsync it to your server, you will need to provide a login info (like user@server.com, and a remote folder location.
  * type something like:
-```` 
+```
 scipion testdata --upload myplugin123_testdata -l user@server.com -rf /path/at/the/server/for/your/datasets 
-````
-NOTE: dataset name must be unique, so better prefix it with the plugin name. -l is the login for your server and -rf is the remote folder where to rsync your files.
-
+```
++
+Please note that the dataset name must be unique, so better prefix it with the plugin name. -l is the login for your server and -rf is the remote folder where to rsync your files.
++
  * Refer to if in your tests, at you tests folder/__init__.py:
-````
+```
 DataSet(name='myplugin123_testdata', 
         folder='myplugin123_testdata',
         files={
                'file1': 'file1.txt'
                ...},
         url='http://wwww.server.com/datasets')
-````
+```
 NOTE: url parameter should be a valid url where your dataset is being published.
 TIP: I haven't tried, but doing the upload yourself, to generate the MANIFEST and then adding your datasets + MANIFEST to github might also work if you later point to the gitraw url?? (disclaimer...I haven't tried it.)
 
 ==== Create and upload distribution
 To upload your distribution to pypi, you'll need to 
-[create an account](https://packaging.python.org/tutorials/distributing-packages/#create-an-account).
+https://packaging.python.org/tutorials/distributing-packages/#create-an-account[create an account].
 
 * Install twine if you don't have it 
     ```bash
@@ -390,7 +401,7 @@ To upload your distribution to pypi, you'll need to
     ```
     
 * Create the source distribution (at least! You can also create a Built distribution. Read more in the official
-[packaging guide](https://packaging.python.org/tutorials/distributing-packages/#setup-cfg))
+[packaging guide]())
     ```bash
     cd $PLUGIN_HOME
     python setup.py sdist
@@ -399,25 +410,25 @@ To upload your distribution to pypi, you'll need to
     non-python files that you might have forgot to include in `MANIFEST.in` or in your `setup.py`, like the logo).
 
 * Upload the distribution **WITH EARLIEST COMPATIBLE SCIPION VERSION IN THE COMMENTS**. 
-    ```bash
-    cd $PLUGIN_HOME && twine upload dist/* -c "scipion-1.2"
-    
-    ```
+```bash
+cd $PLUGIN_HOME && twine upload dist/* -c "scipion-1.2"
+```
     This means that this release we're uploading will be available for Scipion version 1.2 or higher. 
     The scipion version must follow the pattern used above (scipion-X.Y(.Z))
     Now our plugin is on [pypi](https://pypi.org/project/scipion-em-relion/).
     
 ==== Install from pip
+
 * Uninstall plugin:
-    ```bash
-    $SCIPION_HOME/scipion uninstallp -p scipion-em-relion
-    ```
+```bash
+$SCIPION_HOME/scipion uninstallp -p scipion-em-relion
+```
 * Remove `SCIPION_PLUGIN_JSON` from **`~/.config/scipion/scipion.conf`** (we exit development mode)
 * Install
-    ```bash
-    $SCIPION_HOME/scipion installp -p scipion-em-relion
-    ```    
+```bash
+$SCIPION_HOME/scipion installp -p scipion-em-relion
+```
 * Test again
-    ```bash
-    scipion test em.packages.relion.tests.test_***
-    ```
+```bash
+scipion test em.packages.relion.tests.test_***
+```
