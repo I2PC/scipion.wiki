@@ -1,9 +1,8 @@
-# Release Notes Scipion v1.2.1 Claudio (1st Oct 2018)
-
 #### New for Streaming
 * Allow protocols to run in multiple GPUs (e.g Gctf and Gautomatch)
 * Protocols can now wait for other protocols to finish before starting (internal scheduling)
 * Allow some protocols to "wait" and work in "batch" mode to reduce the IO operations in fast protocols (while checking for updates in the stream).
+* Schedule batch of 2D classification jobs one after each other (protocol '2d streamer')
 
 #### New protocols
 * Relion protocol to center averages (center of mass in relion_image_handler)
