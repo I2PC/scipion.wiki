@@ -276,7 +276,7 @@ Scipion's http://scipion.i2pc.es/getplugins[plugins.json] and add your plugin's 
 }
 ```
 +
-Note that when you add the key `pluginSourceUrl`, Scipion will use pip to install the plugin from that directory. If this key is missing, Scipion will install from pypi.
+Note that when you add the key `pluginSourceUrl`, Scipion will use pip to install the plugin from that directory (i.e. pip will copy the `relion` folder to python's `site-packages` folder). If this key is missing, Scipion will try to install from https://pypi.org/. Once you do this installation, changes made in your development folder will **NOT** be present in the copy used by Scipion. You would have to uninstall and go back to development mode using the variable PYTHONPATH.
 +
 
 * In the **`VARIABLES`** section of your **`~/.config/scipion/scipion.conf`**, add variable `SCIPION_PLUGIN_JSON`. If
