@@ -7,8 +7,8 @@
 #### New protocols
 * Relion protocol to center averages (center of mass in relion_image_handler)
 * Protocol to export particles in Relion format (both .star file and stacks)
-* Monores Xmipp protocol to estimate local resolution (is this new or improved? link?)
-* Local sharpening protocol in Xmipp to ... (name? link?)
+* Monores Xmipp protocol to estimate local resolution has been accelerated.
+* Local sharpening protocol in Xmipp : https://github.com/I2PC/scipion/wiki/XmippProtLocSharp
 * cryomethods package added from McGill developers (protocols? links?)
 
 #### Other improvements and bug fixes
