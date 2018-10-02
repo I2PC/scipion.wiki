@@ -1,3 +1,4 @@
+
 #### New for Streaming
 * Allow protocols to run in multiple GPUs (e.g Gctf and Gautomatch)
 * Protocols can now wait for other protocols to finish before starting (internal scheduling)
@@ -5,14 +6,14 @@
 * Schedule batch of 2D classification jobs one after each other (protocol '2d streamer')
 
 #### New protocols
+* Added cryomethods package added from McGill developers.
+   * New volume selector protocol: produces and selects the best initial map automatically. 
 * Relion protocol to center averages (center of mass in relion_image_handler)
 * Protocol to export particles in Relion format (both .star file and stacks)
-* Monores Xmipp protocol to estimate local resolution has been accelerated.
 * Local sharpening protocol in Xmipp : https://github.com/I2PC/scipion/wiki/XmippProtLocSharp
-* cryomethods package added from McGill developers. 
-    -Volume selector protocol: produce and select the best initial map automatically. 
 
 #### Other improvements and bug fixes
+* Monores Xmipp protocol to estimate local resolution has been accelerated.
 * Allow to merge sets with different attributes
 * Use double-click to select in Dialogs (more intuitive)
 * Allow to quickly rename a protocol label (rigth-click -> Rename option)
