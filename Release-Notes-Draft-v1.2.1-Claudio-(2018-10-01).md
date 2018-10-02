@@ -9,7 +9,7 @@
 * Protocol to export particles in Relion format (both .star file and stacks)
 * Monores Xmipp protocol to estimate local resolution has been accelerated.
 * Local sharpening protocol in Xmipp : https://github.com/I2PC/scipion/wiki/XmippProtLocSharp
-* cryomethods package added from McGill developers (protocols? links?)
+* cryomethods package added from McGill developers. - Initial volume selector protocol.
 
 #### Other improvements and bug fixes
 * Allow to merge sets with different attributes
