@@ -6,11 +6,11 @@
 * Schedule batch of 2D classification jobs one after each other (protocol '2d streamer')
 
 #### New protocols
+* Local sharpening protocol in Xmipp : https://github.com/I2PC/scipion/wiki/XmippProtLocSharp
 * Added cryomethods package added from McGill developers.
    * New volume selector protocol: produces and selects the best initial map automatically. 
 * Relion protocol to center averages (center of mass in relion_image_handler)
 * Protocol to export particles in Relion format (both .star file and stacks)
-* Local sharpening protocol in Xmipp : https://github.com/I2PC/scipion/wiki/XmippProtLocSharp
 
 #### Other improvements and bug fixes
 * Monores Xmipp protocol to estimate local resolution has been accelerated.
