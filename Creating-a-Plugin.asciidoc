@@ -244,10 +244,15 @@ v1.0.0, 23/04/2018 -- First commit
 ```
 
 ==== **`MANIFEST.in`** (optional)
-The `MANIFEST.in` is needed so that our .txt file is included when we do the distribution (or many other non .py extensions, please check the https://python-packaging.readthedocs.io/en/latest/non-code-files.html[official pip packaging guide] if you need to include such files)
+The `MANIFEST.in` is needed so that our .txt file is included when we do the distribution (or many other non .py extensions, please check the https://python-packaging.readthedocs.io/en/latest/non-code-files.html[official pip packaging guide] if you need to include such files). *IMPORTANT:* if you have non-python files like images (except the logo), docs, scripts, you have to specify them here, otherwise they will be excluded from PyPi distribution! An example below recursively includes all files in spider/scripts folder. See more info https://python-packaging.readthedocs.io/en/latest/non-code-files.html[here].
+
 ```text
 include *.txt
+recursive-include spider/scripts *
 ```
+
+Also, you will need to add/uncomment the following line into _setup.py_:
+`include_package_data=True`
 
 === Installing via pip locally
 
