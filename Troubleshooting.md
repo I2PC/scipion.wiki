@@ -10,6 +10,7 @@ This page compiles a list of common errors that can appear when using Scipion.
 * [Requirement already satisfied](#requirement-already-satisfied)
 * [ImportError: cannot import name HTTPSHandler](#importerror-cannot-import-name-httpshandler)
 * [Launching XMIPP3 CL2D PROTOCOL](#launching-xmipp3-cl2d-protocol)
+* [ImportError: libgfortran.so.3...](#ImportError:_libgfortran.so.3)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
@@ -175,3 +176,44 @@ Create a symbolic link to this library at the location of the libmpi.so library.
 Example:
 
   ln -s /usr/lib/libmpi.so /usr/lib/libmpi.so.1
+
+
+###  ImportError: libgfortran.so.3
+This has been reported on an UBUNTU-18 machine using binaries, but may happen at compile time using sources.
+It was happening when launching scipion. The error reported looked like this:
+
+```
+Traceback (most recent call last):
+  File "/home/xxx/bin/scipion/pyworkflow/apps/pw_manager.py", line 32, in <module>
+    from pyworkflow.gui.project import ProjectManagerWindow
+  File "/home/xxx/bin/scipion/pyworkflow/gui/__init__.py", line 27, in <module>
+    from gui import *
+  File "/home/xxx/bin/scipion/pyworkflow/gui/gui.py", line 34, in <module>
+    from pyworkflow.utils.properties import Message, Color, Icon
+  File "/home/xxx/bin/scipion/pyworkflow/utils/__init__.py", line 30, in <module>
+    from utils import *
+  File "/home/xxx/bin/scipion/pyworkflow/utils/utils.py", line 32, in <module>
+    import numpy as np
+  File "/home/xxx/bin/scipion/software/lib/python2.7/site-packages/numpy/__init__.py", line 153, in <module>
+    from . import add_newdocs
+  File "/home/xxx/bin/scipion/software/lib/python2.7/site-packages/numpy/add_newdocs.py", line 13, in <module>
+    from numpy.lib import add_newdoc
+  File "/home/xxx/bin/scipion/software/lib/python2.7/site-packages/numpy/lib/__init__.py", line 18, in <module>
+    from .polynomial import *
+  File "/home/xxx/bin/scipion/software/lib/python2.7/site-packages/numpy/lib/polynomial.py", line 19, in <module>
+    from numpy.linalg import eigvals, lstsq, inv
+  File "/home/xxx/bin/scipion/software/lib/python2.7/site-packages/numpy/linalg/__init__.py", line 50, in <module>
+    from .linalg import *
+  File "/home/xxx/bin/scipion/software/lib/python2.7/site-packages/numpy/linalg/linalg.py", line 29, in <module>
+    from numpy.linalg import lapack_lite, _umath_linalg
+ImportError: libgfortran.so.3: cannot open shared object file: No such file or directory
+```
+
+**Cause**
+
+Missing libgfortran.so.3
+
+**Fix**
+The missing library can be installed using:
+
+```sudo apt-get install libgfortran3```
