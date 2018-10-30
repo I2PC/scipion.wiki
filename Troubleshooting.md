@@ -10,7 +10,7 @@ This page compiles a list of common errors that can appear when using Scipion.
 * [Requirement already satisfied](#requirement-already-satisfied)
 * [ImportError: cannot import name HTTPSHandler](#importerror-cannot-import-name-httpshandler)
 * [Launching XMIPP3 CL2D PROTOCOL](#launching-xmipp3-cl2d-protocol)
-* [ImportError: libgfortran.so.3...](#ImportError:_libgfortran.so.3)
+* [ImportError: libgfortran.so.3...](#importerror-libgfortranso3)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
@@ -209,11 +209,8 @@ Traceback (most recent call last):
 ImportError: libgfortran.so.3: cannot open shared object file: No such file or directory
 ```
 
-**Cause**
+**Cause**: Missing libgfortran.so.3
+**Fix** :
 
-Missing libgfortran.so.3
-
-**Fix**
 The missing library can be installed using:
-
 ```sudo apt-get install libgfortran3```
