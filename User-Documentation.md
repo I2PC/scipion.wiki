@@ -28,7 +28,7 @@ You may download a fully solved project of this tutorial from [here](http://scip
 ***
 
 **Model Building** <img src="https://github.com/I2PC/scipion/wiki/images/modelbuilding.png" alt="modelbuilding.png" height="76" align="right">The recent development of single-particle electron cryo-microscopy (cryo-EM) allows structures to be solved at almost atomic resolutions.  Providing a basic introduction to model building, this tutorial shows a workflow aimed at obtaining high-quality atomic models from cryo-EM data by using \scipion software framework..
-<br> *Guide*: [scipion\_tutorial\_SAXS.pdf](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_SAXS.pdf)<br>
+<br> *Guide*: [scipion\_tutorial\_modelBuilding.pdf](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_model_building_basic.pdf)<br>
 
 ***
 
