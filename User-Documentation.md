@@ -27,6 +27,11 @@ You may download a fully solved project of this tutorial from [here](http://scip
 
 ***
 
+**Model Building** <img src="https://github.com/I2PC/scipion/wiki/images/12.VolumeChimera.png" alt="12.VolumeChimera.png" height="76" align="right">The recent development of single-particle electron cryo-microscopy (cryo-EM) allows structures to be solved at almost atomic resolutions.  Providing a basic introduction to model building, this tutorial shows a workflow aimed at obtaining high-quality atomic models from cryo-EM data by using \scipion software framework..
+<br> *Guide*: [scipion\_tutorial\_SAXS.pdf](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_SAXS.pdf)<br>
+
+***
+
 **Initial volume validation by SAXS** <img src="https://github.com/I2PC/scipion/wiki/images/12.VolumeChimera.png" alt="12.VolumeChimera.png" height="76" align="right">This tutorial provides a guide to the validation of the initial volume estimations using SAXS curves in Scipion.
 <br> *Guide*: [scipion\_tutorial\_SAXS.pdf](https://github.com/I2PC/scipion/wiki/tutorials/tutorial_SAXS.pdf)<br>
 
