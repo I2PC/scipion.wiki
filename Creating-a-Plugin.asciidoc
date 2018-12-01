@@ -158,37 +158,37 @@ this binary will be installed automatically when we get this plugin (unless spec
 ```python
 # this goes inside class RelionPlugin(Plugin):
     def defineBinaries(self, env):
-relion_commands = [('./INSTALL.sh -j %d' % env.getProcessors(),
-                          ['relion_build.log',
-                           'bin/relion_refine'])]
+        relion_commands = [('./INSTALL.sh -j %d' % env.getProcessors(),
+                                  ['relion_build.log',
+                                   'bin/relion_refine'])]
 
-env.addPackage('relion', version='1.4',
-               tar='relion-1.4.tgz',
-               commands=relion_commands)
+        env.addPackage('relion', version='1.4',
+                       tar='relion-1.4.tgz',
+                       commands=relion_commands)
 
-env.addPackage('relion', version='1.4f',
-               tar='relion-1.4_float.tgz',
-               commands=relion_commands)
+        env.addPackage('relion', version='1.4f',
+                       tar='relion-1.4_float.tgz',
+                       commands=relion_commands)
 
-# Define FFTW3 path variables
-relion_vars = [('FFTW_LIB', SW_LIB),
-               ('FFTW_INCLUDE', SW_INC)]
+        # Define FFTW3 path variables
+        relion_vars = [('FFTW_LIB', SW_LIB),
+                       ('FFTW_INCLUDE', SW_INC)]
 
-relion2_commands = [('cmake -DGUI=OFF -DCMAKE_INSTALL_PREFIX=./ .', []),
-                    ('make -j %d' % env.getProcessors(), ['bin/relion_refine'])]
+        relion2_commands = [('cmake -DGUI=OFF -DCMAKE_INSTALL_PREFIX=./ .', []),
+                            ('make -j %d' % env.getProcessors(), ['bin/relion_refine'])]
 
-env.addPackage('relion', version='2.0',
-               tar='relion-2.0.4.tgz',
-               commands=relion2_commands,
-               updateCuda=True,
-               vars=relion_vars)
+        env.addPackage('relion', version='2.0',
+                       tar='relion-2.0.4.tgz',
+                       commands=relion2_commands,
+                       updateCuda=True,
+                       vars=relion_vars)
 
-env.addPackage('relion', version='2.1',
-              tar='relion-2.1.tgz',
-              commands=relion2_commands,
-              updateCuda=True,
-              vars=relion_vars,
-              default=True)
+        env.addPackage('relion', version='2.1',
+                      tar='relion-2.1.tgz',
+                      commands=relion2_commands,
+                      updateCuda=True,
+                      vars=relion_vars,
+                      default=True)
 ```
 
 ===== register the plugin
