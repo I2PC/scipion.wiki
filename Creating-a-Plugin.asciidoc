@@ -10,6 +10,7 @@ A _Plugin_ for Scipion is a Python module that have some extra requirements. Eac
 For the release XXX ("the pluginization"), we worked hard to make the entire system more de-centralized and more standard. For that we re-factored the plugins to make them standard Python modules and host their code in independent repositories and with the possibility different release cycles. 
 
 This document is organized in two main parts: (1) Explanation of the structure of a plugin as a Python module and the required submodules and functionality for Scipion. (2) Necessary files structure and the process for distributing a Plugin in the Python de-facto repository PyPI. 
+We will use Relion as an example, so we recommend to clone and take a look at the repository https://github.com/scipion-em/scipion-em-relion[here].
 
 toc::[]
 
@@ -26,7 +27,8 @@ This means that it will be a folder named **scipion-em-package** with the struct
 
 == Plugin Overview
 === Files structure
-The files and folders structure follows the convention established for Python modules. For example, the Appion plugin has the following structure:
+The file and folder structure follows the convention established for Python modules.
+For example, the Relion plugin has the following structure:
 
 ....
 $ cd ~/work/development/scipion-em-plugins/scipion-em-relion
@@ -69,16 +71,82 @@ $ tree
 Scipion plugins are usually composed by the following submodules:
 
 ==== +__init__.py+
-This file is required in Python modules and it is executed when the module is imported. Additionally, a Plugin class should be defined (subclass from pyworkflow.em.Plugin) and it should be registered in the Domain to define this module as a Scipion plugin.
+This file is required in Python modules and it is executed when the module is imported. It is common to add here imports
+ related with Scipion's pyworkflow, and to import values from the `constants.py` file. We also define the logo and
+plugin-level references:
 
+```python
 
-TODO: explain in DETAIL what needs to go in __init__.py This has been copied from the last docs and needs to be reviewed and extended
+import os
+import pyworkflow.em
+import pyworkflow.utils as pwutils
+
+from .constants import RELION_HOME, V2_0, V2_1, RELION_CUDA_LIB
+
+_logo = "relion_logo.png"
+_references = ['Scheres2012a', 'Scheres2012b', 'Kimanius2016']
+```
 
 ===== define the Plugin class
 
-====== Defining variables and paths?
+Additionally, it is necessary to add a Plugin class (subclass from pyworkflow.em.Plugin), which contains much of the
+ logic related with the plugin's variables, environment, associated binaries and paths.
+
+```python
+class Plugin(pyworkflow.em.Plugin):
+    _homeVar = RELION_HOME
+    _supportedVersions = [V2_0, V2_1]
+
+```
+====== _homeVar
+In the case of scipion-em-relion, the plugin is associated to some binaries. In _homeVar, we point to the variable that
+has the path to the binaries. It is a good practice to define this in `constants.py`, as it is done here.
+As we will see later, this has a default value, but it can also be overwritten by the user.
+
+====== _supportedVersions
+Here we store which versions of the binaries are supported by this plugin.
+
+====== _defineVariables
+Here is where we give the Plugin's environment variables a default value. In the case of Relion, we only have the
+`RELION_HOME`, which points to the binaries of the plugin and by default would be 'relion-2.1'
+```python
+    @classmethod
+    def _defineVariables(cls):
+        cls._defineEmVar(RELION_HOME, 'relion-2.1')
+```
+There are two functions defined in pyworkflow/plugin.py that may be useful here: `_defineEmVar` and `_defineVar`. The
+first one will add the path to software/em to the variable (which is the default place to install binaries). The second
+will store the value as is. We only need `defineEmVar` in Relion, since the binary location is the only thing needed.
+
+====== getEnviron
+We can also overwrite the function `getEnviron` if there are any modifications we need to do in the environment
+variables in order to run the plugin.
+```python
+    @classmethod
+    def getEnviron(cls):
+        """ Setup the environment variables needed to launch Relion. """
+
+        environ = pwutils.Environ(os.environ)
+        binPath = cls.getHome('bin')
+        libPath = cls.getHome('lib') + ":" + cls.getHome('lib64')
+
+        if binPath not in environ['PATH']:
+            environ.update({'PATH': binPath,
+                            'LD_LIBRARY_PATH': libPath,
+                            'SCIPION_MPI_FLAGS': os.environ.get('RELION_MPI_FLAGS', ''),
+                            }, position=pwutils.Environ.BEGIN)
+
+        # Take Scipion CUDA library path
+        cudaLib = environ.getFirst((RELION_CUDA_LIB, 'CUDA_LIB'))
+        environ.addLibrary(cudaLib)
+
+        return environ
+```
+
 
 ====== Implement validateInstallation() (Optional)
+In the plugin class, we can overwrite the validateInstallation function. In the case of Relion this is not overwritten, so
+this plugin will use Scipion's default validate installation. You can check the current implementation in pyworkflow/plugin.py.
 
 ====== Defining the plugin binaries (Optional)
 
@@ -122,33 +190,80 @@ env.addPackage('relion', version='2.1',
               default=True)
 ```
 
-==== bibtex.py
-This submodule is not supposed to be imported directly, it should contain the bibtex string literal as the Python doc string. Scipion will take care of parse the bibtex reference and incorporate into the plugin module.
-TODO: ADD DETAILED EXAMPLE
+====== register the plugin (VERY IMPORTANT!!!!!!)
+To finish, we must register the plugin with the following line. This is very important so that Scipion distinguishes
+this from other python modules as a plugin.
+```python
+pyworkflow.em.Domain.registerPlugin(__name__)
+```
 
+==== bibtex.py (Optional?)
+This submodule is not supposed to be imported directly, it should contain the bibtex string literal as the Python doc string. Scipion will take care of parse the bibtex reference and incorporate into the plugin module.
+```
+"""
+
+@article{Scheres2012a,
+title = "A Bayesian View on Cryo-EM Structure Determination ",
+journal = "JMB",
+volume = "415",
+number = "2",
+pages = "406 - 418",
+year = "2012",
+issn = "0022-2836",
+doi = "http://dx.doi.org/10.1016/j.jmb.2011.11.010",
+url = "http://www.sciencedirect.com/science/article/pii/S0022283611012290",
+author = "Scheres, Sjors H.W.",
+keywords = "cryo-electron microscopy, three-dimensional reconstruction, maximum a posteriori estimation "
+}
+
+@article{Scheres2012b,
+title = "RELION: Implementation of a Bayesian approach to cryo-EM structure determination ",
+journal = "JSB",
+volume = "180",
+number = "3",
+pages = "519 - 530",
+year = "2012",
+issn = "1047-8477",
+doi = "http://dx.doi.org/10.1016/j.jsb.2012.09.006",
+url = "http://www.sciencedirect.com/science/article/pii/S1047847712002481",
+author = "Scheres, Sjors H.W.",
+keywords = "Electron microscopy, Single-particle analysis, Maximum likelihood, Image processing, Software development "
+}
+[. . .]
+```
 ==== constants.py
 This submodule should contain all the constants that can be later imported in protocols etc. If there are only few of them, there is no need for a separate constants.py file.
-TODO: ADD DETAILED EXAMPLE
+```python
+from collections import OrderedDict
+
+import pyworkflow.em.metadata as md
+
+RELION_HOME = 'RELION_HOME'
+RELION_CUDA_LIB = 'RELION_CUDA_LIB'
+
+# Supported versions:
+V2_0 = '2.0'
+V2_1 = '2.1'
+
+MASK_FILL_ZERO = 0
+MASK_FILL_NOISE = 1
+[. . .]
+```
 
 ==== convert
 This submodule might contain two files: `+convert.py+` with all functions used for conversion between base classes and programs inside the plugin; `+dataimport.py+` with import classes that are used in pyworkflow/em/protocol/protocol_import/. In cases when there are only few conversion functions, the submodule folder can be replaced by a single `+convert.py+` file.
-TODO: ADD DETAILED EXAMPLE
 
 ==== protocols
 In this submodule all the protocols of the plugin should be implemented. Usually a plugin provides many protocols, so the most common case is to have a submodule folder with its own `+__init__.py+` and one .py file per each protocol class. 
-TODO: ADD DETAILED EXAMPLE, MAYBE LINK IN ANOTHER PAGE?
 
 ==== viewers
 A plugin can also define viewers for existing objects or new protocols. Since many built-in viewers are provided by Scipion, plugins do not define many viewers, so a viewers.py will serve as submodule. 
-TODO: ADD DETAILED EXAMPLE, MAYBE LINK IN ANOTHER PAGE?
 
 ==== wizards
 Wizards need to be defined for protocols/parameters, but many base classes are already provided. Here again the `+wizards.py+` submodule is usually enough. 
-TODO: ADD DETAILED EXAMPLE, MAYBE LINK IN ANOTHER PAGE?
 
 ==== tests
 We strongly recommend to follow Test-Driven-Development, so this is the place where all plugin tests should go. It is important to create different test cases from the beginning of the plugin development. 
-TODO: ADD DETAILED EXAMPLE, MAYBE LINK IN ANOTHER PAGE?
 
 ==== logo.png
 
