@@ -98,6 +98,7 @@ class Plugin(pyworkflow.em.Plugin):
     _supportedVersions = [V2_0, V2_1]
 
 ```
+
 ====== _homeVar
 In the case of scipion-em-relion, the plugin is associated to some binaries. In _homeVar, we point to the variable that
 has the path to the binaries. It is a good practice to define this in `constants.py`, as it is done here.
@@ -116,7 +117,7 @@ Here is where we give the Plugin's environment variables a default value. In the
 ```
 There are two functions defined in pyworkflow/plugin.py that may be useful here: `_defineEmVar` and `_defineVar`. The
 first one will add the path to software/em to the variable (which is the default place to install binaries). The second
-will store the value as is. We only need `defineEmVar` in Relion, since the binary location is the only thing needed.
+will store the value as is. We only need `defineEmVar` in Relion, since the binary location is the variable we'll declare.
 
 ====== getEnviron
 We can also overwrite the function `getEnviron` if there are any modifications we need to do in the environment
@@ -190,7 +191,7 @@ env.addPackage('relion', version='2.1',
               default=True)
 ```
 
-====== register the plugin (VERY IMPORTANT!!!!!!)
+===== register the plugin
 To finish, we must register the plugin with the following line. This is very important so that Scipion distinguishes
 this from other python modules as a plugin.
 ```python
@@ -231,6 +232,7 @@ keywords = "Electron microscopy, Single-particle analysis, Maximum likelihood, I
 }
 [. . .]
 ```
+
 ==== constants.py
 This submodule should contain all the constants that can be later imported in protocols etc. If there are only few of them, there is no need for a separate constants.py file.
 ```python
@@ -254,7 +256,7 @@ MASK_FILL_NOISE = 1
 This submodule might contain two files: `+convert.py+` with all functions used for conversion between base classes and programs inside the plugin; `+dataimport.py+` with import classes that are used in pyworkflow/em/protocol/protocol_import/. In cases when there are only few conversion functions, the submodule folder can be replaced by a single `+convert.py+` file.
 
 ==== protocols
-In this submodule all the protocols of the plugin should be implemented. Usually a plugin provides many protocols, so the most common case is to have a submodule folder with its own `+__init__.py+` and one .py file per each protocol class. 
+In this submodule all the protocols of the plugin should be implemented. Usually a plugin provides many protocols, so the most common case is to have a submodule folder with its own `+__init__.py+` and one .py file per each protocol class. You can read more detailed information on the implementation of protocols https://github.com/I2PC/scipion/wiki/Creating-a-Protocol[here].
 
 ==== viewers
 A plugin can also define viewers for existing objects or new protocols. Since many built-in viewers are provided by Scipion, plugins do not define many viewers, so a viewers.py will serve as submodule. 
