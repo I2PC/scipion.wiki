@@ -5,7 +5,6 @@ Table of Contents:
 * [Tutorials](#tutorials)
 * [Graphical interface manuals](#graphical-interface-manuals) 
 * [Processing How To's](#processing-how-tos)
-* [Presentations](#presentations) 
 
 ### Tutorials
 ***
