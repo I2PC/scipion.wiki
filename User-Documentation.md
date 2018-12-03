@@ -54,10 +54,3 @@ You may download a fully solved project of this tutorial from [here](http://scip
 * [FAQ](FAQ): Frequently Asked Questions
 * [Troubleshooting](Troubleshooting)
 * [Relion in Scipion](Relion-in-Scipion): Check how to use Relion inside Scipion. Some of the original Relion FAQ are addressed.
-
-### Presentations 
-
--   **2015 - 05**: Presentation at IGBMC, Strasbourg.
--   **2015 - 04**: [Scipion\_20150428\_Cambridge.pdf](https://github.com/I2PC/scipion/wiki/presentations/Scipion_20150428_Cambridge.pdf) Scipion presentation at MRC-LMB, Cambridge.
--   **2014 - 09**: [Scipion\_20140915\_Scripps.pdf](https://github.com/I2PC/scipion/wiki/presentations/Scipion_20140915_Scripps.pdf) Scipion overview presented at Scripps.
-
