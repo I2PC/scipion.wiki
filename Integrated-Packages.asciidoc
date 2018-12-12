@@ -90,4 +90,4 @@ at the link:Integrated-Protocols[integrated protocols] page.
 * Supported versions: *1.0.150529* (unblur), *1.0.2* (unblur & summovie, Jul 2015)
 
 ***
-Asterisk (*) marks the software available only in https://github.com/I2PC/scipion/tree/devel[devel] version of Scipion.
+Asterisk (*) marks the software available only in https://github.com/I2PC/scipion/tree/devel-pluginization[devel-pluginization] version of Scipion.
