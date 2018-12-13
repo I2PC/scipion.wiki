@@ -48,7 +48,7 @@ You may download a fully solved project of this tutorial from [here](http://scip
 
 ### Processing How To's
 * [Importing Data](ImportingData): Importing data is the first step for any Scipion project. Find out how to import movies, micrographs, CTFs, and particles and which are the formats currently supported.
-* [Creating subsets](CreateSubsets): Find out how to create subsets from micrographs, particles, volumes or from 2D/3D classifications. This tool is valid for results from any package. 
+* [Creating subsets](ProtUserSubSet): Find out how to create subsets from micrographs, particles, volumes or from 2D/3D classifications. This tool is valid for results from any package. 
 * [How to create 2D masks](Create2DMask): Guide to creating 2D masks, either interactively or through protocols.
 * [FAQ](FAQ): Frequently Asked Questions
 * [Troubleshooting](Troubleshooting)
