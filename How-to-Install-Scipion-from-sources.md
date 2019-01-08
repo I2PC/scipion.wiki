@@ -43,7 +43,12 @@ You can install them with (this example is for Debian/Ubuntu distros. See for [F
 `sudo apt-get install gcc g++ cmake openjdk-8-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline6 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl0-dev libx11-dev gfortran libfreetype6-dev`
 
 
-NOTE: For ubuntu 18, not released yet (19/04/2018), libreadline6 should be replaced with the devel version: libreadline6-dev
+NOTE: For ubuntu 18, libreadline6 should be replaced with the devel version: libreadline6-dev and MPI paths are:
+
+```
+MPI_LIBDIR = /usr/lib/x86_64-linux-gnu/openmpi/lib
+MPI_INCLUDE = /usr/lib/x86_64-linux-gnu/openmpi/include/
+```
 
 ### Step3: Configure and Install
 
