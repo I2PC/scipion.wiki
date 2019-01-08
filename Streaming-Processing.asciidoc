@@ -72,6 +72,17 @@ There are a couple of useful scripts that might be useful to start scipion right
 scipion python scripts/create_project.py name="session1234" workflow="path/to/your/workflow.json"
 ----
 +
+* *C*.- Modifying some fields of an existing JSON template (created following the B above) in order to launch a form to be filled by the user just before starting the data processing. The syntax to replace a static field to a form field is as follow: replace any value of the JSON file by 
++
+----
+~label|defaultValue|typeValue~
+----
++
+where 'label' is what will be shown in the form, 'defaultValue' will be the default value and 'typeValue' is an integer fixing the type of the value (0 for a string, 1 for a path, 2 for a boolean, 3 for an integer, and 4 for a float). Then, the form to create the streaming workflow can be launched by
++
+----
+scipion python scripts/scipionbox_preprocess_basic.py path/to/workflow.json
+----
 . The final step would be to "Start" all protocols to kick off the processing: For the *B* case, there is another script that will do that:
 +
 ----
