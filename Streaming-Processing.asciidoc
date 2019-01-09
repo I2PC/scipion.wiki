@@ -63,7 +63,17 @@ Then click on the "Open HTML report" button. A browser will show you something l
 There are a couple of useful scripts that might be useful to start scipion right after the acquisition has started. In summary, you may want to somehow follow this steps:
 
 . Ask for some basic input: In our experience, so far, there is still the need of asking the user/microscopist for some basic data before Kicking off scipion. This is the case for sampling rate, or dose or even based on the flexibiliy you want to offer in your pipeline many other options like "use Gctf" or "use CTFfind4" or both....this is really up to you and Scipion does not implement any of this.
- The mechanism to ask for is not part of scipion, although there are some sample scripts that could be useful as an staring point, but we doubt that will be perfect as they are for your case. You will need to adapt them to your needs. The demo script (scripts/scipionbox_wizard_demo.py) might be the simplest one and does not require any config file, but it is very tied to demo purposes. Other scripts are similar to real scripts used in facilities, like (scripts/cipionbox_wizard_scilifelab.py) and are based on TK GUI. In some other facilities, the have a webserver eith an HTML form to request for this data. It is really up to your pipeline design.
+ The mechanism to ask for is not part of scipion, although there are some sample scripts that could be useful as an staring point, but we doubt that will be perfect as they are for your case. You will need to adapt them to your needs. The demo script (scripts/scipionbox_wizard_demo.py) might be the simplest one and does not require any config file, but it is very tied to demo purposes. Other scripts are similar to real scripts used in facilities, like (scripts/cipionbox_wizard_scilifelab.py) and are based on TK GUI. In some other facilities, the have a webserver eith an HTML form to request for this data. It is really up to your pipeline design. Alternatively, it can be done by modifying some fields of an existing JSON template in order to launch a form to be filled by the user. The syntax to replace a static field to a form field is as follow: replace any value of the JSON file by 
++
+----
+~label|defaultValue|typeValue~
+----
++
+where 'label' is what will be shown in the form, 'defaultValue' will be the default value and 'typeValue' is an integer fixing the type of the value (0 for a string, 1 for a path, 2 for a boolean, 3 for an integer, and 4 for a float). Then, the form can be launched by
++
+----
+scipion python scripts/scipionbox_preprocess_basic.py path/to/workflow.json
+----
 . Create the project using the input: the second step would be to use those values captured and create a scipion project accordingly. In this case you have 2 options:
 * *A*.- Use SCIPION as an API to create the project following your pipeline design. This is the case for scripts/cipionbox_wizard_scilifelab.py.
 * *B*.- Generate a "json" file, usually based on a template, that will be completed with the data requested in the previous step. This is the case of the demo script(scripts/scipionbox_wizard_demo.py). Is in this case that, once you have your "workflow.json" you can run a script to create the project based on that workflow like:
@@ -72,17 +82,6 @@ There are a couple of useful scripts that might be useful to start scipion right
 scipion python scripts/create_project.py name="session1234" workflow="path/to/your/workflow.json"
 ----
 +
-* *C*.- Modifying some fields of an existing JSON template (created following the B above) in order to launch a form to be filled by the user just before starting the data processing. The syntax to replace a static field to a form field is as follow: replace any value of the JSON file by 
-+
-----
-~label|defaultValue|typeValue~
-----
-+
-where 'label' is what will be shown in the form, 'defaultValue' will be the default value and 'typeValue' is an integer fixing the type of the value (0 for a string, 1 for a path, 2 for a boolean, 3 for an integer, and 4 for a float). Then, the form to create the streaming workflow can be launched by
-+
-----
-scipion python scripts/scipionbox_preprocess_basic.py path/to/workflow.json
-----
 . The final step would be to "Start" all protocols to kick off the processing: For the *B* case, there is another script that will do that:
 +
 ----
