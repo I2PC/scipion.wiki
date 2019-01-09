@@ -21,7 +21,7 @@ later on.
 * link:Developers-Page[Extend Scipion] with new protocols or packages (require basic Python programming skills).
 
 ==== More Documentation
-* Extra documentation is divided into two main categories: link:User-Documentation[Users] and link:Developers-Page[Developers].
+* Extra documentation is divided into two main categories: link:User-Documentation[Users], https://github.com/I2PC/scipion/wiki/Streaming-Processing[EM-facilities] and link:Developers-Page[Developers].
 
 ==== Scipion in the Cloud
 * ScipionCloud images are available on commercial and academic link:https://github.com/I2PC/scipion/wiki/Scipion-on-the-Cloud[clouds]
