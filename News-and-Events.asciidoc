@@ -2,6 +2,9 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 ***
 = Events
 
+== 2019
+* _January 7-11_: Course on Scipion processing in Univ. Rutgers, New Brunnswick, NJ
+
 == 2018
 * _January 15_: Course on Scipion processing in Madrid
 * _January 17-19_: link:http://i2pc.es/instruct-course-on-image-processing-for-electron-microscopy-in-the-cloud-madrid-january-17-19-2018/[Course on Scipion processing in the Cloud] in Madrid
@@ -11,6 +14,7 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 * _February 21-22_: Course on Scipion at University of Nagoya
 * _March 1_: Course on Scipion at CIC BioGune, Bilbao
 * _June 27-29_: Course on Scipion for facilities in Madrid
+* _October 24-26_: Course on Scipion for facilities in Necen, Leiden
 
 == 2017
 * _February 2-3_: Course on Scipion in Univ. of Melbourne
