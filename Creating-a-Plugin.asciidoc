@@ -380,6 +380,24 @@ Remove binaries - if it applies. If you didn't have a prior binary installation 
 rm -rf $SCIPION_HOME/software/em/relion*
 ```
 
+==== Working with a plugin in devel mode
+
+If you want to use the sources of a plugin in a "live" way (meaning that changes in the plugin code will be reflected) you can use the PYTHONPATH as described above. Additionally, if you want to test the whole plugin, as a pip package (not only a python module) you can alternatively:
+
+1.- git clone the plugin repository to any local folder, in case of a third party plugin
+
+```
+git clone git@github.com:scipion-em/scipion-em-myplugin.git /home/me/myplugin
+```
+
+2.- install it in "devel" mode:
+
+    ```bash
+    $SCIPION_HOME/scipion installp -p /home/me/myplugin --devel
+    ```
+
+The PYTHONPATH approach will provide you with all execution features (protocols, wizzards, all should work). The only additional thing you are getting with this is testing the installation of the plugin as a pip package, or for convenience, to forget about the PYTHONPATH and, still have a live code reacting to latest git pulls or branch changes.
+
 ==== Get `plugins.json`
 Scipion requests a json list of available plugins from `http://scipion.i2pc.es/getplugins` and uses metadata from pypi to filter which packages are available for the current Scipion version. Since we want to test our pip plugin before we upload it to pypi, we will read locally a file like the one provided in the website, with our plugin added.
  
