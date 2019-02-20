@@ -64,7 +64,7 @@ $ tree
     │   ├── test_protocols_relion.py
     │   └── test_workflow_relion.py
     ├── viewers.py
-    └── wizards.py
+    ├── wizards.py
     └── protocols.conf
 ....
 
