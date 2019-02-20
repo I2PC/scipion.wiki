@@ -65,6 +65,7 @@ $ tree
     │   └── test_workflow_relion.py
     ├── viewers.py
     └── wizards.py
+    └── protocols.conf
 ....
 
 === Standard submodules
