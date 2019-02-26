@@ -11,6 +11,7 @@ This page compiles a list of common errors that can appear when using Scipion.
 * [ImportError: cannot import name HTTPSHandler](#importerror-cannot-import-name-httpshandler)
 * [Launching XMIPP3 CL2D PROTOCOL](#launching-xmipp3-cl2d-protocol)
 * [ImportError: libgfortran.so.3...](#importerror-libgfortranso3)
+* [Enabling Bigtiff in Claudio 1.2.1](#bigtiff-in-claudio)
 
 ###  Launching Eman boxer protocol
 If you see an error like '_Cannot mix incompatible Qt library (version 0x40806) with this library (version 0x40804)_'. This means the Qt installed on your computer is conflicting with the Qt distributed with EMAN2. In most cases it gets solved by removing the Qt that comes with EMAN2 from EMAN2DIR/extlib/lib. 
@@ -215,3 +216,30 @@ ImportError: libgfortran.so.3: cannot open shared object file: No such file or d
 
 The missing library can be installed using:
 ```sudo apt-get install libgfortran3```
+
+### bigtiff in Claudio
+We have updated the tiff library to handle BIGtiff data and it will be available from Scipion version 2.0.0. If you are running Claudio (v1.2.1) there are some steps you can follow to enable Scipion to work with bigtiff data. Please, take into account that this hasn't been extensively tested but all our tests where successful. Our recommendation would be to wait for v2.0 release (Spring 2019 aprox.). 
+
+**Fix:**
+
+If you are determined to move forward follow this steps:
+
+1. open a terminal and cd to the scipion folder
+2. backup your old libtiff files:
+
+```
+mkdir software/lib/old_tiff
+mv software/lib/libtiff* software/lib/old_tiff/
+```
+
+3. modify scipion to use libtiff 4.0.10 (bigtiff lib)
+
+`sed -i -e s/tiff-3.9.4/tiff-4.0.10/ install/script.py`
+
+4. Tell scipion to install bigtiff
+
+`./scipion install tiff --no-xmipp`
+
+
+
+
