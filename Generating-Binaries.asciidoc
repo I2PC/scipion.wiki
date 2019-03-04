@@ -12,9 +12,10 @@ The following steps summarize how to generate the binaries in a Centos_64 virtua
 
 == Getting ready: tagging release in git
 
-*In your local system*, move to the branch from where the bundle will be done (usually the master branch)
+*In your local system*, move to the branch from where the bundle will be done (usually the master branch). First we need to unshallow the local repository (--depth 1 does not allow to fetch different branches)
 ----
 cd scipion
+git fetch --unshallow
 git checkout <branch name>
 ----
 
