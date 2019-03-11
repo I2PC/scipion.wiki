@@ -17,6 +17,6 @@ To the left all Scipion plugins are listed. The tree menu is loaded from PyPi wh
 Figure 3. Binaries from a selected plugin
  
 Top right panel displays information for the selected plugin, such as version, release date, plugin description, url and the authors.
-Botoom panel 
+Botoom panel  
 
 
