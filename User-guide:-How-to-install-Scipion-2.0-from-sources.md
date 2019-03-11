@@ -44,7 +44,7 @@ You might already have g++ and gcc installed, but it is important to have versio
 
 * **Note 2** - CUDA recommendations:
 
-The following table contains the current compatibility of the plugins that use CUDA with the CUDA versions. To maximize compatibility with all plugins we recommend that you install **CUDA-8.0**, but it's up to you to choose a different version depending on the plugins you'd like to use (if you'd like to install one at all!).
+The following table contains the current compatibility of the plugins that use CUDA  and have some restrictions with the CUDA versions. To maximize compatibility with all plugins we recommend to install **CUDA-8.0**, but it's up to you to choose a different version depending on the plugins you'd like to use (depending on this you might not need CUDA at all).
 
 |   Plugins  	| CUDA-5.0 	| CUDA-6.0 	| CUDA-6.5 	| CUDA-7.0 	| CUDA-7.5 	| CUDA-8.0 	| CUDA-9.1 	| CUDA-9.2 	|
 |:----------:	|:--------:	|:--------:	|:--------:	|:--------:	|:--------:	|:--------:	|:--------:	|:--------:	|
