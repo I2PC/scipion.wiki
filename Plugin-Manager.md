@@ -14,6 +14,8 @@ Figure 2. Plugin manager
 To the left all Scipion plugins are listed. The tree menu is loaded from PyPi with the latest releases plugins names. 
 Top right panel displays information for the selected plugin, such as version, release date, plugin description, url and the authors.
 
+**Installing plugin**
+
 At the bigining, all plugins are uninstalled and appears with the **UNINSTALLED** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png)).
 If you want to install any plugin, you need to do the following two options.
 1. **Check the selected plugin** (we have two option)
