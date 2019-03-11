@@ -1,7 +1,7 @@
 ![http://scipion.cnb.csic.es](https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif)
 
 
-## Installing Scipion 2.0 from sources in 3 Steps
+## Installing Scipion 2.0 from sources
 
 ### Step1: Download  
 You can install Scipion anywhere, as long as you have write permissions.
@@ -39,7 +39,8 @@ You can install them with (this example is for Debian/Ubuntu distros.
 `sudo apt-get install gcc-5 g++-5 cmake openjdk-8-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline7 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl-dev libx11-dev gfortran libfreetype6-dev scons libfftw3-dev opencv-dev curl`
 
 * **Note 1** - gcc and g++
-You might already have g++ and gcc installed, but it is important to have version 5 for compatibility with certain plugins. Apart from installing them, you'll need to set them as defaults (e.g. updating the links resulting of typing `which gcc` and `which g++` to point to `gcc-5` and `g++-5` respectively, or using update alternatives as suggested [here](https://askubuntu.com/questions/1087150/install-gcc-5-on-ubuntu-18-04) ).
+
+You might already have g++ and gcc installed, but it is important to have version 5 for compatibility with certain plugins like Xmipp3. Apart from installing them, you'll need to set them as defaults (e.g. updating the links resulting of typing `which gcc` and `which g++` to point to `gcc-5` and `g++-5` respectively, or using update alternatives as suggested [here](https://askubuntu.com/questions/1087150/install-gcc-5-on-ubuntu-18-04) ).
 
 * **Note 2** - CUDA recommendations:
 
@@ -94,15 +95,15 @@ compilation. You should adjust this value according to your system.
 
 If you have problems compiling Scipion, see [Troubleshooting](https://github.com/I2PC/scipion/wiki/Troubleshooting) page.
 
-#### Installing other EM Plugins
+### Step 4:  Installing Xmipp3 and other EM Plugins
 
 Scipion can use many EM plugins. It is almost **mandatory to install `scipion-em-xmipp`** (i.e. Scipion will run without it but with very limited functionality).
-To list and install plugins, you can run Scipion (in your Scipion folder, run `./scipion` ) and use the [Plugin Manager](Plugin-Manager) or, alternatively, use the command line tool. 
-You can see the up-to-date list of available packages with this command:
+To list and install plugins, you can run Scipion (in your Scipion folder, run `./scipion` ) and use the [Plugin Manager](Plugin-Manager) (recommended) or, alternatively, use the command line tool. 
+You can see the up-to-date list of available plugins with this command:
 
     ./scipion installp --help
 
-To install one of the packages from the list (by default, all packages are installed in `software/em`), run the install command with the name of the package. For example, to install xmipp:
+To install one of the plugins from the list (by default, all plugins are installed in `software/lib/python2.7/site-packages` and their binaries in `software/em`), run the install command with the name of the package. For example, to install Xmipp3:
 
     ./scipion installp -p scipion-em-xmipp -j 5
 
@@ -110,10 +111,32 @@ You can also install multiple packages with a single install command:
 
     ./scipion installp -p scipion-em-xmipp -j 5 -p scipion-em-relion -j 5 -p scipion-em-grigoriefflab
 
+Or you can install a plugin and its binaries in two steps. For this, first we install the plugin without binaries:
+
+    ./scipion installp -p scipion-em-relion -j 5 --noBin
+
+Then we list available binary versions:
+
+    ./scipion installb --help
+
+This should show something like:
+```
+[. . . ]
+Example: /home/yaiza/git/scipion/scipion installb ctffind4 unblur-1.0.15
+
+Available binaries: ([ ] not installed, [X] seems already installed)
+	         relion       1.4 [ ]     1.4f [ ]      2.0 [ ]      2.1 [ ]      3.0 [ ]
+	       xmippBin   3.18.08 [ ]
+	       xmippSrc   3.18.08 [ ]
+```
+Now we can install our preferred binaries:
+
+    scipion installb relion-3.0 -j 5
+
 **Note**: some EM packages may have extra requirements that need to 
 be installed or that you can use existing EM packages installations. 
 
-#### Cleaning up
+### Step 5: Cleaning up (Optional)
 
 After Scipion is installed and properly working (see how to run tests in the next section) one could clean some temporary files to free some disk space after installation. 
 
