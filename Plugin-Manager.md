@@ -4,5 +4,5 @@ This page aims to introduce you in the usage of Scipion Plugin Manager. After ru
 ![Scipion projects manager](https://github.com/I2PC/scipion/wiki/images/guis/scipion_config_menu.png)
 Figure 1. Scipion project manager
 
-==== Plugin Manager
+**Plugin Manager**
 After Plugins option is selected, the Plugin Manager interface is shown (Figure 2).
