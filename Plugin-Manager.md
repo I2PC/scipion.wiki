@@ -16,7 +16,7 @@ Top right panel displays information for the selected plugin, such as version, r
 
 At the bigining, all plugins are uninstalled and appears with the **UNINSTALLED** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png)).
 If you want to install any plugin, you need to do the following two options.
-1. Check the selected plugin
+1. Check the selected plugin (we have two option)
 
    * Click on the UNINSTALLED icon  ![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png).
    * Right-click on the plugin name and select the **INSTALL** option
@@ -24,7 +24,7 @@ If you want to install any plugin, you need to do the following two options.
    In both cases, the selected plugin icon change to **TO INSTALL** icon (![to_install_icon](https://github.com/I2PC/scipion/wiki/images/guis/install_icon.png)) and the operation is shown in the bottom right panel. We can select more than one plugin to install  (Figure 3)
 
 
-   ![plugin_to_install]https://github.com/I2PC/scipion/wiki/images/guis/plugin_to_install.png)
+      ![plugin to install](https://github.com/I2PC/scipion/wiki/images/guis/plugin_to_install.png)
 
 
 To show the binaries list we just to expand any plugin from the tree (Figure 3).
