@@ -1,1 +1,1 @@
-This page is to explain the Plugin Manager
+This page aims to introduce you in the usage of Scipion Plugin Manager. After run Scipion software from the command line, at first projects manager is displayed and we select from Configuration Menu the Plugin option.
