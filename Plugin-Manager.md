@@ -28,6 +28,7 @@ If you want to install any plugin, you need to do the following two options.
       Figure 3. Installing plugin 
 
 2. Execute all selected operation
+   Once all the operations have been selected, we proceed to execute them 
 
  
 To show the binaries list we just to expand any plugin from the tree (Figure 3).
