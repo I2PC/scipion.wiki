@@ -9,7 +9,7 @@ Figure 1. Scipion project manager
 
 After Plugins option is selected, the Plugin Manager interface is shown (Figure 2).
 
-![Plugin manager GUI](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager.png)[width="400"]
+![Plugin manager GUI](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager.png)[width="200"]
 
 Figure 2. Plugin Manager
 
