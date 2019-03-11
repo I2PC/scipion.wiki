@@ -21,7 +21,7 @@ If you want to install any plugin, you need to do the following two options.
    * Click on the UNINSTALLED icon  ![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png).
    * Right-click on the plugin name and select the **INSTALL** option
 
-   In both cases, the selected plugin icon change to *TO INSTALL* icon and the operation is show in the bottom right panel
+   In both cases, the selected plugin icon change to **TO INSTALL** icon ![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/install_icon.png) and the operation is show in the bottom right panel
 
 To show the binaries list we just to expand any plugin from the tree (Figure 3).
 
