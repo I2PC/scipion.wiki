@@ -31,8 +31,11 @@ If you want to install any plugin, you need to do the following two options.
 
 2. **Execute all selected operation**
 
-   Once all the operations have been selected, we proceed to execute them. For this, at the bottom you have a 
-   toolBar with the following operations 
+   Once all the operations have been selected, we proceed to execute them. For this, at the right bottom panel we have a tool bar with two operation:
+   1. Execute all selected operation
+      This operation execute automatically all operation that we have selected. 
+   2. Cancel a selected operation.
+      This option delete from the operation list a selected operation. 
 
  
 To show the binaries list we just to expand any plugin from the tree (Figure 3).
