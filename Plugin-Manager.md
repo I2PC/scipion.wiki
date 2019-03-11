@@ -11,8 +11,9 @@ After Plugins option is selected, the Plugin Manager interface is shown (Figure 
 ![Plugin manager GUI](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager.png)
 Figure 2. Plugin Manager
 
-To the left all Scipion plugins are listed. The tree menu is loaded from PyPi where plugins are listed. 
+To the left all Scipion plugins are listed. The tree menu is loaded from PyPi with the latest releases plugins names. 
 Top right panel displays information for the selected plugin, such as version, release date, plugin description, url and the authors.
+At the bigining, all plugins are uninstalled
 
 To show the binaries list we just to expand any plugin from the tree (Figure 3).
 
