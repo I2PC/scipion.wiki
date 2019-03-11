@@ -1,0 +1,1 @@
+This page is to explain the Plugin Manager
