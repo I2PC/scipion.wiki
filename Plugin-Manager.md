@@ -39,6 +39,11 @@ If you want to install any plugin, you need to do the following two options.
 
       ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/execute_operation.png)
        Figure 4. Installed plugin 
+   Until Plugin manager execute the operations, on the **Output log** tab from the bottom rigth panel, we can observe the operations logs on the **Plugin.log** tab. If there are errors when executing these operations, **Plugin.error** shows a detailed list of these.
+
+
+**Uninstalling plugin**
+
 
  
      
