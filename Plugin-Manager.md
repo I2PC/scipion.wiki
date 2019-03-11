@@ -25,8 +25,11 @@ If you want to install any plugin, you need to do the following two options.
 
 
       ![plugin to install](https://github.com/I2PC/scipion/wiki/images/guis/plugin_to_install.png)
+      Figure 3. Installing Plugin 
 
+2. Execute all selected operation
 
+ 
 To show the binaries list we just to expand any plugin from the tree (Figure 3).
 
 ![Plugin manager GUI](https://github.com/I2PC/scipion/wiki/images/guis/plugin_binaries.png)
