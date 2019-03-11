@@ -22,7 +22,7 @@ If you want to install any plugin, you need to do the following two options.
    * Right-click on the plugin name and select the **INSTALL** option
 
    In both cases, the selected plugin icon change to **TO INSTALL** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/install_icon.png)) and the operation is shown in the bottom 
-   right panel. We can select more than one plugin to install  (Figure 3)
+   right panel on the **Operations** tab. We can select more than one plugin to install  (Figure 3)
 
 
       ![plugin to install](https://github.com/I2PC/scipion/wiki/images/guis/plugin_to_install.png)
@@ -30,12 +30,13 @@ If you want to install any plugin, you need to do the following two options.
 
 2. **Execute all selected operation**
 
-   Once all the operations have been selected, we proceed to execute them. For this, at the right bottom panel we have a tool bar with two operation:
-   1. *Execute all selected operation*  ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/to_install_icon.png)
+   Once all the operations have been selected, we proceed to execute them. For this, at the right bottom panel we have a tool bar with **Execute all selected operation** action ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/to_install_icon.png)
 
-      This operation execute automatically all operation that we have selected.
+      This action execute automatically all operation that we have selected. When you click on the icon, Plugin manager is locked until all operation have been executed. once all the operations have been executed, the status of the selected plugins changes as shown in the Figure 4.
+      
+
  
-   2. *Cancel a selected operation* ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/to_install_icon.png)
+   1. *Cancel a selected operation* ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/execute_operation.png)
 
       This option delete from the operation list a selected operation. 
 
