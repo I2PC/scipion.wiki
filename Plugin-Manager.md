@@ -45,8 +45,15 @@ If you want to install any plugin, you need to do the following two options.
    ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_logs.png)
     Figure 4. Plugin manager logs
 
+   When a plugin is installed, the binaries list is added to the plugin on the tree in the left panel. If we want to observe the binaries list we need to expand the plugin as shown in the Figure 5. It is important to mention that only the binaries that were defined by default in the plugin will be installed. If we need to install another or anothers binaries of any plugin, we just only to do the same procedure to install a plugin. 
+
+    ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/binaries_list.png)
+    Figure 5. Scipion-em-grigoriefflab binaries
+
 
 **Uninstalling plugin**
+
+In the same way that we install a set of plugins, we can uninstall them. For this, we need to select an installed plugin
 
 
  
