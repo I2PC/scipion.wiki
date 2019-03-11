@@ -1,5 +1,5 @@
 ***
-This page aims to introduce you in the usage of Scipion Plugin Manager. After run Scipion software from the command line, at first projects manager is displayed and we select from Configuration menu the Plugins option (Figure 1).
+This page aims to introduce you to the usage of Scipion Plugin Manager. After running Scipion software from the command line, the projects manager is displayed and we select from Configuration menu the Plugins option (Figure 1).
 
 ![Scipion projects manager](https://github.com/I2PC/scipion/wiki/images/guis/scipion_config_menu.png)
 Figure 1. Scipion project manager
@@ -10,4 +10,13 @@ After Plugins option is selected, the Plugin Manager interface is shown (Figure 
 
 ![Plugin manager GUI](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager.png)
 Figure 2. Plugin Manager
+
+To the left all Scipion plugins are listed. The tree menu is loaded from PyPi where plugins are grouped with their binaries. To show the binaries list we just to expand any plugin from the tree (Figure 3).
+
+![Plugin manager GUI](https://github.com/I2PC/scipion/wiki/images/guis/plugin_binaries.png)
+Figure 3. Binaries from a selected plugin
+ 
+Top right panel displays information for the selected plugin, such as version, release date, plugin description, url and the authors.
+Botoom panel 
+
 
