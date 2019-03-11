@@ -9,7 +9,7 @@ Figure 1. Scipion project manager
 After Plugins option is selected, the Plugin Manager interface is shown (Figure 2).
 
 ![Plugin manager GUI](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager.png)
-Figure 2. Plugin Manager
+Figure 2. Plugin manager
 
 To the left all Scipion plugins are listed. The tree menu is loaded from PyPi with the latest releases plugins names. 
 Top right panel displays information for the selected plugin, such as version, release date, plugin description, url and the authors.
@@ -25,7 +25,7 @@ If you want to install any plugin, you need to do the following two options.
 
 
       ![plugin to install](https://github.com/I2PC/scipion/wiki/images/guis/plugin_to_install.png)
-      Figure 3. Installing Plugin 
+      Figure 3. Installing plugin 
 
 2. Execute all selected operation
 
