@@ -38,7 +38,10 @@ You can install them with (this example is for Debian/Ubuntu distros.
 
 `sudo apt-get install gcc-5 g++-5 cmake openjdk-8-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline7 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl-dev libx11-dev gfortran libfreetype6-dev scons libfftw3-dev opencv-dev curl`
 
-* **CUDA** notes and recommendations:
+* **Note 1** - gcc and g++
+You might already have g++ and gcc installed, but it is important to have version 5 for compatibility with certain plugins. Apart from installing them, you'll need to set them as defaults (e.g. updating the links resulting of typing `which gcc` and `which g++` to point to `gcc-5` and `g++-5` respectively, or using update alternatives as suggested [here](https://askubuntu.com/questions/1087150/install-gcc-5-on-ubuntu-18-04) ).
+
+* **Note 2** - CUDA recommendations:
 
 The following table contains the current compatibility of the plugins that use CUDA with the CUDA versions. To maximize compatibility with all plugins we recommend that you install **CUDA-8.0**, but it's up to you to choose a different version depending on the plugins you'd like to use (if you'd like to install one at all!).
 
@@ -91,15 +94,15 @@ compilation. You should adjust this value according to your system.
 
 If you have problems compiling Scipion, see [Troubleshooting](https://github.com/I2PC/scipion/wiki/Troubleshooting) page.
 
-#### Installing other EM Packages
+#### Installing other EM Plugins
 
-Scipion can use the following EM software packages: Xmipp3, Relion, Spider, Eman2.1, frealign, ctffind, Resmap, unblur and summovie, among others. 
+Scipion can use many EM plugins. It is almost **mandatory to install `scipion-em-xmipp`** (i.e. Scipion will run without it but with very limited functionality).
 To list and install plugins, you can run Scipion (in your Scipion folder, run `./scipion` ) and use the [Plugin Manager](Plugin-Manager) or, alternatively, use the command line tool. 
 You can see the up-to-date list of available packages with this command:
 
     ./scipion installp --help
 
-To install one of the packages from the list (by default, all packages are installed in `software/em`), run the install command with the name of the package. For example:
+To install one of the packages from the list (by default, all packages are installed in `software/em`), run the install command with the name of the package. For example, to install xmipp:
 
     ./scipion installp -p scipion-em-xmipp -j 5
 
