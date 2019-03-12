@@ -31,7 +31,7 @@ If you want to install any plugin, you need to do the following two steps.
 
 
       ![plugin to install](https://github.com/I2PC/scipion/wiki/images/guis/plugin_to_install.png)
-      Figure 3. Installing plugin 
+      Figure 3. Installing plugins 
 
 2. **Step 2: Execute all selected operation**
 
@@ -48,7 +48,7 @@ If you want to install any plugin, you need to do the following two steps.
    ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_logs.png)
     Figure 4. Plugin manager logs
 
-   When a plugin is installed, the binaries list is added to the plugin on the tree in the left panel. If we want to observe the binaries list we need to expand the plugin as shown in the Figure 5. It is important to mention that only the binaries that were defined by default in the plugin will be installed. If we need to install another or anothers binaries of any plugin, we just only to do the same procedure to install a plugin. 
+   When a plugin is installed, the binaries list is added to the plugin on the tree in the left panel. If we want to observe the binaries list we need to expand the plugin as shown in the Figure 5. It is important to mention that only the binaries that were defined by default in the plugin will be installed. If we need to **install** another or anothers **binaries** of any plugin, we just only to do the same procedure to install a plugin. 
 
     ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/binaries_list.png)
     Figure 5. Scipion-em-grigoriefflab binaries
@@ -60,19 +60,20 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
 1. **Step 1: Uncheck the selected plugin** (we have two option)
 
-   * Click on the INSTALLED icon  ![installed_plugin](https://github.com/I2PC/scipion/wiki/images/guis/checked_icon.png).
+   * Click on the INSTALLED icon  ![uninstalled_plugin](https://github.com/I2PC/scipion/wiki/images/guis/checked_icon.png).
    * Right-click on the plugin name and select the **UNINSTALL** option 
 
-       ![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_right_click.png).
+       ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugin.png).
 
-   In both cases, the selected plugin icon change to **TO INSTALL** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/install_icon.png)) and the operation is shown in the bottom 
-   right panel on the **Operations** tab. We can select more than one plugin to install  (Figure 3)
+   In both cases, the selected plugin icon change to **TO INSTALL** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_icon.png)) and the operation is shown in the bottom 
+   right panel on the **Operations** tab. We can select more than one plugin to uninstall  (Figure 6)
 
 
-      ![plugin to install](https://github.com/I2PC/scipion/wiki/images/guis/plugin_to_install.png)
-      Figure 3. Installing plugin 
+      ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugins_interface.png).
+      Figure 6. Uninstalling plugins
 
 2. **Step 2: Execute all selected operation**
+     Idem to Step 2 to **Install Plugins**
 
 
  
