@@ -12,7 +12,7 @@ After Plugins option is selected, the Plugin Manager interface is shown (Figure 
 Figure 2. Plugin manager
 
 To the left all Scipion plugins are listed. The tree menu is loaded from PyPi with the latest releases plugins names. 
-Top right panel displays information for the selected plugin, such as version, release date, plugin description, url and the authors.
+Top right panel displays information for the selected plugin, such as name, version, release date, plugin description, url and the authors.
 
 **Installing plugin**
 
@@ -56,7 +56,23 @@ If you want to install any plugin, you need to do the following two steps.
 
 **Uninstalling plugin**
 
-In the same way that we install a set of plugins, we can uninstall them. For this, we need to select an installed plugin
+In the same way that we install a set of plugins, we can uninstall them. For this, we need to select an installed plugin and follow these steps.
+
+1. **Step 1: Uncheck the selected plugin** (we have two option)
+
+   * Click on the INSTALLED icon  ![checked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png).
+   * Right-click on the plugin name and select the **UNINSTALL** option 
+
+       ![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_right_click.png).
+
+   In both cases, the selected plugin icon change to **TO INSTALL** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/install_icon.png)) and the operation is shown in the bottom 
+   right panel on the **Operations** tab. We can select more than one plugin to install  (Figure 3)
+
+
+      ![plugin to install](https://github.com/I2PC/scipion/wiki/images/guis/plugin_to_install.png)
+      Figure 3. Installing plugin 
+
+2. **Step 2: Execute all selected operation**
 
 
  
