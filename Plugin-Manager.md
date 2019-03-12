@@ -86,16 +86,16 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/updating_plugins.png).
       Figure 7. Updating plugins
 
-  To update any plugin, we need to select an installed plugin, right-click on the plugin name and select the **UPDATE** option ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugin.png).
+  To update any plugin, we need to select an installed plugin, right-click on the plugin name and select the **UPDATE** option ![update_plugin_option](https://github.com/I2PC/scipion/wiki/images/guis/update_plugin_option.png).
 
-   In this cases, the selected plugin icon change to **TO UPDATE** icon (![update_icon](https://github.com/I2PC/scipion/wiki/images/guis/update_icon.png)) and the operation is shown in the bottom 
+   In this cases, the selected plugin icon change to **TO UPDATE** icon ![update_icon](https://github.com/I2PC/scipion/wiki/images/guis/update_icon.png) and the operation is shown in the bottom 
    right panel on the **Operations** tab (Figure 6).
 
 
-      ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugins_interface.png).
-      Figure 6. Uninstalling plugins
+   ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugins_interface.png).
+   Figure 6. Uninstalling plugins
 
- To execute the selected operation only we need to press the **execute opereation** icon
+    To execute the selected operation only we need to press the **execute opereation** icon
 
 
 
