@@ -1,8 +1,9 @@
 ***
 This page aims to introduce you to the usage of Scipion Plugin Manager. After running Scipion software from the command line, the projects manager is displayed and we select from Configuration menu the Plugins option (Figure 1).
 
-![Scipion projects manager](https://github.com/I2PC/scipion/wiki/images/guis/scipion_config_menu.png)
-Figure 1. Scipion project manager
+![Scipion projects manager](https://github.com/I2PC/scipion/wiki/images/guis/scipion_config_menu.png) 
+ Figure 1. Scipion project manager
+
 
 **Plugin Manager**
 
@@ -71,7 +72,7 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
    right panel on the **Operations** tab. We can select more than one plugin to uninstall  (Figure 7)
 
 
-      ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugins_interface.png).
+      ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugins_interface.png)
       Figure 7. Uninstalling plugins
 
 2. **Step 2: Execute all selected operation**
@@ -83,7 +84,7 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
   if a new version of any plugin is released, Plugin Manager it is capable to detect the new version. In this case, the name of the plugin is highlighted in bold and, in the top right panel informs the user of the new version and how to update the plugin (see Figure 8).
 
-![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/updating_plugins.png).
+![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/updating_plugins.png)
       Figure 8. Updating plugins
 
   To update any plugin, we need to select an installed plugin, right-click on the plugin name and select the **UPDATE** option
@@ -91,7 +92,7 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
   ![update_plugin_option](https://github.com/I2PC/scipion/wiki/images/guis/update_plugin_option.png).
 
    In this cases, the selected plugin icon change to **TO UPDATE** icon ![update_icon](https://github.com/I2PC/scipion/wiki/images/guis/update_icon.png) and the operation is shown in the bottom 
-   right panel on the **Operations** tab (Figure 9).
+   right panel on the **Operations** tab (Figure 9)
 
 
    ![update_plugin_operation](https://github.com/I2PC/scipion/wiki/images/guis/update_operation.png).
