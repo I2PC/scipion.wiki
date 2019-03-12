@@ -1,4 +1,6 @@
 ***
+**PLUGIN MANAGER**
+***
 This page aims to introduce you to the usage of Scipion Plugin Manager. After running Scipion software from the command line, the projects manager is displayed and we select from Configuration menu the Plugins option (Figure 1).
 
 ![Scipion projects manager](https://github.com/I2PC/scipion/wiki/images/guis/scipion_config_menu.png) 
@@ -98,7 +100,7 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
    ![update_plugin_operation](https://github.com/I2PC/scipion/wiki/images/guis/update_operation.png)
    Figure 9. Uninstalling plugins
 
-   To execute the selected operation only we need to press the **execute opereation** icon
+   To execute the selected operation only we need to press the **execute operation** icon ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/to_install_icon.png)
 
 **Plugin Manager Glosary**
 
