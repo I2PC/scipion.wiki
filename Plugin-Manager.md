@@ -92,10 +92,10 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
    right panel on the **Operations** tab (Figure 6).
 
 
-   ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugins_interface.png).
+   ![update_plugin_operation](https://github.com/I2PC/scipion/wiki/images/guis/update_operation.png).
    Figure 6. Uninstalling plugins
 
-    To execute the selected operation only we need to press the **execute opereation** icon
+   To execute the selected operation only we need to press the **execute opereation** icon
 
 
 
