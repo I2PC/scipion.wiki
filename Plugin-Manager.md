@@ -104,8 +104,11 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
 **Plugin Manager Glosary**
 
+Plugin Manager has a glossary of terms in the Help menu in the toolbar. This interface shows the icons that are used and their meaning as shown in the following figure.
+
 ![update_plugin_operation](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_help.png)
-   Figure 10. Uninstalling plugins
+
+Figure 10. Uninstalling plugins
 
 
 
