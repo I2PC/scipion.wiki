@@ -18,6 +18,7 @@ Top right panel displays information for the selected plugin, such as version, r
 
 At the bigining, all plugins are uninstalled and appears with the **UNINSTALLED** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png)).
 If you want to install any plugin, you need to do the following two steps.
+
 **Step 1: Check the selected plugin** (we have two option)
 
    * Click on the UNINSTALLED icon  ![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png).
