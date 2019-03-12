@@ -83,7 +83,7 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
   if a new version of any plugin is released, Plugin Manager it is capable to detect the new version. In this case, the name of the plugin is highlighted in bold and, in the top right panel informs the user of the new version and how to update the plugin (see Figure 7).
 
-![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugins_interface.png).
+![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/updating_plugins.png).
       Figure 7. Updating plugins
 
 
