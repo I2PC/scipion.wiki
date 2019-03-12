@@ -14,7 +14,7 @@ Figure 2. Plugin manager
 To the left all Scipion plugins are listed. The tree menu is loaded from PyPi with the latest releases plugins names. 
 Top right panel displays information for the selected plugin, such as name, version, release date, plugin description, url and the authors.
 
-**Installing plugin**
+**Installing plugins**
 
 At the bigining, all plugins are uninstalled and appears with the **UNINSTALLED** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png)).
 If you want to install any plugin, you need to do the following two steps.
@@ -54,13 +54,13 @@ If you want to install any plugin, you need to do the following two steps.
     Figure 5. Scipion-em-grigoriefflab binaries
 
 
-**Uninstalling plugin**
+**Uninstalling plugins**
 
 In the same way that we install a set of plugins, we can uninstall them. For this, we need to select an installed plugin and follow these steps.
 
 1. **Step 1: Uncheck the selected plugin** (we have two option)
 
-   * Click on the INSTALLED icon  ![uninstalled_plugin](https://github.com/I2PC/scipion/wiki/images/guis/checked_icon.png).
+   * Click on the UNINSTALLED icon  ![uninstalled_plugin](https://github.com/I2PC/scipion/wiki/images/guis/checked_icon.png).
    * Right-click on the plugin name and select the **UNINSTALL** option 
 
        ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugin.png).
@@ -73,8 +73,11 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
       Figure 6. Uninstalling plugins
 
 2. **Step 2: Execute all selected operation**
+
      Idem to Step 2 to **Install Plugins**
 
+
+**Updating plugins**
 
  
      
