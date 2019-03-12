@@ -48,12 +48,12 @@ If you want to install any plugin, you need to do the following two steps.
    Until Plugin manager execute the operations, on the **Output log** tab from the bottom rigth panel, we can observe the operations logs on the **Plugin.log** tab as the Figure 5 shows. If there are errors when executing these operations, **Plugin.error** shows a detailed list of these.
 
    ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_logs.png)
-    Figure 4. Plugin manager logs
+    Figure 5. Plugin manager logs
 
-   When a plugin is installed, the binaries list is added to the plugin on the tree in the left panel. If we want to observe the binaries list we need to expand the plugin as shown in the Figure 5. It is important to mention that only the binaries that were defined by default in the plugin will be installed. If we need to **install** another or anothers **binaries** of any plugin, we just only to do the same procedure to install a plugin. 
+   When a plugin is installed, the binaries list is added to the plugin on the tree in the left panel. If we want to observe the binaries list we need to expand the plugin as shown in the Figure 6. It is important to mention that only the binaries that were defined by default in the plugin will be installed. If we need to **install** another or anothers **binaries** of any plugin, we just only to do the same procedure to install a plugin. 
 
     ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/binaries_list.png)
-    Figure 5. Scipion-em-grigoriefflab binaries
+    Figure 6. Scipion-em-grigoriefflab binaries
 
 
 **Uninstalling plugins**
@@ -68,11 +68,11 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
        ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugin.png).
 
    In both cases, the selected plugin icon change to **TO INSTALL** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_icon.png)) and the operation is shown in the bottom 
-   right panel on the **Operations** tab. We can select more than one plugin to uninstall  (Figure 6)
+   right panel on the **Operations** tab. We can select more than one plugin to uninstall  (Figure 7)
 
 
       ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugins_interface.png).
-      Figure 6. Uninstalling plugins
+      Figure 7. Uninstalling plugins
 
 2. **Step 2: Execute all selected operation**
 
@@ -81,19 +81,19 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
 **Updating plugins**
 
-  if a new version of any plugin is released, Plugin Manager it is capable to detect the new version. In this case, the name of the plugin is highlighted in bold and, in the top right panel informs the user of the new version and how to update the plugin (see Figure 7).
+  if a new version of any plugin is released, Plugin Manager it is capable to detect the new version. In this case, the name of the plugin is highlighted in bold and, in the top right panel informs the user of the new version and how to update the plugin (see Figure 8).
 
 ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/updating_plugins.png).
-      Figure 7. Updating plugins
+      Figure 8. Updating plugins
 
   To update any plugin, we need to select an installed plugin, right-click on the plugin name and select the **UPDATE** option ![update_plugin_option](https://github.com/I2PC/scipion/wiki/images/guis/update_plugin_option.png).
 
    In this cases, the selected plugin icon change to **TO UPDATE** icon ![update_icon](https://github.com/I2PC/scipion/wiki/images/guis/update_icon.png) and the operation is shown in the bottom 
-   right panel on the **Operations** tab (Figure 6).
+   right panel on the **Operations** tab (Figure 9).
 
 
    ![update_plugin_operation](https://github.com/I2PC/scipion/wiki/images/guis/update_operation.png).
-   Figure 6. Uninstalling plugins
+   Figure 9. Uninstalling plugins
 
    To execute the selected operation only we need to press the **execute opereation** icon
 
