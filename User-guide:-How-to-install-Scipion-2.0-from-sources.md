@@ -97,8 +97,11 @@ If you have problems compiling Scipion, see [Troubleshooting](https://github.com
 
 ### Step 4:  Installing Xmipp3 and other EM Plugins
 
-Scipion can use many EM plugins. It is almost **mandatory to install `scipion-em-xmipp`** (i.e. Scipion will run without it but with very limited functionality).
-To list and install plugins, you can run Scipion (in your Scipion folder, run `./scipion` ) and use the [Plugin Manager](Plugin-Manager) (recommended) or, alternatively, use the command line tool. 
+
+Scipion can use many EM plugins. It is almost **mandatory to install `scipion-em-xmipp`** (i.e. Scipion will run without it but with very limited functionality). 
+* **For developers**: Developers might want to build xmipp from the latest development version, please head [here](https://github.com/I2PC/xmipp/wiki/Migrating-branches-from-nonPluginized-Scipion-to-the-new-Scipion-Xmipp-structure#xmipp) if this is your case.
+* **For users**: To list and install plugins, you can run Scipion (in your Scipion folder, run `./scipion` ) and use the [Plugin Manager](Plugin-Manager) (recommended) or, alternatively, use the command line tool as explained here.
+ 
 You can see the up-to-date list of available plugins with this command:
 
     ./scipion installp --help
@@ -107,7 +110,7 @@ To install one of the plugins from the list (by default, all plugins are install
 
     ./scipion installp -p scipion-em-xmipp -j 5
 
-You can also install multiple packages with a single install command:
+You may replace `-j 5` by the number of cores available in your machine or remove it altogether if you only wish to use one (will be quite slow). You can also install multiple packages with a single install command:
 
     ./scipion installp -p scipion-em-xmipp -j 5 -p scipion-em-relion -j 5 -p scipion-em-grigoriefflab
 
@@ -134,7 +137,7 @@ Now we can install our preferred binaries:
     scipion installb relion-3.0 -j 5
 
 **Note**: some EM packages may have extra requirements that need to 
-be installed or that you can use existing EM packages installations. 
+be installed. 
 
 ### Step 5: Cleaning up (Optional)
 
