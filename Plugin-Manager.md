@@ -100,6 +100,11 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
    To execute the selected operation only we need to press the **execute opereation** icon
 
+**Plugin Manager Glosary**
+
+![update_plugin_operation](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_help.png)
+   Figure 10. Uninstalling plugins
+
 
 
 
