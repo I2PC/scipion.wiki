@@ -38,7 +38,7 @@ If you want to install any plugin, you need to do the following two steps.
 
 2. **Step 2: Execute all selected operation**
 
-   Once all the operations have been selected, we proceed to execute them. For this, at the right bottom panel we have a tool bar with the action ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/to_install_icon.png). This action **execute automatically all operation** that we have selected. When you click on the icon, Plugin manager is locked until all operation have been executed. Once all the operations have been executed, the status of the selected plugins changes as shown in the Figure 4. Once all the operations have been executed, the selected plugins will appear as installed 
+   Once all the operations have been selected, we proceed to execute them. For this, at the right bottom panel we have a tool bar with the action ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/to_install_icon.png). This action **execute automatically all operation** that we have selected. When you click on the icon, Plugin manager is locked until all operation have been executed. Once all the operations have been executed, the status of the selected plugins changes as shown in the Figure 4. The selected plugins will appear as installed 
 ![installed_plugin](https://github.com/I2PC/scipion/wiki/images/guis/checked_icon.png). 
 
    if there is an error in the installation process, in the operations list the operation will appear as not executed ![error_icon,  width=1](https://github.com/I2PC/scipion/wiki/images/guis/error_icon.png), otherwise it will appear as executed icon ![executed_operation](https://github.com/I2PC/scipion/wiki/images/guis/installed.png).
