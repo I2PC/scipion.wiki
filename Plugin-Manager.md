@@ -60,7 +60,7 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
 1. **Step 1: Uncheck the selected plugin** (we have two option)
 
-   * Click on the INSTALLED icon  ![checked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png).
+   * Click on the INSTALLED icon  ![installed_plugin](https://github.com/I2PC/scipion/wiki/images/guis/checked_icon.png).
    * Right-click on the plugin name and select the **UNINSTALL** option 
 
        ![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_right_click.png).
