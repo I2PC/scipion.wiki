@@ -22,7 +22,7 @@ Top right panel displays information for the selected plugin, such as name, vers
 At the bigining, all plugins are uninstalled and appears with the **UNINSTALLED** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png)).
 If you want to install any plugin, you need to do the following two steps.
 
-1. **Step 1: Check the selected plugin** (we have two option)
+1. **Step 1: Check the selected plugin** (we have two options)
 
    * Click on the UNINSTALLED icon  ![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png).
    * Right-click on the plugin name and select the **INSTALL** option 
@@ -63,7 +63,7 @@ If you want to install any plugin, you need to do the following two steps.
 
 In the same way that we install a set of plugins, we can uninstall them. For this, we need to select an installed plugin and follow these steps.
 
-1. **Step 1: Uncheck the selected plugin** (we have two option)
+1. **Step 1: Uncheck the selected plugin** (we have two options)
 
    * Click on the INSTALLED icon  ![uninstalled_plugin](https://github.com/I2PC/scipion/wiki/images/guis/checked_icon.png).
    * Right-click on the plugin name and select the **UNINSTALL** option 
@@ -93,14 +93,14 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
   ![update_plugin_option](https://github.com/I2PC/scipion/wiki/images/guis/update_plugin_option.png).
 
-   In this cases, the selected plugin icon change to **TO UPDATE** icon ![update_icon](https://github.com/I2PC/scipion/wiki/images/guis/update_icon.png) and the operation is shown in the bottom 
+   In this case, the selected plugin icon change to **TO UPDATE** icon ![update_icon](https://github.com/I2PC/scipion/wiki/images/guis/update_icon.png) and the operation is shown in the bottom 
    right panel on the **Operations** tab (Figure 9)
 
 
    ![update_plugin_operation](https://github.com/I2PC/scipion/wiki/images/guis/update_operation.png)
    Figure 9. Uninstalling plugins
 
-   To execute the selected operation only we need to press the **execute operation** icon ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/to_install_icon.png)
+   To execute the selected operation only we need to press the **execute operation** icon ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/to_install_icon.png) like **Install** or **Uninstall** any plugin or binary
 
 **Plugin Manager Glosary**
 
