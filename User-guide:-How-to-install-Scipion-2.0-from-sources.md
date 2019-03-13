@@ -56,7 +56,7 @@ The following table contains the current compatibility of the plugins that use C
 
 **Configure**
 
-After installing the [dependencies](#step2-dependencies), you can proceed to generate configuration files. If you had a previous Scipion installation, it is a good idea to make a rename your current config files  `~/.config/scipion/scipion.conf` and `<your_scipion_home>/config/scipion.conf`. Now run:
+After installing the [dependencies](#step2-dependencies), you can proceed to generate configuration files. If you had a previous Scipion installation, it is a good idea to rename your current config files  `~/.config/scipion/scipion.conf` and `<your_scipion_home>/config/scipion.conf`. Now run:
 
     cd scipion
     ./scipion config
