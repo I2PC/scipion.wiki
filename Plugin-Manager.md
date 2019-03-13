@@ -1,6 +1,3 @@
-***
-# PLUGIN MANAGER
-***
 This page aims to introduce you to the usage of Scipion Plugin Manager which is a friendly application to manage everything related to the installation of the Scipion plugins.
 
 ## Where is it?
