@@ -51,6 +51,7 @@ The following table contains the current compatibility of the plugins that use C
 | motioncorr 	|          	|         	|         	|         	|          	|   &#9745; |     &#9745; |&#9745; |
 |    gctf    	|&#9745; |&#9745; |&#9745; |&#9745;|&#9745;|&#9745; |          	|          	|
 | gautomatch 	|          	|          	|          	|&#9745;|&#9745;|&#9745;|          	|          	|
+|   xmipp       |          	|         	|         	|         	|          	|   &#9745; |          	|          	|
 
 ### Step3: Configure and Install
 
