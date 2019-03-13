@@ -5,7 +5,7 @@ This page aims to introduce you to the usage of Scipion Plugin Manager which is 
 
 **Where is it?**
 
-After running Scipion software from the command line, the project manager is displayed and we select from Configuration menu the Plugins option (Figure 1).
+After launching Scipion from the command line ( `./scipion` ) we will see the project manager window. Here we click on  the Configuration menu to select the Plugins option (Figure 1).
 
 ![Scipion projects manager](https://github.com/I2PC/scipion/wiki/images/guis/scipion_config_menu.png) 
  Figure 1. Scipion project manager
@@ -13,17 +13,17 @@ After running Scipion software from the command line, the project manager is dis
 
 **Plugin Manager**
 
-After Plugins option is selected, the Plugin Manager interface is shown (Figure 2).
+Now you will see the Plugin Manager interface (Figure 2).
 
 ![Plugin manager GUI](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager.png)
 Figure 2. Plugin manager
 
-To the left all Scipion plugins are listed. The tree menu is loaded from PyPi with the latest releases plugins names. 
-Top right panel displays information for the selected plugin, such as name, version, release date, plugin description, url and the authors.
+On the left we can see the list of all available plugins. 
+Top right panel displays information for the selected plugin loaded from Pypi, such as name, version, release date, plugin description, url and the authors.
 
 **Installing plugins**
 
-At the bigining, all plugins are uninstalled and appears with the **UNINSTALLED** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png)).
+At the begining, all plugins are uninstalled and appear with the **UNINSTALLED** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/unchecked_icon.png)).
 If you want to install any plugin, you need to do the following two steps.
 
 1. **Step 1: Check the selected plugin** (we have two options)
