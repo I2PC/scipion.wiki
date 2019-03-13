@@ -47,17 +47,17 @@ If you want to install any plugin, you need to do the following two steps.
 
    if there is an error in the installation process, in the operations list the operation will appear as not executed ![error_icon,  width=1](https://github.com/I2PC/scipion/wiki/images/guis/error_icon.png), otherwise it will appear as executed ![executed_operation](https://github.com/I2PC/scipion/wiki/images/guis/installed.png).
 
-   Before execute all operations, we can to **cancel any operation** by selecting one and clicking on the action ![cancel_operations](https://github.com/I2PC/scipion/wiki/images/guis/delete_operation_icon.png) or right-click on the plugin name and select de **Undo** operation ![undo_operations](https://github.com/I2PC/scipion/wiki/images/guis/undo_icon.png).In the same way, we can to change the number of processors with which we want all the selected operations to be executed. By default it is 4 processors.
+   Before execute all operations, we can to **cancel any operation** by selecting one and clicking on the action ![cancel_operations](https://github.com/I2PC/scipion/wiki/images/guis/delete_operation_icon.png) or right-click on the plugin name and select de **Undo** operation ![undo_operations](https://github.com/I2PC/scipion/wiki/images/guis/undo_icon.png). In the same way, we can to change the number of processors with which we want all the selected operations to be executed. By default it is 4 processors.
 
       ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/execute_operation.png)
        Figure 4. Installed plugin 
 
-   Until Plugin manager execute the operations, on the **Output log** tab from the bottom rigth panel, we can observe the operations logs on the **Plugin.log** tab as the Figure 5 shows. If there are errors when executing these operations, **Plugin.error** shows a detailed list of these.
+   Until Plugin manager execute the operations, on the **Output log** tab from the bottom rigth panel, we can observe the operations logs in the **Plugin.log** tab as the Figure 5 shows. If there are errors when executing these operations, **Plugin.error** shows a detailed list of these.
 
    ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/plugin_manager_logs.png)
     Figure 5. Plugin manager logs
 
-   When a plugin is installed, the binaries list is added to the plugin on the tree in the left panel. If we want to observe the binaries list we need to expand the plugin as shown in the Figure 6. It is important to mention that only the binaries that were defined by default in the plugin will be installed. If we need to **install** another or anothers **binaries** of any plugin, we just only to do the same procedure to install a plugin. 
+   When a plugin is installed, the binaries list is added to the plugin on the tree in the left panel. If we want to show the binaries list we need to expand the plugin as shown in the Figure 6. It is important to mention that only the binaries that were defined by default in the plugin will be installed. If we need to **install** another or anothers **binaries** of any plugin, we just only to do the same procedure to install a plugin. 
 
     ![execute_all_operations](https://github.com/I2PC/scipion/wiki/images/guis/binaries_list.png)
     Figure 6. Scipion-em-grigoriefflab binaries
@@ -74,7 +74,7 @@ In the same way that we install a set of plugins, we can uninstall them. For thi
 
        ![uninstall_plugin](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_plugin.png).
 
-   In both cases, the selected plugin icon change to **TO INSTALL** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_icon.png)) and the operation is shown in the bottom 
+   In both cases, the selected plugin icon change to **TO UNINSTALL** icon (![unchecked_icon](https://github.com/I2PC/scipion/wiki/images/guis/uninstall_icon.png)) and the operation is shown in the bottom 
    right panel on the **Operations** tab. We can select more than one plugin to uninstall  (Figure 7)
 
 
