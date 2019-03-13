@@ -99,45 +99,67 @@ If you have problems compiling Scipion, see [Troubleshooting](https://github.com
 
 
 Scipion can use many EM plugins. It is almost **mandatory to install `scipion-em-xmipp`** (i.e. Scipion will run without it but with very limited functionality). 
-* **For developers**: Developers might want to build xmipp from the latest development version, please head [here](https://github.com/I2PC/xmipp/wiki/Migrating-branches-from-nonPluginized-Scipion-to-the-new-Scipion-Xmipp-structure#xmipp) if this is your case.
-* **For users**: To list and install plugins, you can run Scipion (in your Scipion folder, run `./scipion` ) and use the [Plugin Manager](Plugin-Manager) (recommended) or, alternatively, use the command line tool as explained here.
- 
-You can see the up-to-date list of available plugins with this command:
+* **For developers**: Developers might want to build xmipp from the latest development version, please head [here](https://github.com/I2PC/xmipp/wiki/Migrating-branches-from-nonPluginized-Scipion-to-the-new-Scipion-Xmipp-structure#xmipp) if this is your case. You might also want to check how to [[install plugins from the command line|Developer guide: Installing plugins from the command line]].
+* **For users**: To list and install plugins including Xmipp, you can use the Plugin manager as shown below (recommended) or  alternatively, use the [[command line tool|Developer guide: Installing plugins from the command line]] mentioned for developers.
+    * Run Scipion
+    ```
+    ./scipion
+    ```
+    Because we haven't installed xmipp yet, you'll see a message saying something like this in the terminal:
+    
+    ```
+    Scipion v2.0 (2019-03-12) Diocletian (release-2.0.0-fixes 50b9908)
 
-    ./scipion installp --help
+    >>>>> python  /home/yaiza/Desktop/scipion/pyworkflow/apps/pw_manager.py 
 
-To install one of the plugins from the list (by default, all plugins are installed in `software/lib/python2.7/site-packages` and their binaries in `software/em`), run the install command with the name of the package. For example, to install Xmipp3:
+     >>> WARNING: Xmipp binaries not found. Ghost active.....BOOOOOO!
+      > Please install Xmipp to get full functionality. 
+    (Configuration->Plugins->scipion-em-xmipp in Scipion manager window)
 
-    ./scipion installp -p scipion-em-xmipp -j 5
+    ```
+    
+    * Open Plugin Manager (it will take a minute to load)
 
-You may replace `-j 5` by the number of cores available in your machine or remove it altogether if you only wish to use one (will be quite slow). You can also install multiple packages with a single install command:
+    [[images/guis/scipion_config_menu.png|Scipion projects manager]]
+    
+    * Select Xmipp to install it by clicking on the empty checkbox on the left. 
+    
+    [[images/guis/plugin_manager_install_xmipp.png|install xmipp]]
+    
+    * Add the number of processors you'd like to use (the more, the merrier!). Then click on the install button on the operations tab
+    
+    [[images/guis/plugin_manager_install_xmipp_install_button.png|install xmipp]]
+    
+    * Now we can check the progress on the Output log tab (or go make some coffee, Xmipp installation will take a bit!). 
+    You might have to refresh the logs by clicking on the refresh symbol on the right. Please note that messages might not appear in order if we are using more than 1 processor.
 
-    ./scipion installp -p scipion-em-xmipp -j 5 -p scipion-em-relion -j 5 -p scipion-em-grigoriefflab
+    [[images/guis/plugin_manager_xmipp_install_logs.png|install xmipp logs]]
+    
+    * When the operation gets a green check, it's done!
+    
+    [[images/guis/plugin_manager_xmipp_done.png|install xmipp logs]]
+    
+    **Note**: if xmipp installation fails, you might have to uninstall it with the plugin manager:
 
-Or you can install a plugin and its binaries in two steps. For this, first we install the plugin without binaries:
+    [[images/guis/plugin_manager_xmipp_uninstall.png|uninstall xmipp]]
+    
+    And manually remove leftover elements:
+    
+    ```
+    rm -rf software/em/xmipp*
+    ```
+    
+    * Now when we close and re-launch Scipion, we should get no messages.
 
-    ./scipion installp -p scipion-em-relion -j 5 --noBin
+    ```` ./scipion
 
-Then we list available binary versions:
+    Scipion v2.0 (2019-03-12) Diocletian (release-2.0.0-fixes 50b9908)
 
-    ./scipion installb --help
+    >>>>> python  /home/yaiza/Desktop/scipion/pyworkflow/apps/pw_manager.py 
+    ````
+    
+Please refer to the [Plugin manager guide](Plugin-Manager) to get more details about plugin installation options.
 
-This should show something like:
-```
-[. . . ]
-Example: /home/yaiza/git/scipion/scipion installb ctffind4 unblur-1.0.15
-
-Available binaries: ([ ] not installed, [X] seems already installed)
-	         relion       1.4 [ ]     1.4f [ ]      2.0 [ ]      2.1 [ ]      3.0 [ ]
-	       xmippBin   3.18.08 [ ]
-	       xmippSrc   3.18.08 [ ]
-```
-Now we can install our preferred binaries:
-
-    scipion installb relion-3.0 -j 5
-
-**Note**: some EM packages may have extra requirements that need to 
-be installed. 
 
 ### Step 5: Cleaning up (Optional)
 
