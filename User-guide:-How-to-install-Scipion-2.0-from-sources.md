@@ -18,7 +18,7 @@ Clone Scipion repository (install **git** if not present in your system):
     cd scipion 
     git checkout release-2.0.0-fixes
 
-Git will create a `scipion` directory under your current path;
+Git will create a `scipion2` directory under your current path;
 you do not need to create it manually.
 
 ### Step2: Dependencies
