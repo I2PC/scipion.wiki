@@ -92,7 +92,7 @@ Figure 7. Uninstalling plugins
 
 ### Step 2: Execute all selected operations
 
-Same as Step 2 to [Install Plugins](##step-2-execute-all-selected-operations)
+Same as Step 2 to [Install Plugins](#step-2-execute-all-selected-operations)
 
 
 ## Updating plugins
