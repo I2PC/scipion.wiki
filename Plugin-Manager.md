@@ -1,7 +1,9 @@
 ***
 **PLUGIN MANAGER**
 ***
-This page aims to introduce you to the usage of Scipion Plugin Manager. After running Scipion software from the command line, the projects manager is displayed and we select from Configuration menu the Plugins option (Figure 1).
+This page aims to introduce you to the usage of Scipion Plugin Manager which is a friendly application to manage everything related to the installation of the Scipion plugins.
+
+After running Scipion software from the command line, the projects manager is displayed and we select from Configuration menu the Plugins option (Figure 1).
 
 ![Scipion projects manager](https://github.com/I2PC/scipion/wiki/images/guis/scipion_config_menu.png) 
  Figure 1. Scipion project manager
