@@ -44,7 +44,7 @@ You can install them with (this example is for Debian/Ubuntu distros.
 
 * For OpenSUSE 15.0
 
-# libreadline8
+#libreadline8
 
 * For Centos6
 
