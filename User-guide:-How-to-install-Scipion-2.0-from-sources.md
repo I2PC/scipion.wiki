@@ -38,6 +38,14 @@ You can install them with (this example is for Debian/Ubuntu distros.
 
 `sudo apt-get install gcc-5 g++-5 cmake openjdk-8-jdk libxft-dev libssl-dev libxext-dev libxml2-dev libreadline7 libquadmath0 libxslt1-dev libopenmpi-dev openmpi-bin  libxss-dev libgsl-dev libx11-dev gfortran libfreetype6-dev scons libfftw3-dev libopencv-dev curl`
 
+* For OpenSUSE 42.3
+
+`sudo zypper in cmake java-1_8_0-openjdk-devel libXft-devel-32bit openssl-devel libXext-devel-32bit libxml2-devel-32bit libreadline6 libquadmath0 libxslt1 openmpi-devel libX11-devel-32bit libgfortran4 gcc-fortran ..libfreetype6 scons libfftw3-3 fftw3-devel libfftw3_threads3 libopencv3_1 curl`
+
+* For OpenSUSE 15.0
+
+# libreadline8
+
 * **Note 1** - gcc and g++
 
 You might already have g++ and gcc installed, but it is important to have version 5 for compatibility with certain plugins like Xmipp3. Apart from installing them, you'll need to set them as defaults (e.g. updating the links resulting of typing `which gcc` and `which g++` to point to `gcc-5` and `g++-5` respectively, or using update alternatives as suggested [here](https://askubuntu.com/questions/1087150/install-gcc-5-on-ubuntu-18-04) ).
