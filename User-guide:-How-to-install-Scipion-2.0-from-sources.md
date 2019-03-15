@@ -50,9 +50,9 @@ You can install them with (this example is for Debian/Ubuntu distros.
 
 `sudo yum install gcc gcc-c++ cmake java-1.8.0-openjdk-devel libXft-devel openssl-devel libXext-devel libxml2-devel readline-devel libquadmath libxslt-devel openmpi-devel libX11-devel libgfortran freetype-devel scons fftw-devel opencv-devel curl centos-release-scl devtoolset-4 python27`
 
- > To be able to run python 2.7, run `scl enable python27 bash`.
+ > To be able to run python 2.7 (Scipion requirement), run `scl enable python27 bash`.
 
- > To activate gcc-5/g++-5, run `scl enable devtoolset-4 bash`
+ > To activate gcc-5/g++-5 (requirement to compile Xmipp), run `scl enable devtoolset-4 bash`
 
 * **Note 1** - gcc and g++
 
