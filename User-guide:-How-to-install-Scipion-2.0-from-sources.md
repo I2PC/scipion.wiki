@@ -52,7 +52,7 @@ You can install them with (this example is for Debian/Ubuntu distros.
 
  > To be able to run python 2.7 (Scipion requirement), run `scl enable python27 bash`.
 
- > To activate gcc-5/g++-5 (requirement to compile Xmipp), run `scl enable devtoolset-4 bash`
+ > To activate gcc-5/g++-5 (requirement to compile Xmipp), run `scl enable devtoolset-4 bash`.
 
 * **Note 1** - gcc and g++
 
