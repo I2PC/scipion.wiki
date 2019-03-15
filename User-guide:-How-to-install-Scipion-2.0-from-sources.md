@@ -46,7 +46,7 @@ You can install them with (this example is for Debian/Ubuntu distros.
 
 #libreadline8
 
-* For Centos6
+* For Centos 6 and 7
 
 `sudo yum install gcc gcc-c++ centos-release-scl python27 cmake java-1.8.0-openjdk-devel libXft-devel openssl-devel libXext-devel libxml2-devel readline-devel libquadmath libxslt-devel openmpi-devel libX11-devel libgfortran freetype-devel scons fftw-devel opencv-devel curl`
 
