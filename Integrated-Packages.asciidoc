@@ -1,6 +1,8 @@
 image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
 
+IMPORTANT: This page is outdated. To see which software versions we support at the moment, check out individual plugin pages in https://github.com/scipion-em repository.
+
 Below you can find the list of currently supported packages (and their versions).
 If you want to know which tools are integrated from each package, take a look
 at the link:Integrated-Protocols[integrated protocols] page.
