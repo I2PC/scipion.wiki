@@ -15,7 +15,7 @@ A VirtualBox virtual appliance, that you could easily launch from your own compu
 
 1.5. Start it and login with user scipion and password scipionICS.
 By default the virtual machine screen is quite small, to resize it open a terminal and type
-xrandr -q and choose the resolution that fits better your laptop screen and then set it up with xrandr -s wxh (e.g. 128x1024).
+xrandr -q and choose the resolution that fits better your laptop screen and then set it up with xrandr -s wxh (e.g. 1280x1024).
 
 You can open Scipion by clicking on the desktop shortcut.
 
