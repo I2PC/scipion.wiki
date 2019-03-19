@@ -15,7 +15,7 @@ this installation fresh in a new folder.
 Clone Scipion repository (install **git** if not present in your system):
 
     git clone https://github.com/I2PC/scipion.git scipion2
-    cd scipion 
+    cd scipion2 
     git checkout release-2.0.0-fixes
 
 Git will create a `scipion2` directory under your current path;
@@ -77,7 +77,7 @@ The following table contains the current compatibility of the plugins that use C
 
 After installing the [dependencies](#step2-dependencies), you can proceed to generate configuration files. If you had a previous Scipion installation, it is a good idea to rename your current config files  `~/.config/scipion/scipion.conf` and `<your_scipion_home>/config/scipion.conf`. Now run:
 
-    cd scipion
+    cd scipion2
     ./scipion config
 
 You will be asked to share **scipion usage only** data. Sharing [usage data](https://github.com/I2PC/scipion/wiki/Collecting-Usage-Statistics-for-Scipion) will help to make Scipion better.
@@ -86,7 +86,7 @@ This command will generate the configuration files (if not present)
 and will try to automatically find configuration paths. 
 
 If everything is OK (all green in the output) you can proceed to the next step. If there
-is a problem (red colored output), you will need to edit `config/scipion.conf`
+is a problem (red coloured output), you will need to edit `config/scipion.conf`
 file in your preferred text editor and run `./scipion config` again.
 
 One known change for Ubuntu 18 are the MPI paths in `<your_scipion_home>/config/scipion.conf`:
@@ -99,8 +99,7 @@ Read more about [editing the configuration file](Scipion-Configuration).
 
 The file `config/hosts.conf` contains
 some properties of the execution machine. This configuration file is particularly important for
-clusters that use a Queue System. If you are installing Scipion on a cluster, you probably will want 
-to check [how to configure an execution host](Host-Configuration).
+clusters that use a Queue System. If you are installing Scipion on a cluster, you probably will want to check [how to configure an execution host](Host-Configuration).
 
 
 **Compile**
