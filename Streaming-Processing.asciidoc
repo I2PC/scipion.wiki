@@ -75,7 +75,8 @@ where 'label' is what will be shown in the form, 'defaultValue' will be the defa
 scipion python scripts/scipionbox_preprocess_basic.py path/to/workflow.json
 ----
 . Create the project using the input: the second step would be to use those values captured and create a scipion project accordingly. In this case you have 2 options:
-* *A*.- Use SCIPION as an API to create the project following your pipeline design. This is the case for scripts/cipionbox_wizard_scilifelab.py.
+* *A*.- Use SCIPION as an API to create the project following your pipeline design. This is the case for: https://github.com/delarosatrevin/scipion-session or https://github.com/azazellochg/scipion-session-lmb
+
 * *B*.- Generate a "json" file, usually based on a template, that will be completed with the data requested in the previous step. This is the case of the demo script(scripts/scipionbox_wizard_demo.py). Is in this case that, once you have your "workflow.json" you can run a script to create the project based on that workflow like:
 +
 ----
@@ -89,6 +90,9 @@ scipion python scripts/schedule_project.py name="session1234"+
 ----
 +
 
-If using scipion as an API, you may want to Start the protocols ate the same step (*A* case)
+If using scipion as an API, you may want to Start the protocols at the same step (*A* case)
 
 After this, you will have Scipion up and running actively looking for new acquisitions and following the steps in your customized workflow.
+
+
+If you look for inspiration, you can find workflow examples in the scipion workflows repository: http://workflows.scipion.i2pc.es/
