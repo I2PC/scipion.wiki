@@ -46,15 +46,11 @@ You can install them with (this example is for Debian/Ubuntu distros.
 
 `sudo zypper in gcc-c++ cmake java-1_8_0-openjdk-devel libXft-devel-32bit openssl-devel libXext-devel-32bit libxml2-devel-32bit libreadline6 libquadmath0 libxslt1 openmpi-devel libXss1 libX11-devel-32bit libgfortran4 gcc-fortran libfreetype6 scons libfftw3-3 fftw3-devel libfftw3_threads3 libopencv3_3 curl`
 
-#libreadline8
-
 * For Centos 6 and Centos 7
 
 `sudo yum install gcc gcc-c++ cmake java-1.8.0-openjdk-devel libXft-devel openssl-devel libXext-devel libxml2-devel readline-devel libquadmath libxslt-devel openmpi-devel libX11-devel libgfortran freetype-devel scons fftw-devel opencv-devel curl centos-release-scl devtoolset-4 python27`
 
  > Centos6: To be able to run python 2.7 (Scipion requirement), run `scl enable python27 bash`.
-
- > To activate gcc-5/g++-5 (requirement to compile Xmipp), run `scl enable devtoolset-4 bash`.
 
 * **Note 1** - gcc and g++
 
