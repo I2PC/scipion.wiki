@@ -85,6 +85,11 @@ If everything is OK (all green in the output) you can proceed to the next step. 
 is a problem (red coloured output), you will need to edit `config/scipion.conf`
 file in your preferred text editor and run `./scipion config` again.
 
+NOTE: You can tell scipion to use a specific config file at execution time with
+`scipion --config [SCIPION CONFIG FILE] `
+In this case, the config file should be "complete", a merge fo both config files.
+This could be useful to centralize configuration in clusters avoiding the "user config" file.
+
 One known change for Ubuntu 18 are the MPI paths in `<your_scipion_home>/config/scipion.conf`:
 ```
 MPI_LIBDIR = /usr/lib/x86_64-linux-gnu/openmpi/lib
