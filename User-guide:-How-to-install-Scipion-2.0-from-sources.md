@@ -14,8 +14,9 @@ this installation fresh in a new folder.
 
 Clone Scipion repository (install **git** if not present in your system):
 
-    git clone https://github.com/I2PC/scipion.git scipion2
+    git clone --depth 1 https://github.com/I2PC/scipion.git scipion2
     cd scipion2 
+    git fetch --depth 1 origin release-2.0.0-fixes:release-2.0.0-fixes
     git checkout release-2.0.0-fixes
 
 Git will create a `scipion2` directory under your current path;
