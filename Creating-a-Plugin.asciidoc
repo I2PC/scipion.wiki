@@ -600,18 +600,19 @@ https://packaging.python.org/tutorials/distributing-packages/#create-an-account[
 [packaging guide]())
     ```bash
     cd $PLUGIN_HOME
+    rm -rf dist/*    # To clean the already uploaded modules
     python setup.py sdist
     ```
     It is convenient to check your `*egg-info/SOURCES.TXT` and see if you miss any file (pay special attention to
     non-python files that you might have forgot to include in `MANIFEST.in` or in your `setup.py`, like the logo).
 
 * Upload the distribution **WITH EARLIEST COMPATIBLE SCIPION VERSION IN THE COMMENTS**. 
-```bash
-cd $PLUGIN_HOME && twine upload dist/* -c "scipion-1.2"
-```
+    ```bash
+    cd $PLUGIN_HOME && twine upload dist/* -c "scipion-1.2"
+    ```
     This means that this release we're uploading will be available for Scipion version 1.2 or higher. 
     The scipion version must follow the pattern used above (scipion-X.Y(.Z))
-    Now our plugin is on [pypi](https://pypi.org/project/scipion-em-relion/).
+    Now our plugin is on https://pypi.org/project/scipion-em-relion/[pypi].
     
 ==== Install from pip
 
