@@ -3,6 +3,9 @@
 
 image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250]
 ***
+= ATTENTION: page migrated 
+DO NOT UPDATE THIS PAGE. UPDATE THE ONE IN https://scipion-em.github.io/docs/developer/creating-a-protocol.html
+
 In Scipion, we define _Protocol_ as a processing task that involves the
 execution of several steps. Each step can execute Python code or call
 external programs to perform specific sub-tasks. When designing a new
