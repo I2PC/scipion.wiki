@@ -1,3 +1,7 @@
+# PAGE MIGRATED. DONT UPDATE HERE.
+Please go to https://scipion-em.github.io/docs/docs/user/plugin-manager.html and make updates there. Thanks!
+
+
 This page aims to introduce you to the usage of Scipion Plugin Manager which is a friendly application to manage everything related to the installation of the Scipion plugins.
 
 ## Where is it?
