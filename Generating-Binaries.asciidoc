@@ -86,7 +86,7 @@ git clone --depth 1 https://github.com/I2PC/scipion.git -b branch-name
 
 * Generate the Source zipped tar
 ----
-python scipion/scripts/tar.py source
+python scipion/pyworkflow/install/tar.py source
 ----
 
 This script will create the zipped tar file skipping temporary files and build artifacts.
@@ -105,7 +105,7 @@ cd scipion
 ./scipion config
 ./scipion install --binary -j 5 
 cd ..
-python scipion/scripts/tar.py linux64
+python scipion/pyworkflow/install//tar.py linux64
 ----
 
 In this CentOS machine the `./scipion config` should complain about the MPI variables.
