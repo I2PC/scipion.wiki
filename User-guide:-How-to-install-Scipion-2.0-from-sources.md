@@ -27,7 +27,7 @@ you do not need to create it manually.
 
 To install Scipion from source, some development libraries are required.
 You can install them with (this example is for Debian/Ubuntu distros.
-(in Ubuntu the command lsb_release -a returns the version)
+(in Ubuntu the command `lsb_release -a` returns the version)
 
 * For ubuntu 16:
 
