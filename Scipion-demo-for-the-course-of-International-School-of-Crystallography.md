@@ -21,3 +21,28 @@ You can open Scipion by clicking on the desktop shortcut. There are two demo pro
 
 2. To use a virtual machine on Amazon cloud (AWS):
 A number of AWS instances will be ready during the session to be used by the students. Connections details will be given at that time, and the only required software will be a web browser and a reasonable internet connection.
+
+
+## Launching an acquisition simulation
+Go to a terminal and run
+```
+scipion python em-facilities/complex_workflow_demo.py
+```
+This will open a form to set up the preprocessing workflow. Firstly, you must introduce a 'User Name' and 'Sample Name' .
+
+All the parameters in the 'pre-processing' section are optional and the default values are fine for the demo data set. However you can play setting the parameters in some way. For instance:
+ * We know that the sample belongs to the 'd2' symmetry group.
+ * The movies have 16 frames, thus you want to skip some of them by indicating a 'Frames range'
+ * The manual picking can be skipped if we choose the Eman2 Sparx protocol and setting an 'estimated particle size' of 250A
+ * We can add optional protocols with the corresponding check boxes. The 'Optical flow' protocol performs a refined local alignment. On the other hand, 'Xmipp Ransac' and 'Eman Initial Volume' estimate a set of initial volumes, then if selected the workflow will include the 'Xmipp swarm' protocol that find a consensus initial volume.
+
+For the 'GPU usage' section, if you are running AWS machine, we strongly recommend to set the GPU id for MotionCor2 at '0' (leaving the rest at '-1').
+Alternatively, if you are running Scipion in a VirtualBox machine you are not able to use GPU acceleration, therefore remain all the GPU ids at '-1'.
+
+Now, we are able to start the simulation acquisition by clicking on 'Create New Session'.
+
+A Scipion windows should be opened showing a project according to the parameters introduced in the form. A Scipion project is made of a tree of individual boxes that we call 'protocols'. Every protocol performs a single operation such as align movies, estimate the CTFs, pick particles...
+
+This project is fully scheduled, so after a while, the 'import movies' protocol will start to take movies and the data will flow down to the child protocols as it's ready to be processed.
+
+
