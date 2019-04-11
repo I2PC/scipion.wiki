@@ -32,8 +32,8 @@ This will open a form to set up the preprocessing workflow. Firstly, you must in
 
 All the parameters in the 'pre-processing' section are optional and the default values are fine for the demo data set. However you can play setting the parameters in some way. For instance:
  * We know that the sample belongs to the 'd2' symmetry group.
- * The movies have 16 frames, thus you want to skip some of them by indicating a 'Frames range'
- * The manual picking can be skipped if we choose the Eman2 Sparx protocol and setting an 'estimated particle size' of 250A
+ * The movies have 16 frames, thus you cat skip some of them by indicating a certain 'Frames range'.
+ * The manual picking can be skipped if we choose the Eman2 Sparx protocol and setting an 'estimated particle size' of 250A.  **Eman2 must to be installed!**
  * We can add optional protocols with the corresponding check boxes. The 'Optical flow' protocol performs a refined local alignment. On the other hand, 'Xmipp Ransac' and 'Eman Initial Volume' estimate a set of initial volumes, then if selected the workflow will include the 'Xmipp swarm' protocol that find a consensus initial volume.
 
 For the 'GPU usage' section, if you are running AWS machine, we strongly recommend to set the GPU id for MotionCor2 at '0' (leaving the rest at '-1').
