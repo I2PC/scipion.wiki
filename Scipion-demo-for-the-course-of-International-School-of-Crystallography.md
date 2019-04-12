@@ -26,7 +26,7 @@ A number of AWS instances will be ready during the session to be used by the stu
 ## Acquisition simulation project
 During the course we will simulate a real acquisition in order to see how Scipion acts while data is continuously arriving (streaming mode).
 
-Since the lack of capablities using Virtual Box, we are not able to launch the simulation. However, we can visit an already processed workflow in order to understand what we will do.
+Since the lack of capablities using Virtual Box, we are not able to launch that simulation. However, we can visit an already processed workflow in order to understand what we will do.
 
 To open the already processed project run
 ```
