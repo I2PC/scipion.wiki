@@ -34,7 +34,7 @@ cd scipion
 ./scipion project Acquisition_Simulation
 ```
 
-A Scipion window should be opened showing a project. A Scipion project is made of a tree of individual boxes that we call `protocols`. Every protocol performs a single operation such as align movies, estimate CTFs, pick particles...
+A Scipion window should be opened showing the project. A Scipion project is made of a tree of individual boxes that we call `protocols`. Every protocol performs a single operation such as align movies, estimate CTFs, pick particles...
 
 In this project, we have labeled/colored the protocols by sections. You can change the color mode by `Project`>`Toogle color mode` or `ctrl+t`. Even, you can add/edit labels clicking on `Project`>`Manage project labels` or `right-click` on a protocol and click `labels` to attach a label to a protocol.
 
