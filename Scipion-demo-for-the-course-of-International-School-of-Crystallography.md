@@ -17,7 +17,8 @@ A VirtualBox virtual appliance, that you could easily launch from your own compu
 By default the virtual machine screen is quite small, to resize it open a terminal and type
 xrandr -q and choose the resolution that fits better your laptop screen and then set it up with xrandr -s wxh (e.g. 1280x1024).
 
-You can open Scipion by clicking on the desktop shortcut. There are two demo projects to follow the session. Processing might be slow though since number of cores and RAM are virtualized and not very high.
+You can open Scipion by clicking on the desktop shortcut. There are two demo projects that you can visualize prior to the session (you could try to run some steps yourself but processing might be slow since number of cores and RAM are virtualized and not very high and GPU is not present).
+Project ScipionCombined shows a representative workflow where many of the Scipion possibilities are shown while project Acquisition_Simulation presents an example of a workflow for facilities.
 
 2. To use a virtual machine on Amazon cloud (AWS):
 A number of AWS instances will be ready during the session to be used by the students. Connections details will be given at that time, and the only required software will be a web browser and a reasonable internet connection.
