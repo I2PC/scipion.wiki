@@ -3,7 +3,7 @@ During the course we will simulate a real acquisition in order to see how Scipio
 
 Since the lack of capablities using Virtual Box, we are not able to launch that simulation. However, we can visit an already processed workflow in order to understand what we will do.
 
-To open the already processed project launch Scipion from the shortcut and choose the 'Acquisition_Simulation' project.
+To open the already processed project, launch Scipion from the shortcut and choose the 'Acquisition_Simulation' project.
 
 A Scipion window should be opened showing the project. A Scipion project is made of a tree of individual boxes that we call `protocols`. Every protocol performs a single operation such as align movies, estimate CTFs, pick particles...
 
@@ -14,15 +14,15 @@ We can see how the aligned movies looks by clicking on the `MotionCor2 - align m
 Afterwards, the CTF is estimated by two protocols (CTFfind4 and Xmipp) and, then, the `Xmipp - CTF consensus` performs a CTF quality evaluation in 3 different ways:
  * General criteria: Asserts if the defocus is in a certain range and if the astigmatism and the estimated resolution is below a certain threshold.
  * Xmipp criteria: Asserts several quality values assigned by Xmipp
- * Consensus criteria: Compare the two CTF estimations and check their compatibility.
+ * Consensus criteria: Compares the two CTF estimations and checks their compatibility.
 
 We can view the results of every protocol by clicking on it's box and then, clicking on the red button `Analyze Results`. Also, Scipion has implemented a `Summary Monitor` protocol that creates a HTML report to follow the acquisition from any web browser.
 
-At this point, two particles picking have been used, the `Eman - Sparx auto-pick` and the `Xmipp - manual-picking` is waiting to by launched. And two `consensus pickings` have been performed, one with the junction (OR) and other with all thos particles that coincide in both pickers (AND).
+In this case, two particles picking have been used, the `Eman - Sparx auto-pick` and the `Xmipp - manual-picking`. And two `consensus pickings` have been performed, one with the junction of the two pickings (OR) and other with all those particles that coincides in both pickers (AND).
 
 After extracting the particles, we perform a pruning to clean a bit the particles set following statistic analysis. Note that since the statistical analysis needs a certain among of particles, we include a trigger protocol that waits until a certain number of particles is reach to automatically continue with the workflow.
 
-Since the 2D-classifyers work with a static set of particles, the `Xmipp - triger data to classify` waits until a certain among of particles is reached and then, a closed output set of particles is given to fed the classifiers. We have added two independent methods to classify, one from Relion and the other from Xmipp.
+Since the 2D-classifyers work with a static set of particles, the `Xmipp - triger data to classify` ensures that a certain among of particles is ready and then, a closed set of particles is given to fed the classifiers. We have added two independent methods to classify, one from Relion and the other from Xmipp.
 
 The `Auto-class selection` takes those averages that seems fine to be used to fed the initial model protocols. Then, the `Xmipp - swarm init. vol.` performs a consensus between the `Eman - initial vol.`, `Xmipp - Recons. significans` and `Xmipp - Ransac` to give an initial volume.
 
