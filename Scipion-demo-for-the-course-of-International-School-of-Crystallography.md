@@ -24,7 +24,7 @@ A number of AWS instances will be ready during the session to be used by the stu
 
 
 ## Acquisition simulation demo
-In order to simulate a cryo-em acquisition we will run an script that, firstly, it takes movies from a data set, one by one every 30 seconds, to deposit it to a `~/microDepositions` folder and, secondly, it launches a Scipion pre-processing workflow to analyze the acquisition simulated in that folder.
+In order to simulate a cryo-em acquisition we will run an script that, firstly, it takes movies from a data set, one by one every 30 seconds, to deposit it to a `~/microDepositions` folder and, secondly, it launches a Scipion pre-processing workflow to analyze the acquisition simulation in that folder.
 
 To do that, go to a terminal and run
 ```
