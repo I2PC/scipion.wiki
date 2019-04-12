@@ -23,7 +23,7 @@ You can open Scipion by clicking on the desktop shortcut. There are two demo pro
 A number of AWS instances will be ready during the session to be used by the students. Connections details will be given at that time, and the only required software will be a web browser and a reasonable internet connection.
 
 
-## Launching an acquisition simulation
+## Acquisition simulation demo
 Go to a terminal and run
 ```
 cd scipion
@@ -63,12 +63,17 @@ After extracting the particles, we perform a pruning to clean a bit the particle
 
 Due to the limited resources that we have in this tutorial, we cannot are able to continue with the classification and the initial model estimation. However, we can open an already processed project to see how it would have continue. Therefore, close the project by clicking on the `Project`>`Exit`.
 
+## Acquisition simulation project
+
 To open the already project run
 ```
 cd scipion
 ./scipion project Acquisition_Simulation
 ```
-the project is basically the same. In this project, we have labeled/colored the protocol by sections. You can change the color mode by `Project`>`Toogle color mode` or `ctrl+t`. Even, you can add/edit the labels clicking on 
+the project is basically the same. In this project, we have labeled/colored the protocol by sections. You can change the color mode by `Project`>`Toogle color mode` or `ctrl+t`. Even, you can add/edit labels clicking on `Project`>`Manage project labels` and `right-click` a protocol and `labels` to attach a label to a protocol.
 
+We have brown colored the 2D-classification protocols. Since the 2D-classifyers works with a static set of particles, the `Xmipp - triger data to classify` waits until a certain among of particles is reach and, then, a closed output set of particles is given to fed the classifiers.
 
+The `Auto-class selection` takes those averages that seems fine to be used to fed the initial model protocols. Then, the `Xmipp - swarm init. vol.` performs a consensus between the `Eman - initial vol.`, `Xmipp - Recons. significans` and `Xmipp - Ransac` to give an initial volume.
 
+Finally, to keep monitoring the incoming particles coming from the new acquired movies, `Scipion - streamer` is launching several `Relion - 2D classifying` in batches.
