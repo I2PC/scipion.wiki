@@ -23,8 +23,42 @@ Project ScipionCombined shows a representative workflow where many of the Scipio
 2. To use a virtual machine on Amazon cloud (AWS):
 A number of AWS instances will be ready during the session to be used by the students. Connections details will be given at that time, and the only required software will be a web browser and a reasonable internet connection.
 
+## Acquisition simulation project
+During the course we will simulate a real acquisition in order to see how Scipion acts while data is continuously arriving (streaming mode).
 
-## Acquisition simulation demo
+Since the lack of capablities using Virtual Box, we are not able to launch the simulation. However, we can visit an already processed workflow in order to understand what we will do.
+
+To open the already processed project run
+```
+cd scipion
+./scipion project Acquisition_Simulation
+```
+
+A Scipion window should be opened showing a project. A Scipion project is made of a tree of individual boxes that we call `protocols`. Every protocol performs a single operation such as align movies, estimate CTFs, pick particles...
+
+In this project, we have labeled/colored the protocols by sections. You can change the color mode by `Project`>`Toogle color mode` or `ctrl+t`. Even, you can add/edit labels clicking on `Project`>`Manage project labels` or `right-click` on a protocol and click `labels` to attach a label to a protocol.
+
+We can see how the aligned movies looks by clicking on the `MotionCor2 - align movies` protocol and then, clicking on the red button `Analyze Results`.
+
+Afterwards, the CTF is estimated by two protocols (CTFfind4 and Xmipp) and, then, the `Xmipp - CTF consensus` performs a CTF quality evaluation in 3 different ways:
+ * General criteria: Asserts if the defocus is in a certain range and if the astigmatism and the estimated resolution is below a certain threshold.
+ * Xmipp criteria: Asserts several quality values assigned by Xmipp
+ * Consensus criteria: Compare the two CTF estimations and check their compatibility.
+
+We can view the results of every protocol by clicking on it's box and then, clicking on the red button `Analyze Results`. Also, Scipion has implemented a `Summary Monitor` protocol that creates a HTML report to follow the acquisition from any web browser.
+
+At this point, two particles picking have been used, the `Eman - Sparx auto-pick` and the `Xmipp - manual-picking` is waiting to by launched. And two `consensus pickings` have been performed, one with the junction (OR) and other with all thos particles that coincide in both pickers (AND).
+
+After extracting the particles, we perform a pruning to clean a bit the particles set following statistic analysis. Note that since the statistical analysis needs a certain among of particles, we include a trigger protocol that waits until a certain number of particles is reach to automatically continue with the workflow.
+
+Since the 2D-classifyers work with a static set of particles, the `Xmipp - triger data to classify` waits until a certain among of particles is reached and then, a closed output set of particles is given to fed the classifiers. We have added two independent methods to classify, one from Relion and the other from Xmipp.
+
+The `Auto-class selection` takes those averages that seems fine to be used to fed the initial model protocols. Then, the `Xmipp - swarm init. vol.` performs a consensus between the `Eman - initial vol.`, `Xmipp - Recons. significans` and `Xmipp - Ransac` to give an initial volume.
+
+Finally, to keep monitoring the incoming particles coming from the new acquired movies, `Scipion - streamer` is launching several `Relion - 2D classifying` in batches.
+
+
+## Acquisition simulation demo (only available during the course)
 In order to simulate a cryo-em acquisition we will run an script that, firstly, it takes movies from a data set, one by one every 30 seconds, to deposit it to a `~/microDepositions` folder and, secondly, it launches a Scipion pre-processing workflow to analyze the acquisition simulation in that folder.
 
 To do that, go to a terminal and run
@@ -66,17 +100,3 @@ After extracting the particles, we perform a pruning to clean a bit the particle
 
 Due to the limited resources that we have in this tutorial, we cannot are able to continue with the classification and the initial model estimation. However, we can open an already processed project to see how it would have continue. Therefore, close the project by clicking on the `Project`>`Exit`.
 
-## Acquisition simulation project
-
-To open the already processed project run
-```
-cd scipion
-./scipion project Acquisition_Simulation
-```
-the project is basically the same than before. In this project, we have labeled/colored the protocols by sections. You can change the color mode by `Project`>`Toogle color mode` or `ctrl+t`. Even, you can add/edit labels clicking on `Project`>`Manage project labels` or `right-click` on a protocol and click `labels` to attach a label to a protocol.
-
-Since the 2D-classifyers work with a static set of particles, the `Xmipp - triger data to classify` waits until a certain among of particles is reached and then, a closed output set of particles is given to fed the classifiers. We have added two independent methods to classify, one from Relion and the other from Xmipp.
-
-The `Auto-class selection` takes those averages that seems fine to be used to fed the initial model protocols. Then, the `Xmipp - swarm init. vol.` performs a consensus between the `Eman - initial vol.`, `Xmipp - Recons. significans` and `Xmipp - Ransac` to give an initial volume.
-
-Finally, to keep monitoring the incoming particles coming from the new acquired movies, `Scipion - streamer` is launching several `Relion - 2D classifying` in batches.
