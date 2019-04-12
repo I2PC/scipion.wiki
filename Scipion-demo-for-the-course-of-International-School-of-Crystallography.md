@@ -28,11 +28,7 @@ During the course we will simulate a real acquisition in order to see how Scipio
 
 Since the lack of capablities using Virtual Box, we are not able to launch that simulation. However, we can visit an already processed workflow in order to understand what we will do.
 
-To open the already processed project run
-```
-cd scipion
-./scipion project Acquisition_Simulation
-```
+To open the already processed project launch Scipion from the shortcut and choose the 'Acquisition_Simulation' project.
 
 A Scipion window should be opened showing the project. A Scipion project is made of a tree of individual boxes that we call `protocols`. Every protocol performs a single operation such as align movies, estimate CTFs, pick particles...
 
