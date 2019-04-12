@@ -26,23 +26,49 @@ A number of AWS instances will be ready during the session to be used by the stu
 ## Launching an acquisition simulation
 Go to a terminal and run
 ```
-scipion python em-facilities/complex_workflow_demo.py
+cd scipion
+./scipion python ~/em-facilities/acquisition_workflow_demo.py
 ```
-This will open a form to set up the preprocessing workflow. Firstly, you must introduce a 'User Name' and 'Sample Name' .
+This will open a form to set up the preprocessing workflow. Firstly, you must introduce a `User Name` and a `Sample Name`.
 
-All the parameters in the 'pre-processing' section are optional and the default values are fine for the demo data set. However you can play setting the parameters in some way. For instance:
- * We know that the sample belongs to the 'd2' symmetry group.
- * The movies have 16 frames, thus you cat skip some of them by indicating a certain 'Frames range'.
- * The manual picking can be skipped if we choose the Eman2 Sparx protocol and setting an 'estimated particle size' of 250A.  **Eman2 must to be installed!**
- * We can add optional protocols with the corresponding check boxes. The 'Optical flow' protocol performs a refined local alignment. On the other hand, 'Xmipp Ransac' and 'Eman Initial Volume' estimate a set of initial volumes, then if selected the workflow will include the 'Xmipp swarm' protocol that find a consensus initial volume.
+All the parameters in the `pre-processing` section are optional and the default values are fine enough for the demo data set. However you can play setting the parameters in some way. For instance:
+ * We know that the sample belongs to the `d2` symmetry group, this will be used in to estimate the initial model.
+ * The movies have 16 frames, thus you cat skip some of them by indicating a certain `Frames range`.
+ * The manual picking can be skipped if we set an `estimated particle size` of `250`A, getting in this way a fully automatic workflow.
+ * We can add optional protocols to estimate an initial volume using `Xmipp Ransac` and/or `Eman Initial Volume`, then if selected the workflow will include the `Xmipp swarm` protocol that find a consensus initial volume. Note that `Xmipp Significance` is always used to perform an initial model.
 
-For the 'GPU usage' section, if you are running AWS machine, we strongly recommend to set the GPU id for MotionCor2 at '0' (leaving the rest at '-1').
-Alternatively, if you are running Scipion in a VirtualBox machine you are not able to use GPU acceleration, therefore remain all the GPU ids at '-1'.
+For the `GPU usage` section, if you are running an AWS machine, we strongly recommend to set the MotionCor2's GPU id at `0` (leaving the rest at `-1`).
+Alternatively, if you are running Scipion in a VirtualBox machine you are not able to use GPU acceleration, therefore remain all the GPU ids at `-1`.
 
-Now, we are able to start the simulation acquisition by clicking on 'Create New Session'.
+Now, we are able to start the simulation acquisition by clicking on `Create New Session`.
 
-A Scipion windows should be opened showing a project according to the parameters introduced in the form. A Scipion project is made of a tree of individual boxes that we call 'protocols'. Every protocol performs a single operation such as align movies, estimate the CTFs, pick particles...
+A Scipion windows should be opened showing a project according to the parameters introduced in the form. A Scipion project is made of a tree of individual boxes that we call `protocols`. Every protocol performs a single operation such as align movies, estimate CTFs, pick particles...
 
-This project is fully scheduled, so after a while, the 'import movies' protocol will start to take movies and the data will flow down to the child protocols as it's ready to be processed.
+This project is fully scheduled, so after a while, the `Import Movies` protocol will start to take movies and the data will flow down to the child protocols as it is ready to be processed.
+
+The project is continuously changing as data is flowing all the time and Scipion automatically updates the status of every protocol periodically. However, you can manually update it by clicking on `Refresh` at top-right corner.
+
+After a while, some movies will be aligned. We can see how the aligned movies looks by clicking on the `Xmipp - corr. align.` or `MotionCor2 - align movies` protocol and, then, clicking on the red button `Analyze Results`.
+
+Afterwards, the CTF is estimated by two protocols (CTFfind4 and Xmipp) and, then, the `Xmipp - CTF consensus` performs a CTF quality evaluation in 3 different ways:
+ * General criteria: Asserts if the defocus is in a certain range and if the astigmatism and the estimated resolution is below a certain threshold.
+ * Xmipp criteria: Asserts several quality values assigned by Xmipp
+ * Consensus criteria: Compare the two CTF estimations and assert their compatibility.
+
+We can view the results of every protocol by clicking on it's box and, then, clicking on the red button `Analyze Results`. Also, Scipion has implemented a `Summary Monitor` protocol that creates a HTML report to follow the acquisition from any web browser. You can see it by clicking on the `Analyze Results` and `Open HTM Report`. Note: if `Summary Monitor` box is in green, please re-run it by `right-click`>`Edit`>`Restart`>`Execute`>`Yes`.
+
+Then, if you have fixed a particle size to 250A, the `Eman - Sparx auto-pick` have automatically picked some particles.  Alternatively, if no particle size has provided, the `Xmipp - manual-picking` is waiting to by launched. To launch it, `right-click` on the box and `click` on `Execute`. Now, two windows are open, one showing a micrograph and other listing the available micrographs and some parameters. Please, set a particle box size to about `70`pixels and pick some particles on the micrograph. Then, you can `Activate Training` to pass to a semiautomatic mode where multiple particle are automatically picked and you can refine it by adding new particles by clicking and/or deleting by `shift+click`. Once you are happy with the picking, click `+Coordinate` to save the results. Then, execute the `auto-picking` and the `consensus pickings` protocol in order to continue with the workflow.
+
+After extracting the particles, we perform a pruning to clean a bit the particles set following statistic analysis. Note that since the statistical analysis needs a certain among of particles, we include a trigger protocol that waits until a certain number of particles is reach to continue with the workflow.
+
+Due to the limited resources that we have in this tutorial, we cannot are able to continue with the classification and the initial model estimation. However, we can open an already processed project to see how it would have continue. Therefore, close the project by clicking on the `Project`>`Exit`.
+
+To open the already project run
+```
+cd scipion
+./scipion project Acquisition_Simulation
+```
+the project is basically the same. In this project, we have labeled/colored the protocol by sections. You can change the color mode by `Project`>`Toogle color mode` or `ctrl+t`. Even, you can add/edit the labels clicking on 
+
 
 
