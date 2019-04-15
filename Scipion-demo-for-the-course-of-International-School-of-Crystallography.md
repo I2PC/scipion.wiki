@@ -7,7 +7,7 @@ A VirtualBox virtual appliance, that you could easily launch from your own compu
 
 1.1. Create a new Virtual Machine (Type Linux and Version Ubuntu).
 
-1.2. Assign at least 4 GB memory.
+1.2. Assign at least 6 GB memory.
 
 1.3. Choose as existing hard disk the virtual appliance downloaded (vdi).
 
