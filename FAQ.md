@@ -1,3 +1,5 @@
+DEPRECATED: go to 
+
 # Frequently Asked Questions
 
 ## Working with sets
