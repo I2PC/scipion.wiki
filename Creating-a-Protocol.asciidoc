@@ -1,3 +1,2 @@
-= ATTENTION: page migrated 
 DO NOT UPDATE THIS PAGE. UPDATE THE ONE IN https://scipion-em.github.io/docs/docs/developer/creating-a-protocol
 
