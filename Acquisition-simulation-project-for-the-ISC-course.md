@@ -1,1 +1,1 @@
-DEPRECATED: got to https://scipion-em.github.io/docs/release-2.0.0/docs/facilities/acquisition_simulation_project_for_the%20_ISC%20_course.html
+DEPRECATED: got to https://scipion-em.github.io/docs/release-2.0.0/docs/facilities/acquisition_simulation_project_for_the_ISC_course.html
