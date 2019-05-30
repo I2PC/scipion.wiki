@@ -19,8 +19,8 @@ There will be two options to follow up the tutorial session:
 
 2. The alternative plan: To set up your own Scipion machine using VirtualBox:
    A VirtualBox virtual appliance, that you could easily launch from your own
-   computer using `[Oracle VirtualBox] <https://www.virtualbox.org/wiki/Downloads>`_
-   application, is ready to be downloaded from `[here] <http://scipion.cnb.csic.es/downloads/vm/Scipion_ICS_ubuntu16_40.vdi>`_. Then follow the next steps:
+   computer using [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+   application, is ready to be downloaded from [here](http://scipion.cnb.csic.es/downloads/vm/Scipion_ICS_ubuntu16_40.vdi). Then follow the next steps:
 
     1.1. Create a new Virtual Machine (Type Linux and Version Ubuntu).
 
