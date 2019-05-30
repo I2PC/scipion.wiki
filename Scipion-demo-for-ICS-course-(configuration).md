@@ -75,7 +75,7 @@ Check that the movies path is pointing to where the real data is placed, `~/rawD
 
 When you are happy with all the parameters of all the protocols , you can launch the whole workflow by right-click in the *Import Movies* + *Restart workflow*.
 
-If a protocol was Executed from the form, that protocol will be Scheduled and, then, the `Restart workflow` raise an error. Don't panic! You just must execute all the other protocols from the form.
+If a protocol was Executed from the form, that protocol will be Scheduled and, then, the `Restart workflow` raise an error. Don't panic! You must just execute all the other protocols from the form.
 
 #### From Scipion's API script
 
