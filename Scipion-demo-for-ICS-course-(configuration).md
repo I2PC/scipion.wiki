@@ -92,17 +92,17 @@ If a protocol was Executed from the form, that protocol will be Scheduled and, t
 
    - **DEPOSITION_PATH**: any directory where the script will simulate the acquisition creating symbolic links.
 
-   - **SCIPION_PROJECT**: ~/ScipionUserData by default.
+   - **SCIPION_PROJECT**: Where to put the Scipion's project (~/ScipionUserData/projects by default).
 
    - **RAWDATA_SIM**: Where the real data is located (20 or 200 movies, see datasets sections above).
 
    - **NUM_CPU**: Number of CPUs of the machine.
 
- - Once the configuration is clear, we can launch the Acquisition Simulation by
+ - Once the configuration is ready, we can launch the Acquisition Simulation by
 
  ```
     sh ~/em-facilities/usingAPI_demo/script.sh
  ```
 
-**NOTE**: That several threads are call by this script, so to Stop it you need either to look for all the process and kill them or close the terminal where it was launch (also a `killall python` works, but be careful in AWS because *vnc* use a python script...). To avoid this, we can make a desktop launcher/shortcut calling the same command above. Then when we close the opened terminal, all tasks will be killed.
+**NOTE**: Several threads are called by this script, so to Stop it you need either to look for all the process and kill them or close the terminal where it was launch (also a `killall python` works, but be careful in AWS because *vnc* use a python script...). To avoid this annoying situation, we can make a desktop launcher/shortcut calling the same command above. Then, when we close the opened terminal by the shortcut, all tasks will be killed.
 
