@@ -42,7 +42,7 @@ virtualized and not very high and GPU is not present). Raw movies are not presen
 either to save some disk space.
 Project ScipionCombined shows a representative workflow where many of the Scipion
 possibilities are shown while project Acquisition_Simulation presents a finished
-workflow of `the Acquisition Demo <https://github.com/I2PC/scipion/wiki/Acquisition-simulation-project-for-the-ISC-course>`_.
+workflow of [the Acquisition Demo](https://github.com/I2PC/scipion/wiki/Acquisition-simulation-project-for-the-ISC-course).
 
 
 ### Datasets
