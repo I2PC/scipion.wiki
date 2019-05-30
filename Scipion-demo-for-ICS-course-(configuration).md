@@ -17,7 +17,7 @@ There will be two options to follow up the tutorial session:
 
    Resize the screen with the gear at left edge menu --> remote size.
 
-2. The alternative plan: To set up your own Scipion machine using VirtualBox:
+2. The super alternative plan: To set up your own Scipion machine using VirtualBox:
    A VirtualBox virtual appliance, that you could easily launch from your own
    computer using [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads)
    application, is ready to be downloaded from [here](http://scipion.cnb.csic.es/downloads/vm/Scipion_ICS_ubuntu16_40.vdi). Then follow the next steps:
@@ -49,30 +49,33 @@ workflow of [the Acquisition Demo](https://github.com/I2PC/scipion/wiki/Acquisit
 
 The dataset is the beta-galactosidase EMPIAR 10061 (4k with 38 frames).
 
-The full set to simulate the large acquisition is made of ~150 movies (~250Gb) and can it be got from `/home/dmaluenda/dataLocal/rawData/10061_dwnsp2/*`.
+The full set to simulate the large acquisition is made of ~150 movies (~250Gb) and it can be gotten from `/home/dmaluenda/dataLocal/rawData/10061_dwnsp2/*` (only for the Jose Maria's machine).
 
-The sample of that dataset to be used by the students can be reached from `/home/dmaluenda/dataLocal/rawData/10061_dwnsp2/*1_*.mrc`.
+The sample of that dataset (to be used by the students) can be reached using the pattern `/home/dmaluenda/dataLocal/rawData/10061_dwnsp2/*1_*.mrc`.
 
-This datasets should be placed where `RAWDATA_SIM` at `~/em-facilities/usingAPI_demo/scipionbox.conf` is pointing out (`~/rawData/EMPIAR_10062_2dwsamp`).
+This datasets should be placed where `RAWDATA_SIM` at `~/em-facilities/usingAPI_demo/scipionbox.conf` is pointing out (`~/rawData/EMPIAR_10062_2dwsamp`, by default).
 
 
 ### Projects
 
-We will have two stored projects ScipionCombined and AcquisitionDemo. They can be reach from carver at `/home/dmaluenda/ScipionUserData/ScipionCombined` and `/home/dmaluenda/ScipionUserData/AcquisitionDemo`.
+We will have two stored projects ScipionCombined and AcquisitionDemo. They can be reached from carver at `/home/dmaluenda/ScipionUserData/ScipionCombined` and `/home/dmaluenda/ScipionUserData/AcquisitionDemo`.
 
 
 ### Streaming workflows
 
-We will run two streaming workflows one from a JSON template and the other from a script using the Scipion's API.
+We will run two streaming workflows, one from a JSON template and, the other from a Scipion's API script.
 
 #### From JSON template
 
-The first do not need any new configuration. Just open a web browser, download the **All2Monitor_GPU_....** workflow from the http://workflows.scipion.i2pc.es. Then import the downloaded JSON to an empty Scipion project.
+Foe this, you do not need any special configuration. Just open a web browser, download the **All2Monitor_GPU_....** workflow from the http://workflows.scipion.i2pc.es. Then import the downloaded JSON to an empty Scipion project.
 
-Check that the movies path is pointing to the RAWDATA_SIM folder, `~/rawData/EMPIAR_10062_2dwsamp` by default. After editing some from parameter **SAVE** the protocol (do NOT *execute* the protocol!).
+If no GPU device is available, you can download the **All2Monitor_CPU_....** template.
+
+Check that the movies path is pointing to where the real data is placed, `~/rawData/EMPIAR_10062_2dwsamp` by default. After editing some form parameter, **SAVE** the protocol, but do **NOT Execute** any protocol from the form!.
 
 When you are happy with all the parameters of all the protocols , you can launch the whole workflow by right-click in the *Import Movies* + *Restart workflow*.
 
+If a protocol was Executed from the form, that protocol will be Scheduled and, then, the `Restart workflow` raise an error. Don't panic! You just must execute all the other protocols from the form.
 
 #### From Scipion's API script
 
