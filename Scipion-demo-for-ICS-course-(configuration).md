@@ -41,8 +41,8 @@ steps yourself but processing might be slow since number of cores and RAM are
 virtualized and not very high and GPU is not present). Raw movies are not present
 either to save some disk space.
 Project ScipionCombined shows a representative workflow where many of the Scipion
-possibilities are shown while project Acquisition_Simulation presents a finished
-workflow of [the Acquisition Demo](https://github.com/I2PC/scipion/wiki/Acquisition-simulation-project-for-the-ISC-course).
+possibilities are shown while project AcquisitionDemo presents a finished
+workflow of an Acquisition Simulation.
 
 
 ### Datasets
