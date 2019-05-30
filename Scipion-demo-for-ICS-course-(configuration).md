@@ -87,13 +87,19 @@ When you are happy with all the parameters of all the protocols , you can launch
 
  - Also, `usingAPI_demo/scipionbox.conf` contains config variables. The most machine dependent variables are:
 
-   - DEPOSITION_PATH: any directory where the una carpeta cualquiera donde se iran depositando los links simbolicos simulando la adquisición.
+   - **DEPOSITION_PATH**: any directory where the script will simulate the acquisition creating symbolic links.
 
- · el SCIPION_PROJECT, si es que no lo teneis donde por defecto.
+   - **SCIPION_PROJECT**: ~/ScipionUserData by default.
 
- · el RAWDATA_SIM que es donde estén todos los datos (esas 20 movies).
+   - **RAWDATA_SIM**: Where the real data is located (20 or 200 movies, see datasets sections above).
 
- · el NUM_CPU que es el numero de CPUs que tenga la máquina.
+   - **NUM_CPU**: Number of CPUs of the machine.
 
-- Una vez esto está listo, lanzando el laucher deberia correr bien:
-sh ~/em-facilities/usingAPI_demo/script.sh
+ - Once the configuration is clear, we can launch the Acquisition Simulation by
+
+ ```
+    sh ~/em-facilities/usingAPI_demo/script.sh
+ ```
+
+**NOTE**: That several threads are call by this script, so to Stop it you need either to look for all the process and kill them or close the terminal where it was launch (also a `killall python` works, but be careful in AWS because *vnc* use a python script...). To avoid this, we can make a desktop launcher/shortcut calling the same command above. Then when we close the opened terminal, all tasks will be killed.
+
