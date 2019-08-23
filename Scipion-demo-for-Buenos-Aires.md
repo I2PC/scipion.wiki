@@ -44,6 +44,4 @@ We will run a streaming workflow from a Scipion's API script.
 
 The Acquisition Simulation can be launched by clicking on the AcquisitionDemo icon on the desktop (which will execute `sh ~/em-facilities/usingAPI_demo/script.sh`).
 
-When the form appears by default
-
 **NOTE**: To Stop it you need to close the opened terminal by the shortcut and all tasks will be killed.
