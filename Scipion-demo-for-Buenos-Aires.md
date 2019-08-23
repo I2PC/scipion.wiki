@@ -6,10 +6,12 @@
    Get access (remember to accept the https risk):
 
    ```
-      https://IP.xxx.yyy.zzz/vnc.html  --> psswd: scipionICS
+      https://IP.xxx.yyy.zzz/vnc.html  --> pswd: scipionICS
    ```
 
    Resize the screen with the gear at left edge menu --> remote size.
+
+The instance type used will be a p2.xlarge, with 1 GPU Tesla K80 (12 GB RAM), 4 CPUs and 61 GB RAM.
 
 ### Datasets
 
@@ -41,5 +43,7 @@ We will run a streaming workflow from a Scipion's API script.
    - **NUM_CPU**: Number of CPUs of the machine. In our case 4.
 
 The Acquisition Simulation can be launched by clicking on the AcquisitionDemo icon on the desktop (which will execute `sh ~/em-facilities/usingAPI_demo/script.sh`).
+
+When the form appears by default
 
 **NOTE**: To Stop it you need to close the opened terminal by the shortcut and all tasks will be killed.
