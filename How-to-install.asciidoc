@@ -1,5 +1,8 @@
 image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo, width=250, link=http://scipion.cnb.csic.es]
 ***
+== Installing Scipion v2.0
+
+* link:https://scipion-em.github.io/docs/release-2.0.0/docs/scipion-modes/how-to-install.html[How to Install].
 
 == Installing Scipion v1.2.1
 We have prepared 2 different guides depending on the mode you want to install Scipion

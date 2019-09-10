@@ -1,3 +1,2 @@
-Until a better documentation, check out this part of the video tutorial where it is depicted:
+DEPRECATED: go to https://scipion-em.github.io/docs/docs/user/protUserSubSet
 
-[Subset creation](https://youtu.be/LAwe9DroypI?t=627)
