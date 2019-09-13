@@ -4,6 +4,13 @@ image::https://github.com/I2PC/scipion/wiki/images/scipion_logo.gif[Scipion Logo
 
 == 2019
 * _January 7-11_: Course on Scipion processing in Univ. Rutgers, New Brunnswick, NJ
+* _July 8-11_: Course on Scipion processing and hybrid modelling in Madrid
+* _August 16_: Short course on Scipion processing in Costa Rica
+* _August 20_: Short course on Scipion processing in Leeds
+* _August 26-30_: Course on Scipion processing in Buenos Aires
+* _September 1-12_: Participation in the EMBO Practical Course on Image Processing for CryoEM in London
+* _September 10-13_: Course on Scipion processing and hybrid modelling in Madrid
+
 
 == 2018
 * _January 15_: Course on Scipion processing in Madrid
